@@ -1,0 +1,39 @@
+{
+ "red_team": [
+  {
+   "ataque": "Historial crónico de recortes de dividendo que destruye la tesis de rentabilidad por dividendo estable del 9,9%.",
+   "evidencia": "Múltiples recortes detectados en los años 2002, 2005, 2012, 2013, 2018, 2020, 2023 y 2025 (yfinance, 2026-12-31)."
+  },
+  {
+   "ataque": "Riesgo de gobernanza y subordinación a intereses políticos por el control estatal mayoritario.",
+   "evidencia": "Control estatal mayoritario con riesgo de interferencia política en precios y estrategia (yfinance, 2026-12-31)."
+  },
+  {
+   "ataque": "Deterioro de la liquidez a corto plazo con un ratio corriente por debajo de la unidad.",
+   "evidencia": "Liquidez (current ratio) 2025: 0,71x (calculado, 2026-12-31)."
+  },
+  {
+   "ataque": "Exceso de acumulación de deuda neta en los últimos ejercicios.",
+   "evidencia": "Deuda neta pasó de 45,80 B en 2022 a 63,32 B en 2025 (calculado, 2026-12-31)."
+  },
+  {
+   "ataque": "Violación de los límites de riesgo de cartera en activos especulativos.",
+   "evidencia": "Especulativas en conjunto: 13,38 %, superando el límite máximo de 12,0% (cartera.json, 2026-12-31)."
+  }
+ ],
+ "veredicto_tras_ataque": "herida",
+ "sentencia": "ESPERAR",
+ "precio_entrada": {
+  "rango": "12,00 - 14,00",
+  "metodo": "Descuento adicional sobre el soporte clave de 14,68 y mínimo de 52 semanas (10,46), exigiendo mayor margen de seguridad por riesgo político y de dividendo.",
+  "margen_seguridad": "Alto descuento sobre múltiplos actuales (PER 3,94x) para compensar la volatilidad institucional y el historial de recortes de dividendo."
+ },
+ "tres_argumentos_en_contra": [
+  "1) Historial recurrente de recortes de dividendo a lo largo de las últimas dos décadas, invalidando la promesa de rentabilidad fija del 9,9% (yfinance, 2026-12-31).",
+  "2) Liquidez a corto plazo endeble con un ratio de liquidez (current ratio) de 0,71x en 2025 (calculado, 2026-12-31).",
+  "3) Incumplimiento previo de las reglas de cartera al situarse el conjunto de especulativas en 13,38% frente al límite del 12,0% (cartera.json, 2026-12-31)."
+ ],
+ "hecho_que_invalida_la_tesis": "Si el gobierno brasileño aprueba una intervención directa sobre los precios de los combustibles que reduzca el margen operativo por debajo del 15% en un trimestre.",
+ "que_cambiaria_el_veredicto": "Una mejora sostenida en la disciplina de capital sin injerencias políticas durante 4 trimestres consecutivos y la resolución del exceso de activos especulativos en cartera por debajo del 12%. Confianza: baja.",
+ "confianza": "baja"
+}

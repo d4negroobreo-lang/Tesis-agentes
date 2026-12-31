@@ -1,11 +1,107 @@
 # Petrobras (ADR) (PBR) — Informe de tesis
-*Generado: 2026-12-31 04:07 UTC · Motor IA: modo datos · Datos: Yahoo Finance (cierre 2026-12-30), Google News RSS, SEC EDGAR*
+*Generado: 2026-12-31 04:13 UTC · Motor IA: Google Gemini (gemini-3.5-flash-lite) gratis · Datos: Yahoo Finance (cierre 2026-12-30), Google News RSS, SEC EDGAR*
 
 ## ⚖️ Veredicto
-**Pendiente de análisis IA** (modo datos). Añade una clave gratuita de Gemini o Groq (GUIA, paso 4) y relanza el workflow. Mientras tanto, el paquete de datos completo está al final de este informe.
+### ESPERAR
+- **Precio de entrada razonado:** **12,00 - 14,00** — método: Descuento adicional sobre el soporte clave de 14,68 y mínimo de 52 semanas (10,46), exigiendo mayor margen de seguridad por riesgo político y de dividendo. · margen de seguridad: Alto descuento sobre múltiplos actuales (PER 3,94x) para compensar la volatilidad institucional y el historial de recortes de dividendo.
+- **Confianza:** baja · **Veredicto tras el ataque del Red Team:** herida
 
-## 1-10. Secciones de análisis
-*Sin análisis IA en esta ejecución (modo datos).*
+### 🔨 Red Team — intentos de tumbar la tesis
+- **Historial crónico de recortes de dividendo que destruye la tesis de rentabilidad por dividendo estable del 9,9%.** — Múltiples recortes detectados en los años 2002, 2005, 2012, 2013, 2018, 2020, 2023 y 2025 (yfinance, 2026-12-31).
+- **Riesgo de gobernanza y subordinación a intereses políticos por el control estatal mayoritario.** — Control estatal mayoritario con riesgo de interferencia política en precios y estrategia (yfinance, 2026-12-31).
+- **Deterioro de la liquidez a corto plazo con un ratio corriente por debajo de la unidad.** — Liquidez (current ratio) 2025: 0,71x (calculado, 2026-12-31).
+- **Exceso de acumulación de deuda neta en los últimos ejercicios.** — Deuda neta pasó de 45,80 B en 2022 a 63,32 B en 2025 (calculado, 2026-12-31).
+- **Violación de los límites de riesgo de cartera en activos especulativos.** — Especulativas en conjunto: 13,38 %, superando el límite máximo de 12,0% (cartera.json, 2026-12-31).
+
+### 🚫 3 argumentos en contra
+1. 1) Historial recurrente de recortes de dividendo a lo largo de las últimas dos décadas, invalidando la promesa de rentabilidad fija del 9,9% (yfinance, 2026-12-31).
+2. 2) Liquidez a corto plazo endeble con un ratio de liquidez (current ratio) de 0,71x en 2025 (calculado, 2026-12-31).
+3. 3) Incumplimiento previo de las reglas de cartera al situarse el conjunto de especulativas en 13,38% frente al límite del 12,0% (cartera.json, 2026-12-31).
+
+### 💥 Hecho que invalida la tesis
+Si el gobierno brasileño aprueba una intervención directa sobre los precios de los combustibles que reduzca el margen operativo por debajo del 15% en un trimestre.
+
+### 🔄 Qué cambiaría el veredicto
+Una mejora sostenida en la disciplina de capital sin injerencias políticas durante 4 trimestres consecutivos y la resolución del exceso de activos especulativos en cartera por debajo del 12%. Confianza: baja.
+
+## 1. Negocio
+- Ingresos por segmento, materia prima y país: N/D (requiere informe anual SEC o notas de desglose regional).
+- Margen bruto 2025: 47,6 % (yfinance, 2026-12-31); media 5a aprox: N/D; competidoras (XOM, CVX, SHEL, TTE, BP) con márgenes operativos y netos inferiores según paquete.
+- Margen operativo 2025: 31,1 % (yfinance, 2026-12-31); media 5a aprox: N/D; superior a las 5 comparables (12,9 % - 17,0%).
+- Margen neto 2025: 22,0 % (yfinance, 2026-12-31); media 5a aprox: N/D; superior a las comparables (3,8 % - 11,9%).
+- ROIC estimado 2025: 16,3 % (calculado, 2026-12-31); media de 5 años: N/D para la serie completa en este formato; comparables: N/D en el paquete.
+
+## 2. Valoración
+- EV/EBITDA actual: 1,51x (yfinance, 2026-12-30), media 5a aprox: 2,39x, competidoras entre 4,49x y 10,63x.
+- PER actual (trailing): 3,94x (yfinance, 2026-12-30), media 5a aprox: 4,17x, competidoras entre 8,41x y 16,65x.
+- PER forward: 3,99x (yfinance, 2026-12-30); competidoras entre 6,85x y 13,29x.
+- P/FCF y FCF yield: N/D (calculado, 2026-12-31).
+- Precio/valor contable (P/B): 1,06x (yfinance, 2026-12-30); competidoras entre 1,42x y 7,35x.
+- P/NAV: N/D (requiere NAV por proyecto del informe anual).
+- Distancia a máximos de 52 semanas: -34,2 % (calculado, 2026-12-30); distancia a mínimos: +57,7 %.
+
+## 3. Balance y caja
+- Deuda neta / EBITDA 2025: 1,44x (calculado, 2026-12-31); media 5a: N/D; competidoras: N/D en paquete.
+- Cobertura de intereses (EBIT/int.) 2025: 7,54x (calculado, 2026-12-31).
+- Vencimientos de deuda: N/D (requiere notas del informe anual).
+- Liquidez (current ratio) 2025: 0,71x (calculado, 2026-12-31).
+- FCF 2025: 16,53 B (calculado, 2026-12-31).
+- Capex 2025: 19,52 B (calculado, 2026-12-31).
+- Dilución: acciones 2025 en 6.444,4 millones, variación interanual -0,1 % (calculado, 2026-12-31).
+
+## 4. Dividendo
+- Rentabilidad por dividendo actual: 9,9 % (calculado, 2026-12-30).
+- Payout sobre FCF último año: -49,1 % (calculado, 2026-12-31).
+- Historial de recortes: múltiples recortes detectados en el histórico (ej. 2002, 2005, 2012, 2013, 2018, 2020, 2023, 2025) según yfinance (2026-12-31).
+- Retención en origen para residente en España: N/D (verificar tratado fiscal bilateral Brasil-España).
+
+## 5. Mineras y petróleo
+- AISC o lifting cost: N/D (requiere informe operativo anual).
+- Posición en curva de costes, reservas y años de vida: N/D (requiere informe SEC Form 20-F).
+- Producción vs guía y coberturas: N/D (no disponible en paquete).
+- Sensibilidad del FCF a ±20 % de la materia prima: N/D (método no aplicable sin desglose de costes unitarios y volúmenes).
+
+## 6. Pre-beneficios (Oklo, NNE y similares)
+No aplica: la empresa tiene beneficios positivos e ingresos significativos (yfinance, 2026-12-31).
+
+## 7. Riesgos
+- País: Brasil, con riesgo soberano y exposición a cambios políticos (yfinance, 2026-12-31).
+- Estado accionista: Control estatal mayoritario con riesgo de interferencia política en precios y estrategia.
+- Regulación y divisa: Alta exposición a fluctuaciones del real brasileño (BRL) y regulación energética estricta.
+- Concentración de clientes y litigios: N/D (requiere informe anual).
+- Ventas de directivos: N/D según transacciones recientes en el paquete (yfinance, 2026-12-31).
+
+## 8. Técnico (solo momento de entrada)
+- Media de 200 sesiones (SMA200): 18,11 con precio a 16,49 (-8,9 % vs SMA200) (yfinance, 2026-12-30).
+- RSI semanal: 45,5 (calculado, 2026-12-30).
+- Soportes clave: 14,68 y mínimo de 52 semanas en 10,46 (calculado, 2026-12-30).
+- Tendencia: bajista.
+
+## 9. Mi cartera
+- Peso actual en cartera: 0 % frente a un límite máximo de 6,0 % (cartera.json, 2026-12-31).
+- Solapamiento con otras posiciones: ninguno dentro de su tema (cartera.json, 2026-12-31).
+- Especulativas en conjunto: 13,38 %, superando el límite máximo de 12,0 % establecido por regla (cartera.json, 2026-12-31).
+
+## 10. Noticias
+- Noticias recientes recogen alivio por menor presión política ('Lula Panic Has Run Its Course', Seeking Alpha, 2026-12-30) y notificaciones de directivos (Form 4, Investing.com, 2026-12-28).
+- Las noticias reflejan estabilización tras episodios de volatilidad política pero no alteran los fundamentales cuantitativos del paquete.
+
+## 11. Damodaran: P/S vs margen neto (3 líneas)
+- (1) P/S 12m 0,18x ÷ margen neto 12m 23,8 % = múltiplo implícito de 0,76x (yfinance, 2026-12-31).
+- (2) Mediana de los 5 comparables del sector: 12,57x (yfinance, 2026-12-31).
+- (3) Veredicto obligatorio: BARATA (yfinance, 2026-12-31).
+
+## 🐂 Tesis alcista del panel (para que el Red Team la tumbe)
+- Valoración extremadamente baja con un EV/EBITDA de 1,51x y PER de 3,94x frente a sus comparables globales (yfinance, 2026-12-30).
+- Márgenes operativos (31,1 %) y netos (22,0 %) muy superiores a la media de sus competidores integrados (yfinance, 2026-12-31).
+- Elevada rentabilidad por dividendo del 9,9 % basada en su generación histórica de caja (yfinance, 2026-12-30).
+- Múltiplo implícito Damodaran de 0,76x frente a la mediana sectorial de 12,57x, sugiriendo fuerte descuento (yfinance, 2026-12-31).
+
+## ❓ Datos que faltan
+- Desglose de vencimientos de deuda a corto y largo plazo en notas del informe anual (SEC EDGAR).
+- Costes de extracción (Lifting cost / AISC) y reservas probadas actualizadas (SEC Form 20-F).
+- Retención fiscal exacta en origen para inversores residentes en España (Tratado de Doble Imposición).
+- Desglose detallado del flujo de caja libre operativo y capex por proyectos específicos.
 
 ---
 *Análisis automatizado con datos públicos gratuitos y un modelo de IA. Puede contener errores u omisiones. No es asesoramiento financiero personalizado.*
@@ -14,7 +110,7 @@
 <summary><b>Paquete de datos completo (fuentes y fechas)</b></summary>
 
 # PAQUETE DE DATOS · Petrobras (ADR) (PBR)
-Generado: 2026-12-31 04:07 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2026-12-31 04:13 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -59,7 +155,7 @@ Generado: 2026-12-31 04:07 UTC · Precio de cierre: 2026-12-30 · Fuente mercado
 |---|---|---|
 | Capitalización (market cap) | 106,27 B | yfinance |
 | Valor empresa (EV) | 407,07 B | yfinance / calculado |
-| PER trailing (últimos 12m) | 3,91x | yfinance |
+| PER trailing (últimos 12m) | 3,94x | yfinance |
 | PER forward (estimado analistas) | 3,99x | yfinance |
 | EV/EBITDA | 1,51x | yfinance / calculado |
 | EV/EBIT | 13,18x | calculado |
@@ -74,7 +170,7 @@ Generado: 2026-12-31 04:07 UTC · Precio de cierre: 2026-12-30 · Fuente mercado
 **Media de 5 años (aproximada con precio medio de cada ejercicio y estados anuales; N/D en años con pérdidas):**
 | Métrica | Media 5a aprox. | Actual | Actual vs media |
 |---|---|---|---|
-| PER | 4,17x | 3,91x | -6 % |
+| PER | 4,17x | 3,94x | -5 % |
 | EV/EBITDA | 2,39x | 1,51x | -37 % |
 Detalle PER por año: 2022: 1,00x, 2023: 2,23x, 2024: 9,77x, 2025: 3,66x
 Detalle EV/EBITDA por año: 2022: 1,14x, 2023: 1,98x, 2024: 3,38x, 2025: 3,07x
@@ -126,11 +222,11 @@ No aplica o no se detecta: la empresa tiene beneficio positivo o ingresos signif
 | Empresa | Mcap | PER | PER fwd | EV/EBITDA | P/B | Margen op. | Margen neto | Div. yield |
 |---|---|---|---|---|---|---|---|---|
 | ExxonMobil Holdings Corporat (XOM) | 660,06 B | 16,65x | 13,29x | 8,84x | 2,48x | 12,9 % | 10,5 % | 2,6 % |
-| Chevron Corporation (CVX) | 415,85 B | 15,65x | 13,11x | 7,61x | 2,14x | 15,0 % | 11,9 % | 3,3 % |
-| Shell PLC (SHEL) | 276,28 B | 8,58x | 8,70x | 4,79x | 1,43x | 15,2 % | 10,2 % | 3,2 % |
-| TotalEnergies SE (TTE) | 186,12 B | 8,53x | 7,02x | 4,49x | 1,42x | 17,0 % | 10,5 % | 4,5 % |
+| Chevron Corporation (CVX) | 415,85 B | 15,34x | 13,11x | 7,61x | 2,14x | 15,0 % | 11,9 % | 3,3 % |
+| Shell PLC (SHEL) | 276,28 B | 8,58x | 8,81x | 4,79x | 1,43x | 15,2 % | 10,2 % | 3,2 % |
+| TotalEnergies SE (TTE) | 186,12 B | 8,41x | 6,85x | 4,49x | 1,42x | 17,0 % | 10,5 % | 4,5 % |
 | BP p.l.c. (BP) | 113,49 B | 13,04x | 7,02x | 10,63x | 7,35x | 13,4 % | 3,8 % | 4,7 % |
-| **Petrobras (ADR) (PBR)** | 106,27 B | 3,91x | 3,99x | 1,51x | 1,06x | 31,1 % | 22,0 % | 9,9 % |
+| **Petrobras (ADR) (PBR)** | 106,27 B | 3,94x | 3,99x | 1,51x | 1,06x | 31,1 % | 22,0 % | 9,9 % |
 Fuente: Yahoo Finance vía yfinance, misma fecha de descarga. N/D = sin dato.
 
 ## 6b. P/S vs margen neto — método Damodaran (lectura de 3 líneas)

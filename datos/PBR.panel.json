@@ -1,0 +1,28 @@
+{
+ "ticker": "PBR",
+ "secciones": {
+  "1_negocio": "- Ingresos por segmento, materia prima y país: N/D (requiere informe anual SEC o notas de desglose regional).\n- Margen bruto 2025: 47,6 % (yfinance, 2026-12-31); media 5a aprox: N/D; competidoras (XOM, CVX, SHEL, TTE, BP) con márgenes operativos y netos inferiores según paquete.\n- Margen operativo 2025: 31,1 % (yfinance, 2026-12-31); media 5a aprox: N/D; superior a las 5 comparables (12,9 % - 17,0%).\n- Margen neto 2025: 22,0 % (yfinance, 2026-12-31); media 5a aprox: N/D; superior a las comparables (3,8 % - 11,9%).\n- ROIC estimado 2025: 16,3 % (calculado, 2026-12-31); media de 5 años: N/D para la serie completa en este formato; comparables: N/D en el paquete.",
+  "2_valoracion": "- EV/EBITDA actual: 1,51x (yfinance, 2026-12-30), media 5a aprox: 2,39x, competidoras entre 4,49x y 10,63x.\n- PER actual (trailing): 3,94x (yfinance, 2026-12-30), media 5a aprox: 4,17x, competidoras entre 8,41x y 16,65x.\n- PER forward: 3,99x (yfinance, 2026-12-30); competidoras entre 6,85x y 13,29x.\n- P/FCF y FCF yield: N/D (calculado, 2026-12-31).\n- Precio/valor contable (P/B): 1,06x (yfinance, 2026-12-30); competidoras entre 1,42x y 7,35x.\n- P/NAV: N/D (requiere NAV por proyecto del informe anual).\n- Distancia a máximos de 52 semanas: -34,2 % (calculado, 2026-12-30); distancia a mínimos: +57,7 %.",
+  "3_balance_caja": "- Deuda neta / EBITDA 2025: 1,44x (calculado, 2026-12-31); media 5a: N/D; competidoras: N/D en paquete.\n- Cobertura de intereses (EBIT/int.) 2025: 7,54x (calculado, 2026-12-31).\n- Vencimientos de deuda: N/D (requiere notas del informe anual).\n- Liquidez (current ratio) 2025: 0,71x (calculado, 2026-12-31).\n- FCF 2025: 16,53 B (calculado, 2026-12-31).\n- Capex 2025: 19,52 B (calculado, 2026-12-31).\n- Dilución: acciones 2025 en 6.444,4 millones, variación interanual -0,1 % (calculado, 2026-12-31).",
+  "4_dividendo": "- Rentabilidad por dividendo actual: 9,9 % (calculado, 2026-12-30).\n- Payout sobre FCF último año: -49,1 % (calculado, 2026-12-31).\n- Historial de recortes: múltiples recortes detectados en el histórico (ej. 2002, 2005, 2012, 2013, 2018, 2020, 2023, 2025) según yfinance (2026-12-31).\n- Retención en origen para residente en España: N/D (verificar tratado fiscal bilateral Brasil-España).",
+  "5_sector_minerias_petroleo": "- AISC o lifting cost: N/D (requiere informe operativo anual).\n- Posición en curva de costes, reservas y años de vida: N/D (requiere informe SEC Form 20-F).\n- Producción vs guía y coberturas: N/D (no disponible en paquete).\n- Sensibilidad del FCF a ±20 % de la materia prima: N/D (método no aplicable sin desglose de costes unitarios y volúmenes).",
+  "6_prebeneficios": "No aplica: la empresa tiene beneficios positivos e ingresos significativos (yfinance, 2026-12-31).",
+  "7_riesgos": "- País: Brasil, con riesgo soberano y exposición a cambios políticos (yfinance, 2026-12-31).\n- Estado accionista: Control estatal mayoritario con riesgo de interferencia política en precios y estrategia.\n- Regulación y divisa: Alta exposición a fluctuaciones del real brasileño (BRL) y regulación energética estricta.\n- Concentración de clientes y litigios: N/D (requiere informe anual).\n- Ventas de directivos: N/D según transacciones recientes en el paquete (yfinance, 2026-12-31).",
+  "8_tecnico": "- Media de 200 sesiones (SMA200): 18,11 con precio a 16,49 (-8,9 % vs SMA200) (yfinance, 2026-12-30).\n- RSI semanal: 45,5 (calculado, 2026-12-30).\n- Soportes clave: 14,68 y mínimo de 52 semanas en 10,46 (calculado, 2026-12-30).\n- Tendencia: bajista.",
+  "9_cartera": "- Peso actual en cartera: 0 % frente a un límite máximo de 6,0 % (cartera.json, 2026-12-31).\n- Solapamiento con otras posiciones: ninguno dentro de su tema (cartera.json, 2026-12-31).\n- Especulativas en conjunto: 13,38 %, superando el límite máximo de 12,0 % establecido por regla (cartera.json, 2026-12-31).",
+  "10_noticias": "- Noticias recientes recogen alivio por menor presión política ('Lula Panic Has Run Its Course', Seeking Alpha, 2026-12-30) y notificaciones de directivos (Form 4, Investing.com, 2026-12-28).\n- Las noticias reflejan estabilización tras episodios de volatilidad política pero no alteran los fundamentales cuantitativos del paquete.",
+  "11_damodaran": "- (1) P/S 12m 0,18x ÷ margen neto 12m 23,8 % = múltiplo implícito de 0,76x (yfinance, 2026-12-31).\n- (2) Mediana de los 5 comparables del sector: 12,57x (yfinance, 2026-12-31).\n- (3) Veredicto obligatorio: BARATA (yfinance, 2026-12-31)."
+ },
+ "tesis_alcista": [
+  "Valoración extremadamente baja con un EV/EBITDA de 1,51x y PER de 3,94x frente a sus comparables globales (yfinance, 2026-12-30).",
+  "Márgenes operativos (31,1 %) y netos (22,0 %) muy superiores a la media de sus competidores integrados (yfinance, 2026-12-31).",
+  "Elevada rentabilidad por dividendo del 9,9 % basada en su generación histórica de caja (yfinance, 2026-12-30).",
+  "Múltiplo implícito Damodaran de 0,76x frente a la mediana sectorial de 12,57x, sugiriendo fuerte descuento (yfinance, 2026-12-31)."
+ ],
+ "datos_que_faltan": [
+  "Desglose de vencimientos de deuda a corto y largo plazo en notas del informe anual (SEC EDGAR).",
+  "Costes de extracción (Lifting cost / AISC) y reservas probadas actualizadas (SEC Form 20-F).",
+  "Retención fiscal exacta en origen para inversores residentes en España (Tratado de Doble Imposición).",
+  "Desglose detallado del flujo de caja libre operativo y capex por proyectos específicos."
+ ]
+}
