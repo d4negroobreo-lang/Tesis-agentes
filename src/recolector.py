@@ -206,12 +206,14 @@ def peers_compact(peers: list, cache: dict) -> list:
             continue
         fila = {"ticker": p, "nombre": p, "precio": None, "mcap": None, "per": None,
                 "per_fwd": None, "ev_ebitda": None, "pb": None, "margen_op": None,
-                "margen_neto": None, "div_yield": None, "dn_ebitda": None, "error": None}
+                "margen_neto": None, "div_yield": None, "dn_ebitda": None, "ps": None, "error": None}
         try:
             info = yf.Ticker(p).info or {}
             fila["nombre"] = info.get("shortName") or p
             fila["precio"] = num(info.get("currentPrice"))
             fila["mcap"] = num(info.get("marketCap"))
+            _tr = num(info.get("totalRevenue"))
+            fila["ps"] = num(info.get("priceToSalesTrailing12Months")) or (fila["mcap"] / _tr if (fila["mcap"] and _tr) else None)
             fila["per"] = num(info.get("trailingPE"))
             fila["per_fwd"] = num(info.get("forwardPE"))
             fila["ev_ebitda"] = num(info.get("enterpriseToEbitda"))
@@ -462,6 +464,28 @@ def construir_paquete(pos: dict, datos: dict, peers: list, noticias: list, filin
         A("Fuente: Yahoo Finance vía yfinance, misma fecha de descarga. N/D = sin dato.")
     else:
         A("Sin comparables asignados (ETF, cripto o empresa sin pares claros). N/D.")
+    A("")
+
+    # --- DAMODARAN: P/S vs margen neto
+    A("## 6b. P/S vs margen neto — método Damodaran (lectura de 3 líneas)")
+    dm = M.damodaran_ps(val.get("ps"), val.get("margen_neto_ttm"), peers)
+    if peers:
+        filas_d = []
+        for p in peers:
+            psp, mp = p.get("ps"), p.get("margen_neto")
+            r = (psp / mp) if (psp and mp and psp > 0 and mp > 0) else None
+            filas_d.append([f"{str(p.get('nombre'))[:26]} ({p['ticker']})", fx(psp), fpct(mp), fx(r)])
+        filas_d.append([f"**{pos['nombre']} ({pos['ticker']})**", fx(val.get("ps")),
+                        fpct(val.get("margen_neto_ttm")), fx(dm.get("ratio"))])
+        A(md_tabla(["Empresa", "P/S 12m", "Margen neto 12m", "P/S ÷ margen («PER implícito»)"], filas_d))
+        A("Fuente: Yahoo Finance vía yfinance (P/S trailing 12m y margen neto TTM), misma fecha de descarga.")
+    if dm.get("veredicto") == "N/D":
+        A(f"**Lectura (3 líneas):** N/D — {dm.get('motivo')} (P/S {fx(val.get('ps'))}, margen neto 12m {fpct(val.get('margen_neto_ttm'))}).")
+    else:
+        A("**Lectura Damodaran (3 líneas):**")
+        A(f"1) P/S 12m {fx(val.get('ps'))} ÷ margen neto 12m {fpct(val.get('margen_neto_ttm'))} = {fx(dm['ratio'])} de múltiplo implícito (P/S ÷ margen).")
+        A(f"2) Mediana de {dm['n']} comparables del sector: {fx(dm['mediana'])} (rango {fx(dm['min'])}–{fx(dm['max'])} de P/S ÷ margen).")
+        A(f"3) El múltiplo implícito está {fpct(dm['dif'], 0, True)} frente a la mediana → **{dm['veredicto']}** (Damodaran: el P/S solo se lee junto al margen; sin ajustar por crecimiento).")
     A("")
 
     # --- NOTICIAS
