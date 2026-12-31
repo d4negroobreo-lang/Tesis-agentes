@@ -1,39 +1,35 @@
 {
  "red_team": [
   {
-   "ataque": "Valoración desbocada frente al sector y método Damodaran.",
-   "evidencia": "EV/EBITDA de 86,17x frente a la media de 5 años de 50,32x (+71 %) y frente a comparables como Freeport (9,08x) o Teck (3,65x). P/S entre margen neto (múltiplo implícito) en 54,91x, un +193 % frente a la mediana del sector (yfinance, 2026-12-30)."
+   "ataque": "Destrucción masiva de caja libre operativa a pesar de mayores ingresos.",
+   "evidencia": "El FCF en 2025 fue de -469,3 M USD y el flujo de caja operativo fue negativo en -127,5 M USD (yfinance, cierre 2026-12-30)."
   },
   {
-   "ataque": "Destrucción continua de caja libre (FCF) a pesar de mayores ingresos.",
-   "evidencia": "FCF negativo de -469,3 M USD en 2025 y -644,1 M USD en 2024, lastrado por un capex elevado de 341,8 M USD en 2025 (yfinance, 2026-12-30)."
+   "ataque": "Valoración excesiva según el análisis de Damodaran frente a sus pares.",
+   "evidencia": "El múltiplo implícito P/S ÷ margen neto es de 54,91x, un +193 % frente a la mediana de los comparables del sector de 18,74x (yfinance, cierre 2026-12-30)."
   },
   {
-   "ataque": "Aumento significativo de la carga financiera y apalancamiento.",
-   "evidencia": "La deuda neta / EBITDA se disparó a 1,69x en 2025 desde 0,45x en 2022, y la deuda total escaló hasta 1,27 B USD (yfinance, 2026-12-30)."
+   "ataque": "Riesgo de concentración de la temática de cobre en cartera.",
+   "evidencia": "La exposición total al tema 'Cobre' alcanza el 15,11 %, superando el límite especulativo conjunto del 12,0 % (cartera.json, cierre 2026-12-30)."
   },
   {
-   "ataque": "Dilución constante del accionista.",
-   "evidencia": "El número de acciones creció un 4,2 % en 2025 y un 7,4 % en 2024, alcanzando 1.379,8 millones (yfinance, 2026-12-30)."
-  },
-  {
-   "ataque": "Incumplimiento de las reglas internas de la cartera en activos especulativos.",
-   "evidencia": "El bucket de especulativas está en el 13,38 %, superando el límite conjunto máximo permitido del 12,0 % (cartera.json, 2026-12-30)."
+   "ataque": "Márgenes operativos profundamente negativos que contradicen la tesis de alta rentabilidad.",
+   "evidencia": "El margen operativo (EBIT) en 2025 fue de -21,2 % (yfinance, cierre 2026-12-30)."
   }
  ],
- "veredicto_tras_ataque": "muerta",
- "sentencia": "DESCARTAR",
+ "veredicto_tras_ataque": "herida",
+ "sentencia": "ESPERAR",
  "precio_entrada": {
-  "rango": "no entrar",
-  "metodo": "Tesis descartada por valoración extrema (EV/EBITDA de 86,17x), FCF negativo recurrente y violación de límites de cartera en el bucket especulativo.",
-  "margen_seguridad": "Insuficiente"
+  "rango": "5,00 - 5,50 CAD",
+  "metodo": "Descuento adicional sobre los soportes técnicos actuales y mínimos de 52 semanas.",
+  "margen_seguridad": "Insuficiente al precio actual de 5,97 CAD debido a la quema de caja y múltiplos exigentes."
  },
  "tres_argumentos_en_contra": [
-  "1) EV/EBITDA de 86,17x, un +71 % superior a su propia media histórica de 5 años (50,32x) y muy por encima de competidores directos como Freeport (9,08x) (yfinance, 2026-12-30).",
-  "2) Flujo de caja libre (FCF) crónicamente negativo (-469,3 M USD en 2025), impulsado por un fuerte capex (341,8 M USD en 2025) que impide autofinanciar el crecimiento (yfinance, 2026-12-30).",
-  "3) Incumplimiento normativo interno de cartera: el bucket especulativo se encuentra en el 13,38 %, rebasando el límite máximo conjunto del 12,0 % (cartera.json, 2026-12-30)."
+  "1) El flujo de caja libre es consistentemente negativo (-469,3 M USD en 2025), requiriendo constantes salidas de efectivo (yfinance, cierre 2026-12-30).",
+  "2) El múltiplo implícito Damodaran (54,91x) muestra que la acción está muy cara (+193 %) en relación con la mediana del sector (yfinance, cierre 2026-12-30).",
+  "3) La cartera ya infringe el límite conjunto de exposición al cobre (15,11% vs 12% máximo permitido) (cartera.json, cierre 2026-12-30)."
  ],
- "hecho_que_invalida_la_tesis": "Si el FCF anual consolidado se mantiene en terreno negativo por debajo de -300 M USD en los próximos dos ejercicios fiscales completos.",
- "que_cambiaria_el_veredicto": "Una corrección masiva del precio que comprima el EV/EBITDA por debajo de 12x, un FCF consistentemente positivo y la regularización del peso en el bucket de especulativas por debajo del 12 %.",
- "confianza": "alta"
+ "hecho_que_invalida_la_tesis": "Si el FCF anual consolidado no alcanza la neutralidad (>= 0 USD) en el ejercicio posterior o si la deuda neta / EBITDA supera 2,50x.",
+ "que_cambiaria_el_veredicto": "Demostrar generación sostenida de FCF positivo y una reducción de la exposición global al cobre en cartera por debajo del límite del 12 %. Confianza: baja.",
+ "confianza": "baja"
 }

@@ -1,39 +1,35 @@
 {
  "red_team": [
   {
-   "ataque": "Deterioro severo de márgenes operativos y persistencia de pérdidas netas anuales.",
-   "evidencia": "Margen operativo de -153,4 % y margen neto de -129,9 % en 2025; EBIT de -101,2 M y beneficio neto de -85,6 M (yfinance, 2026-12-31)."
+   "ataque": "Dilución masiva de accionistas para financiar operaciones.",
+   "evidencia": "El número de acciones creció de 172,0 M en 2024 a 224,7 M en 2025, representando una dilución interanual del 30,7% (yfinance, 2025)."
   },
   {
-   "ataque": "Destrucción masiva de valor mediante quema recurrente de caja operativa y libre.",
-   "evidencia": "Flujo de caja operativo de -89,5 M y FCF de -141,3 M en 2025 (yfinance, 2026-12-31)."
+   "ataque": "Destrucción continua de caja libre operativa sin visibilidad de rentabilidad.",
+   "evidencia": "El FCF en 2025 fue de -141,3 M frente a los -75,0 M de 2024 y -60,1 M de 2023, mostrando un empeoramiento acelerado (yfinance, 2025)."
   },
   {
-   "ataque": "Dilución inaceptable y repentina para los accionistas actuales.",
-   "evidencia": "El número de acciones pasó de 172,0 M en 2024 a 224,7 M en 2025, suponiendo una dilución interanual del 30,7 % (yfinance, 2026-12-31)."
+   "ataque": "Márgenes operativos profundamente negativos y en declive.",
+   "evidencia": "Margen operativo (EBIT) del -153,4% en 2025, empeorando drásticamente desde el -47,6% registrado en 2024 (yfinance, 2025)."
   },
   {
-   "ataque": "Aumento drástico de la deuda que compromete la supuesta solidez del balance.",
-   "evidencia": "La deuda total saltó desde 2,2 M en 2024 hasta 675,7 M en 2025, situando la deuda neta en 611,0 M (yfinance, 2026-12-31)."
-  },
-  {
-   "ataque": "Colapso técnico profundo con el precio cotizando muy por debajo de la media de 200 sesiones.",
-   "evidencia": "Precio de cierre de 6,69 USD frente a una SMA200 de 13,19 USD (-49,3 %) y una caída anual del 54,3 % (calculado, 2026-12-29)."
+   "ataque": "Incumplimiento de las reglas internas de riesgo de la cartera por concentración especulativa.",
+   "evidencia": "El conjunto de activos especulativos alcanza el 13,38%, superando el límite máximo establecido del 12,0% (cartera.json, 2026-12-30)."
   }
  ],
  "veredicto_tras_ataque": "muerta",
  "sentencia": "DESCARTAR",
  "precio_entrada": {
   "rango": "no entrar",
-  "metodo": "La tesis queda completamente invalidada por la combinación de quema de caja acelerada, explosión de la deuda y dilución masiva sin respaldo de beneficios positivos.",
-  "margen_seguridad": "Inexistente"
+  "metodo": "Tesis descartada por destrucción de valor, dilución extrema y violación de límites de cartera.",
+  "margen_seguridad": "N/D"
  },
  "tres_argumentos_en_contra": [
-  "1) Margen operativo catastrófico de -153,4 % y pérdidas netas crecientes (-85,6 M USD en 2025) según yfinance (2026-12-31).",
-  "2) Explosión de la deuda total hasta 675,7 M USD en 2025 frente a los 2,2 M USD del año anterior (yfinance, 2026-12-31).",
-  "3) Dilución interanual voraz del 30,7 % en 2025, disparando las acciones de 172,0 M a 224,7 M (yfinance, 2026-12-31)."
+  "1) Destrucción severa de FCF, con un flujo de caja libre negativo de -141,3 M en 2025 (yfinance, 2025).",
+  "2) Dilución brutal del 30,7% en un solo año, elevando las acciones a 224,7 M (yfinance, 2025).",
+  "3) Margen operativo catastrófico del -153,4% (yfinance, 2025) y exceso de exposición especulativa en cartera que alcanza el 13,38% frente al 12% permitido (cartera.json, 2026-12-30)."
  ],
- "hecho_que_invalida_la_tesis": "Si la quema de caja operativa trimestral supera los 20 M USD o la deuda neta rebasa los 700 M USD en el próximo informe trimestral.",
- "que_cambiaria_el_veredicto": "Se exigiría alcanzar un beneficio neto positivo recurrente, detener la dilución de acciones por debajo del 2 % anual y demostrar una reducción efectiva de la deuda. Confianza actual: baja.",
- "confianza": "baja"
+ "hecho_que_invalida_la_tesis": "Si el FCF anual consolidado no se torna positivo o la dilución supera el 10% anual adicional en el próximo ejercicio fiscal.",
+ "que_cambiaria_el_veredicto": "Un giro radical hacia la rentabilidad operativa positiva sostenible, cese de la dilución accionarial y reestructuración de los límites de cartera especulativa.",
+ "confianza": "alta"
 }

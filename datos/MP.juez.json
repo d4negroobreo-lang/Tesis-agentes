@@ -1,35 +1,35 @@
 {
  "red_team": [
   {
-   "ataque": "Deterioro severo y sostenido de la rentabilidad operativa y de caja",
-   "evidencia": "Margen operativo de -64,6 % y margen neto de -38,3 % en 2025 (yfinance, 2026-12-31); flujo de caja libre (FCF) negativo de -328,1 M en 2025 frente a los -199,2 M de 2023 (yfinance, 2026-12-31)."
+   "ataque": "Deterioro financiero masivo y destrucción recurrente de FCF",
+   "evidencia": "El margen operativo cayó a -64,6% en 2025 y el FCF anual ha sido negativo consecutivamente: -199,2 M (2023), -173,1 M (2024) y -328,1 M (2025) (yfinance, 2026-12-30)."
   },
   {
-   "ataque": "Valoración excesiva e injustificada por múltiplos en plena fase de pérdidas",
-   "evidencia": "PER forward de 151,83x frente a la media de 5 años de 94,38x, y EV/EBITDA de 121,23x con un EBITDA de apenas 7,3 M en 2025 (yfinance, 2026-12-31)."
+   "ataque": "Valoración excesiva e injustificada frente a sus comparables",
+   "evidencia": "PER forward de 151,83x y EV/EBITDA de 121,23x, muy por encima de competidores como Neo Performance (EV/EBITDA 12,19x) y Lynas (EV/EBITDA 36,22x) (yfinance, 2026-12-30)."
   },
   {
-   "ataque": "Dependencia absoluta de catalizadores geopolíticos y subsidios externos",
-   "evidencia": "La subida bursátil reciente se apoya en amenazas de exportación de China y financiación pública/garantías de precios, no en la fortaleza intrínseca del negocio (TradingView, 2026-12-30; TradingView, 2026-12-28)."
+   "ataque": "Dependencia absoluta de catalizadores geopolíticos externos",
+   "evidencia": "La subida reciente del precio se debe exclusivamente a amenazas de restricciones de exportación en China y no a una mejora operativa estructural (Google News RSS, 2026-12-30)."
   },
   {
-   "ataque": "Incumplimiento de las reglas de riesgo de cartera en conjunto",
-   "evidencia": "El conjunto de posiciones especulativas se sitúa en 13,38 %, superando el límite máximo conjunto del 12,0 % establecido por las reglas (cartera.json, 2026-12-31)."
+   "ataque": "Pérdida de rentabilidad sobre el capital empleado (ROIC)",
+   "evidencia": "El ROIC estimado pasó de un positivo 9,3% en 2022 a -1,8% en 2024 y -1,7% en 2025 (yfinance, 2026-12-30)."
   }
  ],
  "veredicto_tras_ataque": "muerta",
  "sentencia": "DESCARTAR",
  "precio_entrada": {
   "rango": "no entrar",
-  "metodo": "La tesis queda invalidada por destrucción de márgenes, FCF negativo masivo, valoración desbocada (PER fwd de 151,83x) y el incumplimiento del límite conjunto de especulación en cartera (13,38% frente al 12% permitido).",
+  "metodo": "Tesis invalidada por quema severa de caja, márgenes operativos profundamente negativos y múltiplos prohibitivos (PER forward de 151,83x) en comparación con el sector.",
   "margen_seguridad": "N/D"
  },
  "tres_argumentos_en_contra": [
-  "1) Margen operativo de -64,6 % y margen neto de -38,3 % en 2025, desplomándose desde los máximos de 2022 (yfinance, 2026-12-31).",
-  "2) FCF negativo de -328,1 M en 2025 con un Capex recurrente elevado de 172,4 M (yfinance, 2026-12-31).",
-  "3) Incumplimiento crítico de la regla de cartera: el bucket especulativo alcanza el 13,38 %, superando el límite del 12,0 % (cartera.json, 2026-12-31)."
+  "1) Flujos de caja libre fuertemente negativos (-328,1 M USD en 2025) que queman la posición de liquidez a pesar de las ampliaciones de capital (yfinance, 2026-12-30).",
+  "2) Márgenes operativos y netos desplomados (-64,6% y -38,3% respectivamente en 2025), muy lejos de la rentabilidad mostrada en 2022 (yfinance, 2026-12-30).",
+  "3) Múltiplos de valoración exagerados con un EV/EBITDA de 121,23x y PER forward de 151,83x frente a alternativas mucho más baratas como Neo Performance (yfinance, 2026-12-30)."
  ],
- "hecho_que_invalida_la_tesis": "Si el FCF anual no se torna positivo y el margen operativo sigue en terreno negativo (< -20 %) en los próximos dos ejercicios completos reportados en los filings de la SEC.",
- "que_cambiaria_el_veredicto": "Demostración de rentabilidad operativa sostenida con un EV/EBITDA inferior a 25x, FCF positivo recurrente y cumplimiento estricto de los límites de riesgo de la cartera.",
+ "hecho_que_invalida_la_tesis": "Si el FCF anual no alcanza un valor positivo superior a 50 millones de USD al cierre del próximo ejercicio fiscal, la tesis de viabilidad operativa queda totalmente invalidada.",
+ "que_cambiaria_el_veredicto": "Un giro radical hacia la rentabilidad neta positiva sostenida, un FCF positivo recurrente y una valoración por debajo de 20x EV/EBITDA.",
  "confianza": "alta"
 }

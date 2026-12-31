@@ -1,35 +1,39 @@
 {
  "red_team": [
   {
-   "ataque": "Colapso del Flujo de Caja Libre (FCF) debido a una escalada de capex desproporcionada sin retorno garantizado.",
-   "evidencia": "El FCF pasó de +11,81 B en 2024 a -23,69 B en 2026, impulsado por un capex que escaló hasta 55,66 B en 2026 frente a 8,70 B en 2023 (yfinance, cierre 2026-12-31)."
+   "ataque": "Colapso total del Flujo de Caja Libre (FCF) debido a un capex desbocado para la IA.",
+   "evidencia": "El FCF pasó de +11,81 B en 2024 a -23,69 B en 2026 debido a un capex masivo de 55,66 B (yfinance, cierre 2026-12-30)."
   },
   {
-   "ataque": "Endurecimiento y presión del balance con un endeudamiento neto masivo y cobertura de intereses justa.",
-   "evidencia": "La deuda neta alcanzó 124,90 B en 2026 (Deuda neta/EBITDA de 3,83x) con una cobertura de intereses EBIT/int. de apenas 5,25x (yfinance, cierre 2026-12-31)."
+   "ataque": "Aumento alarmante de la deuda neta y apalancamiento elevado.",
+   "evidencia": "La deuda total se disparó hasta 156,19 B en 2026 (fueron 90,48 B en 2023), situando la deuda neta/EBITDA en 3,83x (yfinance, cierre 2026-12-30)."
   },
   {
-   "ataque": "Advertencias de inversores reconocidos y operaciones de venta de acciones por parte de la alta dirección (insider selling).",
-   "evidencia": "Michael Burry advirtió que Oracle podría fracasar calificando sus movimientos de 'catastróficamente estúpidos' (Google News RSS, 2026-12-23), coincidiendo con ventas de directivos y del CEO entre octubre y diciembre de 2026 (SEC EDGAR, 2026-12-31)."
+   "ataque": "Insiders vendiendo masivamente en máximos/corrección y advertencias externas severas.",
+   "evidencia": "Ventas de directivos registradas entre octubre y diciembre de 2026, incluyendo al CEO y officers (SEC EDGAR / Yahoo Finance, 2026-12-30). Comentarios de Michael Burry tildando decisiones de 'catastrophically stupid' mientras el stock cae un 39% en el año (Google News RSS / Yahoo Finance, 2026-12-29)."
   },
   {
-   "ataque": "Riesgo de concentración temática y solapamiento excesivo en cartera dentro del sector energético y de IA.",
-   "evidencia": "El tema 'Eléctricas + IA (USA)' ya acumula un 14,50 % en cartera a través de 4 posiciones, superando el límite conjunto permitido para activos especulativos aunque ORCL esté en el bucket de Energía (cartera.json, 2026-12-31)."
+   "ataque": "Degradación del margen bruto a pesar del crecimiento de ingresos.",
+   "evidencia": "El margen bruto ha decrecido progresivamente desde el 72,8% en 2023 hasta el 65,8% en 2026 (yfinance, cierre 2026-12-30)."
+  },
+  {
+   "ataque": "Incumplimiento de las reglas internas de cartera en activos especulativos y concentración temática.",
+   "evidencia": "El conjunto de posiciones especulativas alcanza el 13.38 %, superando el límite conjunto del 12.0 % fijado por las reglas. Solapamiento elevado en el tema 'Eléctricas + IA (USA)' con 14.50 % (cartera.json, 2026-12-30)."
   }
  ],
  "veredicto_tras_ataque": "herida",
- "sentencia": "ESPERAR",
+ "sentencia": "DESCARTRAR",
  "precio_entrada": {
-  "rango": "92,27 - 100,00",
-  "metodo": "Soporte clave de 52 semanas y margen adicional por quema de caja en FCF",
-  "margen_seguridad": "Insuficiente al precio actual (115,26 USD) debido al FCF negativo de -23,69 B (yfinance, 2026-12-31)"
+  "rango": "no entrar",
+  "metodo": "Se descarta la tesis debido al incumplimiento de reglas de cartera (exceso de límite especulativo/temático), FCF profundamente negativo y explosión de deuda.",
+  "margen_seguridad": "N/D"
  },
  "tres_argumentos_en_contra": [
-  "1) La quema de caja libre es alarmante, alcanzando -23,69 B en 2026 debido a un capex desbocado de 55,66 B (yfinance, 2026-12-31).",
-  "2) La deuda neta se disparó hasta 124,90 B, situando la ratio Deuda Neta / EBITDA en 3,83x (yfinance, 2026-12-31).",
-  "3) Existencia de ventas de acciones por parte de directivos y del CEO a finales de 2026, junto con las advertencias públicas de quiebra de Michael Burry (SEC EDGAR / Google News RSS, 2026-12-31)."
+  "1) El flujo de caja libre es catastróficamente negativo (-23,69 B en 2026) a causa de un capex de 55,66 B (yfinance, cierre 2026-12-30).",
+  "2) El endeudamiento se ha disparado hasta 156,19 B de deuda total, manteniendo la ratio de deuda neta sobre EBITDA en un nivel de riesgo de 3,83x (yfinance, cierre 2026-12-30).",
+  "3) El bucket especulativo conjunto de la cartera ya alcanza el 13.38 %, superando el límite máximo permitido del 12.0% (cartera.json, 2026-12-30)."
  ],
- "hecho_que_invalida_la_tesis": "Si el FCF anual vuelve a terreno positivo superior a +5 B USD y la deuda neta desciende por debajo de 3,0x EBITDA en los próximos dos trimestres.",
- "que_cambiaria_el_veredicto": "Demostración de que la inversión masiva en centros de datos de IA genera un retorno sobre el capital invertido (ROIC) superior al coste de su deuda, estabilizando el FCF y reduciendo el capex operativo.",
- "confianza": "media"
+ "hecho_que_invalida_la_tesis": "Si el FCF anual consolidado no revierte a terreno positivo por encima de los 5 B en el ejercicio posterior o la deuda neta supera las 4,5x EBITDA.",
+ "que_cambiaria_el_veredicto": "Una estabilización drástica del capex con demostración de retorno real sobre la infraestructura de IA, la reducción efectiva de la deuda neta por debajo de 3x EBITDA y la adecuación de la cartera a los límites máximos especulativos.",
+ "confianza": "alta"
 }

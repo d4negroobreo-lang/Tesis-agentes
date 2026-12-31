@@ -1,39 +1,39 @@
 {
  "red_team": [
   {
-   "ataque": "Aumento masivo de la deuda neta y compresión del FCF",
-   "evidencia": "La deuda neta aumentó un 136% hasta 16,61 B USD en 2025 frente a 7,03 B USD en 2024, mientras el FCF cayó a 4,50 B USD (yfinance, 2026-12-29)."
+   "ataque": "Valoración exigente frente a su media histórica a pesar de la corrección del precio.",
+   "evidencia": "EV/EBITDA actual de 6,27x frente a la media de 5 años de 4,30x (+46 %), y PER actual de 10,35x frente a 8,39x (+23 %) (yfinance, 2026-12-31)."
   },
   {
-   "ataque": "El dividendo actual no está cubierto por el flujo de caja libre",
-   "evidencia": "El payout sobre FCF del último año es del -136,6% (yfinance, 2026-12-29), lo que obliga a endeudarse o quemar caja para sostener la rentabilidad del 7,9%."
+   "ataque": "El dividendo actual no está cubierto por el flujo de caja libre, lo que compromete su sostenibilidad.",
+   "evidencia": "Payout sobre FCF del último año de -136,6% (FCF de 4,50 B USD frente a dividendos pagados de -6,14 B USD en 2025) (yfinance, 2026-12-31)."
   },
   {
-   "ataque": "Múltiplos de valoración exigentes frente a su propia media histórica de 5 años",
-   "evidencia": "El EV/EBITDA actual es de 6,27x frente a la media de 5 años de 4,30x (+46%) y el PER actual es 10,35x frente a 8,39x (+23%) (yfinance, 2026-12-29)."
+   "ataque": "Deterioro severo del balance con un fuerte incremento del apalancamiento neto.",
+   "evidencia": "Deuda neta / EBITDA de 0,71x en 2025, un salto significativo frente al 0,31x de 2024 y 0,25x de 2022 (yfinance, 2026-12-31)."
   },
   {
-   "ataque": "El gasto de capital (Capex) se dispara absorbiendo la caja operativa",
-   "evidencia": "El capex creció hasta 12,34 B USD en 2025 frente a 6,75 B USD en 2022, reduciendo drásticamente la conversión a FCF (yfinance, 2026-12-29)."
+   "ataque": "Contracción de la rentabilidad operativa y del capital empleado frente a su media quinquenal.",
+   "evidencia": "ROIC de 13,8% en 2025, muy por debajo de la media de 5 años de ~19 %, y margen operativo del 26,8% frente a la media de ~31 % (yfinance, 2026-12-31)."
   },
   {
-   "ataque": "Tendencia técnica bajista estructural",
-   "evidencia": "El precio cotiza a 77,53 USD, un 16,0% por debajo de su media de 200 sesiones (92,31 USD) y cerca de mínimos de 52 semanas (72,13 USD) (yfinance, 2026-12-29)."
+   "ataque": "Fuerte solapamiento de riesgo temático en la cartera del inversor.",
+   "evidencia": "Exposición total al tema cobre del 15,11% repartida en 3 posiciones, superando el límite conjunto recomendado de especulativas y concentradas del 13,38% (cartera.json, 2026-12-31)."
   }
  ],
  "veredicto_tras_ataque": "herida",
  "sentencia": "ESPERAR",
  "precio_entrada": {
   "rango": "68,00 - 72,00 USD",
-  "metodo": "Descuento adicional sobre soporte de mínimos de 52 semanas y compresión del EV/EBITDA hacia su media histórica de 4,30x",
-  "margen_seguridad": "Insuficiente con la valoración actual (EV/EBITDA +46% vs media) y la quema de FCF por capex elevado."
+  "metodo": "Alineación con el mínimo de 52 semanas (72,13 USD) y soporte técnico inferior, buscando un descuento adicional sobre el EV/EBITDA histórico.",
+  "margen_seguridad": "Descuento estimado del 10% al 12% sobre el precio actual de 77,53 USD para compensar el déficit de cobertura del FCF sobre el dividendo."
  },
  "tres_argumentos_en_contra": [
-  "1) La deuda neta se disparó a 16,61 B USD en 2025 (deuda neta/EBITDA de 0,71x vs 0,31x en 2024) (yfinance, 2026-12-29).",
-  "2) El dividendo actual (yield 7,9%) es insostenible a corto plazo al registrar un payout sobre FCF del -136,6% (yfinance, 2026-12-29).",
-  "3) El EV/EBITDA de 6,27x está un 46% por encima de su media de 5 años (4,30x), a pesar de cotizar en tendencia técnica bajista (yfinance, 2026-12-29)."
+  "1) Cobertura de FCF insuficiente: El FCF de 2025 (4,50 B USD) no cubre los dividendos distribuidos (6,14 B USD), arrojando un payout sobre FCF de -136,6% (yfinance, 2026-12-31).",
+  "2) Expansión de múltiplos respecto a la historia: Cotiza a un EV/EBITDA de 6,27x, un +46% por encima de su media de 5 años (4,30x) a pesar de la tendencia bajista del precio (yfinance, 2026-12-31).",
+  "3) Exposición temática excesiva en cartera: El solapamiento en cobre alcanza el 15,11%, rebasando el límite conjunto recomendado para este bucket (cartera.json, 2026-12-31)."
  ],
- "hecho_que_invalida_la_tesis": "Si el FCF anual de 2026 no supera los 8 B USD para cubrir holguramente el capex y el dividendo sin incrementar la deuda neta.",
- "que_cambiaria_el_veredicto": "Una estabilización de la deuda neta por debajo de 8 B USD, una normalización del capex que recupere el FCF por encima de 8 B USD y una corrección del precio hacia la zona de soportes fuertes que comprima el EV/EBITDA hacia su media histórica.",
- "confianza": "alta"
+ "hecho_que_invalida_la_tesis": "Si el FCF anual cae por debajo de 3,00 B USD o se anuncia un recorte oficial del dividendo superior al 25% respecto a los niveles actuales (yfinance, 2026-12-31).",
+ "que_cambiaria_el_veredicto": "Una reducción de la deuda neta/EBITDA por debajo de 0,40x, la recuperación del ROIC por encima del 18% y una reestructuración de la cartera que reduzca la concentración en el tema cobre.",
+ "confianza": "media"
 }

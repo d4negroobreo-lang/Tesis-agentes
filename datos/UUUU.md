@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · Energy Fuels (UUUU)
-Generado: 2026-12-31 02:16 UTC · Precio de cierre: 2026-12-29 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2026-12-31 02:36 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -20,23 +20,23 @@ Generado: 2026-12-31 02:16 UTC · Precio de cierre: 2026-12-29 · Fuente mercado
 ## 1. Precio y técnico (regla 8)
 | Métrica | Valor | Fuente / nota |
 |---|---|---|
-| Precio último cierre | 6,69 | yfinance (2026-12-29) |
-| Media 200 sesiones (SMA200) | 13,19 | calculado sobre cierres diarios 5a |
-| Distancia a SMA200 | -49,3 % | calculado |
-| Media 50 sesiones (SMA50) | 6,47 | calculado |
-| Distancia a SMA50 | +3,5 % | calculado |
+| Precio último cierre | 6,64 | yfinance (2026-12-30) |
+| Media 200 sesiones (SMA200) | 13,12 | calculado sobre cierres diarios 5a |
+| Distancia a SMA200 | -49,4 % | calculado |
+| Media 50 sesiones (SMA50) | 6,43 | calculado |
+| Distancia a SMA50 | +3,2 % | calculado |
 | Tendencia (precio vs SMA200 y pendiente) | bajista | calculado |
 | Máximo 52 semanas | 27,90 | calculado |
-| Distancia al máximo 52s | -76,0 % | calculado |
+| Distancia al máximo 52s | -76,2 % | calculado |
 | Mínimo 52 semanas | 4,73 | calculado |
-| Distancia al mínimo 52s | +41,4 % | calculado |
+| Distancia al mínimo 52s | +40,4 % | calculado |
 | Posición en el rango 52s (0=mín, 1=máx) | 0,08 | calculado |
-| RSI(14) diario | 56,8 | calculado (Wilder) |
-| RSI(14) semanal | 35,5 | calculado (Wilder) |
-| RSI(14) mensual | 42,4 | calculado |
+| RSI(14) diario | 56,0 | calculado (Wilder) |
+| RSI(14) semanal | 35,4 | calculado (Wilder) |
+| RSI(14) mensual | 42,3 | calculado |
 | Soportes (mínimos 20/60/120/252 sesiones) | 4,99 / 4,73 / 4,73 / 4,73 | calculado |
-| Rentabilidad 1 mes / 6 meses / 1 año | +17,2 % / -53,9 % / -54,3 % | calculado |
-| Volatilidad anualizada (1a) | 84,2 % | calculado |
+| Rentabilidad 1 mes / 6 meses / 1 año | +12,4 % / -53,3 % / -55,9 % | calculado |
+| Volatilidad anualizada (1a) | 84,1 % | calculado |
 | Volumen medio 60 sesiones | 11,6 M | yfinance |
 
 ## 2. Valoración (regla 2)
@@ -115,7 +115,7 @@ Notas: ROIC estimado = EBIT × (1 − tasa) / (deuda + patrimonio − caja). Tas
 | Cameco Corporation (CCJ) | 28,52 B | 99,21x | 39,06x | 36,83x | 5,54x | 12,9 % | 11,4 % | 25,0 % |
 | Centrus Energy Corp. (LEU) | 1,58 B | 22,04x | 17,34x | -187,19x | 1,42x | -2,8 % | 16,8 % | 0,0 % |
 | Uranium Energy Corp. (UEC) | 2,72 B | N/D | -65,76x | -15,84x | 2,06x | N/D | 0,0 % | 0,0 % |
-| Nexgen Energy Ltd. (NXE) | 4,92 B | N/D | -57,32x | -34,33x | 3,51x | 0,0 % | 0,0 % | 0,0 % |
+| Nexgen Energy Ltd. (NXE) | 4,92 B | N/D | -58,35x | -34,33x | 3,51x | 0,0 % | 0,0 % | 0,0 % |
 | Denison Mines Corp (DNN) | 1,73 B | N/D | -51,91x | -31,45x | 6,49x | N/D | 0,0 % | 0,0 % |
 | **Energy Fuels (UUUU)** | 1,76 B | N/D | 13,69x | -26,25x | 1,83x | -153,4 % | -129,9 % | 0 % |
 Fuente: Yahoo Finance vía yfinance, misma fecha de descarga. N/D = sin dato.

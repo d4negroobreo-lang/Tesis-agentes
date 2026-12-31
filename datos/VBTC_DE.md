@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · Bitcoin (ETC VanEck) (VBTC.DE)
-Generado: 2026-12-31 02:13 UTC · Precio de cierre: 2026-12-29 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2026-12-31 02:33 UTC · Precio de cierre: 2026-12-29 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -84,7 +84,7 @@ Sin comparables asignados (ETF, cripto o empresa sin pares claros). N/D.
 - [2026-12-29] Por qué invertir en nuestro fondo cotizado en bolsa (ETF) de mineras de oro - VanEck — VanEck
 - [2026-12-19] ETF de Bitcoin: ¿Qué es y cómo comprarlo desde España? - Rankia — Rankia
 - [2026-12-16] Un ETF de BlackRock que.. ¿amortigua las caídas del bitcoin? - www.ocu.org — www.ocu.org
-- [2026-12-13] ¿Está justificado el temor a que la IA ponga en jaque la criptografía de Bitcoin? - VanEck — VanEck
+- [2026-12-14] Los 10 ETFs de ingresos con mayor rendimiento de VanEck. | VanEck Mexico - VanEck — VanEck
 - [2026-12-13] Is Bitcoin’s AI Cryptography Scare Warranted? - VanEck — VanEck
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)

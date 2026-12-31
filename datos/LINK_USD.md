@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · Chainlink (LINK-USD)
-Generado: 2026-12-31 02:15 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2026-12-31 02:35 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -20,30 +20,30 @@ Generado: 2026-12-31 02:15 UTC · Precio de cierre: 2026-12-31 · Fuente mercado
 ## 1. Precio y técnico (regla 8)
 | Métrica | Valor | Fuente / nota |
 |---|---|---|
-| Precio último cierre | 7,81 | yfinance (2026-12-31) |
+| Precio último cierre | 7,82 | yfinance (2026-12-31) |
 | Media 200 sesiones (SMA200) | 9,86 | calculado sobre cierres diarios 5a |
-| Distancia a SMA200 | -20,8 % | calculado |
+| Distancia a SMA200 | -20,7 % | calculado |
 | Media 50 sesiones (SMA50) | 8,25 | calculado |
 | Distancia a SMA50 | -5,3 % | calculado |
 | Tendencia (precio vs SMA200 y pendiente) | bajista | calculado |
 | Máximo 52 semanas | 15,74 | calculado |
-| Distancia al máximo 52s | -50,4 % | calculado |
+| Distancia al máximo 52s | -50,3 % | calculado |
 | Mínimo 52 semanas | 6,71 | calculado |
 | Distancia al mínimo 52s | +16,4 % | calculado |
 | Posición en el rango 52s (0=mín, 1=máx) | 0,12 | calculado |
-| RSI(14) diario | 49,2 | calculado (Wilder) |
-| RSI(14) semanal | 38,9 | calculado (Wilder) |
+| RSI(14) diario | 49,3 | calculado (Wilder) |
+| RSI(14) semanal | 39,0 | calculado (Wilder) |
 | RSI(14) mensual | 42,0 | calculado |
 | Soportes (mínimos 20/60/120/252 sesiones) | 6,71 / 6,71 / 6,71 / 6,71 | calculado |
-| Rentabilidad 1 mes / 6 meses / 1 año | +3,3 % / -32,7 % / -16,0 % | calculado |
+| Rentabilidad 1 mes / 6 meses / 1 año | +3,4 % / -32,7 % / -15,9 % | calculado |
 | Volatilidad anualizada (1a) | 52,6 % | calculado |
-| Volumen medio 60 sesiones | 254,3 M | yfinance |
+| Volumen medio 60 sesiones | 254,4 M | yfinance |
 
 ## 2. Valoración (regla 2)
 | Métrica | Actual | Fuente |
 |---|---|---|
-| Capitalización (market cap) | 6,08 B | yfinance |
-| Valor empresa (EV) | 6,08 B | yfinance / calculado |
+| Capitalización (market cap) | 6,09 B | yfinance |
+| Valor empresa (EV) | 6,09 B | yfinance / calculado |
 | PER trailing (últimos 12m) | N/D | yfinance |
 | PER forward (estimado analistas) | N/D | yfinance |
 | EV/EBITDA | N/D | yfinance / calculado |

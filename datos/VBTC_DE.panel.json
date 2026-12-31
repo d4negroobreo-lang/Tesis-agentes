@@ -1,26 +1,26 @@
 {
  "ticker": "VBTC.DE",
  "secciones": {
-  "1_negocio": "- Ingresos por segmento, materia prima y país: N/D, se requeriría consultar el folleto del ETN de VanEck (yfinance, 2026-12-31).\n- Márgenes bruto, operativo y neto a 3-5 años: N/D por falta de estados financieros en el paquete de datos (yfinance, 2026-12-31).\n- ROIC: N/D (yfinance, 2026-12-31).\n- Comparación con media de 5 años y competidoras: N/D, al tratarse de un ETN sobre criptoactivo sin pares asignados en el paquete (yfinance, 2026-12-31).",
-  "2_valoracion": "- EV/EBITDA, PER actual y esperado, P/FCF, rentabilidad FCF y P/B: N/D por falta de contabilidad corporativa tradicional en el ETN (yfinance, 2026-12-31).\n- Distancia a máximos de 52 semanas: -46,5% (máximo en 44,29 EUR, calculado, 2026-12-29).\n- Distancia a mínimos de 52 semanas: +13,4% (mínimo en 20,89 EUR, calculado, 2026-12-29).\n- Comparación con media de 5 años y 3 competidoras: N/D (yfinance, 2026-12-31).",
-  "3_balance_caja": "- Deuda neta/EBITDA, cobertura de intereses, vencimientos y capex: N/D por ser un instrumento financiero cotizado (ETN) respaldado por activo subyacente (yfinance, 2026-12-31).\n- Liquidez y FCF a 5 años: N/D (yfinance, 2026-12-31).\n- Dilución (número de acciones): N/D en el paquete de datos (yfinance, 2026-12-31).",
-  "4_dividendo": "- Rentabilidad por dividendo: No paga dividendo (yfinance, 2026-12-31).\n- Payout sobre FCF: No aplica al no repartir dividendos (yfinance, 2026-12-31).\n- Historial de recortes: Sin historial de dividendos (yfinance, 2026-12-31).\n- Retención en origen para residente en España: No aplica mientras no pague (yfinance, 2026-12-31).",
-  "5_sector_minerias_petroleo": "No aplica. El activo es un ETN de Bitcoin (VanEck), no una empresa minera o petrolera operativa con costes de extracción (yfinance, 2026-12-31).",
-  "6_prebeneficios": "No aplica. Se trata de un instrumento financiero ligado a criptodivisa y no a una empresa tecnológica pre-beneficios con quema de caja operativa tradicional (yfinance, 2026-12-31).",
-  "7_riesgos": "- País sede y Estado accionista: N/D en el paquete de datos (yfinance, 2026-12-31).\n- Regulación y divisa: Riesgo regulatorio inherente a criptoactivos y exposición a EUR sobre subyacente en USD (Google News RSS, 2026-12-19).\n- Concentración de clientes y litigios: N/D (yfinance, 2026-12-31).\n- Ventas de directivos: N/D, sin transacciones recientes registradas (SEC EDGAR, 2026-12-31).",
-  "8_tecnico": "- Media de 200 sesiones (SMA200): 32,32 EUR; distancia del -26,7% frente al cierre de 23,70 EUR (calculado, 2026-12-29).\n- RSI semanal: 32,1, apuntando a zona de debilidad extrema sin llegar a sobreventa profunda (calculado, 2026-12-29).\n- Soportes: identificados en 20,89 EUR como mínimo de las sesiones analizadas (calculado, 2026-12-29).",
-  "9_cartera": "- Peso actual: 2,49 %, por debajo del límite máximo del 8,0% por valor (cartera.json, 2026-12-31).\n- Solapamiento: el tema 'Cripto' acumula 3,70% con 3 posiciones (Bitcoin ETC 2.49%, Chainlink 0.61%, Ethereum 0.6%) (cartera.json, 2026-12-31).\n- Límite especulativas: el conjunto especulativo alcanza el 13,38%, superando el límite máximo fijado del 12,0% (reglas, 2026-12-31).",
-  "10_noticias": "- Resumen: publicaciones recientes de VanEck y Rankia sobre la accesibilidad y comprensión de los ETF/ETN de criptomonedas y debates sobre la seguridad criptográfica ante la inteligencia artificial (Google News RSS, 2026-12-29).\n- Impacto en la tesis: las noticias no alteran la tesis fundamental de exposición directa al criptoactivo subyacente (Google News RSS, 2026-12-29).",
-  "11_damodaran": "N/D — sin beneficio neto positivo en 12 meses: el P/S no se puede leer con el margen (P/S N/D, margen neto 12m N/D) (yfinance, 2026-12-31)."
+  "1_negocio": "• Ingresos por segmento, materia prima y país: N/D (yfinance, 2026-12-31). Habría que buscar en el folleto de emisión del ETC.\n• Márgenes bruto, operativo y neto a 3-5 años: N/D (yfinance, 2026-12-31).\n• ROIC y media de 5 años: N/D (yfinance, 2026-12-31).\n• Comparación con 3 competidoras: Sin comparables asignados (yfinance, 2026-12-31).",
+  "2_valoracion": "• EV/EBITDA, PER actual y esperado, P/FCF, rentabilidad FCF y P/B: N/D (yfinance, 2026-12-31). Media de 5 años: N/D.\n• Distancia a máximos de 52 semanas (-46,5 %) y mínimos (+13,4 %): calculado sobre cierres diarios (yfinance, 2026-12-29).\n• Comparación con 3 competidoras: Sin competidores en el paquete (yfinance, 2026-12-31).\n• Precio último cierre: 23,70 EUR (yfinance, 2026-12-29).",
+  "3_balance_caja": "• Deuda neta/EBITDA y cobertura de intereses: N/D (yfinance, 2026-12-31).\n• Vencimientos y capex: N/D (yfinance, 2026-12-31).\n• Liquidez y FCF a 5 años: N/D (yfinance, 2026-12-31).\n• Dilución (número de acciones): N/D (yfinance, 2026-12-31). Habría que revisar el informe anual del emisor.",
+  "4_dividendo": "• Rentabilidad por dividendo: No paga dividendo (yfinance, 2026-12-31).\n• Payout sobre FCF: N/D (yfinance, 2026-12-31).\n• Historial de recortes: Sin historial de dividendos (yfinance, 2026-12-31).\n• Retención en origen para residente en España: No aplica al no repartir dividendos (yfinance, 2026-12-31).",
+  "5_sector_minerias_petroleo": "No aplica: la empresa es un ETC de Bitcoin y no una empresa minera o petrolera (yfinance, 2026-12-31).",
+  "6_prebeneficios": "No aplica o no se detecta: el activo subyacente es Bitcoin y no una empresa en fase pre-beneficios (yfinance, 2026-12-31).",
+  "7_riesgos": "• País sede y Estado accionista: N/D (yfinance, 2026-12-31).\n• Regulación y divisa: Activo cotizado en EUR expuesto a la regulación de criptoactivos (yfinance, 2026-12-31).\n• Concentración de clientes y litigios: N/D (yfinance, 2026-12-31).\n• Ventas de directivos: N/D, sin transacciones recientes registradas (yfinance, 2026-12-31).",
+  "8_tecnico": "• Media de 200 sesiones (SMA200): 32,32 (calculado, 2026-12-29). Precio actual a -26,7 % de la SMA200.\n• RSI semanal: 32,1 (calculado, 2026-12-29).\n• Soportes: Mínimos en 20,89 (calculado, 2026-12-29).\n• Tendencia bajista con el precio a 23,70 y volatilidad anualizada del 44,8 % (yfinance, 2026-12-29).",
+  "9_cartera": "• Peso actual: 2.49 %, por debajo del límite máximo del 8.0 % (cartera.json, 2026-12-31).\n• Solapamiento: Tema 'Cripto' acumula 3.70 % con tres posiciones (Chainlink 0.61 %, Ethereum 0.6 %, Bitcoin ETC 2.49 %) (cartera.json, 2026-12-31).\n• Regla especulativa: Las posiciones especulativas suman 13.38 %, superando el límite conjunto del 12.0 % (cartera.json, 2026-12-31).",
+  "10_noticias": "• Noticias recientes enfocadas en guías de ETF de criptomonedas y análisis del sector por Google News RSS (2026-12-29).\n• Ninguna noticia del paquete altera la tesis fundamental del activo subyacente (Google News RSS, 2026-12-29).\n• N/D para filings específicos de la compañía en el paquete (SEC EDGAR, 2026-12-31).",
+  "11_damodaran": "• (1) P/S 12m N/D y margen neto 12m N/D → múltiplo implícito N/D (yfinance, 2026-12-31).\n• (2) Mediana de los 5 comparables: N/D (yfinance, 2026-12-31).\n• (3) Veredicto obligatorio: N/D — sin beneficio neto positivo en 12 meses (yfinance, 2026-12-31)."
  },
  "tesis_alcista": [
-  "Exposición directa a Bitcoin mediante vehículo cotizado regulado (ETN) sin necesidad de custodia propia (yfinance, 2026-12-31).",
-  "Corrección profunda del -46,5% desde máximos de 52 semanas, situando el precio a corta distancia (+13,4%) del soporte de 20,89 EUR (calculado, 2026-12-29).",
-  "Peso en cartera controlado del 2,49%, cumpliendo el límite individual inferior al 8,0% (cartera.json, 2026-12-31)."
+  "Exposición directa a Bitcoin mediante un ETC cotizado en EUR con un peso moderado del 2.49 % en cartera (yfinance y cartera.json, 2026-12-31).",
+  "RSI semanal en 32,1 indicando niveles cercanos a sobreventa en un soporte de 20,89 (calculado, 2026-12-29).",
+  "Volatilidad anualizada del 44,8 % que permite capturar asimetría alcista en ciclos favorables de criptoactivos (calculado, 2026-12-29)."
  ],
  "datos_que_faltan": [
-  "Estados financieros corporativos completos, márgenes y ratios de valoración tradicionales (yfinance, 2026-12-31).",
-  "Datos de capitalización de mercado exacta y valor de empresa (EV) específicos del ETN (yfinance, 2026-12-31).",
-  "Información sobre el emisor, comisiones totales de gestión (TER) y desglose de costes del producto (yfinance, 2026-12-31)."
+  "Ingresos, márgenes y estados financieros completos de la estructura del ETC (yfinance, 2026-12-31).",
+  "Capitalización de mercado y múltiplos de valoración EV/EBITDA o PER (yfinance, 2026-12-31).",
+  "Datos sobre el custodio, comisiones de gestión (TER) y desglose de reservas del ETC (yfinance, 2026-12-31)."
  ]
 }

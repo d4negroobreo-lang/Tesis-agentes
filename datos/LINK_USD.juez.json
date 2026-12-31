@@ -1,35 +1,35 @@
 {
  "red_team": [
   {
-   "ataque": "Inexistencia total de fundamentales y contabilidad en fuentes estándar.",
-   "evidencia": "N/D — sin estados financieros (yfinance, 2026-12-31)."
+   "ataque": "Ataque 1: Cero visibilidad fundamental y contable (caja, ingresos, márgenes y ROIC son N/D), lo que impide calcular un valor intrínseco o aplicar cualquier múltiplo de valoración contrastable.",
+   "evidencia": "yfinance (2026-12-31)"
   },
   {
-   "ataque": "Valoración a ciegas: Imposible calcular múltiplos (PER, EV/EBITDA, P/FCF).",
-   "evidencia": "N/D (yfinance, 2026-12-31)."
+   "ataque": "Ataque 2: Tendencia técnica claramente bajista con el precio de cierre en 7,82 USD un -20,7 % por debajo de su SMA200 (9,86 USD) y a punto de romper mínimos de 52 semanas (6,71 USD).",
+   "evidencia": "calculado (2026-12-31)"
   },
   {
-   "ataque": "Tendencia técnica netamente bajista y cotización por debajo de la media de 200 sesiones.",
-   "evidencia": "Precio 7,81 USD vs SMA200 9,86 USD (-20,8 %), tendencia bajista (yfinance, 2026-12-31)."
+   "ataque": "Ataque 3: Incumplimiento de las reglas de riesgo de la cartera, ya que el conjunto de posiciones especulativas suma un 13,38 %, superando el límite máximo permitido del 12,0 %.",
+   "evidencia": "cartera.json (2026-12-31)"
   },
   {
-   "ataque": "Exposición excesiva en el conjunto de activos especulativos de la cartera.",
-   "evidencia": "El conjunto de posiciones especulativas alcanza el 13,38 %, superando el límite máximo establecido del 12,0 % (cartera.json, 2026-12-31)."
+   "ataque": "Ataque 4: Alta volatilidad anualizada del 52,6 % a 1 año, exponiendo al inversor a fuertes correcciones sin un suelo fundamental o dividendo que amortigüe la caída.",
+   "evidencia": "calculado (2026-12-31)"
   }
  ],
  "veredicto_tras_ataque": "muerta",
  "sentencia": "DESCARTAR",
  "precio_entrada": {
   "rango": "no entrar",
-  "metodo": "no hay datos fundamentales para calcular valoración intrínseca ni múltiplo objetivo",
+  "metodo": "La tesis muere por falta absoluta de datos financieros auditados y por el incumplimiento de los límites de riesgo de cartera en activos especulativos.",
   "margen_seguridad": "N/D"
  },
  "tres_argumentos_en_contra": [
-  "1) Incapacidad absoluta para auditar la salud financiera, flujos de caja y rentabilidad por ausencia total de datos contables (yfinance, 2026-12-31).",
-  "2) Incumplimiento de las reglas de riesgo de la cartera al rebasar el límite conjunto de activos especulativos (13,38 % frente al 12,0 % permitido) (cartera.json, 2026-12-31).",
-  "3) Estructura de precios deteriorada con tendencia bajista clara y cotización un -20,8 % por debajo de la SMA200 (yfinance, 2026-12-31)."
+  "1) Ausencia total de estados financieros, ingresos, ROIC y métricas contables básicas (yfinance, 2026-12-31).",
+  "2) Incumplimiento de la regla de cartera: las posiciones especulativas suman un 13,38 %, superando el tope del 12,0 % (cartera.json, 2026-12-31).",
+  "3) Estructura de precios bajista, cotizando un -20,7 % por debajo de la SMA200 y con una volatilidad anualizada del 52,6 % (calculado, 2026-12-31)."
  ],
- "hecho_que_invalida_la_tesis": "que la posición conjunta en activos especulativos siga superando el 12,0 % permitido por las reglas de la cartera (cartera.json, 2026-12-31)",
- "que_cambiaria_el_veredicto": "aportación de estados financieros auditados completos, normalización de múltiplos de valoración atractivos y corrección del exceso de peso en el bucket especulativo de la cartera.",
+ "hecho_que_invalida_la_tesis": "Si el conjunto de posiciones especulativas de la cartera no se reduce por debajo del límite del 12,0 % o si no se integran estados financieros verificables en el paquete de datos.",
+ "que_cambiaria_el_veredicto": "La disponibilidad de estados financieros auditados que demuestren flujos de caja libres positivos recurrentes y la reestructuración del peso en cartera para cumplir el límite de activos especulativos.",
  "confianza": "alta"
 }

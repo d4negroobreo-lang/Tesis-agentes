@@ -1,39 +1,39 @@
 {
  "red_team": [
   {
-   "ataque": "Destrucción de valor masiva por flujo de caja libre negativo y capex desbocado.",
-   "evidencia": "El FCF en 2026 fue de -2,35 B USD, impulsado por un capex de 4,45 B USD (yfinance, cierre 2026-12-31)."
+   "ataque": "Ataque 1: Dilución y quema de caja masiva. El flujo de caja libre es atrozmente negativo (-2,35 B$ en 2026) y las acciones en circulación se han disparado de 54,8 millones en 2023 a 316,1 millones en 2026, destruyendo el valor por acción de manera insostenible.",
+   "evidencia": "FCF de -2,35 B$ y 316,1 M de acciones (yfinance / calculado, 2026-12-29)"
   },
   {
-   "ataque": "Dilución brutal y confiscatoria del accionista para financiar la expansión.",
-   "evidencia": "El número de acciones pasó de 223,2 M a 316,1 M en 2026, un incremento interanual del 41,6 %, tras un 124,1 % en 2025 (yfinance, cierre 2026-12-31)."
+   "ataque": "Ataque 2: Endeudamiento explosivo y cobertura en negativo. La deuda neta / EBITDA se ha disparado a 16,24x en 2026 (frente a 1,89x en 2025) y la cobertura de intereses está en -10,96x, operando bajo un riesgo financiero crítico.",
+   "evidencia": "Deuda neta/EBITDA de 16,24x y cobertura de intereses de -10,96x (calculado, 2026-12-29)"
   },
   {
-   "ataque": "Colapso operativo y de rentabilidad con pérdidas netas gigantescas.",
-   "evidencia": "El margen operativo cayó al -53,6 % y el margen neto al -99,4 %, con una pérdida neta de 702,6 M USD en 2026 (yfinance, cierre 2026-12-31)."
+   "ataque": "Ataque 3: Colapso operativo y rentabilidad neta desastrosa. A pesar de los ingresos crecientes, el margen neto se desplomó a -99,4 % en 2026 con pérdidas netas de -702,6 M$, evidenciando que el modelo no convierte la escala en beneficios.",
+   "evidencia": "Margen neto -99,4 % y beneficio neto de -702,6 M$ (yfinance, 2026-12-29)"
   },
   {
-   "ataque": "Apalancamiento disparado y cobertura de intereses negativa.",
-   "evidencia": "La deuda neta / EBITDA se disparó a 16,24x en 2026 (frente a 1,89x en 2025) y la cobertura de intereses (EBIT/int.) fue de -10,96x (yfinance, cierre 2026-12-31)."
+   "ataque": "Ataque 4: Incumplimiento de reglas de cartera y riesgo especulativo descontrolado. La posición actual ya pesa 2,94 % en un bucket de 'Churrascos' donde el total especulativo alcanza el 13,38 %, superando el límite máximo conjunto del 12,0 %.",
+   "evidencia": "Total especulativo al 13,38 % vs límite de 12,0 % (cartera.json, 2026-12-31)"
   },
   {
-   "ataque": "Sobreexposición sectorial en la cartera que incumbla los límites de riesgo.",
-   "evidencia": "El solapamiento en el tema 'Eléctricas + IA (USA)' alcanza el 14,5 %, superando el límite especulativo conjunto del 12,0 % (cartera.json, 2026-12-31)."
+   "ataque": "Ataque 5: Incentivos masivos a directivos a coste cero sin compras de mercado. El CEO recibió 9,7 millones de acciones a 0,00 $ el 2026-07-01, alineando los intereses con la dilución del accionista minoritario sin que la directiva arriesgue su propio capital comprando en mercado.",
+   "evidencia": "9,7 M de acciones otorgadas al CEO a 0,00 $ (SEC EDGAR, 2026-07-01)"
   }
  ],
  "veredicto_tras_ataque": "muerta",
  "sentencia": "DESCARTAR",
  "precio_entrada": {
   "rango": "no entrar",
-  "metodo": "Tesis invalidada por quema masiva de caja, dilución extrema y vulneración de límites de riesgo de cartera.",
+  "metodo": "Tesis muerta por quema masiva de caja, endeudamiento extremo y violaciones de los límites de riesgo de la cartera.",
   "margen_seguridad": "N/D"
  },
  "tres_argumentos_en_contra": [
-  "1) Flujo de caja libre profundamente negativo de -2,35 B USD en 2026 debido a un capex descontrolado de 4,45 B USD (yfinance, cierre 2026-12-31).",
-  "2) Dilución accionarial galopante del 41,6 % en 2026 que pulveriza la participación del inversor (yfinance, cierre 2026-12-31).",
-  "3) Incumplimiento de las reglas de riesgo de la cartera, con el tema 'Eléctricas + IA (USA)' al 14,5 %, rebasando el límite del 12,0 % para valores especulativos (cartera.json, 2026-12-31)."
+  "1) Flujo de caja libre extremadamente negativo (-2,35 B$ en 2026) impulsado por un capex desbocado de 4,45 B$ (calculado, 2026-12-29).",
+  "2) Dilución brutal y continua de accionistas, multiplicando las acciones en circulación por casi 6 veces desde 2023 hasta 316,1 millones en 2026 (yfinance, 2026-12-29).",
+  "3) Incumplimiento directo de la regla de la cartera: el conjunto especulativo está en el 13,38 %, rebasando el límite del 12,0 % (cartera.json, 2026-12-31)."
  ],
- "hecho_que_invalida_la_tesis": "Si el FCF anual vuelve a ser inferior a -1,0 B USD o la dilución de acciones supera un 20 % adicional sin alcanzar rentabilidad neta positiva.",
- "que_cambiaria_el_veredicto": "Un cambio drástico hacia la disciplina de capital con un FCF positivo sostenido, cese de la dilución accionarial y reestructuración de la deuda que reduzca la deuda neta/EBITDA por debajo de 3,0x. Confianza: baja.",
- "confianza": "baja"
+ "hecho_que_invalida_la_tesis": "Si la ratio de deuda neta sobre EBITDA se mantiene por encima de 10,0x o la empresa realiza una nueva ampliación de capital dilutiva superior al 20% en los próximos 12 meses.",
+ "que_cambiaria_el_veredicto": "Un giro radical hacia la rentabilidad neta positiva sostenida, la contención drástica del capex sin dilución adicional y la reconducción del riesgo global de la cartera por debajo de los límites especulativos permitidos.",
+ "confianza": "alta"
 }

@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · Hecla Mining (HL)
-Generado: 2026-12-31 02:14 UTC · Precio de cierre: 2026-12-29 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2026-12-31 02:34 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -20,23 +20,23 @@ Generado: 2026-12-31 02:14 UTC · Precio de cierre: 2026-12-29 · Fuente mercado
 ## 1. Precio y técnico (regla 8)
 | Métrica | Valor | Fuente / nota |
 |---|---|---|
-| Precio último cierre | 11,31 | yfinance (2026-12-29) |
-| Media 200 sesiones (SMA200) | 16,36 | calculado sobre cierres diarios 5a |
-| Distancia a SMA200 | -30,8 % | calculado |
-| Media 50 sesiones (SMA50) | 12,87 | calculado |
-| Distancia a SMA50 | -12,1 % | calculado |
+| Precio último cierre | 11,03 | yfinance (2026-12-30) |
+| Media 200 sesiones (SMA200) | 16,31 | calculado sobre cierres diarios 5a |
+| Distancia a SMA200 | -32,4 % | calculado |
+| Media 50 sesiones (SMA50) | 12,79 | calculado |
+| Distancia a SMA50 | -13,8 % | calculado |
 | Tendencia (precio vs SMA200 y pendiente) | bajista | calculado |
 | Máximo 52 semanas | 34,14 | calculado |
-| Distancia al máximo 52s | -66,9 % | calculado |
+| Distancia al máximo 52s | -67,7 % | calculado |
 | Mínimo 52 semanas | 10,24 | calculado |
-| Distancia al mínimo 52s | +10,4 % | calculado |
-| Posición en el rango 52s (0=mín, 1=máx) | 0,04 | calculado |
-| RSI(14) diario | 38,3 | calculado (Wilder) |
-| RSI(14) semanal | 37,2 | calculado (Wilder) |
-| RSI(14) mensual | 46,8 | calculado |
-| Soportes (mínimos 20/60/120/252 sesiones) | 11,16 / 10,24 / 10,24 / 10,24 | calculado |
-| Rentabilidad 1 mes / 6 meses / 1 año | -6,7 % / -26,7 % / -44,0 % | calculado |
-| Volatilidad anualizada (1a) | 70,2 % | calculado |
+| Distancia al mínimo 52s | +7,7 % | calculado |
+| Posición en el rango 52s (0=mín, 1=máx) | 0,03 | calculado |
+| RSI(14) diario | 35,6 | calculado (Wilder) |
+| RSI(14) semanal | 36,5 | calculado (Wilder) |
+| RSI(14) mensual | 46,3 | calculado |
+| Soportes (mínimos 20/60/120/252 sesiones) | 10,97 / 10,24 / 10,24 / 10,24 | calculado |
+| Rentabilidad 1 mes / 6 meses / 1 año | -10,2 % / -29,2 % / -42,5 % | calculado |
+| Volatilidad anualizada (1a) | 70,1 % | calculado |
 | Volumen medio 60 sesiones | 33,1 M | yfinance |
 
 ## 2. Valoración (regla 2)
@@ -111,9 +111,9 @@ No aplica o no se detecta: la empresa tiene beneficio positivo o ingresos signif
 | Empresa | Mcap | PER | PER fwd | EV/EBITDA | P/B | Margen op. | Margen neto | Div. yield |
 |---|---|---|---|---|---|---|---|---|
 | Coeur Mining, Inc. (CDE) | 11,45 B | 13,02x | 8,05x | 6,10x | 1,10x | 30,2 % | 19,2 % | 34,0 % |
-| First Majestic Silver Corp. (AG) | 5,25 B | 13,49x | 12,25x | 4,66x | 1,72x | 46,9 % | 22,6 % | 52,0 % |
+| First Majestic Silver Corp. (AG) | 5,25 B | 13,16x | 12,25x | 4,66x | 1,72x | 46,9 % | 22,6 % | 52,0 % |
 | Pan American Silver Corp. (PAAS) | 13,14 B | 8,39x | 9,63x | 5,55x | 1,78x | 39,0 % | 35,2 % | 2,3 % |
-| Endeavour Silver Corporation (EXK) | 2,34 B | 17,58x | 12,17x | 6,87x | 3,17x | 30,2 % | 17,2 % | 0,0 % |
+| Endeavour Silver Corporation (EXK) | 2,34 B | 18,40x | 12,17x | 6,87x | 3,17x | 30,2 % | 17,2 % | 0,0 % |
 | Silvercorp Metals Inc. (SVM) | 1,43 B | 34,00x | 4,65x | 4,59x | 1,43x | 54,3 % | 9,9 % | 38,0 % |
 | **Hecla Mining (HL)** | 7,41 B | 13,13x | 12,92x | 6,54x | 2,63x | 37,7 % | 22,6 % | 0,2 % |
 Fuente: Yahoo Finance vía yfinance, misma fecha de descarga. N/D = sin dato.
@@ -134,12 +134,12 @@ Fuente: Yahoo Finance vía yfinance (P/S trailing 12m y margen neto TTM), misma 
 3) El múltiplo implícito está +17 % frente a la mediana → **EN SU PRECIO** (Damodaran: el P/S solo se lee junto al margen; sin ajustar por crecimiento).
 
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
+- [2026-12-31] Hecla Mining's Latest Earnings Report in 3 Points - The Motley Fool — The Motley Fool
 - [2026-12-30] Hecla Mining: The Bottom Is Likely In - Seeking Alpha — Seeking Alpha
 - [2026-12-30] Hecla, Pan American, or First Majestic: Which Silver Miner Has the Lowest Costs Heading Into 2027? - The Motley Fool — The Motley Fool
 - [2026-12-29] Hecla Mining (HL) Stock Still Looks Undervalued On Its 143% Three Year Run - Yahoo Finance — Yahoo Finance
 - [2026-12-29] Why Hecla Mining (HL) Is Getting Fresh Attention Today - Yahoo Finance — Yahoo Finance
 - [2026-12-28] NVRO Metals valida campaña piloto con relaves de Greens Creek en Australia - Minart | Portal de Noticias ✓ — Minart | Portal de Noticias ✓
-- [2026-12-28] Hecla Mining Company Stock Price Forecast. Should You Buy HL? - StockInvest.us — StockInvest.us
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)
 - 2026-11-25 · Purchase at price 10.55 - 10.90 per share. · 10,0 k acc · 107,2 k $ · Director

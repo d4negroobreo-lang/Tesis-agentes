@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · Ivanhoe Mines (IVN.TO)
-Generado: 2026-12-31 02:12 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2026-12-31 02:30 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -101,10 +101,10 @@ No aplica o no se detecta: la empresa tiene beneficio positivo o ingresos signif
 | Empresa | Mcap | PER | PER fwd | EV/EBITDA | P/B | Margen op. | Margen neto | Div. yield |
 |---|---|---|---|---|---|---|---|---|
 | Freeport-McMoRan, Inc. (FCX) | 71,79 B | 21,02x | 12,31x | 9,08x | 3,42x | 28,6 % | 13,0 % | 1,2 % |
-| Southern Copper Corporation (SCCO) | 119,12 B | 18,59x | 18,50x | 10,91x | 9,08x | 58,6 % | 37,2 % | 3,7 % |
+| Southern Copper Corporation (SCCO) | 119,12 B | 18,59x | 19,02x | 10,91x | 9,08x | 58,6 % | 37,2 % | 3,7 % |
 | Teck Resources Ltd (TECK) | 23,72 B | 8,66x | 12,56x | 3,65x | 1,14x | 37,1 % | 25,2 % | 72,0 % |
-| BHP Group Limited (BHP) | 188,55 B | 19,12x | 15,41x | 6,81x | 3,70x | 42,1 % | 16,7 % | 5,2 % |
-| VALE S.A. (VALE) | 40,30 B | 59,19x | 5,31x | 1,84x | 1,04x | 24,4 % | 1,0 % | 8,8 % |
+| BHP Group Limited (BHP) | 188,55 B | 19,22x | 15,41x | 6,81x | 3,70x | 42,1 % | 16,7 % | 5,2 % |
+| VALE S.A. (VALE) | 40,30 B | 59,19x | 5,82x | 1,84x | 1,04x | 24,4 % | 1,0 % | 8,8 % |
 | **Ivanhoe Mines (IVN.TO)** | 8,52 B | 39,80x | 13,98x | 86,17x | 1,00x | -21,2 % | 59,2 % | 0 % |
 Fuente: Yahoo Finance vía yfinance, misma fecha de descarga. N/D = sin dato.
 

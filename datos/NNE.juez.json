@@ -1,39 +1,39 @@
 {
  "red_team": [
   {
-   "ataque": "Dilución masiva de accionistas para financiar las pérdidas operativas y el capex de desarrollo.",
-   "evidencia": "El número de acciones pasó de 28,6 millones en 2023 a 51,9 millones en 2026, con una dilución interanual del 44,6 % en 2025 y del 36,8 % en 2026 (yfinance, 2026-12-31)."
+   "ataque": "Dilución masiva destructora de valor para el accionista minoritario.",
+   "evidencia": "El número de acciones pasó de 26,2 M en 2024 a 51,9 M en 2026, con una dilución interanual del 44,6 % en 2025 y del 36,8 % en 2026 (yfinance, cierre 2026-12-30)."
   },
   {
-   "ataque": "Quemadura de caja acelerada frente a unos ingresos testimoniales.",
-   "evidencia": "Flujo de caja libre negativo de -37,1 M USD en 2025 con un capex de 17,5 M USD, frente a unos ingresos de apenas 1,2 M USD en 2026 (yfinance, 2026-12-31)."
+   "ataque": "Empresa pre-beneficios con consumo acelerado de caja sin ingresos operativos reales.",
+   "evidencia": "Flujo de caja libre negativo de -37,1 M y FCF yield de -9,9 %, con un EBIT de -45,0 M en 2025 y apenas 1,2 M de ingresos reportados en 2026 (yfinance, cierre 2026-12-30)."
   },
   {
-   "ataque": "Insiders vendiendo acciones en plena caída bursátil, lo que demuestra falta de convicción interna.",
-   "evidencia": "Director vendió 1.500 acciones a 7,97 USD el 2026-12-24 y 6.400 acciones a 9,87 USD el 2026-12-03 (Investing.com / yfinance, 2026-12-28)."
+   "ataque": "Desconfianza interna reflejada en ventas recurrentes de títulos por parte de directivos y del CEO.",
+   "evidencia": "Ventas de directivos registradas el 03/12/2026 por 63,2 k USD y el 24/12/2026 por 11,8 k USD, además de transacciones del CEO en noviembre de 2026 (Investing.com, 2026-12-28)."
   },
   {
-   "ataque": "Incumplimiento claro de los límites de riesgo de la cartera en activos especulativos.",
-   "evidencia": "El conjunto de activos especulativos alcanza el 13,38 % superando el límite máximo conjunto del 12,0 % (cartera.json, 2026-12-31)."
+   "ataque": "Incumplimiento de las reglas internas de riesgo y exposición excesiva al sector especulativo.",
+   "evidencia": "El conjunto de posiciones especulativas en cartera suma 13,38 %, superando el límite máximo establecido de 12,0 % (cartera.json, 2026-12-30)."
   },
   {
-   "ataque": "Tendencia técnica bajista extrema sin suelo consolidado claro.",
-   "evidencia": "Precio de cierre a 7,80 USD, un -56,5 % por debajo de su SMA200 y una caída interanual del -72,6 % (yfinance, 2026-12-29)."
+   "ataque": "Desplome técnico severo y castigo bursátil que invalidan el rebote a corto plazo.",
+   "evidencia": "Cotización a 7,53 USD, un -80,4 % por debajo del máximo de 52 semanas (38,50 USD) y un -57,8 % bajo la SMA200 (yfinance, 2026-12-30)."
   }
  ],
- "veredicto_tras_ataque": "herida",
- "sentencia": "ESPERAR",
+ "veredicto_tras_ataque": "muerta",
+ "sentencia": "DESCARTAR",
  "precio_entrada": {
-  "rango": "5,00 - 6,31 USD",
-  "metodo": "Soporte técnico de mínimos de 52 semanas (6,31 USD) aplicando un descuento adicional del 20% por la alta dilución y quema de caja.",
-  "margen_seguridad": "Insuficiente al precio actual debido a la destrucción de valor por dilución y al incumplimiento del límite conjunto de especulativas en cartera (13,38% vs 12% máx)."
+  "rango": "no entrar",
+  "metodo": "La tesis muere por destrucción de valor vía dilución masiva y reglas de cartera superadas (especulativas al 13,38% frente al 12% máximo permitido).",
+  "margen_seguridad": "N/D"
  },
  "tres_argumentos_en_contra": [
-  "1) Dilución recurrente e insostenible del 36,8 % en 2026 que confisca el valor del accionista minoritario (yfinance, 2026-12-31).",
-  "2) Incumplimiento de la regla de activos especulativos en cartera, situándose en el 13,38 % frente al 12,0 % máximo permitido (cartera.json, 2026-12-31).",
-  "3) Ventas recientes de acciones por parte de directivos en diciembre de 2026 coincidiendo con el desplome del valor (Investing.com, 2026-12-28)."
+  "1) Dilución inaceptable del 36,8 % en 2026 y 44,6 % en 2025 que pulveriza la participación del inversor (yfinance, cierre 2026-12-30).",
+  "2) Incumplimiento de la regla de cartera: las posiciones especulativas alcanzan el 13,38 %, superando el límite del 12,0 % (cartera.json, 2026-12-30).",
+  "3) Insiders vendiendo acciones en plena caída, incluyendo transacciones del CEO y directivos a finales de 2026 (Investing.com, 2026-12-28)."
  ],
- "hecho_que_invalida_la_tesis": "Si la dilución interanual supera el 40% adicional en los próximos 12 meses o si la caja desciende por debajo de los 100 M USD sin un aumento proporcional de contratos comerciales firmes.",
- "que_cambiaria_el_veredicto": "Una reducción del peso total de activos especulativos por debajo del límite del 12% en cartera y la demostración de ingresos recurrentes estables superiores a los 10 M USD anuales con validación regulatoria avanzada de la NRC.",
- "confianza": "baja"
+ "hecho_que_invalida_la_tesis": "Si el conjunto de posiciones especulativas de la cartera supera el 15 % o la dilución anual de NNE supera el 50 % sin un contrato comercial firme validado por la NRC.",
+ "que_cambiaria_el_veredicto": "Detención total de la emisión de nuevas acciones, consecución de ingresos recurrentes auditados superiores a 50 M USD y alineación compradora de los directivos.",
+ "confianza": "alta"
 }

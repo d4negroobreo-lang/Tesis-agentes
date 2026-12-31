@@ -1,35 +1,35 @@
 {
  "red_team": [
   {
-   "ataque": "Inexistencia total de estados financieros y valoración fundamental tradicional.",
-   "evidencia": "PER, EV/EBITDA, P/FCF y márgenes son N/D (yfinance, 2026-12-31)."
+   "ataque": "Inexistencia total de estados financieros tradicionales, métricas de valoración (PER, EV/EBITDA, P/FCF) y ausencia de comparables válidos que permitan evaluar el valor fundamental del activo.",
+   "evidencia": "N/D (yfinance, 2026-12-31)"
   },
   {
-   "ataque": "Tendencia técnica bajista pronunciada cotizando muy por debajo de la media de 200 sesiones.",
-   "evidencia": "Precio a 1.643,63 frente a una SMA200 de 2.033,40 (-19,2%), con máximo a 52 semanas en 2.805,50 (-41,4%) (calculado, 2026-12-31)."
+   "ataque": "Tendencia técnica netamente bajista, con el precio cotizando un -19,3% por debajo de su media móvil de 200 sesiones (SMA200 en 2.033,39 USD frente a un cierre de 1.641,58 USD).",
+   "evidencia": "SMA200: 2.033,39 USD, Cierre: 1.641,58 USD, Distancia: -19,3% (calculado, 2026-12-31)"
   },
   {
-   "ataque": "Riesgos operativos y de seguridad en el ecosistema descentralizado que afectan a la confianza.",
-   "evidencia": "Lido retira de Launchnodes 400 millones de dólares en ether tras alerta de seguridad (CoinDesk, 2026-12-28)."
+   "ataque": "Riesgos operativos y de seguridad en protocolos del ecosistema DeFi, evidenciados por la retirada masiva de 400 millones de dólares en ether por parte de Lido tras alertas de seguridad.",
+   "evidencia": "Lido retira de Launchnodes 400 millones de dólares en ether tras alerta de seguridad (CoinDesk, 2026-12-28)"
   },
   {
-   "ataque": "Incumplimiento parcial de los límites de riesgo de la cartera en el conjunto de activos especulativos.",
-   "evidencia": "Las especulativas en conjunto suman 13,38%, superando el límite del 12,0% (cartera.json, 2026-12-31)."
+   "ataque": "Incertidumbre regulatoria creciente y advertencias institucionales que pesan sobre la adopción a largo plazo del criptoactivo.",
+   "evidencia": "Sujeto a crecientes normativas y advertencias institucionales (BeInCrypto, 2026-12-29)"
   }
  ],
  "veredicto_tras_ataque": "herida",
  "sentencia": "ESPERAR",
  "precio_entrada": {
-  "rango": "1.245,52 - 1.303,34",
-  "metodo": "Soportes clave identificados en los mínimos de 52 semanas y mínimos recientes",
-  "margen_seguridad": "Búsqueda de confirmación de suelo de mercado tras un descenso del -41,4% desde máximos"
+  "rango": "1.245,52 - 1.303,34 USD",
+  "metodo": "Soportes clave identificados en los mínimos de 60/120/252 sesiones y coincidencia con el mínimo de 52 semanas.",
+  "margen_seguridad": "Entrada cercana a los mínimos anuales para mitigar la tendencia bajista actual y la falta de valoración fundamental."
  },
  "tres_argumentos_en_contra": [
-  "1) Ausencia total de métricas financieras tradicionales (PER, FCF, EBITDA) que impiden calcular un valor intrínseco objetivo (yfinance, 2026-12-31).",
-  "2) Estructura de precios bajista a medio plazo con el activo un -19,2% por debajo de su SMA200 de 2.033,40 (calculado, 2026-12-31).",
-  "3) Exceso de riesgo agregado en la cartera al superar el conjunto de activos especulativos el límite del 12% (13,38% actual) (cartera.json, 2026-12-31)."
+  "1) Ausencia total de métricas financieras tradicionales y de valoración (PER, EV/EBITDA, ROIC) que impiden calcular un margen de seguridad fundamental (yfinance, 2026-12-31).",
+  "2) Estructura de precio bajista al encontrarse un -19,3% por debajo de su media móvil de 200 sesiones (SMA200: 2.033,39 USD; Cierre: 1.641,58 USD) (calculado, 2026-12-31).",
+  "3) Vulnerabilidades sistémicas en la infraestructura DeFi, demostradas por la retirada de 400 millones de dólares en ether por Lido tras alertas de seguridad (CoinDesk, 2026-12-28)."
  ],
- "hecho_que_invalida_la_tesis": "Si el precio de ETH-USD rompe a la baja el soporte crítico del mínimo de 52 semanas situado en 1.245,52 (calculado, 2026-12-31).",
- "que_cambiaria_le_veredicto": "Una estabilización de la tendencia por encima de la media de 200 sesiones (2.033,40) y una reducción del peso total de los activos especulativos en cartera por debajo del 12%. Confianza: baja.",
+ "hecho_que_invalida_la_tesis": "Si el precio de cierre perfora de forma consistente el soporte clave de 1.245,52 USD (mínimo de 52 semanas), invalidando la tesis de rebote técnico.",
+ "que_cambiaria_el_veredicto": "Una estabilización de la tendencia alcista por encima de la SMA200 (2.033,39 USD) acompañada de una clarificación regulatoria favorable que reduzca el riesgo operativo sistémico.",
  "confianza": "baja"
 }

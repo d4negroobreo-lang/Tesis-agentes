@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · Indra (IDA.DE)
-Generado: 2026-12-31 02:13 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2026-12-31 02:32 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -110,10 +110,10 @@ Fuente: Yahoo Finance vía yfinance (P/S trailing 12m y margen neto TTM), misma 
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
 - [2026-12-30] Indra y los Escribano invocan el secreto empresarial ante el Supremo para proteger sus correos con el Gobierno de Sánchez - Vozpopuli — Vozpopuli
 - [2026-12-30] Indra stock: Indra and CSIC deepen research partnership - AD HOC NEWS — AD HOC NEWS
+- [2026-12-29] Indra Sistemas, S.A. Class A (GEM) Financial Statements – EURONEXT:1IDR - TradingView — TradingView
 - [2026-12-29] Indra stock: IndraMind acquires Graphext technology assets - AD HOC NEWS — AD HOC NEWS
+- [2026-12-28] Indra, through IndraMind, agrees to acquire Graphext's technology assets - www.marketscreener.com — www.marketscreener.com
 - [2026-12-28] Indra stock: ENAIRE publishes EUR 2.06 million radar award - AD HOC NEWS — AD HOC NEWS
-- [2026-12-24] Análisis de las últimas noticias de Indra - Bankinter — Bankinter
-- [2026-12-24] Indra Sistemas, S.A. (IDR.MC) Stock Price, News, Quote & History - Yahoo! Finance Canada — Yahoo! Finance Canada
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)
 N/D (sin transacciones recientes de directivos en Yahoo Finance)

@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · MP Materials (MP)
-Generado: 2026-12-31 02:15 UTC · Precio de cierre: 2026-12-29 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2026-12-31 02:36 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -20,22 +20,22 @@ Generado: 2026-12-31 02:15 UTC · Precio de cierre: 2026-12-29 · Fuente mercado
 ## 1. Precio y técnico (regla 8)
 | Métrica | Valor | Fuente / nota |
 |---|---|---|
-| Precio último cierre | 42,77 | yfinance (2026-12-29) |
-| Media 200 sesiones (SMA200) | 50,35 | calculado sobre cierres diarios 5a |
-| Distancia a SMA200 | -15,1 % | calculado |
-| Media 50 sesiones (SMA50) | 37,55 | calculado |
-| Distancia a SMA50 | +13,9 % | calculado |
+| Precio último cierre | 42,05 | yfinance (2026-12-30) |
+| Media 200 sesiones (SMA200) | 50,27 | calculado sobre cierres diarios 5a |
+| Distancia a SMA200 | -16,3 % | calculado |
+| Media 50 sesiones (SMA50) | 37,61 | calculado |
+| Distancia a SMA50 | +11,8 % | calculado |
 | Tendencia (precio vs SMA200 y pendiente) | bajista | calculado |
 | Máximo 52 semanas | 76,80 | calculado |
-| Distancia al máximo 52s | -44,3 % | calculado |
+| Distancia al máximo 52s | -45,2 % | calculado |
 | Mínimo 52 semanas | 31,63 | calculado |
-| Distancia al mínimo 52s | +35,2 % | calculado |
-| Posición en el rango 52s (0=mín, 1=máx) | 0,25 | calculado |
-| RSI(14) diario | 63,0 | calculado (Wilder) |
-| RSI(14) semanal | 48,2 | calculado (Wilder) |
-| RSI(14) mensual | 48,7 | calculado |
+| Distancia al mínimo 52s | +32,9 % | calculado |
+| Posición en el rango 52s (0=mín, 1=máx) | 0,23 | calculado |
+| RSI(14) diario | 60,6 | calculado (Wilder) |
+| RSI(14) semanal | 47,3 | calculado (Wilder) |
+| RSI(14) mensual | 48,3 | calculado |
 | Soportes (mínimos 20/60/120/252 sesiones) | 31,63 / 31,63 / 31,63 / 31,63 | calculado |
-| Rentabilidad 1 mes / 6 meses / 1 año | +19,4 % / -23,6 % / -19,9 % | calculado |
+| Rentabilidad 1 mes / 6 meses / 1 año | +13,2 % / -22,5 % / -19,0 % | calculado |
 | Volatilidad anualizada (1a) | 69,3 % | calculado |
 | Volumen medio 60 sesiones | 8,6 M | yfinance |
 
@@ -101,7 +101,7 @@ No aplica o no se detecta: la empresa tiene beneficio positivo o ingresos signif
 | Empresa | Mcap | PER | PER fwd | EV/EBITDA | P/B | Margen op. | Margen neto | Div. yield |
 |---|---|---|---|---|---|---|---|---|
 | Lynas Rare Earths Limited (LYSCF) | 11,08 B | 73,33x | N/D | 36,22x | 4,51x | 24,5 % | 22,7 % | 0,0 % |
-| USA Rare Earth, Inc. (USAR) | 2,49 B | N/D | -10,65x | -13,77x | 0,52x | N/D | 0,0 % | 0,0 % |
+| USA Rare Earth, Inc. (USAR) | 2,49 B | N/D | -31,57x | -13,77x | 0,52x | N/D | 0,0 % | 0,0 % |
 | NEO PERFORMANCE MATERIALS IN (NEO.TO) | 1,37 B | 118,44x | 12,98x | 12,19x | 2,02x | 15,5 % | 1,4 % | 1,4 % |
 | Energy Fuels Inc (UUUU) | 1,76 B | N/D | 13,69x | -26,25x | 1,83x | -62,1 % | -100,0 % | 0,0 % |
 | American Resources Corporati (AREC) | 192,6 M | N/D | 2,14x | -8,59x | 2,70x | N/D | N/D | 0,0 % |
@@ -125,8 +125,8 @@ Fuente: Yahoo Finance vía yfinance (P/S trailing 12m y margen neto TTM), misma 
 - [2026-12-30] MP Materials Stock Is Up $8 On China’s Threat. What Would A Rare Earth Ban Really Pay? - Trefis — Trefis
 - [2026-12-29] ¿Por qué las acciones de MP Materials suben hoy? - Investing.com España — Investing.com España
 - [2026-12-29] ¿Por qué sube hoy la acción de MP Materials? - Investing.com México - Finanzas, Bolsa y Forex — Investing.com México - Finanzas, Bolsa y Forex
-- [2026-12-28] MP Materials Stock Climbs as China Weighs Rare Earth Export Ban - TradingView — TradingView
-- [2026-12-28] Resumen semanal: La producción de MP aumenta un 41% y recibe financiación pública y una garantía de precios - TradingView — TradingView
+- [2026-12-29] Why is MP Materials stock rallying today? - Investing.com — Investing.com
+- [2026-12-28] ¿Podrían las acciones de tierras raras convertirse en la próxima gran oportunidad de IA en 2027? - Yahoo — Yahoo
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)
 N/D (sin transacciones recientes de directivos en Yahoo Finance)

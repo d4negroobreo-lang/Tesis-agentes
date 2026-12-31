@@ -1,39 +1,35 @@
 {
  "red_team": [
   {
-   "ataque": "Valoración exigente frente a su propia historia a pesar de la caída bursátil.",
-   "evidencia": "EV/EBITDA actual de 9,08x frente a la media de 5 años de 6,80x (+34 %), mientras cotiza un 36,6 % por debajo de máximos de 52 semanas (yfinance, 2026-12-31)."
+   "ataque": "Violación flagrante de reglas de cartera (exposición máxima y especulativa)",
+   "evidencia": "Peso actual en cartera del 8,71 %, superando el límite máximo del 8,0 % (cartera.json, 2026-12-31). Además, exposición total al cobre del 15,11 % y bucket de especulativas rozando o superando topes."
   },
   {
-   "ataque": "Deterioro del perfil de endeudamiento neto.",
-   "evidencia": "Deuda neta / EBITDA de 0,74x en 2025, superior al 0,30x registrado en 2022, con una deuda neta ascendiendo a 6,67 B USD (Estados Financieros, 2026-12-31)."
+   "ataque": "Sobrevaloración evidente frente a la media histórica del EV/EBITDA",
+   "evidencia": "EV/EBITDA actual de 9,08x, lo que representa una prima del +34 % frente a su media de 5 años de 6,80x (yfinance, 2026-12-31)."
   },
   {
-   "ataque": "Riesgo regulatorio inminente y castigo por aranceles.",
-   "evidencia": "Presión de posibles aranceles del 15 % al cobre que pesan sobre la cotización a inicios de año (24/7 Wall St., 2026-12-28)."
+   "ataque": "Márgenes operativos muy inferiores a sus comparables directos",
+   "evidencia": "Margen operativo 2025 del 25,1 %, muy por debajo de competidoras como Southern Copper (58,6 %) o BHP (42,1 %) (yfinance, 2026-12-31)."
   },
   {
-   "ataque": "Incumplimiento de las reglas estrictas de asignación de activos en cartera.",
-   "evidencia": "El peso actual de FCX es del 8,71 %, superando el límite máximo establecido del 8,0 %; además, la exposición conjunta a especulativas o el solapamiento en cobre alcanza el 15,11 % (cartera.json, 2026-12-31)."
-  },
-  {
-   "ataque": "Baja rentabilidad de flujo de caja libre y P/FCF elevado.",
-   "evidencia": "P/FCF actual de 38,45x con una rentabilidad de FCF (FCF yield) de apenas el 2,6 % (yfinance, 2026-12-31)."
+   "ataque": "Riesgo regulatorio inminente y castigo técnico severo",
+   "evidencia": "Amenaza de un arancel del 15 % al cobre (24/7 Wall St., 2026-12-28) y precio cotizando a 50,77 USD, un -19,7 % por debajo de la SMA200 (63,20 USD) con tendencia bajista (yfinance, 2026-12-29)."
   }
  ],
- "veredicto_tras_ataque": "herida",
- "sentencia": "DEScartar",
+ "veredicto_tras_ataque": "muerta",
+ "sentencia": "DESCARTAR",
  "precio_entrada": {
-  "rango": "No entrar",
-  "metodo": "La posición ya supera el límite de cartera (8,71% vs 8,0% máx) y la tesis presenta vulnerabilidades de valoración y riesgo regulatorio.",
-  "margen_seguridad": "Insuficiente frente a los riesgos regulatorios y múltiplos superiores a su media histórica de EV/EBITDA."
+  "rango": "no entrar",
+  "metodo": "La tesis queda completamente invalidada por el incumplimiento de los límites de cartera (peso actual del 8,71 % vs 8,0 % permitido) y el deterioro técnico/fundamental sin margen de seguridad suficiente.",
+  "margen_seguridad": "Insuficiente"
  },
  "tres_argumentos_en_contra": [
-  "1) El EV/EBITDA actual de 9,08x supera en un 34 % la media de 5 años (6,80x), lo que indica que no está tan barata como sugiere su PER forward (yfinance, 2026-12-31).",
-  "2) Incumplimiento directo de las reglas de gestión de cartera: pesa un 8,71 % frente al límite del 8,0 % y la exposición al tema cobre ya alcanza el 15,11 % (cartera.json, 2026-12-31).",
-  "3) Amenaza real de aranceles del 15 % al cobre que comprometen los márgenes y el flujo de caja operativo futuro (24/7 Wall St., 2026-12-28)."
+  "1) La posición en cartera ya supera el límite máximo permitido (8,71 % vs 8,0 % máx) (cartera.json, 2026-12-31).",
+  "2) El EV/EBITDA actual de 9,08x está un 34 % por encima de su media de 5 años de 6,80x, indicando que no está barata (yfinance, 2026-12-31).",
+  "3) Margen operativo de 25,1 %, aplastado por el de competidores directos como SCCO (58,6 %) (yfinance, 2026-12-31)."
  ],
- "hecho_que_invalida_la_tesis": "La aprobación e implementación efectiva de aranceles gubernamentales superiores al 10 % sobre las exportaciones o importaciones de cobre de la compañía.",
- "que_cambiaria_le_veredicto": "Una corrección profunda del precio hacia la zona de soportes clave (45,39 USD) combinada con una reducción voluntaria del peso en cartera por debajo del 8 %.",
- "confianza": "alta"
+ "hecho_que_invalida_la_tesis": "Implementación efectiva del arancel del 15 % al cobre en EE. UU. combinada con una caída del FCF por debajo de 500 millones de USD anuales.",
+ "que_cambiaria_el_veredicto": "Una reducción forzosa previa de la posición en cartera por debajo del 8 %, una corrección masiva del precio hacia los soportes de 45,39 USD que comprima el EV/EBITDA hacia su media histórica, y claridad regulatoria sobre los aranceles. Confianza: baja.",
+ "confianza": "baja"
 }

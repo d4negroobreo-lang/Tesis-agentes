@@ -1,108 +1,101 @@
 # Repsol (REP.MC) — Informe de tesis
-*Generado: 2026-12-31 02:08 UTC · Motor IA: Google Gemini (gemini-3.5-flash-lite) gratis · Datos: Yahoo Finance (cierre 2026-12-29), Google News RSS, SEC EDGAR*
+*Generado: 2026-12-31 02:26 UTC · Motor IA: Google Gemini (gemini-3.5-flash-lite) gratis · Datos: Yahoo Finance (cierre 2026-12-29), Google News RSS, SEC EDGAR*
 
 ## ⚖️ Veredicto
 ### ESPERAR
-- **Precio de entrada razonado:** **23,00 - 25,00 EUR** — método: ESTIMACIÓN: Basado en el soporte técnico de 23,68 EUR (mínimo de 120 sesiones) y con un descuento adicional por el deterioro del margen operativo (yfinance, 2026-12-29). · margen de seguridad: Insuficiente al precio actual de 28,71 EUR debido al aumento de deuda neta/EBITDA a 1,65x (yfinance, 2026-12-31).
-- **Confianza:** media · **Veredicto tras el ataque del Red Team:** herida
+- **Precio de entrada razonado:** **23,68 EUR - 25,55 EUR** — método: Soportes técnicos clave (mínimo de 120 sesiones en 23,68 EUR y mínimos de 20/60 sesiones en 25,55 EUR) para buscar un mayor margen de seguridad ante la compresión de márgenes (yfinance, 2026-12-29). · margen de seguridad: Insuficiente al precio actual de 28,71 EUR debido a la tendencia a la baja en márgenes operativos y el aumento de la deuda neta/EBITDA hasta 1,65x.
+- **Confianza:** baja · **Veredicto tras el ataque del Red Team:** herida
 
 ### 🔨 Red Team — intentos de tumbar la tesis
-- **Deterioro severo y constante de los márgenes operativos y netos frente a la media de 5 años y las 4 competidoras del sector.** — Margen operativo de 4,7 % en 2025, muy por debajo de la media de 5a y de las competidoras (4,7 % - 17,0%); margen neto de 3,5 % frente al 4,5 % histórico y competidores de hasta 11,9 % (yfinance, 2026-12-31).
-- **Aumento alarmante y continuado del apalancamiento financiero mediante la ratio de deuda neta sobre EBITDA.** — Deuda neta / EBITDA de 1,65x en 2025, duplicando la media de 5a de 0,86x y empeorando desde 0,54x en 2022 (yfinance, 2026-12-31).
-- **Historial crónico e inestable de recortes en el dividendo, incompatible con una tesis de rentabilidad por dividendo a largo plazo segura.** — 7 recortes de dividendo detectados desde el año 2000 (2002, 2010, 2013, 2015, 2016, 2020, 2021) (yfinance, 2026-12-31).
-- **Colapso en la cobertura de intereses que pone en entredicho la solvencia a corto y medio plazo ante variaciones del entorno.** — Cobertura de intereses (EBIT/int.) de 6,97x en 2025, desplomándose desde 18,30x en 2022 (yfinance, 2026-12-31).
-- **Volatilidad extrema del flujo de caja libre, evidenciando que las recompras y dividendos actuales dependen de condiciones de ciclo muy específicas.** — FCF de 4,30 B en 2022 que cayó a -141 M en 2024 y recuperó 1,62 B en 2025 (yfinance, 2026-12-31).
+- **Deterioro severo y constante en la rentabilidad operativa y calidad del beneficio.** — El margen operativo (EBIT) se desplomó desde el 12,6 % en 2022 hasta el 4,7 % en 2025, quedando muy por debajo de competidores como TotalEnergies (17,0 %) o ExxonMobil (12,9%) (yfinance, 2026-12-31).
+- **Apantallamiento de la deuda neta mientras sube la ratio de apalancamiento.** — La deuda neta / EBITDA ha empeorado de forma alarmante desde 0,54x en 2022 hasta 1,65x en 2025, mientras la deuda neta creció de 6,85 B a 9,98 B en el mismo periodo (yfinance, 2026-12-31).
+- **Historial inestable de dividendos que destruye la confianza en la retribución a largo plazo.** — El historial de dividendos muestra recortes severos detectados en 2002, 2010, 2013, 2015, 2016, 2020 y 2021, acumulando una racha corta de solo 5 años sin recortes (yfinance, 2026-12-31).
+- **Flujo de caja libre (FCF) errático que no cubre holgadamente las exigencias de capital y retribución.** — El FCF fue de -141,0 M en 2024 y de 1,62 B en 2025, con un P/FCF de 16,99x y un payout sobre FCF negativo de -73,9 % (yfinance, 2026-12-31).
+- **Riesgo regulatorio e impositivo local en España y expectativas de mercado ya descontadas.** — País sede es España con riesgo impositivo local sobre energéticas, y cotiza a 28,71 EUR frente a una SMA200 de 25,61 EUR (+12,1 % por encima) y cerca de sus máximos de 52 semanas (31,64 EUR) (yfinance, 2026-12-29 y 2026-12-31).
 
 ### 🚫 3 argumentos en contra
-1. 1) El margen operativo del 4,7 % en 2025 es paupérrimo en comparación con competidores directos como TotalEnergies (17,0 %) o Shell (15,2%) (yfinance, 2026-12-31).
-2. 2) La deuda neta sobre EBITDA se ha disparado hasta 1,65x en 2025 desde el 0,54x registrado en 2022, rompiendo la disciplina de balance (yfinance, 2026-12-31).
-3. 3) El historial cuenta con 7 recortes de dividendo en las últimas dos décadas, lo que invalida considerarlo un dividendo 'seguro' (yfinance, 2026-12-31).
+1. 1) El margen operativo del 4,7 % en 2025 es paupérrimo frente a la media del sector y muy inferior al 12,6 % que registraba en 2022 (yfinance, 2026-12-31).
+2. 2) La deuda neta/EBITDA se ha triplicado desde 0,54x en 2022 hasta 1,65x en 2025, incrementando significativamente el riesgo financiero (yfinance, 2026-12-31).
+3. 3) El historial de recortes de dividendo (2002, 2010, 2013, 2015, 2016, 2020, 2021) desmiente la fiabilidad de la retribución a largo plazo (yfinance, 2026-12-31).
 
 ### 💥 Hecho que invalida la tesis
-Si la ratio Deuda Neta / EBITDA supera 2,00x en el próximo ejercicio anual o se efectúa un nuevo recorte nominal del dividendo.
+Si el margen operativo (EBIT) anual de Repsol cae por debajo del 3,0 % o la ratio de deuda neta / EBITDA supera de forma sostenida 2,0x en los próximos resultados trimestrales.
 
 ### 🔄 Qué cambiaría el veredicto
-Una estabilización demostrable del margen operativo por encima del 8% y una reducción de la deuda neta por debajo de 1,0x EBITDA.
+Una estabilización demostrable de los márgenes operativos por encima del 10 % y una reducción drástica de la deuda neta que sitúe la ratio por debajo de 1,0x. Confianza: baja por la falta de desglose de reservas y costes unitarios en el paquete.
 
 ## 1. Negocio
-- Ingresos por segmento, materia prima y país: N/D (requiere nota de desglose geográfico y por negocios en el informe anual; yfinance, 2026-12-31).
-- Margen bruto: 18,9 % en 2025; media de 5a aprox. N/D; competidoras (XOM, CVX, TTE, SHEL, BP) no reportan margen bruto homogéneo en el paquete (yfinance, 2026-12-31).
-- Margen operativo (EBIT): 4,7 % en 2025, por debajo de la media de 5a aprox. (8,5 % calc.) y de las 4,7 % - 17,0 % de las competidoras (yfinance, 2026-12-31).
-- Margen neto: 3,5 % en 2025; media de 5a aprox. 4,5 %; competidoras entre 3,8 % y 11,9 % (yfinance, 2026-12-31).
-- ROIC estimado: 6,5 % en 2025, inferior a la media de 5a aprox. (9,2 %) (yfinance, 2026-12-31).
+- Ingresos por segmento, materia prima y país: N/D (habría que buscar el desglose geográfico y por negocio en el informe anual de Repsol).
+- Márgenes actuales (2025): margen bruto 18,9 %, operativo 4,7 %, neto 3,5 %; ROIC estimado 6,5 % (yfinance, 2026-12-31).
+- Comparativa media 5 años: margen bruto histórico a la baja (21,4 % en 2022), margen operativo inferior a la media histórica y ROIC inferior al 14 % de 2022 (yfinance, 2026-12-31).
+- Comparación competidoras: margen operativo (4,7 %) y neto (3,5 %) muy inferiores a ExxonMobil (12,9 % / 10,5 %), Chevron (15,0 % / 11,9 %) y TotalEnergies (17,0 % / 10,5 %) (yfinance, 2026-12-31).
 
 ## 2. Valoración
-- EV/EBITDA: 3,53x actual frente a media de 5a de 2,97x (+19 %) y competidoras (4,49x a 10,63x, excepto XOM 8,84x) (yfinance, 2026-12-31).
-- PER actual: 5,14x frente a media de 5a de 5,95x (-14 %) y competidoras (8,41x a 16,65x) (yfinance, 2026-12-31).
-- PER forward: 5,79x frente a competidores (6,85x a 13,29x) (yfinance, 2026-12-31).
-- P/FCF: 16,99x actual; media de 5a y competidoras: N/D en el paquete (yfinance, 2026-12-31).
-- Rentabilidad del FCF: 5,9 % actual; media de 5a y competidoras: N/D en el paquete (yfinance, 2026-12-31).
-- Precio/valor contable (P/B): 1,25x actual frente a competidoras (1,42x a 7,35x) (yfinance, 2026-12-31).
-- P/NAV: N/D — no es minera (yfinance, 2026-12-31).
-- Distancia a máximos y mínimos de 52 semanas: -9,3 % del máximo (31,64) y +92,1 % del mínimo (14,95) (yfinance, 2026-12-29).
+- EV/EBITDA actual de 3,53x frente a la media de 5 años de 2,97x (+19 %); PER actual de 5,14x frente a la media de 5 años de 5,95x (-14 %) (yfinance, 2026-12-31).
+- P/FCF de 16,99x y rentabilidad FCF de 5,9 %; P/B de 1,25x; P/NAV: N/D (requiere NAV por proyecto) (yfinance, 2026-12-31).
+- Distancia a máximos de 52 semanas (-9,3 %) y a mínimos (+92,1 %), cotizando a 28,71 EUR frente a un rango de 14,95 a 31,64 EUR (yfinance, 2026-12-29).
+- Comparación competidoras: EV/EBITDA más bajo que Exxon (8,84x), Chevron (7,61x) y TotalEnergies (4,49x); PER inferior a Exxon (16,65x) y Chevron (15,65x), pero alineado con TotalEnergies (8,53x) (yfinance, 2026-12-31).
 
 ## 3. Balance y caja
-- Deuda neta / EBITDA: 1,65x en 2025; media de 5a aprox. 0,86x; en aumento desde 0,54x en 2022 (yfinance, 2026-12-31).
-- Cobertura de intereses (EBIT/int.): 6,97x en 2025 frente a 18,30x en 2022 (yfinance, 2026-12-31).
-- Vencimientos de deuda: N/D (requiere notas del informe anual) (yfinance, 2026-12-31).
-- Liquidez (current ratio): 1,54x en 2025; media de 5a aprox. 1,48x (yfinance, 2026-12-31).
-- FCF a 5 años: 4,30 B (2022), 2,22 B (2023), -141 M (2024), 1,62 B (2025) (yfinance, 2026-12-31).
-- Capex: 3,75 B en 2025 (máximo de 5,11 B en 2024) (yfinance, 2026-12-31).
-- Dilución (nº de acciones): 1.132 millones en 2025, reducción interanual del -4,3 % (recompras activas) (yfinance, 2026-12-31).
+- Deuda neta / EBITDA de 1,65x en 2025, empeorando desde 0,54x en 2022 (yfinance, 2026-12-31).
+- Cobertura de intereses (EBIT/int.) de 6,97x en 2025, por debajo del pico de 18,30x en 2022 (yfinance, 2026-12-31).
+- Vencimientos de deuda: N/D (habría que buscar las notas sobre pasivos financieros en el informe anual) (yfinance, 2026-12-31).
+- Liquidez (current ratio) de 1,54x en 2025; FCF irregular con -141 M en 2024 y 1,62 B en 2025; capex de 3,75 B en 2025 (yfinance, 2026-12-31).
+- Dilución: reducción interanual de acciones del -4,3 % en 2025 hasta 1.132 M gracias a recompras (yfinance, 2026-12-31).
 
 ## 4. Dividendo
-- Rentabilidad por dividendo actual: 3,7 % (DPS 12m de 1,051 EUR) (yfinance, 2026-12-29).
-- Payout sobre FCF: -73,9 % en el último año (FCF positivo de 1,62 B vs dividendos de -1,20 B) (yfinance, 2026-12-31).
-- Historial de recortes: 7 recortes detectados desde 2000 (2002, 2010, 2013, 2015, 2016, 2020, 2021); racha actual sin recortes de 5 años (yfinance, 2026-12-31).
-- Retención en origen para residente en España: 19 % de retención española (AEAT, 2026-12-31).
+- Repsol paga dividendo con un DPS de 1,051 EUR últimos 12m y una rentabilidad actual del 3,7 % (yfinance, 2026-12-31).
+- Payout sobre beneficio de -63,0 % y payout sobre FCF de -73,9 % en el último ejercicio calculado (yfinance, 2026-12-31).
+- Historial muy inestable con recortes severos detectados en 2002, 2010, 2013, 2015, 2016, 2020 y 2021; acumula 27 años pagando pero solo una racha de 5 sin recortes (yfinance, 2026-12-31).
+- Retención en origen para residente en España: 19 % de retención fiscal española aplicable (AEAT, 2026-12-31).
 
 ## 5. Mineras y petróleo
-- AISC o lifting cost: N/D — requiere informe operativo anual de Upstream (yfinance, 2026-12-31).
-- Posición en la curva de costes: N/D — no figura en el paquete (yfinance, 2026-12-31).
-- Reservas y años de vida: N/D — requiere memoria anual (yfinance, 2026-12-31).
-- Producción vs guía y coberturas: N/D — no especificado en el paquete (yfinance, 2026-12-31).
-- Sensibilidad del FCF a ±20 % de la materia prima: N/D (ESTIMACIÓN requiere elasticidad de producción y costes no provista) (yfinance, 2026-12-31).
+- Lifting cost / AISC: N/D (requiere informe operativo anual de Upstream).
+- Reservas probadas y años de vida: N/D (requiere informe 20-F o memoria anual).
+- Producción vs guía y coberturas: N/D (no disponible en el paquete de datos genéricos).
+- Sensibilidad del FCF a ±20 % de la materia prima: N/D (falta desglose de sensibilidad de flujo de caja por barril o gas, método ESTIMACIÓN inviable sin datos de costes unitarios) (yfinance, 2026-12-31).
 
 ## 6. Pre-beneficios (Oklo, NNE y similares)
-No aplica: la empresa tiene beneficio positivo e ingresos significativos de 54,86 B en 2025 (yfinance, 2026-12-31).
+No aplica: la empresa tiene beneficios positivos e ingresos consolidados de 54,86 B en 2025 (yfinance, 2026-12-31).
 
 ## 7. Riesgos
-- País y Estado accionista: España (yfinance, 2026-12-31); Estado accionista no especificado en el paquete (N/D).
-- Regulación, divisa y litigios: N/D en el paquete (requiere informes regulatorios) (yfinance, 2026-12-31).
-- Concentración de clientes: N/D — no disponible en el paquete (yfinance, 2026-12-31).
-- Ventas de directivos: N/D (sin transacciones recientes de directivos registradas en Yahoo Finance) (yfinance, 2026-12-31).
+- País sede: España, con riesgo regulatorio e impositivo local sobre energéticas (yfinance, 2026-12-31).
+- Estado accionista: N/D en el paquete (se requeriría verificar la participación de la SEPI u otros organismos públicos en el accionariado).
+- Divisa: exposición al dólar por la materia prima, cotizando en euros (yfinance, 2026-12-31).
+- Litigios y concentración de clientes: N/D (requiere revisión de demandas en filings de la SEC o CNMV).
+- Ventas de directivos: N/D, sin transacciones recientes reportadas en las fuentes gratuitas (yfinance, 2026-12-31).
 
 ## 8. Técnico (solo momento de entrada)
-- Media de 200 sesiones (SMA200): 25,61; precio actual a +12,1 % (28,71) (yfinance, 2026-12-29).
-- RSI semanal: 55,7 (zona neutral-alcista) (yfinance, 2026-12-29).
-- Soportes: 25,55 / 25,55 / 23,68 / 14,95 según mínimos de 20/60/120/252 sesiones (yfinance, 2026-12-29).
+- Precio de cierre a 28,71 EUR, un +12,1 % por encima de su SMA200 situada en 25,61 EUR (yfinance, 2026-12-29).
+- RSI semanal en 55,7 (zona neutral-alcista) y RSI diario en 56,7 (yfinance, 2026-12-29).
+- Soportes clave en 25,55 EUR (mínimo de 20/60 sesiones) y 23,68 EUR (mínimo de 120 sesiones) (yfinance, 2026-12-29).
 
 ## 9. Mi cartera
-- Peso actual: 5,08 %, por debajo del límite máximo de 8.0 % (cartera.json, 2026-12-31).
-- Solapamiento: Tema 'Petróleo y gas' acumula 5.08 % en 1 única posición (Repsol) (cartera.json, 2026-12-31).
-- Especulativas: N/D en conjunto de especulativas dentro del paquete, pero Repsol no es especulativa ('no') (cartera.json, 2026-12-31).
+- Peso actual en cartera de 5,08 %, por debajo del límite máximo establecido de 8,0 % (cartera.json, 2026-12-31).
+- Solapamiento: exposición total al tema 'Petróleo y gas' del 5,08 % concentrada exclusivamente en Repsol, sin otras posiciones cruzadas (cartera.json, 2026-12-31).
+- Criterio de especulativas: el conjunto de especulativas está en 13,38 % superando el límite de 12,0 %, aunque Repsol está catalogada como 'no' especulativa en el bucket de Energía (cartera.json, 2026-12-31).
 
 ## 10. Noticias
-- Se completó recompra de acciones por 950 millones de euros y se fijó dividendo de 0,56 EUR, manteniendo la sostenibilidad del retorno al accionista (TradingView, 2026-12-30).
-- Existen planes de venta de un cuarto de sus proyectos de combustibles fósiles (Energynews.pro, 2026-12-28).
-- La baja valoración choca con los riesgos de beneficios (Yahoo Finance, 2026-12-30), sin alterar la tesis fundamental actual.
+- Noticias recientes destacan la finalización de un programa de recompra de acciones de 950 millones de euros y el mantenimiento de la retribución al accionista con un dividendo de 0,56 EUR (TradingView, 2026-12-30).
+- Informes de analistas discuten si la baja valoración actual compensa los riesgos sobre los beneficios en un entorno de precios volátiles (Yahoo Finance, 2026-12-30).
+- La tesis de inversión no cambia radicalmente, ya que las noticias confirman la ejecución de recompras pero reafirman las dudas sobre la sostenibilidad de los márgenes frente a los shocks de materias primas (Zacks Investment Research, 2026-12-30).
 
 ## 11. Damodaran: P/S vs margen neto (3 líneas)
-1) P/S 12m 0,49x ÷ margen neto 12m 9,4 % = 5,25x de múltiplo implícito (P/S ÷ margen) (yfinance, 2026-12-31).
-2) Mediana de los 5 comparables del sector: 12,57x con rango entre 8,30x y 16,25x (yfinance, 2026-12-31).
-3) Veredicto obligatorio: BARATA frente a la mediana del sector (yfinance, 2026-12-31).
+1) P/S 12m 0,49x ÷ margen neto 12m 9,4 % = 5,25x de múltiplo implícito (yfinance, 2026-12-31).
+2) Mediana de los 5 comparables del sector (XOM, CVX, TTE, SHEL, BP): 12,57x (yfinance, 2026-12-31).
+3) El múltiplo implícito está un -58 % por debajo de la mediana, lo que arroja el veredicto obligatorio de BARATA bajo el método Damodaran (yfinance, 2026-12-31).
 
 ## 🐂 Tesis alcista del panel (para que el Red Team la tumbe)
-- Valoración atractiva con un PER de 5,14x y EV/EBITDA de 3,53x, cotizando por debajo de su media histórica de 5 años (yfinance, 2026-12-31).
-- Múltiplo implícito Damodaran de 5,25x frente a la mediana de competidores de 12,57x, indicando descuento sectorial del -58 % (yfinance, 2026-12-31).
-- Fuerte política de retribución al accionista respaldada por recompra completada de 950 millones de euros y dividendo sostenible (TradingView, 2026-12-30).
-- Tendencia técnica alcista con precio cotizando un +12,1 % por encima de su SMA200 (yfinance, 2026-12-29).
+- Valoración atractiva con un EV/EBITDA de 3,53x y un PER de 5,14x, ambos inferiores a sus medias históricas y con un descuento del -58 % en el múltiplo P/S vs margen neto frente a la mediana de comparables (yfinance, 2026-12-31).
+- Fuerte política de retribución al accionista apoyada en recompras de acciones (completando 950 millones de euros recientemente) que reducen el número de acciones en circulación en un -4,3 % interanual (TradingView, 2026-12-30).
+- Momento técnico favorable con una tendencia alcista clara, cotizando un +12,1 % por encima de su media móvil de 200 sesiones (SMA200 en 25,61 EUR) (yfinance, 2026-12-29).
+- Consenso de analistas positivo con recomendación de compra y un precio objetivo medio de 31,35 EUR, lo que ofrece un margen de subida desde los 28,71 EUR de cierre (yfinance, 2026-12-31).
 
 ## ❓ Datos que faltan
-- Desglose exacto de ingresos por segmento de negocio, materia prima y país (yfinance, 2026-12-31).
-- Calendario detallado de vencimientos de deuda a largo plazo (yfinance, 2026-12-31).
-- Métricas operativas del sector petrolero como lifting cost, reservas probadas y años de vida (yfinance, 2026-12-31).
-- Registro oficial de transacciones recientes de directivos y posibles litigios abiertos (yfinance, 2026-12-31).
+- Desglose detallado de ingresos por país, segmento de negocio y materia prima (requiere informe anual completo).
+- Vencimientos exactos de la deuda y notas sobre pasivos financieros a largo plazo (requiere memoria de la compañía).
+- Datos operativos clave del upstream como costes de extracción (lifting cost/AISC), reservas probadas y años de vida remanentes.
+- Historial de transacciones de compraventa de acciones por parte de los directivos (insider trading) en los registros oficiales.
 
 ---
 *Análisis automatizado con datos públicos gratuitos y un modelo de IA. Puede contener errores u omisiones. No es asesoramiento financiero personalizado.*
@@ -111,7 +104,7 @@ No aplica: la empresa tiene beneficio positivo e ingresos significativos de 54,8
 <summary><b>Paquete de datos completo (fuentes y fechas)</b></summary>
 
 # PAQUETE DE DATOS · Repsol (REP.MC)
-Generado: 2026-12-31 02:10 UTC · Precio de cierre: 2026-12-29 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2026-12-31 02:27 UTC · Precio de cierre: 2026-12-29 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -223,9 +216,9 @@ No aplica o no se detecta: la empresa tiene beneficio positivo o ingresos signif
 | Empresa | Mcap | PER | PER fwd | EV/EBITDA | P/B | Margen op. | Margen neto | Div. yield |
 |---|---|---|---|---|---|---|---|---|
 | ExxonMobil Holdings Corporat (XOM) | 660,06 B | 16,65x | 13,29x | 8,84x | 2,48x | 12,9 % | 10,5 % | 2,6 % |
-| Chevron Corporation (CVX) | 415,85 B | 15,34x | 13,11x | 7,61x | 2,14x | 15,0 % | 11,9 % | 3,3 % |
-| TotalEnergies SE (TTE) | 186,12 B | 8,41x | 6,85x | 4,49x | 1,42x | 17,0 % | 10,5 % | 4,5 % |
-| Shell PLC (SHEL) | 276,28 B | 8,58x | 8,81x | 4,79x | 1,43x | 15,2 % | 10,2 % | 3,1 % |
+| Chevron Corporation (CVX) | 415,85 B | 15,65x | 13,11x | 7,61x | 2,14x | 15,0 % | 11,9 % | 3,3 % |
+| TotalEnergies SE (TTE) | 186,12 B | 8,53x | 7,02x | 4,49x | 1,42x | 17,0 % | 10,5 % | 4,5 % |
+| Shell PLC (SHEL) | 276,28 B | 8,58x | 8,70x | 4,79x | 1,43x | 15,2 % | 10,2 % | 3,1 % |
 | BP p.l.c. (BP) | 113,49 B | 13,00x | 7,02x | 10,63x | 7,35x | 13,4 % | 3,8 % | 4,7 % |
 | **Repsol (REP.MC)** | 30,09 B | 5,14x | 5,79x | 3,53x | 1,25x | 4,7 % | 3,5 % | 3,7 % |
 Fuente: Yahoo Finance vía yfinance, misma fecha de descarga. N/D = sin dato.
@@ -249,7 +242,7 @@ Fuente: Yahoo Finance vía yfinance (P/S trailing 12m y margen neto TTM), misma 
 - [2026-12-30] Can Repsol's Completed Buyback Sustain Its Shareholder Returns? - TradingView — TradingView
 - [2026-12-30] Can Repsol's Completed Buyback Sustain Its Shareholder Returns? - Zacks Investment Research — Zacks Investment Research
 - [2026-12-30] Is Repsol a Buy as Its Low Valuation Meets Earnings Risks? - Yahoo Finance — Yahoo Finance
-- [2026-12-28] Repsol wants to sell a quarter of its fossil fuel projects - Energynews.pro — Energynews.pro
+- [2026-12-28] Price Shock Is Boon for Oil Stocks, Curse for Renewables - EnergyNow.com — EnergyNow.com
 - [2026-12-28] Weekly Recap: Repsol completes €950 million buyback and sets €0.56 dividend - TradingView — TradingView
 - [2026-12-28] 3 Top-Ranked Energy Stocks to Buy for Potential Gains in 2027 - Yahoo Finance — Yahoo Finance
 

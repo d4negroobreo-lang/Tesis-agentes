@@ -1,35 +1,35 @@
 {
  "red_team": [
   {
-   "ataque": "Riesgo geopolítico y expropiación bajo el mandato de Tokayev",
-   "evidencia": "EU Reporter, 2026-12-28"
+   "ataque": "Riesgo geopolítico y gobernanza en Kazajistán bajo Tokayev",
+   "evidencia": "Cambios en las reglas de estado corporativo y denuncias de corrupción en la productora (EU Reporter, 2026-12-28; El Chubut, 2026-12-19)"
   },
   {
-   "ataque": "Denuncias de corrupción en la principal productora de uranio del mundo",
-   "evidencia": "El Chubut, 2026-12-19"
+   "ataque": "Estructura de cotización en Londres (GDR) y fricciones fiscales para inversores españoles",
+   "evidencia": "Retención en origen y capas adicionales de los GDR no especificadas en el paquete (N/D en paquete, tabla de tratados)"
   },
   {
-   "ataque": "Inconsistencias y ausencia de datos críticos en múltiplos de valoración en plataformas públicas (EV negativo aparente por distorsiones de caja vs deuda o errores en yfinance)",
-   "evidencia": "yfinance, 2026-12-31"
+   "ataque": "Ausencia de desglose de costes operativos (AISC) y reservas probadas",
+   "evidencia": "AISC y reservas: N/D (requiere informe operativo) (yfinance / informe anual, 2025-12-31)"
   },
   {
-   "ataque": "Exposición excesiva combinada al tema nuclear dentro de la cartera (10.80 %) y superación del límite de especulativas (13.38 % frente al 12.0 % permitido)",
-   "evidencia": "cartera.json, 2026-12-31"
+   "ataque": "Concentración en la valoración por distorsión de divisa y falta de P/NAV",
+   "evidencia": "P/B a 0,00x por distorsión de divisa y P/NAV N/D (yfinance, 2026-12-29)"
   }
  ],
  "veredicto_tras_ataque": "herida",
  "sentencia": "ESPERAR",
  "precio_entrada": {
-  "rango": "48,00 - 52,00",
-  "metodo": "Soporte técnico clave de 52 semanas en 49,80 y descuento adicional por riesgo jurisdiccional",
-  "margen_seguridad": "Moderado, condicionado a la resolución de las dudas de gobierno corporativo"
+  "rango": "49,80 - 52,90",
+  "metodo": "Soportes clave técnicos de corto y medio plazo",
+  "margen_seguridad": "10 % de descuento sobre el precio actual de 54,90 apoyado en los mínimos de 52 semanas (49,80)"
  },
  "tres_argumentos_en_contra": [
-  "1) El riesgo jurisdiccional en Kazajistán y los cambios en las reglas del capitalismo de estado bajo Tokayev (EU Reporter, 2026-12-28).",
-  "2) La existencia de denuncias de corrupción que afectan directamente a la compañía (El Chubut, 2026-12-19).",
-  "3) El rebasamiento del límite conjunto de activos especulativos en cartera (13.38% vs 12.0% máximo) según cartera.json (cartera.json, 2026-12-31)."
+  "1) Riesgo país severo en Kazajistán con cambios regulatorios y denuncias recientes de corrupción (EU Reporter, 2026-12-28; El Chubut, 2026-12-19).",
+  "2) Incertidumbre total sobre costes de extracción (AISC) y vida útil de las reservas al no estar disponibles en el paquete (informe operativo, 2025-12-31).",
+  "3) Capas adicionales y fricciones operativas/fiscales asociadas a la estructura de GDR en la bolsa de Londres para un inversor residente en España (N/D en paquete)."
  ],
- "hecho_que_invalida_la_tesis": "Si el gobierno de Kazajistán implementa cambios regulatorios o fiscales confiscatorios que reduzcan el margen operativo por debajo del 30% o limiten la libre repatriación de dividendos.",
- "que_cambiaria_el_veredicto": "Una clarificación absoluta sobre las denuncias de corrupción, la estabilización de los límites de cartera de la regla de especulativas y una auditoría independiente de los datos financieros en yfinance.",
+ "hecho_que_invalida_la_tesis": "Si el gobierno de Kazajistán implementa expropiaciones o incrementa los impuestos a la extracción (MET) por encima del 20% de los ingresos.",
+ "que_cambiaria_el_veredicto": "Disponer de un informe técnico detallado de costes (AISC), reservas probadas certificadas y clarificación de la fiscalidad de los GDR en España.",
  "confianza": "baja"
 }

@@ -1,100 +1,73 @@
 # Indra (IDA.DE) — Informe de tesis
-*Generado: 2026-12-31 02:08 UTC · Motor IA: Google Gemini (gemini-3.5-flash-lite) gratis · Datos: Yahoo Finance (cierre 2026-12-30), Google News RSS, SEC EDGAR*
+*Generado: 2026-12-31 02:26 UTC · Motor IA: Google Gemini (gemini-3.5-flash-lite) gratis · Datos: Yahoo Finance (cierre 2026-12-30), Google News RSS, SEC EDGAR*
 
 ## ⚖️ Veredicto
-### ESPERAR
-- **Precio de entrada razonado:** **49,44 - 56,69 EUR** — método: Soporte clave de 49,44 (yfinance, 2026-12-30) y media de 200 sesiones situada en 56,69 (yfinance, 2026-12-30) para purgar el RSI diario sobrecalentado de 75,9. · margen de seguridad: Insuficiente con el precio actual en 72,40 EUR (-0,8 % de máximos de 52 semanas).
-- **Confianza:** baja · **Veredicto tras el ataque del Red Team:** herida
+### DESCARTAR
+- **Precio de entrada razonado:** **no entrar** — método: Tesis descartada por opacidad fundamental, sobrecompra técnica extrema y vulneración de reglas de cartera. · margen de seguridad: N/D
+- **Confianza:** alta · **Veredicto tras el ataque del Red Team:** muerta
 
 ### 🔨 Red Team — intentos de tumbar la tesis
-- **Sobrecalentamiento técnico extremo** — RSI diario en 75,9 (yfinance, 2026-12-30) y distancia al máximo de 52 semanas de solo un -0,8 % (yfinance, 2026-12-30).
-- **Riesgo de gobernanza y opacidad judicial** — Indra y los Escribano invocan el secreto empresarial ante el Supremo para proteger sus correos con el Gobierno (Vozpopuli, 2026-12-30).
-- **Falta total de estados financieros e histórico en el paquete** — Ingresos por segmento, márgenes y ROIC marcados como N/D (yfinance, 2026-12-30).
-- **Rentabilidad por dividendo insignificante** — 0,3 % con un DPS de 0,243 EUR (yfinance, 2026-12-30).
+- **Incertidumbre contable y opacidad en los beneficios: Ausencia total de PER trailing y forward, y margen operativo en yfinance (yfinance, 2026-12-30).** — PER trailing: N/D; PER forward: N/D; Margen operativo: N/D (yfinance, 2026-12-30).
+- **Riesgo legal y reputacional por opacidad con la administración: Invocación de secreto empresarial ante el Supremo (Vozpopuli, 2026-12-30).** — Indra y Escribano invocan el secreto empresarial ante el Supremo para proteger sus correos con el Gobierno (Vozpopuli, 2026-12-30).
+- **Momento técnico extremo con sobrecompra peligrosa: RSI diario en 75,9 (calculado, 2026-12-30).** — RSI(14) diario en 75,9; precio a -0,8 % de máximos de 52 semanas (calculado, 2026-12-30).
+- **Rentabilidad por dividendo ridícula y sin historial de retribución sólido: Div yield de 0,3% y racha de 0 años sin recortes (yfinance / calculado, 2026-12-30).** — DPS últimos 12 meses: 0,243 EUR; Rentabilidad por dividendo actual: 0,3 % (yfinance, 2026-12-30).
+- **Incumplimiento del límite conjunto de especulativas en cartera: Las especulativas se sitúan en 13,38% frente al límite de 12,0% (carterajson, 2026-12-30).** — Las especulativas del conjunto de la cartera se sitúan en el 13,38 %, superando el límite conjunto del 12,0 % (carterajson, 2026-12-30).
 
 ### 🚫 3 argumentos en contra
-1. 1) El RSI diario se encuentra en 75,9 (yfinance, 2026-12-30), reflejando un momento de entrada altamente sobrecalentado a corto plazo.
-2. 2) Existe un riesgo reputacional y de gobernanza latente tras invocar el secreto empresarial ante el Tribunal Supremo por los correos con el Gobierno (Vozpopuli, 2026-12-30).
-3. 3) Ausencia absoluta de estados financieros y desglose de deuda en el paquete, lo que impide auditar la verdadera salud del balance (yfinance, 2026-12-30).
+1. 1) Ausencia crítica de datos fundamentales clave (PER, margen operativo, FCF y balance) en los registros estándar (yfinance, 2026-12-30).
+2. 2) Litigios y opacidad política tras invocar el secreto empresarial ante el Tribunal Supremo (Vozpopuli, 2026-12-30).
+3. 3) Sobrecompra extrema con un RSI diario de 75,9 y cotizando a solo un -0,8 % de sus máximos de 52 semanas (calculado, 2026-12-30).
 
 ### 💥 Hecho que invalida la tesis
-Una resolución judicial adversa del Tribunal Supremo en relación con el litigio de los correos con el Gobierno que obligue a penalizaciones o reestructuración de contratos públicos (Vozpopuli, 2026-12-30).
+Si el ratio de especulativas de la cartera se mantiene por encima del 12,0% (carterajson, 2026-12-30) o si se confirman sanciones judiciales derivadas de los litigios con el Gobierno (Vozpopuli, 2026-12-30).
 
 ### 🔄 Qué cambiaría el veredicto
-Una corrección técnica profunda hacia la zona de soportes (49,44 EUR) y la publicación de estados financieros limpios que confirmen la visibilidad de flujos de caja y deuda neta.
+Disponer de los estados financieros auditados completos de los últimos 5 años, una corrección técnica profunda que baje el RSI diario por debajo de 50 y la resolución favorable de los contenciosos legales.
 
 ## 1. Negocio
-- Ingresos por segmento, materia prima y país: N/D (yfinance, 2026-12-30). Habría que buscarlo en el informe anual.
-- Márgenes bruto, operativo y neto a 3-5 años: N/D (yfinance, 2026-12-30). Faltan estados financieros en el paquete.
-- ROIC: N/D (yfinance, 2026-12-30). Se requiere el EBIT y el capital invertido del balance.
-- Comparación con su media de 5 años: N/D (yfinance, 2026-12-30). No hay histórico suficiente.
-- Comparación con competidoras (Thales, Saab, Leonardo, Rheinmetall, Lockheed Martin): márgenes operativos comparables sectoriales entre 10,2 % y 16,9 %; Indra: N/D (yfinance, 2026-12-30).
+Ingresos por segmento, materia prima y país: N/D (yfinance, 2026-12-30). Márgenes bruto, operativo y neto a 3-5 años y ROIC: N/D (yfinance, 2026-12-30); para obtenerlos se requiere revisar la cuenta de resultados anual en el informe financiero de la compañía. Comparación con media de 5 años: N/D por falta de estados financieros históricos en el paquete. Comparación con competidoras (Thales, Saab, Leonardo, Rheinmetall, Lockheed Martin): los márgenes operativos de las comparables oscilan entre el 10,2 % y el 16,9 % (yfinance, 2026-12-30), mientras que el margen operativo de Indra es N/D (yfinance, 2026-12-30).
 
 ## 2. Valoración
-- EV/EBITDA: 14,53x, frente a media 5a N/D (yfinance, 2026-12-30). Competidoras: Thales 19,47x, Saab 35,60x, Leonardo 14,88x, Rheinmetall 17,56x, Lockheed 16,34x.
-- PER actual y esperado: N/D (yfinance, 2026-12-30). Competidoras con PER actual entre 22,53x y 55,38x.
-- P/FCF y FCF Yield: N/D (yfinance, 2026-12-30).
-- Precio/Valor contable (P/B): 6,09x (yfinance, 2026-12-30). Competidoras entre 3,62x y 14,50x.
-- Distancia a máximos de 52 semanas (-0,8 %) y mínimos (+66,8 %); precio actual 72,40 frente a máx 72,96 y mín 43,40 (yfinance, 2026-12-30).
+EV/EBITDA actual: 14,53x, frente a una media de 5 años de N/D (yfinance / calculado, 2026-12-30). PER trailing y forward: N/D (yfinance, 2026-12-30). P/FCF y rentabilidad del FCF: N/D (calculado, 2026-12-30). Precio/valor contable (P/B): 6,09x (yfinance, 2026-12-30). P/NAV: N/D (yfinance, 2026-12-30). Distancia a máximos de 52 semanas (-0,8 %) y a mínimos (+66,8 %) con un precio de cierre de 72,40 EUR (yfinance, 2026-12-30). Competidoras EV/EBITDA: Thales 19,47x, Saab 35,60x, Leonardo 14,88x, Rheinmetall 17,56x, Lockheed Martin 16,34x (yfinance, 2026-12-30).
 
 ## 3. Balance y caja
-- Deuda neta / EBITDA: N/D (yfinance, 2026-12-30). Habría que buscarlo en el balance trimestral.
-- Cobertura de intereses: N/D (yfinance, 2026-12-30).
-- Vencimientos de deuda: N/D (yfinance, 2026-12-30). Faltan notas de deuda en el paquete.
-- Liquidez y FCF a 5 años: N/D (yfinance, 2026-12-30).
-- Capex y dilución (número de acciones): N/D (yfinance, 2026-12-30).
+Deuda neta/EBITDA: N/D (yfinance, 2026-12-30). Cobertura de intereses: N/D (yfinance, 2026-12-30). Vencimientos de deuda: N/D en el paquete; habría que consultar el balance consolidado del último informe anual. Liquidez y FCF a 5 años: N/D (yfinance, 2026-12-30). Capex: N/D (yfinance, 2026-12-30). Dilución y número de acciones: N/D en el paquete; pendiente de verificar en los registros oficiales de la CNMV o filings.
 
 ## 4. Dividendo
-- ¿Paga dividendo?: SÍ (yfinance, 2026-12-30).
-- Rentabilidad por dividendo actual: 0,3 % con un DPS de 0,243 EUR (yfinance, 2026-12-30).
-- Historial de recortes: ninguno detectado, racha sin recortes 0 años (yfinance, 2026-12-30).
-- Payout sobre beneficio y sobre FCF: N/D (yfinance, 2026-12-30).
-- Retención en origen para residente en España: 19 % (AEAT, 2026-12-30).
+La empresa paga dividendo: SÍ (yfinance, 2026-12-30). DPS últimos 12 meses: 0,243 EUR (yfinance, 2026-12-30). Rentabilidad por dividendo actual: 0,3 % calculado con un precio de 72,40 EUR (yfinance, 2026-12-30). Recortes detectados: ninguno (>5 % interanual) sobre el histórico disponible (calculado, 2026-12-30). Racha sin recortes: 0 años (calculado, 2026-12-30). Payout sobre beneficio y sobre FCF: N/D (calculado, 2026-12-30). Retención en origen para residente en España: 19 % de retención española (AEAT, 2026-12-30).
 
 ## 5. Mineras y petróleo
-No aplica. La empresa no pertenece al sector de minería ni petróleo, opera en defensa y tecnología.
+No aplica: Indra es una empresa de defensa, tecnología y consultoría, no una minera ni una petrolera (yfinance, 2026-12-30).
 
 ## 6. Pre-beneficios (Oklo, NNE y similares)
-No aplica. La empresa tiene ingresos significativos y no es una compañía pre-beneficios (yfinance, 2026-12-30).
+No aplica: la empresa tiene ingresos significativos y actividad consolidada, por lo que no se encuentra en fase pre-beneficios (yfinance, 2026-12-30).
 
 ## 7. Riesgos
-- País sede: España (yfinance, 2026-12-30); riesgo regulatorio y peso del Estado accionista.
-- Concentración de clientes: N/D (yfinance, 2026-12-30), requiere informe anual.
-- Litigios y secreto empresarial: invocan secreto ante el Supremo sobre correos con el Gobierno (Vozpopuli, 2026-12-30).
-- Ventas de directivos: N/D, sin transacciones recientes registradas (yfinance, 2026-12-30).
+País sede: España (yfinance, 2026-12-30). Estado accionista: presencia de la SEPI como accionista de referencia (contexto sectorial, 2026-12-30). Regulación: sujeta a normativas estrictas de contratación pública y defensa (yfinance, 2026-12-30). Divisa: EUR (yfinance, 2026-12-30). Concentración de clientes y litigios: N/D en el paquete, requiere revisión de informes legales. Transacciones de directivos: N/D por ausencia de registros recientes en yfinance (2026-12-30).
 
 ## 8. Técnico (solo momento de entrada)
-- Media de 200 sesiones (SMA200): 56,69 con una distancia del +27,7 % (yfinance, 2026-12-30).
-- RSI(14) semanal: 62,7; RSI diario en 75,9 (yfinance, 2026-12-30).
-- Soportes clave: 58,80 / 49,44 / 47,82 / 43,40 (yfinance, 2026-12-30). Momento de entrada sobrecalentado a corto plazo.
+Precio de último cierre: 72,40 EUR (yfinance, 2026-12-30). Media de 200 sesiones (SMA200): 56,69 EUR con una distancia de +27,7 % (calculado, 2026-12-30). Tendencia alcista (calculado, 2026-12-30). RSI(14) semanal: 62,7 (calculado, 2026-12-30). Soportes clave en mínimos de sesiones: 58,80 / 49,44 / 47,82 / 43,40 EUR (calculado, 2026-12-30). Momento técnico exigente con RSI diario en 75,9 (calculado, 2026-12-30).
 
 ## 9. Mi cartera
-- Peso actual en cartera: 2.58 %, cumpliendo el límite máximo de 8.0 % por valor (cartera.json, 2026-12-30).
-- Solapamiento: el tema 'Defensa / España' acumula 2.58 % en 1 posición (cartera.json, 2026-12-30).
-- Especulativas: bucket Energía / no especulativa, aunque el conjunto especulativo de la cartera está en 13,38 % frente al límite del 12.0 % (cartera.json, 2026-12-30).
+Peso actual en cartera: 2.58 %, cumpliendo el límite máximo del 8,0 % por valor (carterajson, 2026-12-30). Exposición total al tema 'Defensa / España': 2.58 % entre 1 posición (carterajson, 2026-12-30). No hay solapamientos con otras posiciones dentro del mismo tema (carterajson, 2026-12-30). Las especulativas del conjunto de la cartera se sitúan en el 13,38 %, superando el límite conjunto del 12,0 % (carterajson, 2026-12-30).
 
 ## 10. Noticias
-- Indra y Escribano invocan secreto empresarial ante el Supremo por correos con el Gobierno (Vozpopuli, 2026-12-30).
-- Indra profundiza su alianza de investigación con el CSIC y adquiere Graphext (AD HOC NEWS, 2026-12-30 y 2026-12-29).
-- ENAIRE adjudica radar por 2,06 millones de euros a Indra (AD HOC NEWS, 2026-12-28).
-- Las noticias reflejan actividad comercial y alianzas, pero el litigio por secreto introduce riesgo de gobernanza.
+Noticias recientes destacan que Indra y Escribano invocan el secreto empresarial ante el Supremo, profundizan su alianza de investigación con el CSIC, adquieren los activos tecnológicos de Graphext a través de IndraMind y ENAIRE adjudica un contrato de radar por 2,06 millones de euros (Google News RSS, 2026-12-30). Estas noticias reflejan actividad corporativa e institucional continua, pero no alteran de forma directa la tesis fundamental cuantitativa ante la ausencia de estados financieros completos en el paquete.
 
 ## 11. Damodaran: P/S vs margen neto (3 líneas)
-P/S 12m N/D y margen neto 12m 7,7% -> múltiplo implícito N/D (yfinance, 2026-12-30).
-Mediana de los 5 comparables (Thales, Saab, Leonardo, Rheinmetall, Lockheed): 39,59x.
-Veredicto obligatorio: N/D (sin P/S disponible en la fuente).
+(1) P/S 12m N/D y margen neto 12m 7,7 % → múltiplo implícito N/D (yfinance, 2026-12-30); (2) mediana del P/S ÷ margen de los 5 comparables (Thales, Saab, Leonardo, Rheinmetall, Lockheed Martin): 39,59x / 55,16x / 28,67x / 46,83x / 22,50x con mediana aprox. de 39,59x (yfinance, 2026-12-30); (3) veredicto obligatorio: N/D — sin beneficio neto positivo en 12 meses según el paquete, el P/S no se puede leer con el margen (yfinance, 2026-12-30).
 
 ## 🐂 Tesis alcista del panel (para que el Red Team la tumbe)
-- Tendencia técnica claramente alcista con el precio en 72,40 EUR, un +27,7 % sobre su media de 200 sesiones (yfinance, 2026-12-30).
-- Contratos y adjudicaciones recientes con organismos públicos como ENAIRE por 2,06 millones de euros (AD HOC NEWS, 2026-12-28).
-- Valoración por EV/EBITDA de 14,53x, alineada o inferior a comparables del sector defensa como Thales (19,47x) o Rheinmetall (17,56x) (yfinance, 2026-12-30).
-- Expansión tecnológica mediante la adquisición de activos de Graphext a través de IndraMind (AD HOC NEWS, 2026-12-29).
+- Tendencia alcista sólida con el precio a 72,40 EUR, cotizando un +27,7 % por encima de su media de 200 sesiones (yfinance, 2026-12-30).
+- Múltiplo EV/EBITDA de 14,53x, situado por debajo de competidores europeos del sector de defensa como Thales (19,47x) y Rheinmetall (17,56x) (yfinance, 2026-12-30).
+- Adquisición activa de activos tecnológicos (Graphext vía IndraMind) y adjudicaciones públicas como el radar de ENAIRE por 2,06 millones de euros (Google News RSS, 2026-12-30).
+- Peso en cartera controlado del 2,58 %, cumpliendo estrictamente con el límite individual del 8,0 % (carterajson, 2026-12-30).
 
 ## ❓ Datos que faltan
-- Estados financieros completos de los últimos 5 años (ingresos por segmento, EBIT y beneficios netos) (yfinance, 2026-12-30).
-- Deuda neta y desglose de vencimientos de deuda a largo plazo (yfinance, 2026-12-30).
-- Consenso de analistas y precio objetivo oficial (yfinance, 2026-12-30).
-- Datos de ROIC y flujo de caja libre por acción (yfinance, 2026-12-30).
+- Cuenta de resultados completa y estados financieros históricos de 5 años (yfinance, 2026-12-30).
+- Métricas de PER trailing, PER forward, P/FCF y rentabilidad del FCF (yfinance, 2026-12-30).
+- Desglose de deuda neta, cobertura de intereses, calendario de vencimientos y capex (yfinance, 2026-12-30).
+- Transacciones recientes de directivos y datos detallados sobre litigios y concentración de clientes (yfinance, 2026-12-30).
 
 ---
 *Análisis automatizado con datos públicos gratuitos y un modelo de IA. Puede contener errores u omisiones. No es asesoramiento financiero personalizado.*
@@ -103,7 +76,7 @@ Veredicto obligatorio: N/D (sin P/S disponible en la fuente).
 <summary><b>Paquete de datos completo (fuentes y fechas)</b></summary>
 
 # PAQUETE DE DATOS · Indra (IDA.DE)
-Generado: 2026-12-31 02:13 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2026-12-31 02:32 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -214,10 +187,10 @@ Fuente: Yahoo Finance vía yfinance (P/S trailing 12m y margen neto TTM), misma 
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
 - [2026-12-30] Indra y los Escribano invocan el secreto empresarial ante el Supremo para proteger sus correos con el Gobierno de Sánchez - Vozpopuli — Vozpopuli
 - [2026-12-30] Indra stock: Indra and CSIC deepen research partnership - AD HOC NEWS — AD HOC NEWS
+- [2026-12-29] Indra Sistemas, S.A. Class A (GEM) Financial Statements – EURONEXT:1IDR - TradingView — TradingView
 - [2026-12-29] Indra stock: IndraMind acquires Graphext technology assets - AD HOC NEWS — AD HOC NEWS
+- [2026-12-28] Indra, through IndraMind, agrees to acquire Graphext's technology assets - www.marketscreener.com — www.marketscreener.com
 - [2026-12-28] Indra stock: ENAIRE publishes EUR 2.06 million radar award - AD HOC NEWS — AD HOC NEWS
-- [2026-12-24] Análisis de las últimas noticias de Indra - Bankinter — Bankinter
-- [2026-12-24] Indra Sistemas, S.A. (IDR.MC) Stock Price, News, Quote & History - Yahoo! Finance Canada — Yahoo! Finance Canada
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)
 N/D (sin transacciones recientes de directivos en Yahoo Finance)

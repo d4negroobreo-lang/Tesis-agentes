@@ -1,35 +1,35 @@
 {
  "red_team": [
   {
-   "ataque": "Valoración exigente por EV/EBIT y apalancamiento elevado tras dispararse la deuda.",
-   "evidencia": "Deuda neta / EBITDA de 3,69x en 2025 frente a 2,31x en 2024, con un EV/EBIT de 33,26x (yfinance, cierre 2026-12-29)."
+   "ataque": "Endeudamiento desbocado y deterioro de la cobertura de intereses",
+   "evidencia": "La deuda neta / EBITDA de Vistra subió a 3,69x en 2025 (frente a 2,31x en 2024 y 2,47x en 2023), y la cobertura de intereses (EBIT/int.) se desplomó a 2,14x en 2025 frente a 5,04x en 2024 (yfinance, 2026-12-30)."
   },
   {
-   "ataque": "Deterioro severo en la cobertura de intereses y ratios de liquidez muy ajustados.",
-   "evidencia": "Cobertura de intereses (EBIT/int.) cayó a 2,14x en 2025 (desde 5,04x en 2024) y el current ratio se situó en 0,78x (yfinance, cierre 2026-12-29)."
+   "ataque": "Fuerte presión vendedora por parte de la directiva en máximos",
+   "evidencia": "Múltiples ventas de directivos y oficiales entre septiembre y diciembre de 2026 a precios de 150 a 165 USD, incluyendo al CFO vendiendo a ~151 USD y al General Counsel vendiendo 200k acciones a 150 USD, frente a una única compra menor del CEO en septiembre de 2026 a ~135 USD (SEC EDGAR, 2026-12-30)."
   },
   {
-   "ataque": "Desinversión clara y sistemática por parte de los máximos ejecutivos de la compañía.",
-   "evidencia": "Ventas netas recientes de directivos, incluyendo 20k acciones por parte del CFO a ~151 USD el 2026-09-08 y 200 acciones del General Counsel a 150 USD el 2026-12-21 (SEC EDGAR, 2026-12-31)."
+   "ataque": "Colapso severo de la liquidez a corto plazo",
+   "evidencia": "El ratio de liquidez (current ratio) se redujo a 0,78x en 2025, empeorando desde 0,96x en 2024 y 1,18x en 2023 (yfinance, 2026-12-30)."
   },
   {
-   "ataque": "Exposición excesiva concentrada en el mismo tema dentro de la cartera actual.",
-   "evidencia": "El solapamiento del tema 'Eléctricas + IA (USA)' alcanza el 14,50%, superando el límite interno permitido (cartera.json, 2026-12-31)."
+   "ataque": "Valoración distorsionada en P/B y rentabilidad de FCF escasa",
+   "evidencia": "El ratio Precio/Valor contable (P/B) alcanza 12,45x (muy por encima de competidoras como CEG 2,91x y NRG 4,85x) y la rentabilidad del flujo de caja libre (FCF yield) es de apenas el 1,9% (yfinance, 2026-12-29)."
   }
  ],
  "veredicto_tras_ataque": "herida",
  "sentencia": "ESPERAR",
  "precio_entrada": {
-  "rango": "110,00 - 123,05 USD",
-  "metodo": "Soporte técnico clave de 52 semanas y mínimos recientes (yfinance, cierre 2026-12-29)",
-  "margen_seguridad": "Descuento superior al 15% sobre el precio de cierre actual de 146,81 USD para compensar el apalancamiento."
+  "rango": "110,00 - 123,00 USD",
+  "metodo": "Alineación con soportes técnicos clave de 20 y 252 sesiones (123,05 USD y 110,72 USD) y un EV/EBITDA más conservador.",
+  "margen_seguridad": "Insuficiente al precio actual de 146,81 USD debido al incremento de deuda y ratio P/B elevado."
  },
  "tres_argumentos_en_contra": [
-  "1) La ratio de deuda neta sobre EBITDA se disparó hasta 3,69x en 2025 y la cobertura de intereses se redujo a 2,14x (yfinance, cierre 2026-12-29).",
-  "2) Insiders vendiendo de forma recurrente, como el CFO desprendiéndose de 20.000 acciones a ~151 USD (SEC EDGAR, 2026-12-31).",
-  "3) La cartera ya supera el límite de exposición temática en 'Eléctricas + IA (USA)' con un 14,50% (cartera.json, 2026-12-31)."
+  "1) El ratio de deuda neta sobre EBITDA se disparó hasta 3,69x en 2025 y la cobertura de intereses cayó a 2,14x (yfinance, 2026-12-30).",
+  "2) Intensa actividad de ventas por parte de la alta dirección (CFO, General Counsel y otros oficiales) en el rango de 150-165 USD a finales de 2026 (SEC EDGAR, 2026-12-30).",
+  "3) El current ratio de 0,78x en 2025 evidencia tensiones de liquidez a corto plazo (yfinance, 2026-12-30)."
  ],
- "hecho_que_invalida_la_tesis": "Si la ratio de deuda neta sobre EBITDA supera 4,50x en el próximo informe anual o trimestral oficial.",
- "que_cambiaria_le_veredicto": "Una corrección profunda de la cotización hacia la zona de soportes (110-123 USD) que ofrezca un margen de seguridad real y una reducción de la deuda neta.",
+ "hecho_que_invalida_la_tesis": "Si el ratio de deuda neta sobre EBITDA supera 4,0x en los resultados del próximo ejercicio fiscal o la cobertura de intereses desciende por debajo de 1,5x.",
+ "que_cambiaria_el_veredicto": "Una corrección técnica profunda hacia la zona de soportes de 110-123 USD que ofrezca un margen de seguridad real, junto con una estabilización del balance y desapalancamiento operativo.",
  "confianza": "media"
 }

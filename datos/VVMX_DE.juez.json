@@ -1,35 +1,35 @@
 {
  "red_team": [
   {
-   "ataque": "Solapamiento y redundancia temática en cartera",
-   "evidencia": "La cartera ya acumula un 2.94 % en el tema de tierras raras mediante REMX (2.0 %), MP Materials (0.44 %), VVMX (0.38 %) y USA Rare Earth (0.12 %) (cartera.json, 2026-12-31)."
+   "ataque": "Sobreexposición sectorial encubierta",
+   "evidencia": "El tema 'Tierras raras' ya acumula un 2,94 % en la cartera a través de 4 posiciones, incluyendo REMX con un 2,0 % (cartera.json, 2026-12-31)."
   },
   {
-   "ataque": "Violación de límites de riesgo para activos especulativos",
-   "evidencia": "Las posiciones especulativas en conjunto suman un 13.38 %, superando el límite máximo establecido del 12.0 % (cartera.json, 2026-12-31)."
+   "ataque": "Tendencia bajista estructural de fondo",
+   "evidencia": "El precio actual de 8,94 EUR se encuentra un -30,1 % por debajo de su media de 200 sesiones (SMA200 en 12,81 EUR) (calculado, 2026-12-29)."
   },
   {
-   "ataque": "Tendencia secular bajista y destrucción de valor a plazos amplios",
-   "evidencia": "El precio cotiza a 8,94 EUR, un 30.1 % por debajo de su media de 200 sesiones (12,81 EUR) y con una caída interanual del -28.1 % (yfinance / calculado, 2026-12-31)."
+   "ataque": "Falta absoluta de visibilidad fundamental",
+   "evidencia": "Métricas clave como PER, EV/EBITDA, ROIC y desglose de subyacentes están en N/D al tratarse de un ETF sectorial opaco en datos corporativos directos (yfinance, 2026-12-31)."
   },
   {
-   "ataque": "Opacidad fundamental por estructura de ETF",
-   "evidencia": "Ausencia total en yfinance de múltiplos tradicionales (PER, EV/EBITDA, P/B, FCF yield) y de estados financieros consolidados (yfinance, 2026-12-31)."
+   "ataque": "Alta volatilidad sin compensación en rentabilidad a corto",
+   "evidencia": "La volatilidad anualizada a 1 año es del 44,1 % con una caída del -28,1 % en el último año (calculado, 2026-12-29)."
   }
  ],
  "veredicto_tras_ataque": "herida",
  "sentencia": "ESPERAR",
  "precio_entrada": {
   "rango": "7,44 - 7,99 EUR",
-  "metodo": "Soportes técnicos de mínimos de 52 semanas y soporte multi-sesión (calculado, 2026-12-31)",
-  "margen_seguridad": "Descuento adicional sobre el nivel actual (8,94 EUR) buscando el suelo del rango de 52 semanas (7,44 EUR)."
+  "metodo": "Soportes clave identificados en mínimos de 52 semanas y sesiones recientes",
+  "margen_seguridad": "Probar rebote técnico sobre soporte histórico con un descuento adicional del 10-15% frente al precio actual"
  },
  "tres_argumentos_en_contra": [
-  "1) El conjunto de posiciones especulativas de la cartera ya supera el límite máximo permitido del 12.0 % alcanzando el 13.38 % (cartera.json, 2026-12-31).",
-  "2) Fuerte tendencia bajista de medio plazo, encontrándose un 30.1 % por debajo de la media de 200 sesiones (calculado, 2026-12-31).",
-  "3) Alta opacidad fundamental al tratarse de un ETF, sin visibilidad sobre métricas de valoración como PER, EV/EBITDA o flujos de caja subyacentes (yfinance, 2026-12-31)."
+  "1) Solapamiento y concentración excesiva en la temática de tierras raras (2,94 % total en cartera con REMX y otras) (cartera.json, 2026-12-31).",
+  "2) Tendencia de medio/largo plazo claramente bajista, cotizando un -30,1 % por debajo de su SMA200 (calculado, 2026-12-29).",
+  "3) Imposibilidad de auditar fundamentales o valoración por falta de datos financieros desagregados del ETF (yfinance, 2026-12-31)."
  ],
- "hecho_que_invalida_la_tesis": "Si las posiciones especulativas totales de la cartera no se reducen por debajo del 12.0 % antes de añadir nuevas compras (cartera.json, 2026-12-31).",
- "que_cambiaria_el_veredicto": "Una corrección a la baja en el porcentaje de activos especulativos globales de la cartera por debajo del 12 % y una ruptura técnica al alza confirmada por encima de la media de 200 sesiones (12,81 EUR). Confianza: baja.",
+ "hecho_que_invalida_la_tesis": "Si el precio rompe a la baja el soporte crítico de 7,44 EUR marcados en las últimas 52 semanas (calculado, 2026-12-29).",
+ "que_cambiaria_el_veredicto": "Una ruptura consistente de la SMA200 (12,81 EUR) acompañada de una reducción de la exposición previa en el tema de tierras raras en cartera.",
  "confianza": "baja"
 }
