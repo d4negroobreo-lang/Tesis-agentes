@@ -24,6 +24,7 @@ import prompts as P
 from llm import LLM
 import informe as I
 import motor as MO
+import valoracion as V
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DIR_DATOS = os.path.join(RAIZ, "datos")
@@ -147,6 +148,7 @@ def procesar_posicion(pos, cartera, cfg, llm, peers_cache, repo, fecha_hora, mot
     }
     if pos.get("tipo") == "accion":
         fila.update(MO.puntuar(T, val, R.metricas_filas(datos), tec))
+        fila["fv"] = V.valor_razonable(T, val, R.metricas_filas(datos), fila["precio"])
     fila["entradas"] = MO.entradas(datos.get("hist"))
     return fila, noticias or []
 
