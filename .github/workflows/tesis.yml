@@ -33,7 +33,7 @@ jobs:
         run: |
           if [ ! -d src ]; then
             unzip -q -o tesis-agentes.zip -d /tmp/sis
-            cp -r /tmp/sis/tesis-agentes/. .
+            rsync -a --exclude='.github' /tmp/sis/tesis-agentes/ ./
           fi
 
       - run: pip install -q -r requirements.txt
