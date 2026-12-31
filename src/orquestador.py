@@ -24,7 +24,6 @@ import prompts as P
 from llm import LLM
 import informe as I
 import motor as MO
-import valoracion as V
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DIR_DATOS = os.path.join(RAIZ, "datos")
@@ -148,8 +147,8 @@ def procesar_posicion(pos, cartera, cfg, llm, peers_cache, repo, fecha_hora, mot
     }
     if pos.get("tipo") == "accion":
         fila.update(MO.puntuar(T, val, R.metricas_filas(datos), tec))
-        fila["fv"] = V.valor_razonable(T, val, R.metricas_filas(datos), fila["precio"])
     fila["entradas"] = MO.entradas(datos.get("hist"))
+    fila["macd"] = MO.macd_semanal(datos.get("hist"))
     return fila, noticias or []
 
 
@@ -240,6 +239,14 @@ def main():
         except Exception:
             juez = None
         filas_dash.append(MO.decidir(e, cartera, juez))
+
+    ruta_h = os.path.join(DIR_DATOS, "historial.json")
+    try:
+        with open(ruta_h, encoding="utf-8") as f:
+            previo = json.load(f)
+    except FileNotFoundError:
+        previo = {}
+    guardar_json(ruta_h, MO.historial(previo, filas_dash, fecha_hora[:10]))
 
     meta = {"fecha_hora": fecha_hora, "motor": motor,
             "fecha_cierre": max(fechas_cierre) if fechas_cierre else "N/D"}

@@ -87,6 +87,8 @@ def contexto_cartera(cartera: dict, pos: dict) -> dict:
     peso = pos.get("peso_pct") or 0
     max_pos = limites.get("peso_max_posicion_pct", 8.0)
     max_esp = limites.get("peso_max_especulativas_pct", 12.0)
+    from motor import LIMITES, GROWTH
+    max_pos = LIMITES["especulativa" if pos.get("especulativa") else "growth" if pos.get("ticker") in GROWTH else "consolidada"]
 
     tema_nombre, tema_miembros, tema_total = None, [], 0.0
     for t, tickers in TEMAS.items():

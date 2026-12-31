@@ -60,6 +60,31 @@ def entradas(hist):
             "revision": round(min(num(l.tail(252).min()), niveles[2]) - atr, 2)}
 
 
+def macd_semanal(hist):
+    """MACD 12/26/9 sobre cierres semanales."""
+    if hist is None or "Close" not in hist:
+        return None
+    c = hist["Close"].dropna().resample("W-FRI").last().dropna()
+    if len(c) < 35:
+        return None
+    d = c.ewm(span=12, adjust=False).mean() - c.ewm(span=26, adjust=False).mean()
+    h = d - d.ewm(span=9, adjust=False).mean()
+    cruce = " (cruce esta semana)" if (h.iloc[-1] > 0) != (h.iloc[-2] > 0) else ""
+    return ("alcista" if h.iloc[-1] > 0 else "bajista") + cruce
+
+
+def historial(previo, filas, dia):
+    """Guarda un registro por día y ticker (máx. 120) y anota cambios de decisión."""
+    for f in filas:
+        T = f.get("ticker")
+        if not T or not f.get("decision"):
+            continue
+        h = [x for x in previo.get(T, []) if x["dia"] != dia]
+        f["antes"] = h[-1]["decision"] if h and h[-1]["decision"] != f["decision"] else None
+        previo[T] = (h + [{"dia": dia, "decision": f["decision"], "score": f.get("score"), "precio": f.get("precio")}])[-120:]
+    return previo
+
+
 def puntuar(ticker, val, filas, tec):
     ult = filas[-1] if filas else {}
     ciclica = ticker in MINERAS
@@ -98,6 +123,11 @@ def puntuar(ticker, val, filas, tec):
         penal += 5
     score = max(0, round(100 * pts / posible - penal)) if posible else None
     return {"score": score, "cobertura": round(posible), "detalle": detalle, "bloqueos": bloqueos}
+
+
+def tope(ticker, cartera):
+    pos = next((p for p in cartera["posiciones"] if p.get("ticker") == ticker), {})
+    return LIMITES["especulativa" if pos.get("especulativa") else "growth" if ticker in GROWTH else "consolidada"]
 
 
 def decidir(fila, cartera, juez):

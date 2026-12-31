@@ -304,7 +304,7 @@ def construir_paquete(pos: dict, datos: dict, peers: list, noticias: list, filin
         ["Empleados", fnum(val.get("empleados"), 0), "yfinance"],
         ["Peso en tu cartera", f"{pos['peso_pct']} %", "cartera.json"],
         ["Bucket / especulativa", f"{pos['bucket']} / {'SÍ' if pos['especulativa'] else 'no'}", "cartera.json"],
-        ["Límites de tu regla 9", f"máx. {cfg.get('peso_max_posicion_pct', 8)} % por valor · especulativas máx. {cfg.get('peso_max_especulativas_pct', 12)} % en conjunto", "reglas"],
+        ["Límites de tu regla 9", f"máx. {contexto.get('max_pos')} % por valor · especulativas máx. {cfg.get('peso_max_especulativas_pct', 12)} % en conjunto", "reglas"],
         ["Tu exposición total a este tema", contexto.get("tema_resumen", "N/D"), "cartera.json"],
         ["Otras posiciones solapadas", contexto.get("solapamiento", "N/D"), "cartera.json"],
         ["Tipo de activo", pos.get("tipo", "accion"), "-"],

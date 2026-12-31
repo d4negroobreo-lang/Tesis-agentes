@@ -138,12 +138,21 @@ def resumen_md(cartera, filas, radar, meta) -> str:
     A("Leyenda: POS 52s = posición en el rango de 52 semanas (0 = mínimo, 1 = máximo). "
       "Veredicto = sentencia del Juez IA (— si no hubo análisis IA).")
     A("")
+    A("## Decisiones de la semana")
+    for f in filas:
+        if f.get("decision"):
+            antes = f" (antes: {f['antes']})" if f.get("antes") else ""
+            A(f"- **{f['ticker']}**: {f['decision']}{antes}. {'; '.join(f.get('motivos') or [])}")
+    if not any(f.get("decision") == "AUMENTAR" for f in filas):
+        A("")
+        A("**NO HAY OPORTUNIDADES QUE CUMPLAN LOS CRITERIOS**")
+    A("")
     # Chequeos de reglas
     lim = cartera.get("limites", {})
     A("## Chequeos de tus reglas (sección 9)")
     for f in filas:
-        if f["peso"] > lim.get("peso_max_posicion_pct", 8.0):
-            A(f"- ⚠️ **{f['ticker']} pesa {fnum(f['peso'], 2)} %** — supera tu máximo por posición del {lim.get('peso_max_posicion_pct', 8)} % en {fnum(f['peso'] - lim.get('peso_max_posicion_pct', 8.0), 2)} pp")
+        if f["peso"] > MO.tope(f["ticker"], cartera):
+            A(f"- ⚠️ **{f['ticker']} pesa {fnum(f['peso'], 2)} %** — supera tu tope del {MO.tope(f['ticker'], cartera):g} % en {fnum(f['peso'] - MO.tope(f['ticker'], cartera), 2)} pp")
     esp = sum(p.get("peso_pct") or 0 for p in cartera.get("posiciones", []) if p.get("especulativa"))
     lim_esp = lim.get("peso_max_especulativas_pct", 12.0)
     if esp > lim_esp:
@@ -172,8 +181,8 @@ def dashboard_html(filas, radar, meta, cartera) -> str:
 
     avisos = []
     for f in filas:
-        if f["peso"] > lim.get("peso_max_posicion_pct", 8.0):
-            avisos.append(f"⚠️ {f['ticker']} pesa {fnum(f['peso'], 2)} % — supera el máximo por posición ({lim.get('peso_max_posicion_pct', 8)} %)")
+        if f["peso"] > MO.tope(f["ticker"], cartera):
+            avisos.append(f"⚠️ {f['ticker']} pesa {fnum(f['peso'], 2)} % — supera su tope ({MO.tope(f['ticker'], cartera):g} %)")
     esp = sum(p.get("peso_pct") or 0 for p in cartera.get("posiciones", []) if p.get("especulativa"))
     if esp > lim.get("peso_max_especulativas_pct", 12.0):
         avisos.append(f"⚠️ Especulativas: {fnum(esp, 2)} % — supera el tope conjunto ({lim.get('peso_max_especulativas_pct', 12)} %)")
@@ -200,15 +209,8 @@ def dashboard_html(filas, radar, meta, cartera) -> str:
     for f in sorted(filas, key=lambda x: -(x.get("peso") or 0)):
         e = f.get("entradas")
         ent = (" / ".join(fnum(x, 2) for x in e["niveles"]) + f" (40/30/30) · revisar tesis bajo {fnum(e['revision'], 2)}") if e else "N/D"
-        v = f.get("fv") or {}
-        if v.get("base"):
-            fvt = (f"Valor razonable EXPERIMENTAL (no influye en la decisión), pesimista / base / optimista: {fnum(v['pesimista'], 2)} / {fnum(v['base'], 2)} / {fnum(v['optimista'], 2)}. "
-                   f"Valor a 5 años {fnum(v['valor_5a'], 2)} "
-                   f"({fpct(v['anual'], 1, True)} anual). Hipótesis: {v['hipotesis']}")
-        else:
-            fvt = "Valor razonable: N/D (" + v.get("motivo", "no aplica o sin calcular") + ")"
         fichas += (f"<details><summary><b>{esc(f['ticker'])}</b> · {esc(f.get('decision'))} · {esc(f.get('score') if f.get('score') is not None else 'N/D')}</summary>"
-                   f"<p>{esc('; '.join(f.get('motivos') or []))}</p><p>{esc(fvt)}</p><p>Entradas técnicas (ATR, no es valor razonable): {ent}</p>"
+                   f"<p>{esc('; '.join(f.get('motivos') or []))}</p><p>MACD semanal: {esc(f.get('macd') or 'N/D')}</p><p>Entradas técnicas (ATR, no es valor razonable): {ent}</p>"
                    f"<p>Qué cambiaría el veredicto: {esc(f.get('cambiaria'))}</p></details>")
     for p in cartera.get("posiciones", []):
         if not p.get("ticker"):
@@ -218,6 +220,9 @@ def dashboard_html(filas, radar, meta, cartera) -> str:
 
     sec_html = "".join(f"<li>{'⚠️ ' if v > MO.SECTOR_AVISO else ''}{esc(k)}: {fnum(v, 2)} %</li>"
                        for k, v in MO.sectores(cartera).items())
+
+    cambios = "".join(f"<li><b>{esc(f['ticker'])}</b>: {esc(f['antes'])} → {esc(f['decision'])}</li>"
+                      for f in filas if f.get("antes")) or "<li>Sin cambios desde el registro anterior.</li>"
 
     filas_html = []
     for f in sorted(filas, key=lambda x: -(x.get("peso") or 0)):
@@ -315,6 +320,9 @@ def dashboard_html(filas, radar, meta, cartera) -> str:
   <div class="panel">
     <h2>Exposición por sector (aviso 20 %, máximo 25 %; sin contar fondos)</h2>
     <ul>{sec_html}</ul>
+    <h2>Cambios de decisión</h2>
+    <ul>{cambios}</ul>
+    <p>El valor razonable aún no está disponible: ninguna decisión mide si el precio es caro o barato de forma fiable.</p>
     <h2>Decisiones de cartera</h2>
     {fichas}
   </div>
@@ -340,7 +348,7 @@ def dashboard_html(filas, radar, meta, cartera) -> str:
     <div class="panel">
       <h2>Chequeos de tus reglas (sección 9)</h2>
       <ul>{avisos_html}</ul>
-      <div style="margin-top:10px;color:#94a3b8;font-size:12px">Tope por posición: {lim.get('peso_max_posicion_pct', 8)} % · Especulativas: {lim.get('peso_max_especulativas_pct', 12)} % · Especulativas ahora: {fnum(esp, 2)} %</div>
+      <div style="margin-top:10px;color:#94a3b8;font-size:12px">Tope por posición: 6 % consolidadas, 4 % growth, 2 % especulativas · Especulativas: {lim.get('peso_max_especulativas_pct', 12)} % · Especulativas ahora: {fnum(esp, 2)} %</div>
     </div>
     <div class="panel">
       <h2>Exposición por tema (solapamiento)</h2>

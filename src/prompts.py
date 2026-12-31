@@ -81,7 +81,7 @@ EMPRESA: {pos['nombre']} ({pos['ticker']}) · Peso actual en cartera: {ctx['peso
 PROCESO OBLIGATORIO:
 1) RED TEAM: 3-6 ataques concretos contra la tesis (valoración, dilución, ejecución, regulación, contabilidad, riesgo país, dependencia de clientes/proveedor, expectativas ya descontadas, noticias, balance). Cada ataque con su evidencia del paquete (dato + fuente + fecha) o "N/D".
 2) Veredicto tras el ataque: sobrevive / herida / muerta.
-3) SENTENCIA final: COMPRAR solo si la tesis sobrevive y hay margen de seguridad con los datos del paquete; ESPERAR si hay dudas razonables o faltan datos clave; DESCARTAR si la tesis muere o el precio no compensa el riesgo. Ojo con las reglas del inversor: posición máx 8 %, especulativas máx 12 % en conjunto, y esta empresa pesa {ctx['peso']} %.
+3) SENTENCIA final: COMPRAR solo si la tesis sobrevive y hay margen de seguridad con los datos del paquete; ESPERAR si hay dudas razonables o faltan datos clave; DESCARTAR si la tesis muere o el precio no compensa el riesgo. Ojo con las reglas del inversor: posición máx {ctx['max_pos']} %, especulativas máx 12 % en conjunto, y esta empresa pesa {ctx['peso']} %.
 4) PRECIO DE ENTRADA razonado: un rango con método explícito (múltiplo objetivo, descuento sobre valoración, soporte técnico…). Si la sentencia es DESCARTAR, el precio de entrada puede ser "no entrar".
 5) EXACTAMENTE 3 argumentos en contra (los más fuertes), cada uno con fuente/fecha si usa datos.
 6) UN hecho concreto y verificable que INVALIDARÍA la tesis (con umbral numérico o evento explícito, p. ej. "si el CFO trimestral supera X" o "si la NRC deniega Y").
