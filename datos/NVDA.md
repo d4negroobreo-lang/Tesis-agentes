@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · Nvidia (NVDA)
-Generado: 2026-12-31 01:10 UTC · Precio de cierre: 2026-12-29 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2026-12-31 02:14 UTC · Precio de cierre: 2026-12-29 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -138,8 +138,8 @@ Fuente: Yahoo Finance vía yfinance (P/S trailing 12m y margen neto TTM), misma 
 - [2026-12-30] Los problemas de Nvidia en China no son la única preocupación: surge otra amenaza - Invezz — Invezz
 - [2026-12-30] Amazon sube el precio de los chips de Nvidia, pero no el de los suyos - Investing.com España — Investing.com España
 - [2026-12-30] Nvidia Stock Could Double Next Year. Here's Why I Still Wouldn't Buy It. - Nasdaq — Nasdaq
+- [2026-12-30] Prediction: Here's What a $12,000 Investment in Nvidia Stock Could Be Worth by the End of 2027 - The Motley Fool — The Motley Fool
 - [2026-12-30] Prediction: Here's Where Nvidia Stock Will Be at the End of 2028 If Its Best AI Chips Stay Off-Limits to China - Nasdaq — Nasdaq
-- [2026-12-30] Nvidia Stock Is Still Down 25% in 2026, and Now Its Distributors Are Seeing Cancellations - Yahoo Finance — Yahoo Finance
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)
 - 2026-12-23 · Stock Gift at price 0.00 per share. · 35,0 k acc · 0,00 $ · Director

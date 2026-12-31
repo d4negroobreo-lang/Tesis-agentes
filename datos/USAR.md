@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · USA Rare Earth (USAR)
-Generado: 2026-12-31 01:13 UTC · Precio de cierre: 2026-12-29 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2026-12-31 02:16 UTC · Precio de cierre: 2026-12-29 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -134,11 +134,11 @@ Fuente: Yahoo Finance vía yfinance (P/S trailing 12m y margen neto TTM), misma 
 
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
 - [2026-12-30] USA Rare Earth Is Up 33% in a Week. Would a Chinese Export Ban Really Be That Good for It? - TIKR.com — TIKR.com
+- [2026-12-30] Datos clave: USA Rare Earth registra sus primeros ingresos por imanes; las restricciones chinas a las exportaciones limitan la producción - TradingView — TradingView
+- [2026-12-30] USA Rare Earth Stock Is Falling Today. What Comes Next? - Yahoo Finance — Yahoo Finance
 - [2026-12-30] USA Rare Earth Stock Surges 30% With $1.6 Billion At Risk - Forbes — Forbes
 - [2026-12-30] USA Rare Earth Stock Is Falling Today. What Comes Next? - The Motley Fool — The Motley Fool
 - [2026-12-30] USA Rare Earth Stock Is Falling Today. What Comes Next? - Nasdaq — Nasdaq
-- [2026-12-29] ¿Por qué se dispara hoy la acción de USA Rare Earth? - Investing.com España — Investing.com España
-- [2026-12-29] Why USA Rare Earth Stock Is Gaining Today - The Motley Fool — The Motley Fool
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)
 - 2026-12-16 · Purchase at price 4.66 per share. · 600,0 k acc · 2,8 M $ · Director

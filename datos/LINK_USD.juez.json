@@ -1,35 +1,35 @@
 {
  "red_team": [
   {
-   "ataque": "Cero visibilidad contable y fundamental",
-   "evidencia": "Ingresos, márgenes, ROIC, EBITDA y FCF figuran como N/D (yfinance, 2026-12-31)"
+   "ataque": "Inexistencia total de fundamentales y contabilidad en fuentes estándar.",
+   "evidencia": "N/D — sin estados financieros (yfinance, 2026-12-31)."
   },
   {
-   "ataque": "Tendencia técnica netamente bajista",
-   "evidencia": "Precio a 7,90 USD, un -19,8% por debajo de su SMA200 (9,86 USD) y a -49,8% de máximos (calculado, 2026-12-31)"
+   "ataque": "Valoración a ciegas: Imposible calcular múltiplos (PER, EV/EBITDA, P/FCF).",
+   "evidencia": "N/D (yfinance, 2026-12-31)."
   },
   {
-   "ataque": "Ausencia de métricas de valoración tradicionales",
-   "evidencia": "PER, EV/EBITDA y P/FCF son N/D, impidiendo calcular un margen de seguridad real (yfinance, 2026-12-31)"
+   "ataque": "Tendencia técnica netamente bajista y cotización por debajo de la media de 200 sesiones.",
+   "evidencia": "Precio 7,81 USD vs SMA200 9,86 USD (-20,8 %), tendencia bajista (yfinance, 2026-12-31)."
   },
   {
-   "ataque": "Incertidumbre regulatoria sectorial",
-   "evidencia": "Regulación cripto incierta a nivel global (Google News RSS, 2026-12-30)"
+   "ataque": "Exposición excesiva en el conjunto de activos especulativos de la cartera.",
+   "evidencia": "El conjunto de posiciones especulativas alcanza el 13,38 %, superando el límite máximo establecido del 12,0 % (cartera.json, 2026-12-31)."
   }
  ],
  "veredicto_tras_ataque": "muerta",
  "sentencia": "DESCARTAR",
  "precio_entrada": {
   "rango": "no entrar",
-  "metodo": "La tesis carece de estados financieros y múltiplos de valoración fundamentales verificables, haciendo imposible calcular un valor intrínseco.",
+  "metodo": "no hay datos fundamentales para calcular valoración intrínseca ni múltiplo objetivo",
   "margen_seguridad": "N/D"
  },
  "tres_argumentos_en_contra": [
-  "1) Falta absoluta de datos fundamentales (ingresos, EBITDA, FCF, PER son N/D según yfinance, 2026-12-31)",
-  "2) Estructura técnica bajista grave con el precio cotizando un -19,8% por debajo de la SMA200 (calculado, 2026-12-31)",
-  "3) Exposición al riesgo regulatorio global incierto sin datos financieros que respalden el valor del protocolo (Google News RSS, 2026-12-30)"
+  "1) Incapacidad absoluta para auditar la salud financiera, flujos de caja y rentabilidad por ausencia total de datos contables (yfinance, 2026-12-31).",
+  "2) Incumplimiento de las reglas de riesgo de la cartera al rebasar el límite conjunto de activos especulativos (13,38 % frente al 12,0 % permitido) (cartera.json, 2026-12-31).",
+  "3) Estructura de precios deteriorada con tendencia bajista clara y cotización un -20,8 % por debajo de la SMA200 (yfinance, 2026-12-31)."
  ],
- "hecho_que_invalida_la_tesis": "Publicación o auditoría oficial que demuestre flujos de caja operativos negativos sostenidos o dilución masiva de tokens sin contraprestación de ingresos.",
- "que_cambiaria_el_veredicto": "Disponer de estados financieros auditados completos, métricas de valoración tradicionales positivas y un cambio de tendencia técnica por encima de la SMA200.",
- "confianza": "baja"
+ "hecho_que_invalida_la_tesis": "que la posición conjunta en activos especulativos siga superando el 12,0 % permitido por las reglas de la cartera (cartera.json, 2026-12-31)",
+ "que_cambiaria_el_veredicto": "aportación de estados financieros auditados completos, normalización de múltiplos de valoración atractivos y corrección del exceso de peso en el bucket especulativo de la cartera.",
+ "confianza": "alta"
 }

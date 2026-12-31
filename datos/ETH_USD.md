@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · Ethereum (ETH-USD)
-Generado: 2026-12-31 01:11 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2026-12-31 02:15 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -20,30 +20,30 @@ Generado: 2026-12-31 01:11 UTC · Precio de cierre: 2026-12-31 · Fuente mercado
 ## 1. Precio y técnico (regla 8)
 | Métrica | Valor | Fuente / nota |
 |---|---|---|
-| Precio último cierre | 1.648,74 | yfinance (2026-12-31) |
-| Media 200 sesiones (SMA200) | 2.033,43 | calculado sobre cierres diarios 5a |
-| Distancia a SMA200 | -18,9 % | calculado |
-| Media 50 sesiones (SMA50) | 1.605,50 | calculado |
-| Distancia a SMA50 | +2,7 % | calculado |
+| Precio último cierre | 1.643,63 | yfinance (2026-12-31) |
+| Media 200 sesiones (SMA200) | 2.033,40 | calculado sobre cierres diarios 5a |
+| Distancia a SMA200 | -19,2 % | calculado |
+| Media 50 sesiones (SMA50) | 1.605,39 | calculado |
+| Distancia a SMA50 | +2,4 % | calculado |
 | Tendencia (precio vs SMA200 y pendiente) | bajista | calculado |
 | Máximo 52 semanas | 2.805,50 | calculado |
-| Distancia al máximo 52s | -41,2 % | calculado |
+| Distancia al máximo 52s | -41,4 % | calculado |
 | Mínimo 52 semanas | 1.245,52 | calculado |
-| Distancia al mínimo 52s | +32,4 % | calculado |
+| Distancia al mínimo 52s | +32,0 % | calculado |
 | Posición en el rango 52s (0=mín, 1=máx) | 0,26 | calculado |
-| RSI(14) diario | 58,3 | calculado (Wilder) |
-| RSI(14) semanal | 38,8 | calculado (Wilder) |
+| RSI(14) diario | 57,9 | calculado (Wilder) |
+| RSI(14) semanal | 38,6 | calculado (Wilder) |
 | RSI(14) mensual | 40,7 | calculado |
 | Soportes (mínimos 20/60/120/252 sesiones) | 1.303,34 / 1.245,52 / 1.245,52 / 1.245,52 | calculado |
-| Rentabilidad 1 mes / 6 meses / 1 año | +9,2 % / -34,2 % / -30,6 % | calculado |
+| Rentabilidad 1 mes / 6 meses / 1 año | +8,9 % / -34,4 % / -30,8 % | calculado |
 | Volatilidad anualizada (1a) | 46,9 % | calculado |
-| Volumen medio 60 sesiones | 11,95 B | yfinance |
+| Volumen medio 60 sesiones | 11,96 B | yfinance |
 
 ## 2. Valoración (regla 2)
 | Métrica | Actual | Fuente |
 |---|---|---|
-| Capitalización (market cap) | 201,75 B | yfinance |
-| Valor empresa (EV) | 201,75 B | yfinance / calculado |
+| Capitalización (market cap) | 200,84 B | yfinance |
+| Valor empresa (EV) | 200,84 B | yfinance / calculado |
 | PER trailing (últimos 12m) | N/D | yfinance |
 | PER forward (estimado analistas) | N/D | yfinance |
 | EV/EBITDA | N/D | yfinance / calculado |
@@ -83,10 +83,10 @@ Sin comparables asignados (ETF, cripto o empresa sin pares claros). N/D.
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
 - [2026-12-30] ¿Hacia dónde se dirigen los precios de BTC, ETH y XRP a partir de ahora? - FXStreet — FXStreet
 - [2026-12-30] Cripto Hoy: El rebote de Bitcoin, Ethereum y Ripple alimenta la esperanza alcista - FXStreet — FXStreet
-- [2026-12-30] Tokenized Stocks Surge Nearly 8-Fold as Bitcoin, Ethereum Enter New Era - Benzinga — Benzinga
-- [2026-12-29] Zcash y Ethereum eligen defensas cuánticas muy diferentes tras advertencia de Estados Unidos - BeInCrypto — BeInCrypto
-- [2026-12-29] Zcash jumps 5% as bitcoin, ether and SOL climb with Asian chip stocks - CoinDesk — CoinDesk
 - [2026-12-28] Noticias de Ethereum: Lido retira de Launchnodes 400 millones de dólares en ether (ETH) tras una alerta de seguridad - CoinDesk — CoinDesk
+- [2026-12-28] Ethereum L2 HPP to shut down mainnet, migrate to Base - TradingView — TradingView
+- [2026-12-27] Bitcoin Made $482 on $10,000 in a Week. Ethereum Made Just $99 - TradingView — TradingView
+- [2026-12-26] Are Bitcoin & Ethereum Preparing For Another Crash? - TradingView — TradingView
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)
 N/D (sin transacciones recientes de directivos en Yahoo Finance)

@@ -1,104 +1,102 @@
 # MP Materials (MP) — Informe de tesis
-*Generado: 2026-12-31 01:02 UTC · Motor IA: Google Gemini (gemini-3.5-flash-lite) gratis · Datos: Yahoo Finance (cierre 2026-12-29), Google News RSS, SEC EDGAR*
+*Generado: 2026-12-31 02:08 UTC · Motor IA: Google Gemini (gemini-3.5-flash-lite) gratis · Datos: Yahoo Finance (cierre 2026-12-29), Google News RSS, SEC EDGAR*
 
 ## ⚖️ Veredicto
 ### DESCARTAR
-- **Precio de entrada razonado:** **no entrar** — método: La tesis alcista queda invalidada por destrucción de FCF y múltiplos prohibitivos sin soporte fundamental actual. · margen de seguridad: N/D
+- **Precio de entrada razonado:** **no entrar** — método: La tesis queda invalidada por destrucción de márgenes, FCF negativo masivo, valoración desbocada (PER fwd de 151,83x) y el incumplimiento del límite conjunto de especulación en cartera (13,38% frente al 12% permitido). · margen de seguridad: N/D
 - **Confianza:** alta · **Veredicto tras el ataque del Red Team:** muerta
 
 ### 🔨 Red Team — intentos de tumbar la tesis
-- **Deterioro severo y continuado de márgenes y rentabilidad operativa** — Margen operativo de -64,6 % y margen neto de -38,3 % en 2025 frente al margen neto de 54,8 % en 2022 (yfinance, 2022-2025)
-- **Quema masiva de caja operativa y flujo de caja libre fuertemente negativo** — Flujo de caja libre (FCF) de -328,1 M USD en 2025 con un capex de 172,4 M USD (yfinance, 2025)
-- **Valoración extremadamente exigente y desvinculada de los fundamentales actuales** — EV/EBITDA de 121,23x y PER forward de 151,83x con FCF yield de -5,5 % (yfinance, 2026-12-31)
-- **Desempeño operativo marcadamente inferior al de sus principales comparables** — Lynas registra un margen neto del 22,7 % y EV/EBITDA de 36,22x frente a los números rojos y múltiplos desbocados de MP (yfinance, 2026-12-31)
-- **Exposición excesiva al riesgo regulatorio y geopolítico de la materia prima** — Subidas bursátiles impulsadas exclusivamente por amenazas de prohibiciones de exportación de China y dependencia de subsidios (TradingView, 2026-12-28)
+- **Deterioro severo y sostenido de la rentabilidad operativa y de caja** — Margen operativo de -64,6 % y margen neto de -38,3 % en 2025 (yfinance, 2026-12-31); flujo de caja libre (FCF) negativo de -328,1 M en 2025 frente a los -199,2 M de 2023 (yfinance, 2026-12-31).
+- **Valoración excesiva e injustificada por múltiplos en plena fase de pérdidas** — PER forward de 151,83x frente a la media de 5 años de 94,38x, y EV/EBITDA de 121,23x con un EBITDA de apenas 7,3 M en 2025 (yfinance, 2026-12-31).
+- **Dependencia absoluta de catalizadores geopolíticos y subsidios externos** — La subida bursátil reciente se apoya en amenazas de exportación de China y financiación pública/garantías de precios, no en la fortaleza intrínseca del negocio (TradingView, 2026-12-30; TradingView, 2026-12-28).
+- **Incumplimiento de las reglas de riesgo de cartera en conjunto** — El conjunto de posiciones especulativas se sitúa en 13,38 %, superando el límite máximo conjunto del 12,0 % establecido por las reglas (cartera.json, 2026-12-31).
 
 ### 🚫 3 argumentos en contra
-1. 1) La compañía quema caja a un ritmo alarmante (-328,1 M USD de FCF en 2025) a pesar de recibir financiación pública e incrementar su producción (yfinance, 2025; TradingView, 2026-12-28).
-2. 2) La valoración actual es prohibitiva para una empresa con pérdidas operativas recurrentes (EV/EBITDA de 121,23x y PER forward de 151,83x) (yfinance, 2026-12-31).
-3. 3) MP Materials muestra peores métricas de rentabilidad y eficiencia que su competidora directa Lynas (margen neto -38,3 % vs 22,7 %) (yfinance, 2025-2026).
+1. 1) Margen operativo de -64,6 % y margen neto de -38,3 % en 2025, desplomándose desde los máximos de 2022 (yfinance, 2026-12-31).
+2. 2) FCF negativo de -328,1 M en 2025 con un Capex recurrente elevado de 172,4 M (yfinance, 2026-12-31).
+3. 3) Incumplimiento crítico de la regla de cartera: el bucket especulativo alcanza el 13,38 %, superando el límite del 12,0 % (cartera.json, 2026-12-31).
 
 ### 💥 Hecho que invalida la tesis
-Si el flujo de caja libre anual (FCF) no alcanza un valor positivo superior a 50 M USD en los próximos dos ejercicios fiscales.
+Si el FCF anual no se torna positivo y el margen operativo sigue en terreno negativo (< -20 %) en los próximos dos ejercicios completos reportados en los filings de la SEC.
 
 ### 🔄 Qué cambiaría el veredicto
-Un cambio drástico en la estructura de costes que devuelva la compañía a margenes operativos positivos sostenibles y un FCF yield superior al 5 % con una valoración por debajo de 25x EV/EBITDA. Confianza: baja.
+Demostración de rentabilidad operativa sostenida con un EV/EBITDA inferior a 25x, FCF positivo recurrente y cumplimiento estricto de los límites de riesgo de la cartera.
 
 ## 1. Negocio
-- Ingresos: 224,4 M USD (yfinance, 2025); distribución detallada por segmento/país N/D (requiere informe anual SEC EDGAR).
-- Márgenes 2025: bruto -25,7 %, operativo -64,6 %, neto -38,3 % (yfinance, 2025).
-- ROIC 2025: -1,7 % (yfinance, 2025).
-- Media 5 años: ingresos y márgenes en deterioro continuo desde el pico de 2022 (margen neto 54,8 %) (yfinance, 2022-2025).
-- Competidoras (2025/TTM): Lynas (margen neto 22,7 %), Neo Performance (margen neto 1,4 %), Energy Fuels (-100,0 %) (yfinance, 2026-12-31). MP muestra peor desempeño operativo reciente que Lynas.
+- Ingresos por segmento/materia prima/país: N/D (requiere nota de desglose por producto y geografía en informe anual SEC).
+- Márgenes a 3-5 años: Margen operativo 2025 de -64,6 % y neto de -38,3 % (yfinance, 2026-12-31), empeorando desde 2022 (63,5 % y 54,8 %). Margen bruto 2025 de -25,7 % frente a 79,0 % en 2022 (yfinance, 2026-12-31).
+- ROIC: -1,7 % en 2025 frente a 9,3 % en 2022 (yfinance, 2026-12-31).
+- Media de 5 años y competidoras: La rentabilidad se ha desplomado. Lynas (LYSCF) presenta margen operativo del 24,5 % y neto del 22,7 %; Neo Performance (NEO.TO) 15,5 % y 1,4 %; Energy Fuels (UUUU) -62,1 % y -100,0 % (yfinance, 2026-12-31).
 
 ## 2. Valoración
-- EV/EBITDA: 121,23x actual frente a media 5a de 354,43x; PER forward: 151,83x frente a media 5a de 94,38x (yfinance, 2026-12-31).
-- P/B: 3,84x; FCF yield: -5,5 %; P/NAV: N/D (yfinance, 2026-12-31).
-- Distancia a máximos de 52 semanas (-44,3 %) y mínimos (+35,2%) (yfinance, 2026-12-29).
-- Competidoras EV/EBITDA: Lynas 36,22x, Neo Performance 12,19x, USA Rare Earth -13,77x, Energy Fuels -26,25x, American Resources -8,59x (yfinance, 2026-12-31).
-- Valoración muy exigente frente a pares industriales por múltiplos normalizados.
+- EV/EBITDA: 121,23x actual frente a media de 354,43x (yfinance, 2026-12-31).
+- PER: PER forward de 151,83x frente a media de 94,38x; PER trailing N/D por pérdidas (yfinance, 2026-12-31).
+- P/FCF y rentabilidad FCF: P/FCF N/D; FCF yield de -5,5 % (yfinance, 2026-12-31).
+- Precio/Valor contable: 3,84x (yfinance, 2026-12-31). P/NAV: N/D (requiere NAV por proyecto).
+- Distancia a máximos y mínimos: A -44,3 % del máximo de 52 semanas (76,80) y +35,2 % del mínimo (31,63) (yfinance, 2026-12-31).
+- Competidoras (PER fwd / EV/EBITDA): Lynas N/D y 36,22x; USAR -10,65x y -13,77x; Neo Performance 12,98x y 12,19x; Energy Fuels 13,69x y -26,25x (yfinance, 2026-12-31).
 
 ## 3. Balance y caja
-- Deuda neta / EBITDA: -21,88x en 2025 por fuerte posición de caja (yfinance, 2025).
-- Cobertura de intereses (EBIT/int): -2,74x en 2025 (yfinance, 2025).
-- Vencimientos de deuda: N/D (requiere notas del informe anual SEC EDGAR).
-- Liquidez (current ratio): 7,24x (yfinance, 2025).
-- FCF 2025: -328,1 M USD con capex de 172,4 M USD (yfinance, 2025).
-- Acciones totales: 170,1 millones con dilución interanual de 0,1 % (yfinance, 2025).
+- Deuda neta / EBITDA: -21,88x en 2025 debido a caja neta positiva (yfinance, 2026-12-31).
+- Cobertura de intereses: -2,74x en 2025 (EBIT negativo frente a gastos financieros) (yfinance, 2026-12-31).
+- Vencimientos de deuda: N/D (requiere notas de pasivos en el informe anual SEC).
+- Liquidez: Current ratio de 7,24x en 2025 (yfinance, 2026-12-31).
+- FCF y Capex: FCF de -328,1 M y Capex de 172,4 M en 2025 (yfinance, 2026-12-31).
+- Dilución: Acciones estables en torno a 170,1 millones en 2025, con variación interanual de +0,1 % (yfinance, 2026-12-31).
 
 ## 4. Dividendo
 - Rentabilidad por dividendo: 0 % (yfinance, 2026-12-31).
-- Payout sobre FCF: no aplica al registrar FCF negativo (-328,1 M USD) y no repartir (yfinance, 2025).
-- Historial de recortes: sin historial de dividendos en Yahoo Finance (yfinance, 2026-12-31).
-- Retención en origen para residente en España: no aplica al no haber retribución (yfinance, 2026-12-31).
+- Payout sobre FCF: No aplica por no repartir dividendo y tener FCF negativo de -328,1 M (yfinance, 2026-12-31).
+- Historial de recortes: Sin historial de dividendos en Yahoo Finance (yfinance, 2026-12-31).
+- Retención en origen: No aplica al no existir pagos de dividendos (yfinance, 2026-12-31).
 
 ## 5. Mineras y petróleo
-- AISC o lifting cost: N/D (requiere informe técnico de reservas en SEC EDGAR).
-- Reservas y años de vida: N/D (requiere informe anual SEC EDGAR).
-- Producción vs guía: producción aumenta un 41% (TradingView, 2026-12-28).
-- Coberturas y sensibilidad FCF a ±20 % materia prima: N/D por ausencia de desglose de sensibilidad en el paquete de datos (yfinance, 2026-12-31).
+- AISC o lifting cost: N/D (requiere informe técnico detallado de costes de extracción).
+- Posición en la curva de costes, reservas y años de vida: N/D (requiere estimación de reservas probadas en informe anual SEC).
+- Producción vs guía: Producción aumentó un 41 % (TradingView, 2026-12-28); guía oficial exacta N/D en paquete.
+- Coberturas: N/D (requiere revisión de contratos de cobertura en filings).
+- Sensibilidad del FCF a ±20 % de la materia prima: N/D (requiere desglose de costes operativos y sensibilidad no aportado en fuentes básicas).
 
 ## 6. Pre-beneficios (Oklo, NNE y similares)
-No aplica o no se detecta: la empresa tiene ingresos significativos de 224,4 M USD (yfinance, 2025).
+No aplica: la empresa cuenta con ingresos significativos (224,4 M en 2025), aunque registre pérdidas netas y operativas (yfinance, 2026-12-31).
 
 ## 7. Riesgos
-- País sede: Estados Unidos (yfinance, 2026-12-31).
-- Regulación y geopolítica: alta dependencia de tensiones comerciales con China y restricciones de exportación (TradingView, 2026-12-28).
-- Concentración de clientes y litigios: N/D (requiere auditoría de los filings 10-K en SEC EDGAR).
-- Ventas de directivos: N/D sin transacciones recientes registradas (yfinance, 2026-12-31).
+- País y Estado accionista: Empresa de EE.UU. (yfinance, 2026-12-31); exposición a posibles ayudas y garantías públicas de precios (TradingView, 2026-12-28).
+- Regulación, divisa y litigios: Riesgo geopolítico por mercado de tierras raras y restricciones a la exportación de China (TradingView, 2026-12-28); divisa USD/USD (yfinance, 2026-12-31); litigios N/D en paquete.
+- Concentración de clientes: N/D (requiere notas de clientes principales en SEC).
+- Ventas de directivos: N/D según transacciones recientes en Yahoo Finance (yfinance, 2026-12-31).
 
 ## 8. Técnico (solo momento de entrada)
-- Precio último cierre: 42,77 USD (yfinance, 2026-12-29).
-- Media 200 sesiones (SMA200): 50,35 USD; distancia -15,1 %, tendencia bajista (calculado, 2026-12-29).
-- Media 50 sesiones (SMA50): 37,55 USD; distancia +13,9 % (calculado, 2026-12-29).
-- RSI(14) semanal: 48,2 (calculado, 2026-12-29).
-- Soportes clave: 31,63 USD (mínimo de 52 semanas) (calculado, 2026-12-29).
+- Media de 200 sesiones (SMA200): 50,35; precio actual en 42,77, situándose un -15,1 % por debajo y con tendencia bajista (yfinance, 2026-12-29).
+- RSI semanal: 48,2 (yfinance, 2026-12-29).
+- Soportes: Soportes sólidos identificados en 31,63 (mínimo de 20/60/120/252 sesiones) (yfinance, 2026-12-29).
 
 ## 9. Mi cartera
-- Peso actual en cartera: 0,44 % (máximo permitido 8,0 %) (cartera.json, 2026-12-31).
-- Solapamiento en el tema 'Tierras raras': acumula 2,94 % entre 4 posiciones (REMX 2,0 %, MP 0,44 %, VVMX 0,38 %, USA Rare Earth 0,12 %) (cartera.json, 2026-12-31).
-- Bucket especulativo conjunto: 13,38 %, superando el límite máximo establecido de 12,0 % (cartera.json, 2026-12-31).
+- Peso actual: 0,44 %, cumpliendo el límite máximo del 8,0 % por valor (cartera.json, 2026-12-31).
+- Solapamiento: Acumula 2,94 % en el tema 'Tierras raras' repartido en 4 posiciones (REMX 2,0 %, MP Materials 0.44 %, VVMX 0,38 %, USA Rare Earth 0,12 %) (cartera.json, 2026-12-31).
+- Bucket especulativo: El conjunto de posiciones especulativas se sitúa en 13,38 %, superando el límite máximo conjunto del 12,0 % establecido por las reglas (cartera.json, 2026-12-31).
 
 ## 10. Noticias
-- Subidas bursátiles impulsadas por amenazas de prohibiciones de exportación de tierras raras por parte de China y aumento de producción del 41% con financiación pública (TradingView, 2026-12-28; Trefis, 2026-12-30).
-- Las noticias reafirman el catalizador geopolítico pero no resuelven la quema de caja operativa a corto plazo (TradingView, 2026-12-28).
+- Resumen: Las noticias recientes destacan la subida bursátil de MP Materials impulsada por amenazas de China de prohibir exportaciones de tierras raras y suspensiones de minas en Myanmar, así como un incremento del 41 % en la producción respaldado por financiación pública y garantía de precios (TradingView, 2026-12-30; TradingView, 2026-12-28).
+- Impacto en tesis: Cambia la dinámica a corto plazo por catalizadores geopolíticos externos, aunque no resuelve de forma inmediata la debilidad de sus márgenes operativos y FCF negativo.
 
 ## 11. Damodaran: P/S vs margen neto (3 líneas)
-- (1) P/S 12m de 14,46x y margen neto 12m de -7,6% generan un múltiplo implícito N/D por pérdida neta (yfinance, 2026-12-31).
-- (2) Mediana de los 5 comparables del sector: N/D por dispersión de márgenes y pérdidas en el grupo (yfinance, 2026-12-31).
-- (3) Veredicto obligatorio: N/D — imposibilidad matemática de aplicar el modelo Damodaran P/S vs margen con beneficios negativos (yfinance, 2026-12-31).
+1. P/S 12m de 14,46x y margen neto 12m de -7,6% (yfinance, 2026-12-31) → múltiplo implícito N/D por beneficio negativo.
+2. Mediana del P/S o PER implícito de los 5 comparables del sector: N/D en bloque consolidado del paquete.
+3. Veredicto obligatorio: CARA (operando con márgenes netos negativos, flujo de caja libre negativo y múltiplos de valoración elevados frente a su débil rentabilidad actual).
 
 ## 🐂 Tesis alcista del panel (para que el Red Team la tumbe)
-- Posición de caja robusta con 1,83 B USD y deuda neta negativa de -158,8 M USD (yfinance, 2025).
-- Catalizador geopolítico alcista por restricciones de exportación de China y aumento del 41% en la producción (TradingView, 2026-12-28).
-- Apoyo institucional con financiación pública y garantías de precios en EE.UU. (TradingView, 2026-12-28).
-- Consenso de analistas en 'strong_buy' con precio objetivo medio en 62,94 USD frente a cotización de 42,77 USD (yfinance, 2026-12-29).
+- Posición de caja neta sólida con 1,83 B de caja e inversiones frente a una deuda total de 1,01 B (yfinance, 2026-12-31).
+- Incremento interanual de la producción del 41 % apoyado por financiación pública y garantías de precios en EE.UU. (TradingView, 2026-12-28).
+- Catalizadores geopolíticos favorables derivados de restricciones a la exportación de tierras raras por parte de China (TradingView, 2026-12-30).
+- Soporte técnico relevante en 31,63 USD con un potencial rebote respaldado por un consenso de analistas en 'strong_buy' y precio objetivo medio de 62,94 USD (yfinance, 2026-12-29).
 
 ## ❓ Datos que faltan
-- Desglose de ingresos por segmento de producto y país de destino (requiere SEC EDGAR).
-- Calendario exacto de vencimientos de deuda y notas de pasivos a largo plazo (requiere informe 10-K).
-- Costes de extracción AISC y estimación oficial de reservas mineras (requiere informe técnico S-K 1300).
-- Sensibilidad cuantitativa del flujo de caja libre ante variaciones de precio en las tierras raras (requiere modelo financiero interno).
+- Desglose detallado de ingresos por segmento de materia prima y por país (requiere informe anual SEC).
+- Cálculo del NAV por proyecto y costes AISC específicos de extracción minera (requiere informe técnico especializado).
+- Calendario exacto de vencimientos de deuda a largo plazo (requiere notas de pasivos en filings de la SEC).
+- Concentración de clientes principales y contratos de suministro firmes (requiere revisión de informes trimestrales y anuales).
 
 ---
 *Análisis automatizado con datos públicos gratuitos y un modelo de IA. Puede contener errores u omisiones. No es asesoramiento financiero personalizado.*
@@ -107,7 +105,7 @@ No aplica o no se detecta: la empresa tiene ingresos significativos de 224,4 M U
 <summary><b>Paquete de datos completo (fuentes y fechas)</b></summary>
 
 # PAQUETE DE DATOS · MP Materials (MP)
-Generado: 2026-12-31 01:12 UTC · Precio de cierre: 2026-12-29 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2026-12-31 02:15 UTC · Precio de cierre: 2026-12-29 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -229,10 +227,10 @@ Fuente: Yahoo Finance vía yfinance (P/S trailing 12m y margen neto TTM), misma 
 **Lectura (3 líneas):** N/D — sin beneficio neto positivo en 12 meses: el P/S no se puede leer con el margen (P/S 14,46x, margen neto 12m -7,6 %).
 
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
+- [2026-12-30] USAR, MP, CRML, UUUU Head For 2026 Losses — Thailand Seeks Myanmar Mine Suspensions As China Weighs Export Curbs - TradingView — TradingView
 - [2026-12-30] MP Materials Stock Is Up $8 On China’s Threat. What Would A Rare Earth Ban Really Pay? - Trefis — Trefis
 - [2026-12-29] ¿Por qué las acciones de MP Materials suben hoy? - Investing.com España — Investing.com España
 - [2026-12-29] ¿Por qué sube hoy la acción de MP Materials? - Investing.com México - Finanzas, Bolsa y Forex — Investing.com México - Finanzas, Bolsa y Forex
-- [2026-12-28] ¿Podrían las acciones de tierras raras convertirse en la próxima gran oportunidad de IA en 2027? - Yahoo — Yahoo
 - [2026-12-28] MP Materials Stock Climbs as China Weighs Rare Earth Export Ban - TradingView — TradingView
 - [2026-12-28] Resumen semanal: La producción de MP aumenta un 41% y recibe financiación pública y una garantía de precios - TradingView — TradingView
 

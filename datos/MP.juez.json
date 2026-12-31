@@ -1,39 +1,35 @@
 {
  "red_team": [
   {
-   "ataque": "Deterioro severo y continuado de márgenes y rentabilidad operativa",
-   "evidencia": "Margen operativo de -64,6 % y margen neto de -38,3 % en 2025 frente al margen neto de 54,8 % en 2022 (yfinance, 2022-2025)"
+   "ataque": "Deterioro severo y sostenido de la rentabilidad operativa y de caja",
+   "evidencia": "Margen operativo de -64,6 % y margen neto de -38,3 % en 2025 (yfinance, 2026-12-31); flujo de caja libre (FCF) negativo de -328,1 M en 2025 frente a los -199,2 M de 2023 (yfinance, 2026-12-31)."
   },
   {
-   "ataque": "Quema masiva de caja operativa y flujo de caja libre fuertemente negativo",
-   "evidencia": "Flujo de caja libre (FCF) de -328,1 M USD en 2025 con un capex de 172,4 M USD (yfinance, 2025)"
+   "ataque": "Valoración excesiva e injustificada por múltiplos en plena fase de pérdidas",
+   "evidencia": "PER forward de 151,83x frente a la media de 5 años de 94,38x, y EV/EBITDA de 121,23x con un EBITDA de apenas 7,3 M en 2025 (yfinance, 2026-12-31)."
   },
   {
-   "ataque": "Valoración extremadamente exigente y desvinculada de los fundamentales actuales",
-   "evidencia": "EV/EBITDA de 121,23x y PER forward de 151,83x con FCF yield de -5,5 % (yfinance, 2026-12-31)"
+   "ataque": "Dependencia absoluta de catalizadores geopolíticos y subsidios externos",
+   "evidencia": "La subida bursátil reciente se apoya en amenazas de exportación de China y financiación pública/garantías de precios, no en la fortaleza intrínseca del negocio (TradingView, 2026-12-30; TradingView, 2026-12-28)."
   },
   {
-   "ataque": "Desempeño operativo marcadamente inferior al de sus principales comparables",
-   "evidencia": "Lynas registra un margen neto del 22,7 % y EV/EBITDA de 36,22x frente a los números rojos y múltiplos desbocados de MP (yfinance, 2026-12-31)"
-  },
-  {
-   "ataque": "Exposición excesiva al riesgo regulatorio y geopolítico de la materia prima",
-   "evidencia": "Subidas bursátiles impulsadas exclusivamente por amenazas de prohibiciones de exportación de China y dependencia de subsidios (TradingView, 2026-12-28)"
+   "ataque": "Incumplimiento de las reglas de riesgo de cartera en conjunto",
+   "evidencia": "El conjunto de posiciones especulativas se sitúa en 13,38 %, superando el límite máximo conjunto del 12,0 % establecido por las reglas (cartera.json, 2026-12-31)."
   }
  ],
  "veredicto_tras_ataque": "muerta",
  "sentencia": "DESCARTAR",
  "precio_entrada": {
   "rango": "no entrar",
-  "metodo": "La tesis alcista queda invalidada por destrucción de FCF y múltiplos prohibitivos sin soporte fundamental actual.",
+  "metodo": "La tesis queda invalidada por destrucción de márgenes, FCF negativo masivo, valoración desbocada (PER fwd de 151,83x) y el incumplimiento del límite conjunto de especulación en cartera (13,38% frente al 12% permitido).",
   "margen_seguridad": "N/D"
  },
  "tres_argumentos_en_contra": [
-  "1) La compañía quema caja a un ritmo alarmante (-328,1 M USD de FCF en 2025) a pesar de recibir financiación pública e incrementar su producción (yfinance, 2025; TradingView, 2026-12-28).",
-  "2) La valoración actual es prohibitiva para una empresa con pérdidas operativas recurrentes (EV/EBITDA de 121,23x y PER forward de 151,83x) (yfinance, 2026-12-31).",
-  "3) MP Materials muestra peores métricas de rentabilidad y eficiencia que su competidora directa Lynas (margen neto -38,3 % vs 22,7 %) (yfinance, 2025-2026)."
+  "1) Margen operativo de -64,6 % y margen neto de -38,3 % en 2025, desplomándose desde los máximos de 2022 (yfinance, 2026-12-31).",
+  "2) FCF negativo de -328,1 M en 2025 con un Capex recurrente elevado de 172,4 M (yfinance, 2026-12-31).",
+  "3) Incumplimiento crítico de la regla de cartera: el bucket especulativo alcanza el 13,38 %, superando el límite del 12,0 % (cartera.json, 2026-12-31)."
  ],
- "hecho_que_invalida_la_tesis": "Si el flujo de caja libre anual (FCF) no alcanza un valor positivo superior a 50 M USD en los próximos dos ejercicios fiscales.",
- "que_cambiaria_el_veredicto": "Un cambio drástico en la estructura de costes que devuelva la compañía a margenes operativos positivos sostenibles y un FCF yield superior al 5 % con una valoración por debajo de 25x EV/EBITDA. Confianza: baja.",
+ "hecho_que_invalida_la_tesis": "Si el FCF anual no se torna positivo y el margen operativo sigue en terreno negativo (< -20 %) en los próximos dos ejercicios completos reportados en los filings de la SEC.",
+ "que_cambiaria_el_veredicto": "Demostración de rentabilidad operativa sostenida con un EV/EBITDA inferior a 25x, FCF positivo recurrente y cumplimiento estricto de los límites de riesgo de la cartera.",
  "confianza": "alta"
 }

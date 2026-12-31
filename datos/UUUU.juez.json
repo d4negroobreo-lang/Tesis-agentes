@@ -1,39 +1,39 @@
 {
  "red_team": [
   {
-   "ataque": "Destrucción masiva de valor operativo y quema de caja estructural",
-   "evidencia": "Margen operativo de -153,4 % y flujo de caja libre de -141,3 M USD en 2025 (yfinance, 2025)."
+   "ataque": "Deterioro severo de márgenes operativos y persistencia de pérdidas netas anuales.",
+   "evidencia": "Margen operativo de -153,4 % y margen neto de -129,9 % en 2025; EBIT de -101,2 M y beneficio neto de -85,6 M (yfinance, 2026-12-31)."
   },
   {
-   "ataque": "Dilución galopante para los accionistas",
-   "evidencia": "Número de acciones de 224,7 M con una dilución interanual del 30,7 % en 2025 (yfinance, 2025)."
+   "ataque": "Destrucción masiva de valor mediante quema recurrente de caja operativa y libre.",
+   "evidencia": "Flujo de caja operativo de -89,5 M y FCF de -141,3 M en 2025 (yfinance, 2026-12-31)."
   },
   {
-   "ataque": "Valoración exigentísima pese a las pérdidas netas",
-   "evidencia": "EV/Ventas de 13,57x y P/B de 1,83x con un margen neto de -129,9 % (yfinance, 2026-12-31)."
+   "ataque": "Dilución inaceptable y repentina para los accionistas actuales.",
+   "evidencia": "El número de acciones pasó de 172,0 M en 2024 a 224,7 M en 2025, suponiendo una dilución interanual del 30,7 % (yfinance, 2026-12-31)."
   },
   {
-   "ataque": "Endeudamiento reciente desbocado en el balance",
-   "evidencia": "Deuda total disparada hasta 675,7 M USD en 2025 frente a 2,2 M USD en 2024 (yfinance, 2025)."
+   "ataque": "Aumento drástico de la deuda que compromete la supuesta solidez del balance.",
+   "evidencia": "La deuda total saltó desde 2,2 M en 2024 hasta 675,7 M en 2025, situando la deuda neta en 611,0 M (yfinance, 2026-12-31)."
   },
   {
-   "ataque": "Tendencia técnica bajista profunda y soporte bajo mínimos",
-   "evidencia": "Precio de cierre de 6,69 USD un -49,3 % por debajo de la SMA200 (calculado, 2026-12-29)."
+   "ataque": "Colapso técnico profundo con el precio cotizando muy por debajo de la media de 200 sesiones.",
+   "evidencia": "Precio de cierre de 6,69 USD frente a una SMA200 de 13,19 USD (-49,3 %) y una caída anual del 54,3 % (calculado, 2026-12-29)."
   }
  ],
  "veredicto_tras_ataque": "muerta",
  "sentencia": "DESCARTAR",
  "precio_entrada": {
   "rango": "no entrar",
-  "metodo": "La tesis muere por destrucción de márgenes, dilución extrema del 30,7% y un apalancamiento no compensado por los fundamentales.",
+  "metodo": "La tesis queda completamente invalidada por la combinación de quema de caja acelerada, explosión de la deuda y dilución masiva sin respaldo de beneficios positivos.",
   "margen_seguridad": "Inexistente"
  },
  "tres_argumentos_en_contra": [
-  "1) Margen operativo catastrófico de -153,4 % y flujo de caja libre negativo de -141,3 M USD en 2025 (yfinance, 2025).",
-  "2) Dilución brutal del 30,7 % interanual que pulveriza la participación del accionista (yfinance, 2025).",
-  "3) Incremento explosivo de la deuda total hasta 675,7 M USD en 2025, generando una deuda neta de 611,0 M USD (yfinance, 2025)."
+  "1) Margen operativo catastrófico de -153,4 % y pérdidas netas crecientes (-85,6 M USD en 2025) según yfinance (2026-12-31).",
+  "2) Explosión de la deuda total hasta 675,7 M USD en 2025 frente a los 2,2 M USD del año anterior (yfinance, 2026-12-31).",
+  "3) Dilución interanual voraz del 30,7 % en 2025, disparando las acciones de 172,0 M a 224,7 M (yfinance, 2026-12-31)."
  ],
- "hecho_que_invalida_la_tesis": "Si el margen operativo anual se mantiene por debajo del -100 % o la dilución de acciones supera el 15 % anual de forma consecutiva.",
- "que_cambiaria_el_veredicto": "Un giro radical hacia beneficios netos operativos recurrentes positivos, el cese de la dilución accionarial y una reducción drástica de la deuda neta. Confianza baja.",
+ "hecho_que_invalida_la_tesis": "Si la quema de caja operativa trimestral supera los 20 M USD o la deuda neta rebasa los 700 M USD en el próximo informe trimestral.",
+ "que_cambiaria_el_veredicto": "Se exigiría alcanzar un beneficio neto positivo recurrente, detener la dilución de acciones por debajo del 2 % anual y demostrar una reducción efectiva de la deuda. Confianza actual: baja.",
  "confianza": "baja"
 }

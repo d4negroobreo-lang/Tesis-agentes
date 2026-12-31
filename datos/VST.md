@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · Vistra (VST)
-Generado: 2026-12-31 01:07 UTC · Precio de cierre: 2026-12-29 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2026-12-31 02:10 UTC · Precio de cierre: 2026-12-29 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -135,11 +135,11 @@ Fuente: Yahoo Finance vía yfinance (P/S trailing 12m y margen neto TTM), misma 
 
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
 - [2026-12-30] ¿Qué hay detrás del último retroceso del 3,2% de las acciones de Vistra? - Traders Union — Traders Union
-- [2026-12-30] Vistra Energy Corp. (VST) latest stock news and headlines - Yahoo Finance UK — Yahoo Finance UK
 - [2026-12-30] GE Vernova vs. Vistra: Which Power Stock Should You Buy for 2027? - Yahoo Finance — Yahoo Finance
-- [2026-12-30] GE Vernova vs. Vistra: Which Power Stock Should You Buy for 2027? - The Motley Fool — The Motley Fool
 - [2026-12-28] Resumen semanal: Vistra firma un acuerdo de suministro eléctrico a 20 años con Amazon y se suma al estudio de reactores de X-energy - TradingView — TradingView
-- [2026-12-28] Resumen semanal: X-Energy firma un acuerdo con Vistra para un proyecto de reactores y sus ingresos e ingresos por subvenciones aumentan un 118% - TradingView — TradingView
+- [2026-12-28] Bloom Energy vs. Vistra: Which Energy Stock Is a Better Buy for 2027? - The Motley Fool — The Motley Fool
+- [2026-12-27] Vistra Corp. (VST) Stock Forecast & Price Prediction 2026–2030 - CoinCodex — CoinCodex
+- [2026-12-25] Vistra Just Gained 14% in a Week on Amazon’s Nuclear Deal. Take Profits, or Buy More? - TIKR.com — TIKR.com
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)
 - 2026-12-21 · Sale at price 150.00 per share. · 200,00 acc · 30,0 k $ · General Counsel

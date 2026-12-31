@@ -1,35 +1,35 @@
 {
  "red_team": [
   {
-   "ataque": "Sobrecompra técnica extrema y RSI elevado tras subida parabólica reciente",
-   "evidencia": "RSI(14) diario de 75,9 indicando zona de sobrecompra, y distancia al máximo de 52 semanas de solo -0,8% (yfinance / calculado, 2026-12-30)."
+   "ataque": "Sobrecalentamiento técnico extremo",
+   "evidencia": "RSI diario en 75,9 (yfinance, 2026-12-30) y distancia al máximo de 52 semanas de solo un -0,8 % (yfinance, 2026-12-30)."
   },
   {
-   "ataque": "Riesgo de opacidad regulatoria y judicial por invocación de secreto empresarial",
+   "ataque": "Riesgo de gobernanza y opacidad judicial",
    "evidencia": "Indra y los Escribano invocan el secreto empresarial ante el Supremo para proteger sus correos con el Gobierno (Vozpopuli, 2026-12-30)."
   },
   {
-   "ataque": "Rentabilidad por dividendo ridícula y carencia de historial consolidado de retribución",
-   "evidencia": "Rentabilidad por dividendo actual del 0,3% con una racha de solo 1 año pagando (yfinance, 2026-12-31)."
+   "ataque": "Falta total de estados financieros e histórico en el paquete",
+   "evidencia": "Ingresos por segmento, márgenes y ROIC marcados como N/D (yfinance, 2026-12-30)."
   },
   {
-   "ataque": "Falta absoluta de datos fundamentales clave (PER, FCF, deuda, márgenes propios)",
-   "evidencia": "PER trailing, PER forward, P/FCF y FCF yield aparecen como N/D en los registros (yfinance, 2026-12-31)."
+   "ataque": "Rentabilidad por dividendo insignificante",
+   "evidencia": "0,3 % con un DPS de 0,243 EUR (yfinance, 2026-12-30)."
   }
  ],
  "veredicto_tras_ataque": "herida",
  "sentencia": "ESPERAR",
  "precio_entrada": {
-  "rango": "48,00 EUR - 52,00 EUR",
-  "metodo": "Descuento cercano a la SMA200 (56,69 EUR) y soportes técnicos relevantes en 49,44 / 47,82 EUR",
-  "margen_seguridad": "Insuficiente con el precio actual en máximos de 52 semanas (72,40 EUR) y sin visibilidad de estados financieros completos"
+  "rango": "49,44 - 56,69 EUR",
+  "metodo": "Soporte clave de 49,44 (yfinance, 2026-12-30) y media de 200 sesiones situada en 56,69 (yfinance, 2026-12-30) para purgar el RSI diario sobrecalentado de 75,9.",
+  "margen_seguridad": "Insuficiente con el precio actual en 72,40 EUR (-0,8 % de máximos de 52 semanas)."
  },
  "tres_argumentos_en_contra": [
-  "1) El valor cotiza prácticamente en máximos anuales (72,40 EUR, a un -0,8% de su máximo de 52 semanas) con un RSI diario de 75,9 que denota clara sobrecompra (yfinance / calculado, 2026-12-30).",
-  "2) Opacidad en la gobernanza y riesgo reputacional/político tras invocar el secreto empresarial ante el Tribunal Supremo sobre comunicaciones con el Gobierno (Vozpopuli, 2026-12-30).",
-  "3) Ausencia total de estados financieros históricos, flujos de caja y ratios de endeudamiento en el paquete, lo que impide validar la verdadera calidad del balance (yfinance, 2026-12-31)."
+  "1) El RSI diario se encuentra en 75,9 (yfinance, 2026-12-30), reflejando un momento de entrada altamente sobrecalentado a corto plazo.",
+  "2) Existe un riesgo reputacional y de gobernanza latente tras invocar el secreto empresarial ante el Tribunal Supremo por los correos con el Gobierno (Vozpopuli, 2026-12-30).",
+  "3) Ausencia absoluta de estados financieros y desglose de deuda en el paquete, lo que impide auditar la verdadera salud del balance (yfinance, 2026-12-30)."
  ],
- "hecho_que_invalida_la_tesis": "Si se produce una resolución judicial adversa en la causa del Tribunal Supremo sobre los correos con el Gobierno que conlleve multas o anulación de contratos públicos (Vozpopuli, 2026-12-30).",
- "que_cambiaria_el_veredicto": "La publicación de los estados financieros auditados de los últimos 3-5 años que confirmen un crecimiento saneado del FCF y una corrección técnica del precio hacia la zona de su media de 200 sesiones.",
+ "hecho_que_invalida_la_tesis": "Una resolución judicial adversa del Tribunal Supremo en relación con el litigio de los correos con el Gobierno que obligue a penalizaciones o reestructuración de contratos públicos (Vozpopuli, 2026-12-30).",
+ "que_cambiaria_el_veredicto": "Una corrección técnica profunda hacia la zona de soportes (49,44 EUR) y la publicación de estados financieros limpios que confirmen la visibilidad de flujos de caja y deuda neta.",
  "confianza": "baja"
 }

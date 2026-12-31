@@ -1,72 +1,113 @@
 # Energy Fuels (UUUU) — Informe de tesis
-*Generado: 2026-12-31 01:02 UTC · Motor IA: Google Gemini (gemini-3.5-flash-lite) gratis · Datos: Yahoo Finance (cierre 2026-12-29), Google News RSS, SEC EDGAR*
+*Generado: 2026-12-31 02:08 UTC · Motor IA: Google Gemini (gemini-3.5-flash-lite) gratis · Datos: Yahoo Finance (cierre 2026-12-29), Google News RSS, SEC EDGAR*
 
 ## ⚖️ Veredicto
 ### DESCARTAR
-- **Precio de entrada razonado:** **no entrar** — método: La tesis muere por destrucción de márgenes, dilución extrema del 30,7% y un apalancamiento no compensado por los fundamentales. · margen de seguridad: Inexistente
+- **Precio de entrada razonado:** **no entrar** — método: La tesis queda completamente invalidada por la combinación de quema de caja acelerada, explosión de la deuda y dilución masiva sin respaldo de beneficios positivos. · margen de seguridad: Inexistente
 - **Confianza:** baja · **Veredicto tras el ataque del Red Team:** muerta
 
 ### 🔨 Red Team — intentos de tumbar la tesis
-- **Destrucción masiva de valor operativo y quema de caja estructural** — Margen operativo de -153,4 % y flujo de caja libre de -141,3 M USD en 2025 (yfinance, 2025).
-- **Dilución galopante para los accionistas** — Número de acciones de 224,7 M con una dilución interanual del 30,7 % en 2025 (yfinance, 2025).
-- **Valoración exigentísima pese a las pérdidas netas** — EV/Ventas de 13,57x y P/B de 1,83x con un margen neto de -129,9 % (yfinance, 2026-12-31).
-- **Endeudamiento reciente desbocado en el balance** — Deuda total disparada hasta 675,7 M USD en 2025 frente a 2,2 M USD en 2024 (yfinance, 2025).
-- **Tendencia técnica bajista profunda y soporte bajo mínimos** — Precio de cierre de 6,69 USD un -49,3 % por debajo de la SMA200 (calculado, 2026-12-29).
+- **Deterioro severo de márgenes operativos y persistencia de pérdidas netas anuales.** — Margen operativo de -153,4 % y margen neto de -129,9 % en 2025; EBIT de -101,2 M y beneficio neto de -85,6 M (yfinance, 2026-12-31).
+- **Destrucción masiva de valor mediante quema recurrente de caja operativa y libre.** — Flujo de caja operativo de -89,5 M y FCF de -141,3 M en 2025 (yfinance, 2026-12-31).
+- **Dilución inaceptable y repentina para los accionistas actuales.** — El número de acciones pasó de 172,0 M en 2024 a 224,7 M en 2025, suponiendo una dilución interanual del 30,7 % (yfinance, 2026-12-31).
+- **Aumento drástico de la deuda que compromete la supuesta solidez del balance.** — La deuda total saltó desde 2,2 M en 2024 hasta 675,7 M en 2025, situando la deuda neta en 611,0 M (yfinance, 2026-12-31).
+- **Colapso técnico profundo con el precio cotizando muy por debajo de la media de 200 sesiones.** — Precio de cierre de 6,69 USD frente a una SMA200 de 13,19 USD (-49,3 %) y una caída anual del 54,3 % (calculado, 2026-12-29).
 
 ### 🚫 3 argumentos en contra
-1. 1) Margen operativo catastrófico de -153,4 % y flujo de caja libre negativo de -141,3 M USD en 2025 (yfinance, 2025).
-2. 2) Dilución brutal del 30,7 % interanual que pulveriza la participación del accionista (yfinance, 2025).
-3. 3) Incremento explosivo de la deuda total hasta 675,7 M USD en 2025, generando una deuda neta de 611,0 M USD (yfinance, 2025).
+1. 1) Margen operativo catastrófico de -153,4 % y pérdidas netas crecientes (-85,6 M USD en 2025) según yfinance (2026-12-31).
+2. 2) Explosión de la deuda total hasta 675,7 M USD en 2025 frente a los 2,2 M USD del año anterior (yfinance, 2026-12-31).
+3. 3) Dilución interanual voraz del 30,7 % en 2025, disparando las acciones de 172,0 M a 224,7 M (yfinance, 2026-12-31).
 
 ### 💥 Hecho que invalida la tesis
-Si el margen operativo anual se mantiene por debajo del -100 % o la dilución de acciones supera el 15 % anual de forma consecutiva.
+Si la quema de caja operativa trimestral supera los 20 M USD o la deuda neta rebasa los 700 M USD en el próximo informe trimestral.
 
 ### 🔄 Qué cambiaría el veredicto
-Un giro radical hacia beneficios netos operativos recurrentes positivos, el cese de la dilución accionarial y una reducción drástica de la deuda neta. Confianza baja.
+Se exigiría alcanzar un beneficio neto positivo recurrente, detener la dilución de acciones por debajo del 2 % anual y demostrar una reducción efectiva de la deuda. Confianza actual: baja.
 
 ## 1. Negocio
-Ingresos de 65,9 M USD (yfinance, 2025). Márgenes 2025: bruto 20,9 %, operativo -153,4 %, neto -129,9 % (yfinance, 2025). ROIC estimado de -7,7 % en 2025 frente a media 5a N/D (yfinance, 2025). Competidoras: Cameco (margen neto 11,4 %), Centrus (margen neto 16,8 %), Nexgen (margen neto 0,0 %) (yfinance, 2026-12-31). Desglose por materia prima y país: N/D (requiere buscar en el informe anual SEC 10-K).
+- Ingresos por segmento, materia prima y país: N/D (requiere buscar en el informe anual 10-K de la SEC).
+- Márgenes 2025: bruto 20,9 %, operativo -153,4 %, neto -129,9 % (yfinance, 2026-12-31).
+- ROIC estimado 2025: -7,7 % (calculado, 2026-12-31).
+- Comparativa ROIC medio 5a: N/D de la media exacta, pero el ROIC ha sido persistentemente negativo (-32,7 % en 2022, -10,0 % en 2023, -7,4 % en 2024) frente a competidoras como Cameco con métricas positivas (yfinance, 2026-12-31).
+- Competidoras en margen operativo (2025): Cameco 12,9 %, Centrus Energy -2,8 %, Nexgen 0,0 %, UEU y Denison N/D (yfinance, 2026-12-31).
 
 ## 2. Valoración
-EV/EBITDA de -26,25x, PER forward 13,69x, P/FCF N/D, FCF yield -5,2 %, P/B 1,83x, P/NAV N/D (yfinance, 2026-12-31). Distancia a máximos de 52s (-76,0 %) y mínimos (+41,4 %) (calculado, 2026-12-29). PER actual frente a media 5a (11,07x): +24 % (yfinance, 2026-12-31). Competidoras PER forward: Cameco 39,06x, Centrus 17,34x, UEC -65,76x (yfinance, 2026-12-31).
+- EV/EBITDA actual: -26,25x (yfinance, 2026-12-31).
+- PER forward estimado: 13,69x (yfinance, 2026-12-31); PER trailing: N/D por pérdidas (yfinance, 2026-12-31).
+- Rentabilidad del FCF: -5,2 % (calculado, 2026-12-31); P/B: 1,83x y P/NAV: N/D (yfinance, 2026-12-31).
+- Distancia a máximos de 52s (-76,0 %) y mínimos (+41,4 %) desde un precio de 6,69 USD (calculado, 2026-12-29).
+- Media 5a de PER: 11,07x (actual +24 % vs media), EV/EBITDA medio 5a: N/D (calculado, 2026-12-31).
+- Competidoras (PER fwd): Cameco 39,06x, Centrus 17,34x, UEC -65,76x, Nexgen -57,32x, Denison -51,91x (yfinance, 2026-12-31).
 
 ## 3. Balance y caja
-Deuda neta de 611,0 M USD y Deuda neta/EBITDA N/D (yfinance, 2025). Cobertura de intereses N/D (yfinance, 2025). Vencimientos de deuda: N/D (requiere notas del informe anual). Liquidez (current ratio) de 30,69x (yfinance, 2025). FCF de -141,3 M USD con un capex de 51,8 M USD (yfinance, 2025). Número de acciones: 224,7 M con una dilución interanual del 30,7 % en 2025 (yfinance, 2025).
+- Deuda neta / EBITDA: N/D por EBITDA negativo de -109,1 M (yfinance, 2026-12-31).
+- Cobertura de intereses: N/D en 2025 (yfinance, 2026-12-31).
+- Vencimientos de deuda: N/D (requiere notas del informe anual SEC EDGAR).
+- Liquidez (current ratio): 30,69x con caja de 861,8 M y deuda total de 675,7 M (yfinance, 2026-12-31).
+- FCF 2025: -141,3 M con capex de 51,8 M (yfinance, 2026-12-31).
+- Dilución: nº de acciones pasó de 157,3 M en 2022 a 224,7 M en 2025, con una dilución interanual del 30,7 % en 2025 (yfinance, 2026-12-31).
 
 ## 4. Dividendo
-No paga dividendo y no cuenta con historial de pagos en Yahoo Finance (yfinance, 2026-12-31). Retención en origen: no aplica al no existir retribución al accionista (reglas, 2026-12-31).
+- Dividendos pagados: no paga dividendo (N/D historial de pagos en yfinance, 2026-12-31).
+- Payout sobre FCF: no aplica por ausencia de dividendo y FCF negativo de -141,3 M (yfinance, 2026-12-31).
+- Historial de recortes: sin historial (yfinance, 2026-12-31).
+- Retención en origen para residente en España: no aplica al no repartir dividendos (yfinance, 2026-12-31).
 
 ## 5. Mineras y petróleo
-AISC, posición en curva de costes, reservas y años de vida, producción vs guía y coberturas: N/D (requiere informe técnico S-K 1300 / 10-K). Sensibilidad del FCF a ±20 % de la materia prima: ESTIMACIÓN método lineal simple sobre margen operativo y capex actual (-141,3 M FCF base), resultando en variaciones aproximadas de ±25 M USD en el flujo de caja libre (yfinance, 2025).
+- AISC o lifting cost: N/D en los datos públicos estándar de yfinance (requiere informe técnico S-K 1300).
+- Reservas y años de vida: N/D en yfinance, consultar SEC EDGAR.
+- Producción vs guía: N/D en el paquete de datos actual.
+- Coberturas y sensibilidad del FCF: N/D, requiere modelos detallados de sensibilidad a precios del uranio.
+- Empresa minera de uranio y tierras raras, sujeta a alta ciclicidad en materias primas (yfinance, 2026-12-31).
 
 ## 6. Pre-beneficios (Oklo, NNE y similares)
-No aplica. La empresa cuenta con ingresos recurrentes declarados de 117,2 M USD en los últimos 12 meses, aunque mantiene pérdidas netas y flujo de caja operativo negativo (yfinance, 2026-12-31).
+- Caja e inversiones a corto plazo: 855,9 M (yfinance, 2026-12-31).
+- Quema de caja anual (CFO < 0): 54,7 M; quema trimestral: 13,7 M (calculado, 2026-12-31).
+- Años de autonomía: 15,7 años basados en la caja actual y la quema operativa (calculado, 2026-12-31).
+- Gasto operativo trimestral medio: 32,2 M (yfinance, 2026-12-31).
+- Hitos, licencias y contratos: N/D en yfinance, requiere revisión manual de filings SEC (yfinance, 2026-12-31).
 
 ## 7. Riesgos
-Sede en Estados Unidos (yfinance, 2026-12-31). Sin participación estatal directa relevante informada (sec edgar, 2026-12-31). Regulación estricta en el sector del uranio y tierras raras (Google News, 2026-12-28). Divisa de cotización USD (yfinance, 2026-12-31). Concentración de clientes: N/D (requiere informe anual). Litigios: N/D (requiere filings SEC). Transacciones de directivos recientes muestran compras y conversiones en julio y agosto de 2026 por directivos y altos cargos, sin ventas netas destacadas en el paquete (SEC EDGAR, 2026-11-03).
+- País y regulación: Estados Unidos, sector del uranio y tierras raras altamente regulado (yfinance, 2026-12-31).
+- Estado accionista y litigios: N/D en el paquete (yfinance, 2026-12-31).
+- Divisa: cotiza en USD, riesgo de tipo de cambio para inversor en euros (yfinance, 2026-12-31).
+- Concentración de clientes: N/D en yfinance (2026-12-31).
+- Transacciones de directivos: sin ventas recientes; compras en julio de 2026 por parte del CEO (967,9 k USD a 13,08 USD) y un director (50,8 k USD a 12,70 USD), además de adjudicaciones de acciones gratuitas (Stock Awards) en noviembre de 2026 (SEC EDGAR, 2026-12-31).
 
 ## 8. Técnico (solo momento de entrada)
-Precio de cierre 6,69 USD frente a SMA200 de 13,19 USD (-49,3 %) y SMA50 de 6,47 USD (+3,5 %) (calculado, 2026-12-29). Tendencia general bajista (calculado, 2026-12-29). RSI semanal en 35,5 (calculado, 2026-12-29). Soportes clave en 4,99 y 4,73 USD (calculado, 2026-12-29).
+- Media de 200 sesiones (SMA200): 13,19 USD; distancia -49,3 % (calculado, 2026-12-29).
+- Precio último cierre: 6,69 USD, con una tendencia bajista clara frente a la SMA200 (yfinance, 2026-12-29).
+- RSI semanal: 35,5 (calculado, 2026-12-29).
+- Soportes clave: mínimos de 4,99 / 4,73 USD (calculado, 2026-12-29).
+- Momento de entrada penalizado por la fuerte caída anual (-54,3 %) y la posición en el rango de 52 semanas (0,08) (yfinance, 2026-12-29).
 
 ## 9. Mi cartera
-Peso actual del 0,23 %, por debajo del límite de 8,0 % (cartera.json, 2026-12-31). El tema 'Nuclear / SMR / uranio' acumula un 10,80 % entre 5 posiciones (Oklo 3,8 %, BWX Technologies 3.56 %, Kazatomprom 2.17 %, Nano Nuclear 1.04 %, Energy Fuels 0.23 %) (cartera.json, 2026-12-31). Las posiciones especulativas en conjunto suman un 13,38 %, superando el límite máximo establecido del 12,0 % (cartera.json, 2026-12-31).
+- Peso actual en cartera: 0,23 %, cumpliendo el límite máximo del 8,0 % (cartera.json, 2026-12-31).
+- Exposición total al tema 'Nuclear / SMR / uranio': 10,80 % repartida en 5 posiciones, por debajo del límite del 12,0 % para activos especulativos (cartera.json, 2026-12-31).
+- Solapamiento con otras posiciones: Oklo (3,8 %), BWX Technologies (3,56 %), Kazatomprom (2,17 %), Nano Nuclear (1,04 %) y Energy Fuels (0,23 %) (cartera.json, 2026-12-31).
+- Bucket asignado: Plan / no especulativa de forma individual dentro de los límites (cartera.json, 2026-12-31).
 
 ## 10. Noticias
-Las noticias recientes destacan repuntes en las acciones de tierras raras y Energy Fuels impulsados por la escalada comercial entre EE. UU. y China, y las restricciones a la exportación del país asiático (Google News, 2026-12-28). Las noticias mejoran el sentimiento especulativo a corto plazo, pero no alteran los fundamentales operativos subyacentes ni la quema de caja (Google News, 2026-12-28).
+- Noticias recientes recogen un repunte de las acciones de tierras raras y de Energy Fuels debido al aumento de las tensiones comerciales entre Estados Unidos y China, así como posibles restricciones chinas a la exportación de minerales críticos (TradingView / Perfil, 2026-12-28).
+- Las noticias reflejan volatilidad por factores geopolíticos más que por cambios estructurales fundamentales en la compañía (Google News RSS, 2026-12-30).
+- No hay anuncios de contratos comerciales firmes transformacionales en los titulares recientes del paquete (Google News RSS, 2026-12-30).
 
 ## 11. Damodaran: P/S vs margen neto (3 líneas)
-P/S 12m de 15,00x y margen neto 12m de -100,0 % → múltiplo implícito N/D (yfinance, 2026-12-31). Mediana de los comparables del sector: N/D por dispersión de márgenes negativos (yfinance, 2026-12-31). Veredicto obligatorio: N/D ante la ausencia de beneficio neto positivo en el periodo de 12 meses (yfinance, 2026-12-31).
+- P/S 12m de 15,00x y margen neto 12m de -100,0% impiden calcular un múltiplo implícito válido (yfinance, 2026-12-31).
+- Mediana de los 5 comparables del sector no aplicable de forma directa por ausencia de márgenes netos positivos homogéneos (yfinance, 2026-12-31).
+- Veredicto obligatorio: N/D — sin beneficio neto positivo en 12 meses (yfinance, 2026-12-31).
 
 ## 🐂 Tesis alcista del panel (para que el Red Team la tumbe)
-- Fuerte posición de caja neta y liquidez con 861,8 M USD (yfinance, 2025).
-- Catalizadores macroeconómicos favorables por restricciones chinas a la exportación de tierras raras y uranio (Google News, 2026-12-28).
-- Consenso de analistas en 'strong_buy' con precio objetivo medio de 17,38 USD frente a cotización actual de 6,69 USD (yfinance, 2026-12-29).
+- - Posición de caja robusta de 855,9 M USD que otorga una autonomía de 15,7 años al ritmo de quema actual (yfinance, 2026-12-31).
+- - Catalizador geopolítico alcista por restricciones chinas a la exportación de tierras raras y uranio (TradingView, 2026-12-28).
+- - Insiders alineados con compras netas significativas del CEO en el año 2026 a precios superiores al nivel actual (SEC EDGAR, 2026-07-07).
+- - Exposición diversificada a la temática nuclear con un peso muy bajo en cartera (0,23 %), limitando el riesgo de capital (cartera.json, 2026-12-31).
 
 ## ❓ Datos que faltan
-- Desglose exacto de ingresos por segmento de negocio y país de destino (requiere informe anual SEC 10-K).
-- Calendario detallado de vencimientos de la deuda total (requiere notas de los estados financieros).
-- Costes de extracción (AISC) y estimación oficial de reservas bajo estándar S-K 1300.
-- Contratos firmes de suministro plurianual frente a cartas de intención con utilities.
+- Desglose exacto de ingresos por segmento de negocio y país de destino (informe anual 10-K).
+- Costes de extracción (AISC) por libra de uranio y reservas probadas bajo estándar S-K 1300.
+- Calendario detallado de vencimientos de la deuda total registrada en el último ejercicio.
+- Detalle de contratos comerciales firmados frente a cartas de intención no vinculantes.
 
 ---
 *Análisis automatizado con datos públicos gratuitos y un modelo de IA. Puede contener errores u omisiones. No es asesoramiento financiero personalizado.*
@@ -75,7 +116,7 @@ P/S 12m de 15,00x y margen neto 12m de -100,0 % → múltiplo implícito N/D (yf
 <summary><b>Paquete de datos completo (fuentes y fechas)</b></summary>
 
 # PAQUETE DE DATOS · Energy Fuels (UUUU)
-Generado: 2026-12-31 01:12 UTC · Precio de cierre: 2026-12-29 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2026-12-31 02:16 UTC · Precio de cierre: 2026-12-29 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -209,20 +250,20 @@ Fuente: Yahoo Finance vía yfinance (P/S trailing 12m y margen neto TTM), misma 
 **Lectura (3 líneas):** N/D — sin beneficio neto positivo en 12 meses: el P/S no se puede leer con el margen (P/S 15,00x, margen neto 12m -100,0 %).
 
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
+- [2026-12-30] Precio de acciones, noticias, cotización e historial de Clean Energy Fuels Corp. (WIQ.F) - Yahoo — Yahoo
+- [2026-12-30] USAR, MP, CRML, UUUU Head For 2026 Losses — Thailand Seeks Myanmar Mine Suspensions As China Weighs Export Curbs - TradingView — TradingView
 - [2026-12-29] Is Trending Stock Energy Fuels Inc (UUUU) a Buy Now? - Yahoo Finance — Yahoo Finance
 - [2026-12-28] Energy Fuels Stock Gains as Investors Weigh Risks of Chinese Export Restrictions - TradingView — TradingView
-- [2026-12-28] Las acciones de tierras raras suben hasta 8% en Wall Street ante la escalada comercial entre Trump y China - Perfil — Perfil
 - [2026-12-28] President Trump's Latest China Move Just Sent This Energy Stock Soaring - TradingView — TradingView
-- [2026-12-28] USAR, MP, UUUU Stocks Jump Overnight After Trump’s China Chip Move: Retail Traders Speculate Nvidia, Micron, Sandisk, Broadcom Could Back US Suppliers - Tradin… — TradingView
-- [2026-12-28] Energy Fuels Stock Price Forecast. Should You Buy UUUU? - StockInvest.us — StockInvest.us
+- [2026-12-28] Las acciones de tierras raras suben hasta 8% en Wall Street ante la escalada comercial entre Trump y China - Perfil — Perfil
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)
-- 2026-11-03 ·  · 0,00 acc · N/D $ · Director of Issuer
-- 2026-08-05 · Conversion or exchange at price 12.44 per share. · 50,0 k acc · 622,0 k $ · Senior Officer of Issuer
-- 2026-08-05 · Other at price 12.44 per share. · 14,4 k acc · 178,8 k $ · Senior Officer of Issuer
-- 2026-08-03 ·  · 0,00 acc · N/D $ · Senior Officer of Issuer
-- 2026-07-08 · Acquisition in the public market at price 12.70 per share. · 4,0 k acc · 50,8 k $ · Director of Issuer
-- 2026-07-07 · Acquisition in the public market at price 13.08 per share. · 74,0 k acc · 967,9 k $ · Senior Officer of Issuer
+- 2026-11-03 · Stock Award(Grant) at price 0.00 per share. · 2,1 k acc · 0,00 $ · Director
+- 2026-11-03 · Stock Award(Grant) at price 0.00 per share. · 14,1 k acc · 0,00 $ · Chief Executive Officer
+- 2026-08-04 · Stock Award(Grant) at price 0.00 per share. · 10,8 k acc · 0,00 $ · Officer
+- 2026-07-08 · Purchase at price 12.70 per share. · 4,0 k acc · 50,8 k $ · Director
+- 2026-07-07 · Purchase at price 13.08 per share. · 74,0 k acc · 967,9 k $ · Chief Executive Officer
+- 2026-06-29 · Stock Award(Grant) at price 0.00 per share. · 8,2 k acc · 0,00 $ · Officer
 
 ## 9. Avisos de datos
 - Todos los importes están en la moneda de la empresa salvo que se indique.

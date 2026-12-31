@@ -1,9 +1,16 @@
 [
  {
   "ticker": "NEM",
-  "titular": "Una mina de Newmont dejó de producir en Santa Cruz: qué se sabe sobre Eureka",
+  "titular": "Una mina de Newmont dejó de producir en Santa Cruz: qué se sabe sobre Eureka - Diario Nuevo Día",
   "fecha": "2026-12-29",
   "gravedad": "alta",
   "por_que": "Cese de producción en mina (Diario Nuevo Día, 2026-12-29)."
+ },
+ {
+  "ticker": "REP.MC",
+  "titular": "Repsol wants to sell a quarter of its fossil fuel projects - Energynews.pro",
+  "fecha": "2026-12-28",
+  "gravedad": "media",
+  "por_que": "Intención de desinversión masiva en combustibles fósiles (Energynews.pro, 2026-12-28)."
  }
 ]

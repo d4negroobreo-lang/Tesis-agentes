@@ -1,106 +1,103 @@
 # Rio Tinto (RIO) — Informe de tesis
-*Generado: 2026-12-31 01:02 UTC · Motor IA: Google Gemini (gemini-3.5-flash-lite) gratis · Datos: Yahoo Finance (cierre 2026-12-29), Google News RSS, SEC EDGAR*
+*Generado: 2026-12-31 02:08 UTC · Motor IA: Google Gemini (gemini-3.5-flash-lite) gratis · Datos: Yahoo Finance (cierre 2026-12-29), Google News RSS, SEC EDGAR*
 
 ## ⚖️ Veredicto
 ### ESPERAR
-- **Precio de entrada razonado:** **68,00 - 72,00 USD** — método: Descuento adicional sobre mínimos de 52 semanas (72,13 USD) exigiendo un margen de seguridad por contracción de múltiplos hacia su media histórica de EV/EBITDA (4,30x). · margen de seguridad: Insuficiente al precio actual (77,53 USD) debido a la tendencia bajista y al deterioro del FCF.
+- **Precio de entrada razonado:** **68,00 - 72,00 USD** — método: Descuento adicional sobre soporte de mínimos de 52 semanas y compresión del EV/EBITDA hacia su media histórica de 4,30x · margen de seguridad: Insuficiente con la valoración actual (EV/EBITDA +46% vs media) y la quema de FCF por capex elevado.
 - **Confianza:** alta · **Veredicto tras el ataque del Red Team:** herida
 
 ### 🔨 Red Team — intentos de tumbar la tesis
-- **El dividendo es una trampa mortal para el inversor: payout sobre flujo de caja libre del -136,6% en 2025 y un historial plagado de recortes (1994, 1999, 2004, 2007, 2010, 2016, 2020, 2022, 2023 y 2025). La rentabilidad del 7,9% es insostenible.** — yfinance, 2026-12-31
-- **Deterioro alarmante del balance: la deuda neta se ha disparado desde 6,46 B en 2022 hasta 16,61 B en 2025, elevando el ratio Deuda Neta / EBITDA de 0,25x a 0,71x, mientras el FCF se desploma desde 9,38 B a 4,50 B por un capex disparado a 12,34 B.** — yfinance/estados, 2026-12-31
-- **La valoración actual no es tan barata como pretende la tesis: el EV/EBITDA de 6,27x supera con creces su media de 5 años (4,30x) y el PER de 10,35x es un +23% superior a su media quinquenal (8,39x). Pagar múltiplos inflados sobre un ciclo bajista es un error.** — yfinance, 2026-12-31
-- **Tendencia técnica netamente bajista: cotiza a 77,53 USD, un -16,0% por debajo de su SMA200 (92,31) y a solo un +7,5% de sus mínimos de 52 semanas (72,13), sin soporte claro antes de la zona de mínimos anuales.** — yfinance, 2026-12-31
-- **Sobreexposición sectorial oculta en cartera: el tema 'Cobre' ya absorbe un 15,11% repartido entre Freeport (8,71%), Rio Tinto (3,29%) e Ivanhoe (3,11%), lo que vulnera una gestión prudente de riesgos por concentración.** — cartera.json, 2026-12-31
+- **Aumento masivo de la deuda neta y compresión del FCF** — La deuda neta aumentó un 136% hasta 16,61 B USD en 2025 frente a 7,03 B USD en 2024, mientras el FCF cayó a 4,50 B USD (yfinance, 2026-12-29).
+- **El dividendo actual no está cubierto por el flujo de caja libre** — El payout sobre FCF del último año es del -136,6% (yfinance, 2026-12-29), lo que obliga a endeudarse o quemar caja para sostener la rentabilidad del 7,9%.
+- **Múltiplos de valoración exigentes frente a su propia media histórica de 5 años** — El EV/EBITDA actual es de 6,27x frente a la media de 5 años de 4,30x (+46%) y el PER actual es 10,35x frente a 8,39x (+23%) (yfinance, 2026-12-29).
+- **El gasto de capital (Capex) se dispara absorbiendo la caja operativa** — El capex creció hasta 12,34 B USD en 2025 frente a 6,75 B USD en 2022, reduciendo drásticamente la conversión a FCF (yfinance, 2026-12-29).
+- **Tendencia técnica bajista estructural** — El precio cotiza a 77,53 USD, un 16,0% por debajo de su media de 200 sesiones (92,31 USD) y cerca de mínimos de 52 semanas (72,13 USD) (yfinance, 2026-12-29).
 
 ### 🚫 3 argumentos en contra
-1. 1) El payout sobre flujo de caja libre alcanza el -136,6% en 2025, evidenciando que el dividendo actual del 7,9% no se cubre con caja orgánica y depende de endeudamiento adicional (yfinance, 2026-12-31).
-2. 2) La deuda neta se ha triplicado desde 2022 (de 6,46 B a 16,61 B en 2025) a la par que el FCF libre se reduce a la mitad (4,50 B frente a 9,38 B), lastrado por un fuerte incremento del capex (12,34 B) (yfinance/estados, 2026-12-31).
-3. 3) Los múltiplos de valoración actuales (PER 10,35x y EV/EBITDA 6,27x) cotizan con primas de +23% y +46% frente a sus respectivas medias de los últimos 5 años (yfinance, 2026-12-31).
+1. 1) La deuda neta se disparó a 16,61 B USD en 2025 (deuda neta/EBITDA de 0,71x vs 0,31x en 2024) (yfinance, 2026-12-29).
+2. 2) El dividendo actual (yield 7,9%) es insostenible a corto plazo al registrar un payout sobre FCF del -136,6% (yfinance, 2026-12-29).
+3. 3) El EV/EBITDA de 6,27x está un 46% por encima de su media de 5 años (4,30x), a pesar de cotizar en tendencia técnica bajista (yfinance, 2026-12-29).
 
 ### 💥 Hecho que invalida la tesis
-Si la compañía recorta el dividendo por debajo de 3,50 USD por acción o si la deuda neta/EBITDA supera de forma sostenida el umbral de 1,0x en el siguiente ejercicio fiscal.
+Si el FCF anual de 2026 no supera los 8 B USD para cubrir holguramente el capex y el dividendo sin incrementar la deuda neta.
 
 ### 🔄 Qué cambiaría el veredicto
-Una estabilización del capex que permita recuperar un FCF superior a 8 B USD anuales, un giro técnico por encima de la SMA200 (92,31) y una reducción de la concentración en el tema cobre en la cartera.
+Una estabilización de la deuda neta por debajo de 8 B USD, una normalización del capex que recupere el FCF por encima de 8 B USD y una corrección del precio hacia la zona de soportes fuertes que comprima el EV/EBITDA hacia su media histórica.
 
 ## 1. Negocio
-- Ingresos por segmento/materia prima/país: N/D (requiere desglose en informe anual, yfinance 2026-12-31).
-- Margen bruto actual (2025): 57,4 %, inferior a la media de 5 años aproximada (~59 %) (yfinance/estados 2026-12-31).
-- Margen operativo actual (2025): 26,8 %, frente al pico de 34,9 % en 2022 y una media quinquenal descendente (yfinance/estados 2026-12-31).
-- Margen neto actual (2025): 17,3 %, por debajo del 22,3 % de 2022 (yfinance/estados 2026-12-31).
-- ROIC estimado (2025): 13,8 %, deteriorándose frente al 24,2 % de 2022 (yfinance/estados 2026-12-31).
-- Competidoras (margen operativo/neto): BHP (42,1% / 16,7%), VALE (24,4% / 1,0%), Freeport (28,6% / 13,0%) (yfinance 2026-12-31).
+- Ingresos por segmento, materia prima y país: N/D (requiere desglose geográfico y por producto del informe anual, yfinance 2026-12-29).
+- Márgenes a 5 años (2022-2025): margen bruto 61,7% a 57,4%, margen operativo 34,9% a 26,8%, margen neto 22,3% a 17,3% (yfinance, 2026-12-29).
+- ROIC estimado: 24,2% (2022), 18,3% (2023), 19,7% (2024), 13,8% (2025) (yfinance, 2026-12-29).
+- Comparativa con media de 5 años y competidoras (BHP, Vale, Freeport): los márgenes operativos de Rio Tinto (26,8%) se sitúan por debajo de BHP (42,1%) y Teck (37,1%), pero superan a Vale (24,4%); ROIC muestra una tendencia descendente reciente (yfinance, 2026-12-29).
 
 ## 2. Valoración
-- EV/EBITDA actual: 6,27x, superior a su media de 5 años (4,30x) pero por debajo de Freeport (9,08x) y Southern Copper (10,91x), aunque superior a VALE (1,84x) (yfinance 2026-12-31).
-- PER actual: 10,35x y forward 9,59x, frente a una media de 5 años de 8,39x (+23% más caro) (yfinance 2026-12-31).
-- P/FCF: 34,54x con una rentabilidad del FCF (FCF yield) de apenas el 2,9% (yfinance 2026-12-31).
-- Precio / valor contable (P/B): 1,90x, moderado frente a BHP (3,70x) y Freeport (3,42x) (yfinance 2026-12-31).
-- P/NAV en mineras: N/D (yfinance 2026-12-31).
-- Distancia a máximos de 52 semanas: -29,6% (máximo en 110,16 USD); distancia a mínimos: +7,5% (mínimo en 72,13 USD) (yfinance 2026-12-31).
+- EV/EBITDA actual de 6,27x frente a la media de 5 años de 4,30x (+46%); PER actual de 10,35x frente a la media de 5 años de 8,39x (+23%) (yfinance, 2026-12-29).
+- P/FCF actual de 34,54x con una rentabilidad del FCF (FCF yield) del 2,9% (yfinance, 2026-12-29).
+- Precio/valor contable (P/B): 1,90x; P/NAV: N/D (requiere NAV por proyecto no disponible en Yahoo) (yfinance, 2026-12-29).
+- Distancia a máximos de 52 semanas (-29,6%) y a mínimos (+7,5%), cotizando a 77,53 USD frente al rango de 72,13 a 110,16 USD (yfinance, 2026-12-29).
+- Comparación competidoras: BHP (PER 19,12x, EV/EBITDA 6,81x), Vale (PER 59,19x, EV/EBITDA 1,84x), Freeport (PER 21,02x, EV/EBITDA 9,08x) (yfinance, 2026-12-29).
 
 ## 3. Balance y caja
-- Deuda neta / EBITDA: 0,71x en 2025, incrementándose desde el 0,25x de 2022 debido al aumento de deuda a 23,52 B (yfinance/estados 2026-12-31).
-- Cobertura de intereses (EBIT/int): 8,97x en 2025, por debajo del pico de 11,01x en 2022 (yfinance/estados 2026-12-31).
-- Vencimientos de deuda: N/D (requiere notas del informe anual, SEC EDGAR 2026-12-31).
-- Liquidez (current ratio): 1,44x en 2025, contra 1,64x en 2022 (yfinance/estados 2026-12-31).
-- FCF decreciente: desde 9,38 B en 2022 hasta 4,50 B en 2025, lastrado por un capex creciente de 12,34 B (yfinance/estados 2026-12-31).
-- Dilución: prácticamente plana, con 1.638 millones de acciones en 2025 y una dilución interanual del 0,3% (yfinance/estados 2026-12-31).
+- Deuda neta / EBITDA: 0,71x en 2025 frente a 0,25x en 2022; la deuda neta aumentó hasta 16,61 B USD (yfinance, 2026-12-29).
+- Cobertura de intereses (EBIT/intereses): 8,97x en 2025, por debajo del 11,01x de 2022 (yfinance, 2026-12-29).
+- Vencimientos de deuda: N/D (requiere notas detalladas del informe anual) (yfinance, 2026-12-29).
+- Liquidez (current ratio): 1,44x en 2025 (yfinance, 2026-12-29).
+- FCF a 5 años decreciente desde 9,38 B (2022) hasta 4,50 B USD (2025); capex creciente hasta 12,34 B USD en 2025 (yfinance, 2026-12-29).
+- Dilución: acciones estables pasando de 1.629,6 M a 1.638,0 M (dilución interanual del 0,3% en 2025) (yfinance, 2026-12-29).
 
 ## 4. Dividendo
-- ¿Paga dividendo?: SÍ, con un DPS de los últimos 12 meses de 6,130 y una rentabilidad actual del 7,9% (yfinance 2026-12-31).
-- Historial y recortes: larga trayectoria con múltiples recortes detectados (>5% interanual) en 1994, 1999, 2004, 2007, 2010, 2016, 2020, 2022, 2023 y 2025 (yfinance 2026-12-31).
-- Payout: sobre beneficio -61,7% y sobre FCF -136,6% en el último año, evidenciando tensión para cubrir el dividendo con caja libre (yfinance/estados 2026-12-31).
-- Retención en origen para residente en España: Reino Unido: 0% según los tratados de la HMRC, sujeto a verificación del caso concreto (tabla de tratados 2026-12-31).
+- Rentabilidad por dividendo actual: 7,9% con un DPS de los últimos 12 meses de 6,130 USD (yfinance, 2026-12-29).
+- Payout sobre FCF del último año: -136,6% y payout sobre beneficio de -61,7% (yfinance, 2026-12-29).
+- Historial de recortes: múltiples recortes detectados en el histórico (ej. 2023, 2025), reflejando la naturaleza cíclica del dividendo ligado a resultados (yfinance, 2026-12-29).
+- Retención en origen para residente en España: Reino Unido aplica 0% de retención en origen (HMRC) (tabla de tratados, 2026-12-29).
 
 ## 5. Mineras y petróleo
-- AISC o lifting cost: N/D en las fuentes gratuitas utilizadas (yfinance 2026-12-31).
-- Posición en la curva de costes, reservas y años de vida: N/D, requiere informe anual detallado (SEC EDGAR 2026-12-31).
-- Producción vs guía: N/D en el paquete actual (Google News / yfinance 2026-12-31).
-- Coberturas: N/D (yfinance 2026-12-31).
-- Sensibilidad del FCF a +-20% de la materia prima: ESTIMACIÓN (método: lineal simple aplicando la variación del margen operativo histórico del paquete; N/D exacto sin desglose de costes unitarios) (yfinance/estados 2026-12-31).
+- AISC, lifting cost y posición en la curva de costes: N/D (requiere informes operativos específicos de la compañía) (yfinance, 2026-12-29).
+- Reservas y años de vida: N/D (no disponible en los datos básicos de yfinance) (yfinance, 2026-12-29).
+- Producción vs guía y coberturas: N/D (yfinance, 2026-12-29).
+- Sensibilidad del FCF a +-20% de la materia prima: N/D, sin método ni datos de sensibilidad aportados en el paquete (ESTIMACIÓN no válida sin datos base) (yfinance, 2026-12-29).
 
 ## 6. Pre-beneficios (Oklo, NNE y similares)
-No aplica: la empresa cuenta con beneficios positivos e ingresos significativos consolidados (yfinance/estados 2026-12-31).
+No aplica: la empresa tiene beneficios positivos e ingresos significativos de 57,64 B USD en 2025 (yfinance, 2026-12-29).
 
 ## 7. Riesgos
-- País sede: Reino Unido, con operaciones globales expuestas a jurisdicciones complejas como Australia y Mongolia (yfinance 2026-12-31).
-- Estado accionista: N/D en el paquete resumido (yfinance 2026-12-31).
-- Litigios y concentración de clientes: N/D en las fuentes del paquete (Google News 2026-12-31).
-- Ventas de directivos: sin ventas netas relevantes recientes; se registran compras menores de directivos en 2026 (47 y 53 acciones) y bloques sin importe neto declarado (SEC EDGAR 2026-12-31).
+- País sede: United Kingdom, con operaciones expuestas a jurisdicciones internacionales complejas como Australia y Mongolia (yfinance, 2026-12-29).
+- Estado accionista y regulación: riesgos regulatorios mineros y medioambientales globales (yfinance, 2026-12-29).
+- Divisa: exposición a la volatilidad del USD, AUD y GBP (yfinance, 2026-12-29).
+- Litigios y concentración de clientes: N/D en el paquete de datos actual (yfinance, 2026-12-29).
+- Transacciones de directivos: compras menores registradas en 2026 (ej. 47 y 53 acciones a 94,74 y 99,79 USD) y transacciones sin importe relevante en el periodo (SEC EDGAR, 2026-12-29).
 
 ## 8. Técnico (solo momento de entrada)
-- Media de 200 sesiones (SMA200): 92,31; precio actual a 77,53, situándose un -16,0% por debajo y marcando tendencia bajista (yfinance 2026-12-31).
-- RSI semanal: 39,0, reflejando debilidad técnica sin entrar todavía en territorio de extrema sobreventa (yfinance 2026-12-31).
-- Soportes clave: 73,85 y el mínimo de 52 semanas en 72,13 (yfinance 2026-12-31).
+- Media de 200 sesiones (SMA200): 92,31 USD; precio actual a 77,53 USD (-16,0% de distancia), indicando tendencia bajista (yfinance, 2026-12-29).
+- RSI semanal en 39,0, reflejando debilidad de momentum sin alcanzar zona de sobreventa extrema (yfinance, 2026-12-29).
+- Soportes clave identificados en 73,85 y 72,13 USD (mínimo de 52 semanas en 72,13 USD) (yfinance, 2026-12-29).
 
 ## 9. Mi cartera
-- Peso actual en cartera: 3,29%, cumpliendo el límite máximo del 8,0% (cartera.json 2026-12-31).
-- Solapamiento: el tema 'Cobre' acumula un 15,11% repartido en Freeport-McMoRan (8,71%), Rio Tinto (3,29%) y Ivanhoe Mines (3,11%) (cartera.json 2026-12-31).
-- Bucket especulativo: las especulativas suman un 13,38% frente al límite máximo conjunto del 12,0% (cartera.json 2026-12-31).
+- Peso actual en cartera: 3,29%, cumpliendo el límite máximo de regla de 8,0% (cartera.json, 2026-12-31).
+- Solapamiento por tema 'Cobre': acumula un 15,11% entre 3 posiciones (Freeport-McMoRan 8,71%, Rio Tinto 3.29%, Ivanhoe Mines 3,11%), superando el límite conjunto recomendado para especulativas si se agrupa, aunque el bucket de Rio Tinto es 'Mineras' y no 'especulativa' (cartera.json, 2026-12-31).
+- Las posiciones especulativas globales suman 13,38%, rebasando el límite del 12,0% en conjunto establecido por las reglas de cartera (cartera.json, 2026-12-31).
 
 ## 10. Noticias
-- Noticias recientes destacan la estrategia de expansión en cobre (objetivo 1 millón de toneladas en 2030 bajo la dirección de Simon Trott) y su posición en la nueva geografía minera del litio y cobre argentino (Google News RSS 2026-12-31).
-- Se menciona también la revisión al alza en la valoración de McEwen Copper (Google News RSS 2026-12-31).
-- Impacto en la tesis: no alteran el análisis fundamental actual, ratificando la transición hacia metales de transición energética (Google News RSS 2026-12-31).
+- Resumen de filings y noticias recientes: cobertura sobre previsiones de cotización y estacionalidad (Yahoo Finance, 2026-12-28; StockInvest, 2026-12-24).
+- Destaca la noticia sobre la valoración de McEwen Copper y el objetivo estratégico de Simon Trott de alcanzar 1 millón de toneladas de cobre en 2030 (Shale24, Briefs Finance, 2026-12-23).
+- Ninguna noticia reciente altera drásticamente la tesis fundamental a corto plazo, manteniendo el foco en la ejecución del plan de cobre (Google News RSS, 2026-12-29).
 
 ## 11. Damodaran: P/S vs margen neto (3 líneas)
-1) P/S 12m 2,01x ÷ margen neto 12m 19,6% = 10,26x de múltiplo implícito (yfinance 2026-12-31).
-2) Mediana de los 5 comparables del sector: 18,74x (yfinance 2026-12-31).
-3) Veredicto obligatorio: BARATA frente a la mediana sectorial (yfinance 2026-12-31).
+1) P/S 12m 2,01x ÷ margen neto 12m 19,6% = 10,26x de múltiplo implícito (yfinance, 2026-12-29).
+2) Mediana de 5 comparables del sector: 18,74x (yfinance, 2026-12-29).
+3) El múltiplo implícito está -45% frente a la mediana -> BARATA (yfinance, 2026-12-29).
 
 ## 🐂 Tesis alcista del panel (para que el Red Team la tumbe)
-- Atractiva rentabilidad por dividendo del 7,9% respaldada por un sólido historial de pagos (yfinance 2026-12-31).
-- Valoración atractiva bajo el método Damodaran, con un múltiplo implícito un -45% por debajo de la mediana de sus comparables (yfinance 2026-12-31).
-- Apuesta estratégica clara por los metales críticos de la transición energética, apuntando a 1 millón de toneladas de cobre en 2030 (Google News 2026-12-31).
-- Múltiplos de valoración moderados con un PER forward de 9,59x y un P/B de 1,90x (yfinance 2026-12-31).
+- Valoración atractiva según el método Damodaran, con un múltiplo implícito (P/S ÷ margen) de 10,26x frente a la mediana sectorial de 18,74x (yfinance, 2026-12-29).
+- Elevada rentabilidad por dividendo del 7,9% respaldada por flujos de caja operativos estables de 16,83 B USD en 2025 (yfinance, 2026-12-29).
+- Apuesta estratégica clara por el crecimiento en la producción de cobre, con objetivo de 1 millón de toneladas en 2030 (Shale24, 2026-12-23).
+- Sólidos ratios de liquidez con un current ratio de 1,44x y una cobertura de intereses de 8,97x a cierre de 2025 (yfinance, 2026-12-29).
 
 ## ❓ Datos que faltan
-- Desglose detallado de ingresos por segmento de materias primas y países (yfinance 2026-12-31).
-- Costes de extracción (AISC) y desglose de reservas y años de vida minera (SEC EDGAR 2026-12-31).
-- Calendario exacto de vencimientos de deuda a largo plazo (SEC EDGAR 2026-12-31).
-- NAV por proyecto para calcular la métrica P/NAV específica del sector minero (SEC EDGAR 2026-12-31).
+- Desglose geográfico detallado de los ingresos y por tipo de materia prima (yfinance, 2026-12-29).
+- Calendario exacto y cuantía de los vencimientos de deuda a largo plazo en las notas del informe anual (yfinance, 2026-12-29).
+- Métricas operativas clave como el AISC (Coste All-In Sustaining) y las reservas probadas de mineral (yfinance, 2026-12-29).
+- Cálculo actualizado del NAV por proyecto minero para refinar la valoración patrimonial (yfinance, 2026-12-29).
 
 ---
 *Análisis automatizado con datos públicos gratuitos y un modelo de IA. Puede contener errores u omisiones. No es asesoramiento financiero personalizado.*
@@ -109,7 +106,7 @@ No aplica: la empresa cuenta con beneficios positivos e ingresos significativos 
 <summary><b>Paquete de datos completo (fuentes y fechas)</b></summary>
 
 # PAQUETE DE DATOS · Rio Tinto (RIO)
-Generado: 2026-12-31 01:08 UTC · Precio de cierre: 2026-12-29 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2026-12-31 02:11 UTC · Precio de cierre: 2026-12-29 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -245,11 +242,11 @@ Fuente: Yahoo Finance vía yfinance (P/S trailing 12m y margen neto TTM), misma 
 
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
 - [2026-12-28] Gráfico de rentabilidades estacionales de Rio Tinto PLC (RIO1.DU) - Yahoo — Yahoo
-- [2026-12-25] La nueva geografía minera: BHP, Lundin, Rio Tinto y Glencore trazan la agenda del cobre argentino, y el litio suma jugadores de China, Francia y Corea - Shale24 — Shale24
 - [2026-12-24] Rio Tinto Stock Price Forecast. Should You Buy RIO.L? - StockInvest.us — StockInvest.us
 - [2026-12-24] Rio Tinto Plc (RIO) Stock Price and Data - Business Insider — Business Insider
 - [2026-12-24] Rio Tinto Raises Valuation Signal for McEwen Copper; Implies $9.40 per MUX Share - Briefs Finance — Briefs Finance
 - [2026-12-23] Simon Trott, de la granja familiar en Australia a conducir Rio Tinto: el plan para llegar a 1 millón de toneladas de cobre en 2030 - Shale24 — Shale24
+- [2026-12-23] Rio Tinto Group (RIO1.DE) Stock Price, News, Quote & History - Yahoo! Finance Canada — Yahoo! Finance Canada
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)
 - 2026-11-13 ·  · 0,00 acc · N/D $ · 

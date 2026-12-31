@@ -1,35 +1,35 @@
 {
  "red_team": [
   {
-   "ataque": "Inexistencia de métricas fundamentales y valoración ciega",
-   "evidencia": "PER trailing, EV/EBITDA, P/FCF y P/B son N/D (yfinance, 2026-12-31)."
+   "ataque": "Inexistencia total de estados financieros y valoración fundamental tradicional.",
+   "evidencia": "PER, EV/EBITDA, P/FCF y márgenes son N/D (yfinance, 2026-12-31)."
   },
   {
-   "ataque": "Riesgo técnico bajista severo",
-   "evidencia": "Precio en 1.648,74 frente a una SMA200 de 2.033,43 (-18,9 %, tendencia bajista) (calculado, 2026-12-31)."
+   "ataque": "Tendencia técnica bajista pronunciada cotizando muy por debajo de la media de 200 sesiones.",
+   "evidencia": "Precio a 1.643,63 frente a una SMA200 de 2.033,40 (-19,2%), con máximo a 52 semanas en 2.805,50 (-41,4%) (calculado, 2026-12-31)."
   },
   {
-   "ataque": "Vulnerabilidades tecnológicas y de seguridad en el ecosistema",
-   "evidencia": "Retirada de 400 millones de dólares en ether por Lido tras alerta de seguridad (CoinDesk, 2026-12-28) y necesidad de defensas cuánticas (BeInCrypto, 2026-12-29)."
+   "ataque": "Riesgos operativos y de seguridad en el ecosistema descentralizado que afectan a la confianza.",
+   "evidencia": "Lido retira de Launchnodes 400 millones de dólares en ether tras alerta de seguridad (CoinDesk, 2026-12-28)."
   },
   {
-   "ataque": "Exposición regulatoria global incierta",
-   "evidencia": "Exposición regulatoria global creciente en criptoactivos (FXStreet, 2026-12-30)."
+   "ataque": "Incumplimiento parcial de los límites de riesgo de la cartera en el conjunto de activos especulativos.",
+   "evidencia": "Las especulativas en conjunto suman 13,38%, superando el límite del 12,0% (cartera.json, 2026-12-31)."
   }
  ],
  "veredicto_tras_ataque": "herida",
  "sentencia": "ESPERAR",
  "precio_entrada": {
   "rango": "1.245,52 - 1.303,34",
-  "metodo": "Soportes clave identificados y mínimos de 52 semanas",
-  "margen_seguridad": "Distancia adicional a la baja desde el precio actual de 1.648,74 hasta los soportes de 1.303,34 (-20,9 %)"
+  "metodo": "Soportes clave identificados en los mínimos de 52 semanas y mínimos recientes",
+  "margen_seguridad": "Búsqueda de confirmación de suelo de mercado tras un descenso del -41,4% desde máximos"
  },
  "tres_argumentos_en_contra": [
-  "1) Tendencia técnica claramente bajista, cotizando un 18,9 % por debajo de la media de 200 sesiones (calculado, 2026-12-31).",
-  "2) Ausencia total de estados financieros tradicionales y múltiplos de valoración fundamentales (yfinance, 2026-12-31).",
-  "3) Incidentes de seguridad recurrentes y riesgos tecnológicos como la retirada masiva de fondos por Lido o la amenaza cuántica (CoinDesk, 2026-12-28; BeInCrypto, 2026-12-29)."
+  "1) Ausencia total de métricas financieras tradicionales (PER, FCF, EBITDA) que impiden calcular un valor intrínseco objetivo (yfinance, 2026-12-31).",
+  "2) Estructura de precios bajista a medio plazo con el activo un -19,2% por debajo de su SMA200 de 2.033,40 (calculado, 2026-12-31).",
+  "3) Exceso de riesgo agregado en la cartera al superar el conjunto de activos especulativos el límite del 12% (13,38% actual) (cartera.json, 2026-12-31)."
  ],
- "hecho_que_invalida_la_tesis": "Si el precio perfora el soporte clave y mínimo de 52 semanas situado en 1.245,52 (calculado, 2026-12-31).",
- "que_cambiaria_el_veredicto": "Una ruptura al alza de la SMA200 (2.033,43) acompañada de una estabilización regulatoria global y ausencia de alertas de seguridad críticas en el ecosistema.",
+ "hecho_que_invalida_la_tesis": "Si el precio de ETH-USD rompe a la baja el soporte crítico del mínimo de 52 semanas situado en 1.245,52 (calculado, 2026-12-31).",
+ "que_cambiaria_le_veredicto": "Una estabilización de la tendencia por encima de la media de 200 sesiones (2.033,40) y una reducción del peso total de los activos especulativos en cartera por debajo del 12%. Confianza: baja.",
  "confianza": "baja"
 }

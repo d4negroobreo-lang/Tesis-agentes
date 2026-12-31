@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · Energy Fuels (UUUU)
-Generado: 2026-12-31 01:12 UTC · Precio de cierre: 2026-12-29 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2026-12-31 02:16 UTC · Precio de cierre: 2026-12-29 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -133,20 +133,20 @@ Fuente: Yahoo Finance vía yfinance (P/S trailing 12m y margen neto TTM), misma 
 **Lectura (3 líneas):** N/D — sin beneficio neto positivo en 12 meses: el P/S no se puede leer con el margen (P/S 15,00x, margen neto 12m -100,0 %).
 
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
+- [2026-12-30] Precio de acciones, noticias, cotización e historial de Clean Energy Fuels Corp. (WIQ.F) - Yahoo — Yahoo
+- [2026-12-30] USAR, MP, CRML, UUUU Head For 2026 Losses — Thailand Seeks Myanmar Mine Suspensions As China Weighs Export Curbs - TradingView — TradingView
 - [2026-12-29] Is Trending Stock Energy Fuels Inc (UUUU) a Buy Now? - Yahoo Finance — Yahoo Finance
 - [2026-12-28] Energy Fuels Stock Gains as Investors Weigh Risks of Chinese Export Restrictions - TradingView — TradingView
-- [2026-12-28] Las acciones de tierras raras suben hasta 8% en Wall Street ante la escalada comercial entre Trump y China - Perfil — Perfil
 - [2026-12-28] President Trump's Latest China Move Just Sent This Energy Stock Soaring - TradingView — TradingView
-- [2026-12-28] USAR, MP, UUUU Stocks Jump Overnight After Trump’s China Chip Move: Retail Traders Speculate Nvidia, Micron, Sandisk, Broadcom Could Back US Suppliers - Tradin… — TradingView
-- [2026-12-28] Energy Fuels Stock Price Forecast. Should You Buy UUUU? - StockInvest.us — StockInvest.us
+- [2026-12-28] Las acciones de tierras raras suben hasta 8% en Wall Street ante la escalada comercial entre Trump y China - Perfil — Perfil
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)
-- 2026-11-03 ·  · 0,00 acc · N/D $ · Director of Issuer
-- 2026-08-05 · Conversion or exchange at price 12.44 per share. · 50,0 k acc · 622,0 k $ · Senior Officer of Issuer
-- 2026-08-05 · Other at price 12.44 per share. · 14,4 k acc · 178,8 k $ · Senior Officer of Issuer
-- 2026-08-03 ·  · 0,00 acc · N/D $ · Senior Officer of Issuer
-- 2026-07-08 · Acquisition in the public market at price 12.70 per share. · 4,0 k acc · 50,8 k $ · Director of Issuer
-- 2026-07-07 · Acquisition in the public market at price 13.08 per share. · 74,0 k acc · 967,9 k $ · Senior Officer of Issuer
+- 2026-11-03 · Stock Award(Grant) at price 0.00 per share. · 2,1 k acc · 0,00 $ · Director
+- 2026-11-03 · Stock Award(Grant) at price 0.00 per share. · 14,1 k acc · 0,00 $ · Chief Executive Officer
+- 2026-08-04 · Stock Award(Grant) at price 0.00 per share. · 10,8 k acc · 0,00 $ · Officer
+- 2026-07-08 · Purchase at price 12.70 per share. · 4,0 k acc · 50,8 k $ · Director
+- 2026-07-07 · Purchase at price 13.08 per share. · 74,0 k acc · 967,9 k $ · Chief Executive Officer
+- 2026-06-29 · Stock Award(Grant) at price 0.00 per share. · 8,2 k acc · 0,00 $ · Officer
 
 ## 9. Avisos de datos
 - Todos los importes están en la moneda de la empresa salvo que se indique.

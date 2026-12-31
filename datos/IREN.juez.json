@@ -1,39 +1,39 @@
 {
  "red_team": [
   {
-   "ataque": "Destrucción masiva de caja y quema de efectivo insostenible",
-   "evidencia": "El flujo de caja libre (FCF) en 2026 fue de -2,35 B USD, con un Capex desbocado de 4,45 B USD (yfinance, 2026-12-31)."
+   "ataque": "Destrucción de valor masiva por flujo de caja libre negativo y capex desbocado.",
+   "evidencia": "El FCF en 2026 fue de -2,35 B USD, impulsado por un capex de 4,45 B USD (yfinance, cierre 2026-12-31)."
   },
   {
-   "ataque": "Explosión de la deuda y riesgo de insolvencia operativa",
-   "evidencia": "La deuda neta / EBITDA se disparó hasta 16,24x en 2026 y la cobertura de intereses es negativa (-10,96x) (yfinance, 2026-12-31)."
+   "ataque": "Dilución brutal y confiscatoria del accionista para financiar la expansión.",
+   "evidencia": "El número de acciones pasó de 223,2 M a 316,1 M en 2026, un incremento interanual del 41,6 %, tras un 124,1 % en 2025 (yfinance, cierre 2026-12-31)."
   },
   {
-   "ataque": "Dilución masiva y confiscación de valor para el accionista actual",
-   "evidencia": "Las acciones pasaron de 223,2 M a 316,1 M en un año, registrando una dilución interanual del 41,6 % en 2026 tras el 124,1 % en 2025 (yfinance, 2026-12-31)."
+   "ataque": "Colapso operativo y de rentabilidad con pérdidas netas gigantescas.",
+   "evidencia": "El margen operativo cayó al -53,6 % y el margen neto al -99,4 %, con una pérdida neta de 702,6 M USD en 2026 (yfinance, cierre 2026-12-31)."
   },
   {
-   "ataque": "Colapso técnico con tendencia bajista estructural profunda",
-   "evidencia": "El precio cotiza a 14,12 USD, un -63,1 % por debajo de su SMA200 (38,23 USD) y a solo un 27,6 % de sus mínimos de 52 semanas (yfinance, 2026-12-29)."
+   "ataque": "Apalancamiento disparado y cobertura de intereses negativa.",
+   "evidencia": "La deuda neta / EBITDA se disparó a 16,24x en 2026 (frente a 1,89x en 2025) y la cobertura de intereses (EBIT/int.) fue de -10,96x (yfinance, cierre 2026-12-31)."
   },
   {
-   "ataque": "Incumplimiento de las reglas internas de riesgo por concentración temática",
-   "evidencia": "El tema 'Eléctricas + IA (USA)' ya acumula un 14,50 % en cartera, superando el límite conjunto del 12,0 % para valores especulativos (cartera.json, 2026-12-31)."
+   "ataque": "Sobreexposición sectorial en la cartera que incumbla los límites de riesgo.",
+   "evidencia": "El solapamiento en el tema 'Eléctricas + IA (USA)' alcanza el 14,5 %, superando el límite especulativo conjunto del 12,0 % (cartera.json, 2026-12-31)."
   }
  ],
  "veredicto_tras_ataque": "muerta",
  "sentencia": "DESCARTAR",
  "precio_entrada": {
   "rango": "no entrar",
-  "metodo": "La tesis ha muerto por quema extrema de caja, endeudamiento y ruptura de reglas de riesgo de la cartera.",
+  "metodo": "Tesis invalidada por quema masiva de caja, dilución extrema y vulneración de límites de riesgo de cartera.",
   "margen_seguridad": "N/D"
  },
  "tres_argumentos_en_contra": [
-  "1) El flujo de caja libre es brutalmente negativo (-2,35 B USD en 2026) impulsado por un Capex de 4,45 B USD (yfinance, 2026-12-31).",
-  "2) La estructura de capital se está desmoronando con una ratio de deuda neta sobre EBITDA de 16,24x y cobertura de intereses negativa de -10,96x (yfinance, 2026-12-31).",
-  "3) La dilución interanual del 41,6 % en 2026 destruye el valor por acción de manera recurrente tras el 124,1 % del ejercicio anterior (yfinance, 2026-12-31)."
+  "1) Flujo de caja libre profundamente negativo de -2,35 B USD en 2026 debido a un capex descontrolado de 4,45 B USD (yfinance, cierre 2026-12-31).",
+  "2) Dilución accionarial galopante del 41,6 % en 2026 que pulveriza la participación del inversor (yfinance, cierre 2026-12-31).",
+  "3) Incumplimiento de las reglas de riesgo de la cartera, con el tema 'Eléctricas + IA (USA)' al 14,5 %, rebasando el límite del 12,0 % para valores especulativos (cartera.json, 2026-12-31)."
  ],
- "hecho_que_invalida_la_tesis": "Si el FCF anual no se reduce a menos de -500 M USD en el próximo ejercicio fiscal o la empresa se ve obligada a realizar una ampliación de capital dilutiva adicional superior al 20 %.",
- "que_cambiaria_el_veredicto": "Un giro radical hacia la generación de flujo de caja operativo positivo real, una reestructuración creíble de la deuda que reduzca la ratio deuda neta/EBITDA por debajo de 3x, y la resolución de la saturación de la regla de riesgo conjunto en cartera.",
- "confianza": "alta"
+ "hecho_que_invalida_la_tesis": "Si el FCF anual vuelve a ser inferior a -1,0 B USD o la dilución de acciones supera un 20 % adicional sin alcanzar rentabilidad neta positiva.",
+ "que_cambiaria_el_veredicto": "Un cambio drástico hacia la disciplina de capital con un FCF positivo sostenido, cese de la dilución accionarial y reestructuración de la deuda que reduzca la deuda neta/EBITDA por debajo de 3,0x. Confianza: baja.",
+ "confianza": "baja"
 }

@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · Rio Tinto (RIO)
-Generado: 2026-12-31 01:08 UTC · Precio de cierre: 2026-12-29 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2026-12-31 02:11 UTC · Precio de cierre: 2026-12-29 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -135,11 +135,11 @@ Fuente: Yahoo Finance vía yfinance (P/S trailing 12m y margen neto TTM), misma 
 
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
 - [2026-12-28] Gráfico de rentabilidades estacionales de Rio Tinto PLC (RIO1.DU) - Yahoo — Yahoo
-- [2026-12-25] La nueva geografía minera: BHP, Lundin, Rio Tinto y Glencore trazan la agenda del cobre argentino, y el litio suma jugadores de China, Francia y Corea - Shale24 — Shale24
 - [2026-12-24] Rio Tinto Stock Price Forecast. Should You Buy RIO.L? - StockInvest.us — StockInvest.us
 - [2026-12-24] Rio Tinto Plc (RIO) Stock Price and Data - Business Insider — Business Insider
 - [2026-12-24] Rio Tinto Raises Valuation Signal for McEwen Copper; Implies $9.40 per MUX Share - Briefs Finance — Briefs Finance
 - [2026-12-23] Simon Trott, de la granja familiar en Australia a conducir Rio Tinto: el plan para llegar a 1 millón de toneladas de cobre en 2030 - Shale24 — Shale24
+- [2026-12-23] Rio Tinto Group (RIO1.DE) Stock Price, News, Quote & History - Yahoo! Finance Canada — Yahoo! Finance Canada
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)
 - 2026-11-13 ·  · 0,00 acc · N/D $ · 

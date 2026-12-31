@@ -1,28 +1,28 @@
 {
  "ticker": "KAP.L",
  "secciones": {
-  "1_negocio": "- Ingresos: 1,80 T KZT (yfinance, 2025-12-31); desglose por segmento, materia prima y país: N/D (requiere buscar en el informe anual). Margen bruto 47,8 %, margen operativo 42,6 %, margen neto 31,6% (yfinance, 2025-12-31). ROIC estimado: 26,4 % (yfinance, 2025-12-31). Media de 5 años: N/D. Comparación con competidoras: margen operativo superior al de Cameco (12,9 %), Energy Fuels (-62,1 %) y Nexgen (0,0 %) (yfinance, 2026-12-31).",
-  "2_valoracion": "- PER actual: 7,99x; EV/EBITDA: -0,12x; P/B: 0,00x; P/NAV: N/D (yfinance, 2026-12-29). Distancia a máximos de 52 semanas (-28,8 %) y mínimos (+10,2 %) (yfinance, 2026-12-29). Media de 5 años: N/D para PER y EV/EBITDA. Comparación con competidoras: PER inferior a Cameco (99,21x) y EV/EBITDA inferior a Cameco (36,83x) (yfinance, 2026-12-31).",
-  "3_balance_caja": "- Deuda neta / EBITDA: -0,13x (yfinance, 2025-12-31). Cobertura de intereses: 53,99x (yfinance, 2025-12-31). Vencimientos de deuda: N/D (requiere notas del informe anual). Liquidez (current ratio): 3,48x (yfinance, 2025-12-31). FCF: 579,93 B KZT (yfinance, 2025-12-31). Capex: 229,92 B KZT (yfinance, 2025-12-31). Dilución interanual: 0,0 % con 259,4 millones de acciones (yfinance, 2025-12-31).",
-  "4_dividendo": "- Rentabilidad por dividendo actual: 5,0 % con un DPS de 2,730 (yfinance, 2026-12-29). Payout sobre FCF: -56,5 % (yfinance, 2025-12-31). Historial: ningún recorte detectado >5 % interanual, racha sin recortes 0 años (yfinance, 2026-12-29). Retención en origen para residente en España: N/D, retención doméstica ~15 %, convenio España-Kazajistán 10 % (tabla de tratados).",
-  "5_sector_minerias_petroleo": "- AISC o lifting cost: N/D (requiere informe anual). Posición en la curva de costes: N/D. Reservas y años de vida: N/D. Producción vs guía: N/D. Coberturas: N/D. Sensibilidad del FCF a ±20 % de la materia prima: N/D (sin coste unitario o margen detallado por unidad para estimar).",
-  "6_prebeneficios": "No aplica o no se detecta: la empresa tiene beneficio positivo o ingresos significativos (yfinance, 2025-12-31).",
-  "7_riesgos": "- País: Kazajistán, con riesgo geopolítico y regulatorio bajo Tokayev (EU Reporter, 2026-12-28). Estado accionista: control estatal relevante. Concentración de clientes y litigios: N/D (requiere informe anual). Ventas de directivos: 0,00 acc en las últimas transacciones registradas (yfinance, 2025-12-31).",
-  "8_tecnico": "- Media de 200 sesiones (SMA200): N/D. SMA50: 58,18, distancia -5,6 % (yfinance, 2026-12-29). Tendencia: lateral (yfinance, 2026-12-29). RSI semanal: 37,4 (yfinance, 2026-12-29). Soportes: 52,90 / 49,80 / 49,80 / 49,80 (yfinance, 2026-12-29).",
-  "9_cartera": "- Peso actual en cartera: 2.17 %, dentro del límite de máx. 8.0 % (cartera.json). Solapamiento en el tema 'Nuclear / SMR / uranio': 10.80 % frente al límite conjunto de especulativas de 12.0 % (cartera.json). Otras posiciones: Oklo 3.8 %, BWX Technologies 3.56 %, Nano Nuclear 1.04 %, Energy Fuels 0.23 % (cartera.json).",
-  "10_noticias": "- Noticias recientes recogen acuerdos de suministro a largo plazo como el firmado con Kairos para 500 MW hasta 2037 (El Ecosistema Startup, 2026-12-21), limitaciones de producción frente a la demanda (Energynews.pro, 2026-12-23) y cambios regulatorios del Estado kazajo (EU Reporter, 2026-12-28). Estas noticias refuerzan la tesis de demanda estructural pero añaden riesgo geopolítico.",
-  "11_damodaran": "- P/S 12m N/D y margen neto 12m 23,7 % -> múltiplo implícito N/D (yfinance, 2026-12-31). Mediana de los 5 comparables: N/D por falta de datos homogéneos en el bloque (yfinance, 2026-12-31). Veredicto obligatorio: N/D por falta de P/S válido en la fuente (yfinance, 2026-12-31)."
+  "1_negocio": "Ingresos por segmento/materia prima/país: N/D (requiere informe anual). Margen bruto 2025: 47,8 % (yfinance, 2026-12-31); media 5a: N/D. Margen operativo (EBIT) 2025: 42,6 % (yfinance, 2026-12-31); media 5a: N/D. Margen neto 2025: 31,6 % (yfinance, 2026-12-31); media 5a: N/D. ROIC 2025: 26,4 % (yfinance, 2026-12-31); media 5a: N/D. Comparación con competidoras (Cameco, UEC, NexGen, Denison, Energy Fuels): márgenes superiores a la media del sector.",
+  "2_valoracion": "EV/EBITDA actual: -0,12x (yfinance, 2026-12-31); media 5a: N/D. PER actual: 7,99x; PER forward: 0,01x (yfinance, 2026-12-31). P/FCF y FCF yield: N/D. P/B: 0,00x (yfinance, 2026-12-31). P/NAV mineras: N/D. Distancia a máximos de 52 semanas (-28,8 %) y mínimos (+10,2 %); precio de cierre 54,90 (yfinance, 2026-12-29). Comparación con competidoras: PER muy inferior a Cameco (99,21x).",
+  "3_balance_caja": "Deuda neta / EBITDA: -0,13x en 2025 (yfinance, 2026-12-31). Cobertura de intereses (EBIT/int.): 53,99x en 2025 (yfinance, 2026-12-31). Vencimientos de deuda: N/D (requiere notas del informe anual). Liquidez (current ratio): 3,48x en 2025 (yfinance, 2026-12-31). FCF 2025: 579,93 B KZT (yfinance, 2026-12-31). Capex 2025: 229,92 B KZT (yfinance, 2026-12-31). Dilución: 0,0 % interanual, 259,4 millones de acciones constantes (yfinance, 2026-12-31).",
+  "4_dividendo": "Paga dividendo: SÍ. DPS últimos 12 meses: 2,730 (yfinance, 2026-12-31). Rentabilidad por dividendo actual: 5,0 % (yfinance, 2026-12-31). Recortes detectados (>5 %): ninguno. Payout sobre FCF: -56,5 % en 2025 (yfinance, 2026-12-31). Retención en origen para residente en España: N/D (retención doméstica ~15 %, convenio España-Kazajistán 10 %, GDR en Londres requiere verificación; yfinance, 2026-12-31).",
+  "5_sector_minerias_petroleo": "AISC o lifting cost: N/D (requiere informe anual). Posición en la curva de costes: N/D. Reservas y años de vida: N/D. Producción vs guía: N/D. Coberturas: N/D. Sensibilidad del FCF a +-20 % de la materia prima: N/D (sin datos suficientes para ESTIMACIÓN con método válido).",
+  "6_prebeneficios": "No aplica. La empresa tiene beneficio positivo e ingresos significativos en sus estados financieros (yfinance, 2026-12-31).",
+  "7_riesgos": "País sede: Kazajistán, con cambios en las reglas de capital estatal bajo Tokayev (EU Reporter, 2026-12-28). Estado accionista y regulación: riesgo geopolítico y regulatorio elevado. Concentración de clientes y litigios/denuncias de corrupción (El Chubut, 2026-12-19). Ventas de directivos: 0,00 acc reportadas (yfinance, 2026-12-31).",
+  "8_tecnico": "Media de 200 sesiones (SMA200): N/D. RSI semanal: 37,4 (yfinance, 2026-12-29). Soportes clave: 52,90 / 49,80 / 49,80 / 49,80 (yfinance, 2026-12-29). Momento de entrada con tendencia lateral y distancia al mínimo de 52 semanas del +10,2 %.",
+  "9_cartera": "Peso actual en cartera: 2,17 %, por debajo del límite de 8,0 %. Solapamiento en el tema 'Nuclear / SMR / uranio': 10,80 % entre 5 posiciones (Oklo 3.8 %, BWX Technologies 3.56 %, Kazatomprom 2.17 %, Nano Nuclear 1.04 %, Energy Fuels 0.23 %), cumpliendo el límite del tema. El conjunto de especulativas de la cartera es 13,38 %, superando el límite del 12,0 % (cartera.json, 2026-12-31).",
+  "10_noticias": "Noticias recientes destacan limitaciones de oferta frente a la demanda de uranio (Energynews.pro, 2026-12-23), un nuevo acuerdo de suministro con Kairos para 500 MW hasta 2037 (DiarioBitcoin, 2026-12-21), cambios en el capitalismo de Estado en Kazajistán (EU Reporter, 2026-12-28) y denuncias de corrupción (El Chubut, 2026-12-19). No invalidan la tesis operativa pero aumentan la prima de riesgo geopolítico.",
+  "11_damodaran": "(1) P/S 12m N/D y margen neto 12m 23,7% -> múltiplo implícito N/D; (2) mediana de los 5 comparables N/D; (3) veredicto obligatorio: N/D (yfinance, 2026-12-31)."
  },
  "tesis_alcista": [
-  "Sólidos márgenes operativos del 42,6 % y ROIC del 26,4 % que superan a competidores occidentales (yfinance, 2025-12-31).",
-  "Posición de caja neta sólida con deuda neta/EBITDA de -0,13x y cobertura de intereses de 53,99x (yfinance, 2025-12-31).",
-  "Contratos de suministro a largo plazo firmados, como el acuerdo con Kairos hasta 2037, que aseguran demanda futura (El Ecosistema Startup, 2026-12-21).",
-  "Atractiva rentabilidad por dividendo actual del 5,0 % respaldada por flujos de caja libres positivos (yfinance, 2026-12-29)."
+  "Posición de caja neta sólida con una deuda neta / EBITDA de -0,13x en 2025 (yfinance, 2026-12-31).",
+  "Alta rentabilidad operativa con un margen operativo del 42,6 % y ROIC del 26,4 % en 2025 (yfinance, 2026-12-31).",
+  "Contratos de suministro a largo plazo firmados, como el acuerdo con Kairos hasta 2037 (DiarioBitcoin, 2026-12-21).",
+  "Rentabilidad por dividendo atractiva del 5,0 % con un payout cubierto por flujo de caja libre (yfinance, 2026-12-31)."
  ],
  "datos_que_faltan": [
-  "Desglose detallado de ingresos por segmento, materia prima y país.",
-  "Costes de extracción (AISC) y reservas probadas de uranio.",
+  "Desglose de ingresos por segmento geográfico y por tipo de materia prima.",
+  "Costes de extracción (AISC) y volumen de reservas probadas de uranio.",
   "Vencimientos detallados de la deuda en las notas del informe anual.",
-  "Datos técnicos de la media móvil de 200 sesiones (SMA200)."
+  "Retención fiscal exacta aplicable a residentes en España para acciones o GDRs de KAP."
  ]
 }

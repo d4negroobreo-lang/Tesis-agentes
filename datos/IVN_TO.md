@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · Ivanhoe Mines (IVN.TO)
-Generado: 2026-12-31 01:08 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2026-12-31 02:12 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -124,12 +124,12 @@ Fuente: Yahoo Finance vía yfinance (P/S trailing 12m y margen neto TTM), misma 
 3) El múltiplo implícito está +193 % frente a la mediana → **CARA** (Damodaran: el P/S solo se lee junto al margen; sin ajustar por crecimiento).
 
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
-- [2026-12-29] Sherritt shares nearly double after US strikes Cuba - Mining.com — Mining.com
 - [2026-12-28] The big squeeze, train robberies and acid tests: Copper’s most popular stories of 2026 - Mining.com — Mining.com
 - [2026-12-27] (IVN) Stock Analysis and Trading Signals (IVN:CA) - Stock Traders Daily — Stock Traders Daily
 - [2026-12-26] La industria minera del cobre se enfrenta a un déficit de inversión de 332.000 millones de dólares. - Vietnam.vn — Vietnam.vn
 - [2026-12-25] The Loneliest Trade on Wall Street - Brownstone Research — Brownstone Research
 - [2026-12-24] Invertir en cobre desde España: acciones, ETFs, ETCs y riesgos - Rankia — Rankia
+- [2026-12-24] Ivanhoe Mines (IVN) Earnings Dates, Call Summary & Reports - TipRanks — TipRanks
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)
 - 2026-12-16 · Exercise of options at price 2.72 per share. · 90,0 k acc · 245,2 k $ · Director or Senior Officer of Insider or

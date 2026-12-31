@@ -1,72 +1,72 @@
 # Kazatomprom (KAP.L) — Informe de tesis
-*Generado: 2026-12-31 01:02 UTC · Motor IA: Google Gemini (gemini-3.5-flash-lite) gratis · Datos: Yahoo Finance (cierre 2026-12-29), Google News RSS, SEC EDGAR*
+*Generado: 2026-12-31 02:08 UTC · Motor IA: Google Gemini (gemini-3.5-flash-lite) gratis · Datos: Yahoo Finance (cierre 2026-12-29), Google News RSS, SEC EDGAR*
 
 ## ⚖️ Veredicto
 ### ESPERAR
-- **Precio de entrada razonado:** **45,00 - 49,80** — método: Soporte técnico clave de 52 semanas y mínimos recientes · margen de seguridad: Descuento adicional sobre el nivel de soporte de 49,80 (+10,2 % desde mínimos según yfinance, 2026-12-29)
-- **Confianza:** media · **Veredicto tras el ataque del Red Team:** herida
+- **Precio de entrada razonado:** **48,00 - 52,00** — método: Soporte técnico clave de 52 semanas en 49,80 y descuento adicional por riesgo jurisdiccional · margen de seguridad: Moderado, condicionado a la resolución de las dudas de gobierno corporativo
+- **Confianza:** baja · **Veredicto tras el ataque del Red Team:** herida
 
 ### 🔨 Red Team — intentos de tumbar la tesis
-- **Riesgo geopolítico y regulatorio en Kazajistán (cambios en el capitalismo de Estado bajo Tokayev)** — EU Reporter (2026-12-28)
-- **Denuncias recientes de corrupción en la principal productora mundial de uranio** — El Chubut (2026-12-19)
-- **Ausencia de datos clave de costes (AISC) y reservas en el paquete, lo que impide calcular la sostenibilidad real del margen** — N/D (Paquete de datos, 2026-12-31)
-- **Riesgo de doble capa e intermediación por cotizar mediante GDR en Londres con retenciones y fricciones fiscales complejas** — Tabla de tratados / yfinance (2026-12-31)
+- **Riesgo geopolítico y expropiación bajo el mandato de Tokayev** — EU Reporter, 2026-12-28
+- **Denuncias de corrupción en la principal productora de uranio del mundo** — El Chubut, 2026-12-19
+- **Inconsistencias y ausencia de datos críticos en múltiplos de valoración en plataformas públicas (EV negativo aparente por distorsiones de caja vs deuda o errores en yfinance)** — yfinance, 2026-12-31
+- **Exposición excesiva combinada al tema nuclear dentro de la cartera (10.80 %) y superación del límite de especulativas (13.38 % frente al 12.0 % permitido)** — cartera.json, 2026-12-31
 
 ### 🚫 3 argumentos en contra
-1. 1) El riesgo jurisdiccional y político en Kazajistán es elevado y no está totalmente reflejado en los múltiplos, con noticias recientes sobre cambios regulatorios y denuncias de corrupción (EU Reporter, 2026-12-28; El Chubut, 2026-12-19).
-2. 2) Falta de visibilidad sobre los costes de extracción (AISC) y las reservas probadas, lo que impide comprobar si los excepcionales márgenes operativos del 42,6 % son estructurales o coyunturales (yfinance, 2025-12-31).
-3. 3) La estructura de negociación mediante GDR en Londres expone al inversor europeo a riesgos de custodia, sanciones cruzadas o bloqueos regulatorios transfronterizos.
+1. 1) El riesgo jurisdiccional en Kazajistán y los cambios en las reglas del capitalismo de estado bajo Tokayev (EU Reporter, 2026-12-28).
+2. 2) La existencia de denuncias de corrupción que afectan directamente a la compañía (El Chubut, 2026-12-19).
+3. 3) El rebasamiento del límite conjunto de activos especulativos en cartera (13.38% vs 12.0% máximo) según cartera.json (cartera.json, 2026-12-31).
 
 ### 💥 Hecho que invalida la tesis
-Si el gobierno de Kazajistán implementa un nuevo impuesto extraordinario o expropiación parcial que reduzca el margen operativo por debajo del 25 % de forma sostenida.
+Si el gobierno de Kazajistán implementa cambios regulatorios o fiscales confiscatorios que reduzcan el margen operativo por debajo del 30% o limiten la libre repatriación de dividendos.
 
 ### 🔄 Qué cambiaría el veredicto
-Disponer de una auditoría clara de reservas y costes (AISC) que confirme la ventaja en la curva de costes frente a competidores occidentales, junto con una estabilización del riesgo regulatorio en Kazajistán.
+Una clarificación absoluta sobre las denuncias de corrupción, la estabilización de los límites de cartera de la regla de especulativas y una auditoría independiente de los datos financieros en yfinance.
 
 ## 1. Negocio
-- Ingresos: 1,80 T KZT (yfinance, 2025-12-31); desglose por segmento, materia prima y país: N/D (requiere buscar en el informe anual). Margen bruto 47,8 %, margen operativo 42,6 %, margen neto 31,6% (yfinance, 2025-12-31). ROIC estimado: 26,4 % (yfinance, 2025-12-31). Media de 5 años: N/D. Comparación con competidoras: margen operativo superior al de Cameco (12,9 %), Energy Fuels (-62,1 %) y Nexgen (0,0 %) (yfinance, 2026-12-31).
+Ingresos por segmento/materia prima/país: N/D (requiere informe anual). Margen bruto 2025: 47,8 % (yfinance, 2026-12-31); media 5a: N/D. Margen operativo (EBIT) 2025: 42,6 % (yfinance, 2026-12-31); media 5a: N/D. Margen neto 2025: 31,6 % (yfinance, 2026-12-31); media 5a: N/D. ROIC 2025: 26,4 % (yfinance, 2026-12-31); media 5a: N/D. Comparación con competidoras (Cameco, UEC, NexGen, Denison, Energy Fuels): márgenes superiores a la media del sector.
 
 ## 2. Valoración
-- PER actual: 7,99x; EV/EBITDA: -0,12x; P/B: 0,00x; P/NAV: N/D (yfinance, 2026-12-29). Distancia a máximos de 52 semanas (-28,8 %) y mínimos (+10,2 %) (yfinance, 2026-12-29). Media de 5 años: N/D para PER y EV/EBITDA. Comparación con competidoras: PER inferior a Cameco (99,21x) y EV/EBITDA inferior a Cameco (36,83x) (yfinance, 2026-12-31).
+EV/EBITDA actual: -0,12x (yfinance, 2026-12-31); media 5a: N/D. PER actual: 7,99x; PER forward: 0,01x (yfinance, 2026-12-31). P/FCF y FCF yield: N/D. P/B: 0,00x (yfinance, 2026-12-31). P/NAV mineras: N/D. Distancia a máximos de 52 semanas (-28,8 %) y mínimos (+10,2 %); precio de cierre 54,90 (yfinance, 2026-12-29). Comparación con competidoras: PER muy inferior a Cameco (99,21x).
 
 ## 3. Balance y caja
-- Deuda neta / EBITDA: -0,13x (yfinance, 2025-12-31). Cobertura de intereses: 53,99x (yfinance, 2025-12-31). Vencimientos de deuda: N/D (requiere notas del informe anual). Liquidez (current ratio): 3,48x (yfinance, 2025-12-31). FCF: 579,93 B KZT (yfinance, 2025-12-31). Capex: 229,92 B KZT (yfinance, 2025-12-31). Dilución interanual: 0,0 % con 259,4 millones de acciones (yfinance, 2025-12-31).
+Deuda neta / EBITDA: -0,13x en 2025 (yfinance, 2026-12-31). Cobertura de intereses (EBIT/int.): 53,99x en 2025 (yfinance, 2026-12-31). Vencimientos de deuda: N/D (requiere notas del informe anual). Liquidez (current ratio): 3,48x en 2025 (yfinance, 2026-12-31). FCF 2025: 579,93 B KZT (yfinance, 2026-12-31). Capex 2025: 229,92 B KZT (yfinance, 2026-12-31). Dilución: 0,0 % interanual, 259,4 millones de acciones constantes (yfinance, 2026-12-31).
 
 ## 4. Dividendo
-- Rentabilidad por dividendo actual: 5,0 % con un DPS de 2,730 (yfinance, 2026-12-29). Payout sobre FCF: -56,5 % (yfinance, 2025-12-31). Historial: ningún recorte detectado >5 % interanual, racha sin recortes 0 años (yfinance, 2026-12-29). Retención en origen para residente en España: N/D, retención doméstica ~15 %, convenio España-Kazajistán 10 % (tabla de tratados).
+Paga dividendo: SÍ. DPS últimos 12 meses: 2,730 (yfinance, 2026-12-31). Rentabilidad por dividendo actual: 5,0 % (yfinance, 2026-12-31). Recortes detectados (>5 %): ninguno. Payout sobre FCF: -56,5 % en 2025 (yfinance, 2026-12-31). Retención en origen para residente en España: N/D (retención doméstica ~15 %, convenio España-Kazajistán 10 %, GDR en Londres requiere verificación; yfinance, 2026-12-31).
 
 ## 5. Mineras y petróleo
-- AISC o lifting cost: N/D (requiere informe anual). Posición en la curva de costes: N/D. Reservas y años de vida: N/D. Producción vs guía: N/D. Coberturas: N/D. Sensibilidad del FCF a ±20 % de la materia prima: N/D (sin coste unitario o margen detallado por unidad para estimar).
+AISC o lifting cost: N/D (requiere informe anual). Posición en la curva de costes: N/D. Reservas y años de vida: N/D. Producción vs guía: N/D. Coberturas: N/D. Sensibilidad del FCF a +-20 % de la materia prima: N/D (sin datos suficientes para ESTIMACIÓN con método válido).
 
 ## 6. Pre-beneficios (Oklo, NNE y similares)
-No aplica o no se detecta: la empresa tiene beneficio positivo o ingresos significativos (yfinance, 2025-12-31).
+No aplica. La empresa tiene beneficio positivo e ingresos significativos en sus estados financieros (yfinance, 2026-12-31).
 
 ## 7. Riesgos
-- País: Kazajistán, con riesgo geopolítico y regulatorio bajo Tokayev (EU Reporter, 2026-12-28). Estado accionista: control estatal relevante. Concentración de clientes y litigios: N/D (requiere informe anual). Ventas de directivos: 0,00 acc en las últimas transacciones registradas (yfinance, 2025-12-31).
+País sede: Kazajistán, con cambios en las reglas de capital estatal bajo Tokayev (EU Reporter, 2026-12-28). Estado accionista y regulación: riesgo geopolítico y regulatorio elevado. Concentración de clientes y litigios/denuncias de corrupción (El Chubut, 2026-12-19). Ventas de directivos: 0,00 acc reportadas (yfinance, 2026-12-31).
 
 ## 8. Técnico (solo momento de entrada)
-- Media de 200 sesiones (SMA200): N/D. SMA50: 58,18, distancia -5,6 % (yfinance, 2026-12-29). Tendencia: lateral (yfinance, 2026-12-29). RSI semanal: 37,4 (yfinance, 2026-12-29). Soportes: 52,90 / 49,80 / 49,80 / 49,80 (yfinance, 2026-12-29).
+Media de 200 sesiones (SMA200): N/D. RSI semanal: 37,4 (yfinance, 2026-12-29). Soportes clave: 52,90 / 49,80 / 49,80 / 49,80 (yfinance, 2026-12-29). Momento de entrada con tendencia lateral y distancia al mínimo de 52 semanas del +10,2 %.
 
 ## 9. Mi cartera
-- Peso actual en cartera: 2.17 %, dentro del límite de máx. 8.0 % (cartera.json). Solapamiento en el tema 'Nuclear / SMR / uranio': 10.80 % frente al límite conjunto de especulativas de 12.0 % (cartera.json). Otras posiciones: Oklo 3.8 %, BWX Technologies 3.56 %, Nano Nuclear 1.04 %, Energy Fuels 0.23 % (cartera.json).
+Peso actual en cartera: 2,17 %, por debajo del límite de 8,0 %. Solapamiento en el tema 'Nuclear / SMR / uranio': 10,80 % entre 5 posiciones (Oklo 3.8 %, BWX Technologies 3.56 %, Kazatomprom 2.17 %, Nano Nuclear 1.04 %, Energy Fuels 0.23 %), cumpliendo el límite del tema. El conjunto de especulativas de la cartera es 13,38 %, superando el límite del 12,0 % (cartera.json, 2026-12-31).
 
 ## 10. Noticias
-- Noticias recientes recogen acuerdos de suministro a largo plazo como el firmado con Kairos para 500 MW hasta 2037 (El Ecosistema Startup, 2026-12-21), limitaciones de producción frente a la demanda (Energynews.pro, 2026-12-23) y cambios regulatorios del Estado kazajo (EU Reporter, 2026-12-28). Estas noticias refuerzan la tesis de demanda estructural pero añaden riesgo geopolítico.
+Noticias recientes destacan limitaciones de oferta frente a la demanda de uranio (Energynews.pro, 2026-12-23), un nuevo acuerdo de suministro con Kairos para 500 MW hasta 2037 (DiarioBitcoin, 2026-12-21), cambios en el capitalismo de Estado en Kazajistán (EU Reporter, 2026-12-28) y denuncias de corrupción (El Chubut, 2026-12-19). No invalidan la tesis operativa pero aumentan la prima de riesgo geopolítico.
 
 ## 11. Damodaran: P/S vs margen neto (3 líneas)
-- P/S 12m N/D y margen neto 12m 23,7 % -> múltiplo implícito N/D (yfinance, 2026-12-31). Mediana de los 5 comparables: N/D por falta de datos homogéneos en el bloque (yfinance, 2026-12-31). Veredicto obligatorio: N/D por falta de P/S válido en la fuente (yfinance, 2026-12-31).
+(1) P/S 12m N/D y margen neto 12m 23,7% -> múltiplo implícito N/D; (2) mediana de los 5 comparables N/D; (3) veredicto obligatorio: N/D (yfinance, 2026-12-31).
 
 ## 🐂 Tesis alcista del panel (para que el Red Team la tumbe)
-- Sólidos márgenes operativos del 42,6 % y ROIC del 26,4 % que superan a competidores occidentales (yfinance, 2025-12-31).
-- Posición de caja neta sólida con deuda neta/EBITDA de -0,13x y cobertura de intereses de 53,99x (yfinance, 2025-12-31).
-- Contratos de suministro a largo plazo firmados, como el acuerdo con Kairos hasta 2037, que aseguran demanda futura (El Ecosistema Startup, 2026-12-21).
-- Atractiva rentabilidad por dividendo actual del 5,0 % respaldada por flujos de caja libres positivos (yfinance, 2026-12-29).
+- Posición de caja neta sólida con una deuda neta / EBITDA de -0,13x en 2025 (yfinance, 2026-12-31).
+- Alta rentabilidad operativa con un margen operativo del 42,6 % y ROIC del 26,4 % en 2025 (yfinance, 2026-12-31).
+- Contratos de suministro a largo plazo firmados, como el acuerdo con Kairos hasta 2037 (DiarioBitcoin, 2026-12-21).
+- Rentabilidad por dividendo atractiva del 5,0 % con un payout cubierto por flujo de caja libre (yfinance, 2026-12-31).
 
 ## ❓ Datos que faltan
-- Desglose detallado de ingresos por segmento, materia prima y país.
-- Costes de extracción (AISC) y reservas probadas de uranio.
+- Desglose de ingresos por segmento geográfico y por tipo de materia prima.
+- Costes de extracción (AISC) y volumen de reservas probadas de uranio.
 - Vencimientos detallados de la deuda en las notas del informe anual.
-- Datos técnicos de la media móvil de 200 sesiones (SMA200).
+- Retención fiscal exacta aplicable a residentes en España para acciones o GDRs de KAP.
 
 ---
 *Análisis automatizado con datos públicos gratuitos y un modelo de IA. Puede contener errores u omisiones. No es asesoramiento financiero personalizado.*
@@ -75,7 +75,7 @@ No aplica o no se detecta: la empresa tiene beneficio positivo o ingresos signif
 <summary><b>Paquete de datos completo (fuentes y fechas)</b></summary>
 
 # PAQUETE DE DATOS · Kazatomprom (KAP.L)
-Generado: 2026-12-31 01:10 UTC · Precio de cierre: 2026-12-29 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2026-12-31 02:14 UTC · Precio de cierre: 2026-12-29 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -209,10 +209,10 @@ Fuente: Yahoo Finance vía yfinance (P/S trailing 12m y margen neto TTM), misma 
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
 - [2026-12-28] Power without immunity - how is Tokayev changing the rules of state capitalism in Kazakhstan? - EU Reporter — EU Reporter
 - [2026-12-23] Kazatomprom y Cameco afrontan limitaciones ante la demanda de uranio - Energynews.pro — Energynews.pro
+- [2026-12-22] Kazatomprom (LSE:KAP) Stock May Still Look Reasonable On Fresh Uranium Supply Deal - Simply Wall St — Simply Wall St
 - [2026-12-21] Kairos asegura uranio de Kazajistán para 500 MW hasta 2037 - El Ecosistema Startup — El Ecosistema Startup
 - [2026-12-21] Kairos asegura uranio de Kazajistán para sus primeros 500 MW hasta 2037 - DiarioBitcoin — DiarioBitcoin
 - [2026-12-19] Denuncias de corrupción en la más importante empresa productora y exportadora de uranio del mundo - El Chubut — El Chubut
-- [2026-12-18] Denuncian a gerente General de Nucleoeléctrica por compra de uranio con presunto direccionamiento, por 257 millones dólares - Últimas Noticias: El Chubut - www… — www.examedia.com.ar
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)
 - 2025-12-31 ·  · 0,00 acc · N/D $ · 

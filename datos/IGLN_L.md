@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · Oro físico (ETC iShares) (IGLN.L)
-Generado: 2026-12-31 01:03 UTC · Precio de cierre: 2026-12-29 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2026-12-31 02:09 UTC · Precio de cierre: 2026-12-29 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -82,11 +82,11 @@ Sin comparables asignados (ETF, cripto o empresa sin pares claros). N/D.
 
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
 - [2026-12-30] Daily Trading Flash: 10 most-traded shares 30 December 2026 - Interactive Investor — Interactive Investor
+- [2026-12-29] The most popular funds of 2026 - Interactive Investor — Interactive Investor
 - [2026-12-28] 1 golden ETF I’m buying for my Stocks and Shares ISA in 2027 - Yahoo Finance UK — Yahoo Finance UK
 - [2026-12-28] UBS Bloomberg Commodity CMCI SF UCITS ETF (Acc) EUR-Hedged | IE00BYYLVJ24 | A2DQ70 - extraETF — extraETF
 - [2026-12-27] Cómo invertir en oro en 2027: 5 formas, costes y dónde comprarlo desde España - Rankia — Rankia
 - [2026-12-25] Mejores Brókers para Invertir en Materias Primas desde España (2026) - Rankia — Rankia
-- [2026-12-25] Mejores ETFs de materias primas 2026 para invertir - Rankia — Rankia
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)
 N/D (sin transacciones recientes de directivos en Yahoo Finance)

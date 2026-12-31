@@ -1,39 +1,39 @@
 {
  "red_team": [
   {
-   "ataque": "Valoración astronómica y desconectada de la realidad",
-   "evidencia": "PER actual de 98,50x frente a su media de 5 años de 50,58x (yfinance, 2026-12-29)"
+   "ataque": "Valoración desorbitada frente a la media histórica y fundamentales pobres",
+   "evidencia": "PER actual de 98,50x frente a la media de 5 años de 50,58x; EV/EBITDA de 43,76x (yfinance y calculado, 2026-12-29)."
   },
   {
-   "ataque": "Destrucción continua de caja a pesar del beneficio contable",
-   "evidencia": "Flujo de caja libre (FCF) negativo de -13,3 M en 2025 y de -6,4 M en 2024 (yfinance, 2026-12-31)"
+   "ataque": "Destrucción recurrente de caja y FCF negativo masivo",
+   "evidencia": "FCF negativo sistemático, alcanzando -13,3 M en 2025 debido a un capex elevado de 9,9 M (estados anuales, 2026-12-31)."
   },
   {
-   "ataque": "Dilución masiva y recurrente de los accionistas actuales",
-   "evidencia": "Número de acciones creció de 344,5 M a 439,0 M, con dilución del 11,2 % en 2025 y 14,6 % en 2024 (yfinance, 2026-12-31)"
+   "ataque": "Dilución masiva y constante de los accionistas actuales",
+   "evidencia": "Las acciones aumentaron de 344,5 M en 2022 a 439,0 M en 2025, con diluciones interanuales del 14,6 % y 11,2 % (estados anuales, 2026-12-31)."
   },
   {
-   "ataque": "Peligrosa iliquidez a corto plazo en el balance",
-   "evidencia": "Ratio de liquidez (current ratio) de 0,75x en 2025, indicando que el activo corriente no cubre las deudas a corto (yfinance, 2026-12-31)"
+   "ataque": "Problemas graves de liquidez a corto plazo",
+   "evidencia": "Ratio de liquidez (current ratio) de 0,75x en 2025, lo que indica que los pasivos a corto plazo superan a los activos líquidos (estados anuales, 2026-12-31)."
   },
   {
-   "ataque": "Incumplimiento grave de los límites de riesgo de la cartera en activos especulativos",
-   "evidencia": "El bucket especulativo acumula un 13,38 % superando el límite conjunto del 12,0% (cartera.json, 2026-12-31)"
+   "ataque": "Incumplimiento de las reglas internas de riesgo de la cartera por exceso de especulación",
+   "evidencia": "Las empresas especulativas suman un 13,38 %, superando el límite conjunto del 12,0 % (cartera.json, 2026-12-31)."
   }
  ],
  "veredicto_tras_ataque": "muerta",
  "sentencia": "DESCARTAR",
  "precio_entrada": {
   "rango": "no entrar",
-  "metodo": "Tesis invalidada por quema crónica de caja, dilución inaceptable y violación de límites de cartera.",
+  "metodo": "La tesis no sobrevive al análisis crítico debido a la destrucción de FCF, dilución, baja liquidez y valoración excesiva. El bucket especulativo ya excede el límite permitido.",
   "margen_seguridad": "N/D"
  },
  "tres_argumentos_en_contra": [
-  "1) El PER de 98,50x duplica la media histórica de 5 años (50,58x) sin justificación en crecimiento de ingresos (yfinance, 2026-12-29).",
-  "2) Dilución interanual inaceptable superior al 11% anual, exprimiendo al accionista minoritario (yfinance, 2026-12-31).",
-  "3) FCF persistentemente negativo (-13,3 M en 2025) que contradice la supuesta recuperación operativa (yfinance, 2026-12-31)."
+  "1) Valoración extrema con un PER de 98,50x y EV/EBITDA de 43,76x, muy por encima de sus medias históricas (yfinance y calculado, 2026-12-29).",
+  "2) Flujo de caja libre crónicamente negativo (-13,3 M en 2025) impulsado por un elevado capex (estados anuales, 2026-12-31).",
+  "3) Dilución severa y continuada del accionista, con un incremento de acciones de 344,5 M a 439,0 M entre 2022 y 2025 (estados anuales, 2026-12-31)."
  ],
- "hecho_que_invalida_la_tesis": "Si el FCF anual vuelve a ser negativo o la dilución de acciones supera otro 5% en el próximo ejercicio trimestral.",
- "que_cambiaria_el_veredicto": "Generación sostenida de FCF positivo durante al menos 2 años, cese absoluto de emisiones de acciones dilutivas y normalización de múltiplos por debajo de 15x EV/EBITDA. Confianza: baja.",
- "confianza": "baja"
+ "hecho_que_invalida_la_tesis": "Si el FCF anual en 2026 no alcanza un valor positivo superior a 5 M y la dilución de acciones supera el 5 % adicional.",
+ "que_cambiaria_el_veredicto": "Generación sostenida de FCF positivo durante al menos 2 años consecutivos, cese de la dilución de acciones, mejora de la liquidez por encima de 1,0x y una corrección drástica de la valoración hasta múltiplos razonables.",
+ "confianza": "alta"
 }

@@ -1,103 +1,102 @@
 # Nvidia (NVDA) — Informe de tesis
-*Generado: 2026-12-31 01:02 UTC · Motor IA: Google Gemini (gemini-3.5-flash-lite) gratis · Datos: Yahoo Finance (cierre 2026-12-29), Google News RSS, SEC EDGAR*
+*Generado: 2026-12-31 02:08 UTC · Motor IA: Google Gemini (gemini-3.5-flash-lite) gratis · Datos: Yahoo Finance (cierre 2026-12-29), Google News RSS, SEC EDGAR*
 
 ## ⚖️ Veredicto
 ### ESPERAR
-- **Precio de entrada razonado:** **118,25 USD - 125,00 USD** — método: Soporte clave de mínimos de 52 semanas y margen adicional de seguridad ante la tendencia bajista actual. · margen de seguridad: Alto respecto al PER forward de 8,21x, pero condicionado por la volatilidad técnica y riesgo regulatorio en China.
+- **Precio de entrada razonado:** **118,25 - 125,00 USD** — método: Soporte técnico de mínimos de 52 semanas (118,25 USD) con un pequeño margen de aproximación (yfinance, 2026-12-29). · margen de seguridad: Descuento adicional sobre el precio actual (140,11 USD) buscando capitulación técnica antes de validar la entrada.
 - **Confianza:** media · **Veredicto tras el ataque del Red Team:** herida
 
 ### 🔨 Red Team — intentos de tumbar la tesis
-- **Desaceleración de la demanda y cancelaciones de distribuidores reportadas recientemente.** — Nvidia Stock Is Still Down 25% in 2026, and Now Its Distributors Are Seeing Cancellations (Yahoo Finance, 2026-12-30).
-- **Riesgo geopolítico severo con restricciones y prohibiciones de venta de chips de IA avanzados en China.** — Prediction: Here's Where Nvidia Stock Will Be at the End of 2028 If Its Best AI Chips Stay Off-Limits to China (Nasdaq, 2026-12-30).
-- **Tendencia técnica bajista profunda con el precio cotizando un 28,9 % por debajo de su media móvil de 200 sesiones.** — Media 200 sesiones (SMA200): 197,16 frente a cierre de 140,11 (yfinance, 2026-12-29).
-- **Presión competitiva y de clientes clave como Amazon subiendo los precios de sus chips frente a los propios.** — Amazon sube el precio de los chips de Nvidia, pero no el de los suyos (Investing.com España, 2026-12-30).
+- **Desplome técnico y tendencia bajista profunda: el precio cotiza un -28,9 % por debajo de su SMA200 (197,16 USD) y un -42,3 % desde sus máximos de 52 semanas (242,98 USD), con un RSI semanal en 36,4 reflejando presión vendedora continuada (yfinance, 2026-12-29).** — Precio de cierre 140,11 USD frente a SMA200 de 197,16 USD y máximo de 242,98 USD (yfinance, 2026-12-29).
+- **Riesgo geopolítico severo y restricciones comerciales: las ventas en China se enfrentan a vetos regulatorios y restricciones de exportación de chips avanzados, además de contramedidas de clientes como Amazon elevando precios de sus propios chips (Google News RSS, 2026-12-30).** — Noticias recientes recogen problemas regulatorios en China y restricciones de chips avanzados (Google News RSS, 2026-12-30).
+- **Desalineación con la cartera y solapamiento sectorial excesivo: la cartera ya acumula un 14,50 % en el tema 'Eléctricas + IA (USA)' a través de 4 posiciones, superando el límite conjunto de especulativas del 12,0 % (cartera.json, 2026-12-31).** — Tema 'Eléctricas + IA (USA)' con 14,50 % entre 4 posiciones, superando límites conjuntos (cartera.json, 2026-12-31).
+- **Ventas de insiders en momentos clave: se registran ventas menores de directivos, como el General Counsel vendiendo 30,5 mil acciones por 3,9 M USD (SEC EDGAR, 2026-12-31).** — General Counsel vendió 30,5 k acciones por 3,9 M USD (SEC EDGAR, 2026-12-31).
 
 ### 🚫 3 argumentos en contra
-1. 1) Las noticias recientes confirman cancelaciones en distribuidores y problemas crecientes de acceso al mercado chino (Yahoo Finance / Nasdaq, 2026-12-30).
-2. 2) La tendencia técnica es claramente bajista, con el valor un -28,9 % por debajo de su SMA200 y una caída interanual del -26,2 % (yfinance, 2026-12-29).
-3. 3) Gran concentración de riesgo geopolítico y dependencia de la demanda de hiperescaladores que empiezan a diseñar chips alternativos (Investing.com España, 2026-12-30).
+1. 1) Tendencia técnica fuertemente bajista con el precio un -28,9 % por debajo de su SMA200 y volatilidad anualizada elevada del 54,9 % (yfinance, 2026-12-29).
+2. 2) Fuerte concentración de riesgo geopolítico y restricciones regulatorias en China que amenazan los flujos de ingresos futuros (Google News RSS, 2026-12-30).
+3. 3) Sobresaturación del bucket temático de IA en cartera, alcanzando un 14,50 % y superando el límite conjunto establecido (cartera.json, 2026-12-31).
 
 ### 💥 Hecho que invalida la tesis
-Si los ingresos trimestrales interanuales muestran un crecimiento negativo o los márgenes netos caen por debajo del 40 % en los próximos resultados publicados.
+Si el margen operativo anual desciende por debajo del 45 % o se aprueban prohibiciones totales permanentes de exportación a mercados clave que reduzcan los ingresos anuales un 20 % interanual.
 
 ### 🔄 Qué cambiaría el veredicto
-N/D
+Un cambio de tendencia técnica superando con volumen la SMA200 (197,16 USD) y una resolución favorable de las restricciones en China que estabilice el crecimiento de ingresos.
 
 ## 1. Negocio
-- Ingresos por segmento: N/D (requiere informe anual detallado por divisiones de negocio; yfinance, 2026-12-29). Ingresos totales: 215,94 B USD en 2026 (yfinance, 2026-12-29).
-- Márgenes 2026: bruto 71,1 %, operativo 60,4 %, neto 55,6 % (yfinance, 2026-12-29).
-- Media de 5 años: N/D para desglose por segmentos; evolución ascendente general de márgenes desde 2023.
-- ROIC estimado 2026: 38,2 % (yfinance, 2026-12-29), frente al 6,6 % de 2023.
-- Competidoras (margen operativo/neto 2026): AMD (17,8 % / 16,8 %), Broadcom (51,7 % / 42,7 %), TSM (58,0 % / 51,1 %) (yfinance, 2026-12-29). Nvidia lidera en rentabilidad operativa.
+- Ingresos 2026: 215,94 B USD (yfinance, 2026-12-31); desglose por materia prima y país: N/D (requiere informe anual SEC EDGAR).
+- Márgenes 2026: bruto 71,1 %, operativo 60,4 %, neto 55,6 % (yfinance, 2026-12-31).
+- ROIC 2026: 38,2 % (yfinance, 2026-12-31).
+- Media de 5 años: ingresos crecientes desde 26,97 B en 2023; ROIC medio aprox. superior al 30 % (yfinance, 2026-12-31).
+- Comparación con competidoras (2026): margen operativo superior a AMD (17,8 %), Broadcom (51,7 %) y TSM (58,0 %) (yfinance, 2026-12-31).
 
 ## 2. Valoración
-- PER actual: 14,68x frente a media de 5 años de 101,29x (-86 %) (yfinance, 2026-12-29).
-- PER forward: 8,21x (yfinance, 2026-12-29).
-- EV/EBITDA: 13,33x frente a media de 5 años de 70,88x (-81 %) (yfinance, 2026-12-29).
-- P/FCF: 42,41x con una rentabilidad del FCF de 2,4 % (yfinance, 2026-12-29).
-- Precio / valor contable (P/B): 12,33x (yfinance, 2026-12-29).
-- P/NAV: N/D por no ser minera (yfinance, 2026-12-29).
-- Distancia a máximos de 52 semanas (-42,3 %) y mínimos (+18,5 %) (yfinance, 2026-12-29).
-- Competidoras PER: AMD 101,08x, Broadcom 42,29x, TSM 22,12x (yfinance, 2026-12-29).
+- EV/EBITDA actual: 13,33x frente a media de 5 años de 70,88x (yfinance, 2026-12-31).
+- PER actual: 14,68x (forward 8,21x) frente a media de 5 años de 101,29x (yfinance, 2026-12-31).
+- P/FCF: 42,41x; FCF yield: 2,4 %; P/B: 12,33x (yfinance, 2026-12-31).
+- P/NAV: N/D (no es minera) (yfinance, 2026-12-31).
+- Distancia a máximos de 52 semanas (-42,3 %) y mínimos (+18,5 %) (yfinance, 2026-12-31).
+- Comparación con competidoras: PER inferior a AMD (101,08x) y Broadcom (42,29x), superior a TSM (22,12x) (yfinance, 2026-12-31).
 
 ## 3. Balance y caja
-- Deuda neta / EBITDA: 0,00x en 2026, con caja e inversiones de 62,56 B USD y deuda total de 11,04 B USD (yfinance, 2026-12-29).
-- Cobertura de intereses (EBIT/int.): 547,14x en 2026 frente a 16,96x en 2023 (yfinance, 2026-12-29).
+- Deuda neta / EBITDA 2026: 0,00x (435,0 M USD de deuda neta), mejorando desde 1,18x en 2023 (yfinance, 2026-12-31).
+- Cobertura de intereses (EBIT/int.) 2026: 547,14x (yfinance, 2026-12-31).
 - Vencimientos de deuda: N/D (requiere notas del informe anual SEC EDGAR).
-- Liquidez (current ratio): 3,91x en 2026 (yfinance, 2026-12-29).
-- FCF: 96,68 B USD en 2026, con un capex de 6,04 B USD (yfinance, 2026-12-29).
-- Dilución: reducción interanual de acciones de -1,2 % en 2026, situándose en 24.514 millones (yfinance, 2026-12-29).
+- Liquidez (current ratio) 2026: 3,91x (yfinance, 2026-12-31).
+- FCF 2026: 96,68 B USD con un capex de 6,04 B USD (yfinance, 2026-12-31).
+- Dilución interanual 2026: -1,2 %, reducción de acciones a 24.514,0 millones (yfinance, 2026-12-31).
 
 ## 4. Dividendo
-- ¿Paga dividendo?: SÍ (yfinance, 2026-12-29).
-- Rentabilidad por dividendo actual: 0,5 % con un DPS de 0,770 USD (yfinance, 2026-12-29).
-- Historial: 15 años pagando, 14 sin recortes; sin recortes detectados (>5 % interanual) (yfinance, 2026-12-29).
-- Payout sobre FCF: -1,0 % y sobre beneficio -0,8 % (yfinance, 2026-12-29).
-- Retención en origen para residente en España: 15 % con formulario W-8BEN (30 % sin él), sujeto al Convenio España-EE.UU. (IRS/AEAT, 2026-12-29).
+- ¿Paga dividendo?: SÍ; DPS últimos 12 meses: 0,770 USD (yfinance, 2026-12-31).
+- Rentabilidad por dividendo actual: 0,5 % (yfinance, 2026-12-31).
+- Historial: 15 años pagando, 14 sin recortes; sin recortes detectados >5 % interanual (yfinance, 2026-12-31).
+- Payout sobre beneficio (-0,8 %) y sobre FCF (-1,0 %) por cálculo de dividendos netos respecto a métricas anuales (yfinance, 2026-12-31).
+- Retención en origen para residente en España: 15 % con formulario W-8BEN (30 % sin él) según convenio (IRS/AEAT, 2026-12-31).
 
 ## 5. Mineras y petróleo
-No aplica. Nvidia es una empresa de semiconductores y tecnología, no pertenece al sector de minería ni petróleo (yfinance, 2026-12-29).
+No aplica. NVIDIA Corporation es una empresa de semiconductores y tecnología, no pertenece al sector de minería ni petróleo (yfinance, 2026-12-31).
 
 ## 6. Pre-beneficios (Oklo, NNE y similares)
-No aplica. Nvidia es una empresa con beneficios netos positivos y elevados ingresos (yfinance, 2026-12-29).
+No aplica. La empresa cuenta con beneficios netos positivos y elevados ingresos recurrentes (yfinance, 2026-12-31).
 
 ## 7. Riesgos
-- País: Estados Unidos, con riesgos geopolíticos y restricciones a la exportación de chips avanzados a China (yfinance / Google News, 2026-12-30).
-- Concentración de clientes: N/D en el paquete (requiere informe anual SEC EDGAR).
-- Litigios y regulación: N/D en el paquete (Google News, 2026-12-30).
-- Ventas de directivos: se registran ventas recientes como la del General Counsel (3,9 M USD el 2026-12-14) y donaciones/premios de acciones por parte de ejecutivos como el CEO (SEC EDGAR, 2026-12-23).
+- País y divisa: Estados Unidos, cotización en USD, exposición al riesgo divisa para inversor español (yfinance, 2026-12-31).
+- Concentración y regulación: restricciones geopolíticas y de exportación de chips a China (Google News RSS, 2026-12-30).
+- Litigios y Estado accionista: N/D en el paquete de datos actual.
+- Ventas de directivos: se registran ventas menores (ej. General Counsel vendió 30,5 k acciones por 3,9 M USD) y donaciones/premios de acciones a directivos (SEC EDGAR, 2026-12-31).
 
 ## 8. Técnico (solo momento de entrada)
-- Precio último cierre: 140,11 USD (yfinance, 2026-12-29).
-- Media de 200 sesiones (SMA200): 197,16 USD; distancia del -28,9 %, tendencia bajista (yfinance, 2026-12-29).
-- RSI(14) semanal: 36,4 (yfinance, 2026-12-29).
-- Soporte clave: 118,25 USD, mínimo de las 52 semanas (yfinance, 2026-12-29).
+- Precio último cierre: 140,11 USD frente a SMA200 de 197,16 USD (-28,9 %, tendencia bajista) (yfinance, 2026-12-29).
+- Distancia a SMA50 (-14,6 %); RSI(14) semanal en 36,4 (yfinance, 2026-12-29).
+- Soportes identificados en mínimos de 52 semanas: 118,25 USD (yfinance, 2026-12-29).
+- Rentabilidad a 1 año: -26,2 % con una volatilidad anualizada del 54,9 % (yfinance, 2026-12-29).
 
 ## 9. Mi cartera
-- Peso actual en cartera: 1.91 %, cumpliendo el límite máximo del 8.0 % (cartera.json, 2026-12-31).
-- Solapamiento temático: El tema 'Eléctricas + IA (USA)' acumula un 14.50 % entre 4 posiciones, superando el límite conjunto de especulativas del 12.0 % (aunque NVDA no está marcada como especulativa) (cartera.json, 2026-12-31).
-- Otras posiciones solapadas en el tema: Oracle 5.06 %, Vistra 4.59 %, IREN 2.94 % (cartera.json, 2026-12-31).
+- Peso actual en cartera: 1,91 %, cumpliendo el límite máximo del 8,0 % (cartera.json, 2026-12-31).
+- Solapamiento de temáticas: el tema 'Eléctricas + IA (USA)' acumula un 14,50 % entre 4 posiciones, superando el límite conjunto de especulativas del 12,0 % si todo el bucket se considera como tal (cartera.json, 2026-12-31).
+- Otras posiciones solapadas: Oracle 5,06 %, Vistra 4,59 %, IREN 2,94 % (cartera.json, 2026-12-31).
 
 ## 10. Noticias
-- Noticias recientes reflejan cancelaciones en distribuidores, problemas geopolíticos en China y subidas de precios de chips por parte de Amazon (Google News RSS, 2026-12-30).
-- Impacto en tesis: las cancelaciones y restricciones en China añaden presión bajista a corto plazo, pero no invalidan los fundamentales actuales de caja y márgenes (Google News RSS, 2026-12-30).
+- Noticias recientes recogen problemas regulatorios en China, aumento de precios en nube por Amazon y especulaciones sobre duplicar valor o límites de chips (Google News RSS, 2026-12-30).
+- Las noticias reflejan presión geopolítica pero no invalidan los fundamentales financieros actuales del paquete (Google News RSS, 2026-12-30).
+- Filings recientes muestran entregas y ventas menores de directivos sin alterar la tesis de caja (SEC EDGAR, 2026-12-31).
 
 ## 11. Damodaran: P/S vs margen neto (3 líneas)
-1) P/S 12m de 9,07x ÷ margen neto 12m de 62,5 % = 14,50x de múltiplo implícito (yfinance, 2026-12-29).
-2) Mediana de los 4 comparables del sector: 27,01x (yfinance, 2026-12-29).
-3) Veredicto obligatorio: BARATA (yfinance, 2026-12-29).
+- P/S 12m (9,07x) ÷ margen neto 12m (62,5 %) = múltiplo implícito de 14,50x (yfinance, 2026-12-31).
+- Mediana de 4 comparables del sector: 27,01x (yfinance, 2026-12-31).
+- Veredicto obligatorio: BARATA frente a la mediana del sector (yfinance, 2026-12-31).
 
 ## 🐂 Tesis alcista del panel (para que el Red Team la tumbe)
-- Crecimiento explosivo de ingresos hasta 215,94 B USD y FCF de 96,68 B USD en 2026 (yfinance, 2026-12-29).
-- Posición de caja neta sólida con 62,56 B USD en caja e inversiones frente a una deuda neta casi nula (yfinance, 2026-12-29).
-- Márgenes operativos y netos líderes en su sector, superando el 60 % y 55 % respectivamente (yfinance, 2026-12-29).
-- Valoración actual atractiva según el método Damodaran y múltiplos históricos comprimidos (PER forward de 8,21x) (yfinance, 2026-12-29).
+- Crecimiento explosivo de ingresos hasta 215,94 B USD y margen neto del 55,6 % en 2026 (yfinance, 2026-12-31).
+- Balance saneado con deuda neta casi nula (435,0 M USD) y FCF récord de 96,68 B USD (yfinance, 2026-12-31).
+- Múltiplos actuales comprimidos (PER 14,68x) frente a sus medias históricas de 5 años (yfinance, 2026-12-31).
+- Valoración atractiva bajo el método Damodaran (múltiplo implícito de 14,50x vs mediana sectorial de 27,01x) (yfinance, 2026-12-31).
 
 ## ❓ Datos que faltan
-- Desglose exacto de ingresos por segmentos de negocio y mercados geográficos (yfinance, 2026-12-29).
-- Calendario detallado de vencimientos de la deuda en las notas del informe anual (SEC EDGAR, 2026-12-29).
-- Concentración detallada de clientes principales en los filings oficiales (SEC EDGAR, 2026-12-29).
-- Detalle completo de litigios abiertos y riesgos regulatorios específicos en Europa y Asia (Google News / SEC EDGAR, 2026-12-29).
+- Desglose detallado de ingresos por segmento de negocio y país de destino (SEC EDGAR).
+- Calendario exacto y notas sobre los vencimientos de la deuda total (SEC EDGAR).
+- Detalle de litigios pendientes o reclamaciones regulatorias abiertas (SEC EDGAR).
+- Verificación definitiva de los convenios fiscales aplicables al dividendo para residentes fiscales en España (AEAT).
 
 ---
 *Análisis automatizado con datos públicos gratuitos y un modelo de IA. Puede contener errores u omisiones. No es asesoramiento financiero personalizado.*
@@ -106,7 +105,7 @@ No aplica. Nvidia es una empresa con beneficios netos positivos y elevados ingre
 <summary><b>Paquete de datos completo (fuentes y fechas)</b></summary>
 
 # PAQUETE DE DATOS · Nvidia (NVDA)
-Generado: 2026-12-31 01:10 UTC · Precio de cierre: 2026-12-29 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2026-12-31 02:14 UTC · Precio de cierre: 2026-12-29 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -245,8 +244,8 @@ Fuente: Yahoo Finance vía yfinance (P/S trailing 12m y margen neto TTM), misma 
 - [2026-12-30] Los problemas de Nvidia en China no son la única preocupación: surge otra amenaza - Invezz — Invezz
 - [2026-12-30] Amazon sube el precio de los chips de Nvidia, pero no el de los suyos - Investing.com España — Investing.com España
 - [2026-12-30] Nvidia Stock Could Double Next Year. Here's Why I Still Wouldn't Buy It. - Nasdaq — Nasdaq
+- [2026-12-30] Prediction: Here's What a $12,000 Investment in Nvidia Stock Could Be Worth by the End of 2027 - The Motley Fool — The Motley Fool
 - [2026-12-30] Prediction: Here's Where Nvidia Stock Will Be at the End of 2028 If Its Best AI Chips Stay Off-Limits to China - Nasdaq — Nasdaq
-- [2026-12-30] Nvidia Stock Is Still Down 25% in 2026, and Now Its Distributors Are Seeing Cancellations - Yahoo Finance — Yahoo Finance
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)
 - 2026-12-23 · Stock Gift at price 0.00 per share. · 35,0 k acc · 0,00 $ · Director

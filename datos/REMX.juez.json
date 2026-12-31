@@ -1,35 +1,35 @@
 {
  "red_team": [
   {
-   "ataque": "Inestabilidad extrema del dividendo: el historial muestra recortes masivos recurrentes (ej. caídas de 5,892 USD en 2021 a 1,187 USD en 2022 y 1,015 USD en 2026), lo que tumba la tesis alcista basada en una rentabilidad por dividendo estable del 4,9 %.",
-   "evidencia": "DPS por año y recortes detectados (yfinance, 2026-12-31)"
+   "ataque": "Historial de dividendos altamente errático e inconsistente, con múltiples recortes severos a lo largo de los años que invalidan cualquier tesis basada en ingresos pasivos estables.",
+   "evidencia": "Recortes detectados en 2012, 2013, 2016, 2019, 2020, 2022, 2024 y 2026 (yfinance, 2026-12-29)"
   },
   {
-   "ataque": "Tendencia técnica bajista estructural y severa destrucción de valor: cotiza a 47,34 USD, un -35,1 % por debajo de su SMA200 (72,96 USD) y un -56,6 % abajo de sus máximos de 52 semanas (109,09 USD), reflejando un activo cayendo sin suelo claro.",
-   "evidencia": "Precio de cierre 47,34 USD y SMA200 72,96 USD (yfinance, 2026-12-29)"
+   "ataque": "Fuerte tendencia bajista de medio plazo, cotizando un 35,1 % por debajo de su media móvil de 200 sesiones y acumulando una caída del 56,6 % desde sus máximos de 52 semanas.",
+   "evidencia": "Media 200 sesiones: 72,96 USD vs precio de cierre 47,34 USD; máximo 52 semanas 109,09 USD (calculado, 2026-12-29)"
   },
   {
-   "ataque": "Sobreexposición sectorial oculta en cartera: la cartera ya cuenta con un 2,94 % total en el tema de tierras raras repartido en 4 posiciones y un conjunto de posiciones especulativas del 13,38 %, superando el límite conjunto del 12,0 %.",
-   "evidencia": "Exposición total tema tierras raras 2,94 % y especulativas 13,38 % (cartera.json, 2026-12-31)"
+   "ataque": "Volatilidad anualizada extrema del 47,5 %, lo que incrementa sustancialmente el riesgo de caídas abruptas adicionales en un entorno de mercado bajista para el sector.",
+   "evidencia": "Volatilidad anualizada (1a): 47,5 % (calculado, 2026-12-29)"
   },
   {
-   "ataque": "Opacidad fundamental total: al ser un ETF sectorial, métricas clave como capitalización, EV/EBITDA, ROIC, márgenes y flujos de caja libre a nivel corporativo son N/D en las fuentes, impidiendo calcular un verdadero margen de seguridad.",
-   "evidencia": "Capitalización N/D, EV/EBITDA N/D y ROIC N/D (yfinance, 2026-12-31)"
+   "ataque": "Ausencia total de visibilidad fundamental corporativa (EV/EBITDA, P/FCF, P/NAV y estados financieros desglosados) por tratarse de un ETF, lo que impide valorar adecuadamente el subyacente.",
+   "evidencia": "Métricas EV/EBITDA, P/FCF y cuenta de resultados: N/D (yfinance, 2026-12-31)"
   }
  ],
- "veredicto_tras_ataque": "muerta",
- "sentencia": "DESCARTAR",
+ "veredicto_tras_ataque": "herida",
+ "sentencia": "ESPERAR",
  "precio_entrada": {
-  "rango": "no entrar",
-  "metodo": "La tesis se descarta por el incumplimiento de los límites de cartera en activos especulativos y la volatilidad extrema del dividendo.",
-  "margen_seguridad": "N/D"
+  "rango": "40,00 - 42,00 USD",
+  "metodo": "Soporte técnico clave detectado en el mínimo de 52 semanas (40,52 USD)",
+  "margen_seguridad": "Esperar a una consolidación sobre soportes mínimos y una reversión de la tendencia bajista actual (-35,1 % vs SMA200)"
  },
  "tres_argumentos_en_contra": [
-  "1) El dividendo actual del 4,9 % es un espejismo insostenible respaldado por un historial errático con 0 años sin recortes y reducciones drásticas constatadas en 2012, 2016, 2020, 2022 y 2026 (yfinance, 2026-12-31).",
-  "2) La cartera incumple el límite conjunto de posiciones especulativas al situarse en el 13,38 % frente al máximo permitido del 12,0 % (cartera.json y reglas, 2026-12-31).",
-  "3) El activo se encuentra en una fuerte tendencia bajista estructural, cotizando un -56,6 % por debajo de sus máximos de 52 semanas y un -35,1 % bajo su media de 200 sesiones (yfinance, 2026-12-29)."
+  "1) El dividendo actual del 4,9 % es una trampa de rendimiento basada en un histórico de recortes recurrentes (2012, 2016, 2022, 2026) sin estabilidad (yfinance, 2026-12-29).",
+  "2) La tendencia técnica es claramente bajista, situándose a un -35,1 % de la SMA200 y habiendo caído un 56,6 % desde máximos de 52 semanas (calculado, 2026-12-29).",
+  "3) Alta opacidad fundamental al ser un ETF sectorial, sin métricas clave de valoración subyacente como EV/EBITDA o P/FCF disponibles (yfinance, 2026-12-31)."
  ],
- "hecho_que_invalida_la_tesis": "Si el conjunto de posiciones especulativas de la cartera no se reduce por debajo del 12,0 % o si el ETF registra un nuevo recorte interanual del dividendo superior al 10 %.",
- "que_cambiaria_el_veredicto": "Una reestructuración completa de la cartera para cumplir los límites de activos especulativos, combinada con una estabilización de la tendencia técnica por encima de la SMA200 y visibilidad de flujos de caja positivos.",
- "confianza": "alta"
+ "hecho_que_invalida_la_tesis": "Una ruptura a la baja del soporte crítico de 52 semanas situado en 40,52 USD con un volumen superior a la media de 60 sesiones (988,9 k) (calculado, 2026-12-29).",
+ "que_cambiaria_el_veredicto": "Un cambio de tendencia confirmado con la cotización superando de forma sostenida la media de 200 sesiones (72,96 USD) y una estabilización en el pago de dividendos (calculado, 2026-12-29). Confianza: baja.",
+ "confianza": "baja"
 }

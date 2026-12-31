@@ -10,15 +10,38 @@
   "fcf_yield": 0.026006464065525186,
   "dn_ebitda": 0.7434496599397926,
   "div_yield": 0.014772503313722369,
-  "rsi_sem": 38.35092566066726,
-  "dist_sma200": -0.19672753011004152,
+  "rsi_sem": 38.35092576017169,
+  "dist_sma200": -0.19672753107967733,
   "sentencia": "DESCARTAR",
   "damodaran": "EN SU PRECIO",
   "enlace": "https://github.com/d4negroobreo-lang/Tesis-agentes/blob/main/informes/FCX.md",
   "tema": "Cobre",
-  "fecha": "2026-12-31 01:02 UTC",
+  "fecha": "2026-12-31 02:08 UTC",
   "fecha_cierre": "2026-12-29",
-  "error": null
+  "error": null,
+  "score": 63,
+  "cobertura": 87,
+  "detalle": {
+   "calidad": 19.2,
+   "valoracion": 8.6,
+   "crecimiento": 9.2,
+   "solidez": 15.0,
+   "tecnico": 5.5
+  },
+  "bloqueos": [],
+  "entradas": {
+   "niveles": [
+    49.16,
+    46.74,
+    44.33
+   ],
+   "reparto": [
+    40,
+    30,
+    30
+   ],
+   "revision": 42.72
+  }
  },
  "OKLO": {
   "ticker": "OKLO",
@@ -37,30 +60,78 @@
   "damodaran": "N/D",
   "enlace": "https://github.com/d4negroobreo-lang/Tesis-agentes/blob/main/informes/OKLO.md",
   "tema": "Nuclear / SMR / uranio",
-  "fecha": "2026-12-31 01:02 UTC",
+  "fecha": "2026-12-31 02:08 UTC",
   "fecha_cierre": "2026-12-29",
-  "error": null
+  "error": null,
+  "score": 6,
+  "cobertura": 63,
+  "detalle": {
+   "calidad": 0.0,
+   "valoracion": 0.0,
+   "crecimiento": 0.0,
+   "solidez": 15.0,
+   "tecnico": 5.0
+  },
+  "bloqueos": [
+   "quema caja y diluye más de un 10 %"
+  ],
+  "entradas": {
+   "niveles": [
+    18.71,
+    16.42,
+    14.14
+   ],
+   "reparto": [
+    40,
+    30,
+    30
+   ],
+   "revision": 12.62
+  }
  },
  "NEM": {
   "ticker": "NEM",
   "nombre": "Newmont",
   "peso": 6.17,
   "precio": 106.37000274658203,
-  "rango52_pos": 0.3893458641181149,
+  "rango52_pos": 0.3893457646068572,
   "per_trailing": 12.154292,
   "ev_ebitda": 6.007,
   "fcf_yield": 0.08407823861447523,
   "dn_ebitda": -0.150109409190372,
   "div_yield": 0.012127479239361506,
-  "rsi_sem": 47.67279630853052,
-  "dist_sma200": -0.03025929421858875,
+  "rsi_sem": 47.67279604462852,
+  "dist_sma200": -0.030259292869588172,
   "sentencia": "ESPERAR",
   "damodaran": "CARA",
   "enlace": "https://github.com/d4negroobreo-lang/Tesis-agentes/blob/main/informes/NEM.md",
   "tema": "Oro y plata",
-  "fecha": "2026-12-31 01:02 UTC",
+  "fecha": "2026-12-31 02:08 UTC",
   "fecha_cierre": "2026-12-29",
-  "error": null
+  "error": null,
+  "score": 94,
+  "cobertura": 80,
+  "detalle": {
+   "calidad": 25.0,
+   "valoracion": 21.9,
+   "crecimiento": 20.0,
+   "solidez": 15.0,
+   "tecnico": 7.1
+  },
+  "bloqueos": [],
+  "entradas": {
+   "niveles": [
+    103.32,
+    98.75,
+    94.17
+   ],
+   "reparto": [
+    40,
+    30,
+    30
+   ],
+   "revision": 85.28
+  }
  },
  "B02.F": {
   "ticker": "B02.F",
@@ -79,9 +150,34 @@
   "damodaran": "N/D",
   "enlace": "https://github.com/d4negroobreo-lang/Tesis-agentes/blob/main/informes/B02_F.md",
   "tema": "Textil / value España",
-  "fecha": "2026-12-31 01:02 UTC",
+  "fecha": "2026-12-31 02:08 UTC",
   "fecha_cierre": "2026-12-29",
-  "error": null
+  "error": null,
+  "score": 27,
+  "cobertura": 80,
+  "detalle": {
+   "calidad": 21.4,
+   "valoracion": 0.0,
+   "crecimiento": 0.0,
+   "solidez": 1.1,
+   "tecnico": 7.2
+  },
+  "bloqueos": [
+   "quema caja y diluye más de un 10 %"
+  ],
+  "entradas": {
+   "niveles": [
+    0.96,
+    0.93,
+    0.9
+   ],
+   "reparto": [
+    40,
+    30,
+    30
+   ],
+   "revision": 0.71
+  }
  },
  "IGLN.L": {
   "ticker": "IGLN.L",
@@ -100,9 +196,22 @@
   "damodaran": "N/D",
   "enlace": "https://github.com/d4negroobreo-lang/Tesis-agentes/blob/main/informes/IGLN_L.md",
   "tema": "Oro y plata",
-  "fecha": "2026-12-31 01:02 UTC",
+  "fecha": "2026-12-31 02:08 UTC",
   "fecha_cierre": "2026-12-29",
-  "error": null
+  "error": null,
+  "entradas": {
+   "niveles": [
+    67.69,
+    65.76,
+    63.84
+   ],
+   "reparto": [
+    40,
+    30,
+    30
+   ],
+   "revision": 62.56
+  }
  },
  "REP.MC": {
   "ticker": "REP.MC",
@@ -115,15 +224,38 @@
   "fcf_yield": 0.05885229190996036,
   "dn_ebitda": 1.6512744124462098,
   "div_yield": 0.03660745501620084,
-  "rsi_sem": 55.72065070347265,
+  "rsi_sem": 55.72065070020813,
   "dist_sma200": 0.120904023153942,
   "sentencia": "ESPERAR",
   "damodaran": "BARATA",
   "enlace": "https://github.com/d4negroobreo-lang/Tesis-agentes/blob/main/informes/REP_MC.md",
   "tema": "Petróleo y gas",
-  "fecha": "2026-12-31 01:02 UTC",
+  "fecha": "2026-12-31 02:08 UTC",
   "fecha_cierre": "2026-12-29",
-  "error": null
+  "error": null,
+  "score": 54,
+  "cobertura": 87,
+  "detalle": {
+   "calidad": 8.1,
+   "valoracion": 21.7,
+   "crecimiento": 6.7,
+   "solidez": 10.0,
+   "tecnico": 7.4
+  },
+  "bloqueos": [],
+  "entradas": {
+   "niveles": [
+    28.03,
+    27.01,
+    26.0
+   ],
+   "reparto": [
+    40,
+    30,
+    30
+   ],
+   "revision": 14.27
+  }
  },
  "ORCL": {
   "ticker": "ORCL",
@@ -136,15 +268,38 @@
   "fcf_yield": -0.15125910129958092,
   "dn_ebitda": 3.830700812758779,
   "div_yield": 0.02169009156398547,
-  "rsi_sem": 43.327261832715934,
-  "dist_sma200": -0.21550730017929653,
+  "rsi_sem": 43.32726226190598,
+  "dist_sma200": -0.2155073018087773,
   "sentencia": "ESPERAR",
   "damodaran": "EN SU PRECIO",
   "enlace": "https://github.com/d4negroobreo-lang/Tesis-agentes/blob/main/informes/ORCL.md",
   "tema": "Eléctricas + IA (USA)",
-  "fecha": "2026-12-31 01:02 UTC",
+  "fecha": "2026-12-31 02:08 UTC",
   "fecha_cierre": "2026-12-29",
-  "error": null
+  "error": null,
+  "score": 60,
+  "cobertura": 95,
+  "detalle": {
+   "calidad": 22.5,
+   "valoracion": 14.1,
+   "crecimiento": 16.8,
+   "solidez": 3.5,
+   "tecnico": 4.5
+  },
+  "bloqueos": [],
+  "entradas": {
+   "niveles": [
+    109.5,
+    100.86,
+    92.21
+   ],
+   "reparto": [
+    40,
+    30,
+    30
+   ],
+   "revision": 86.45
+  }
  },
  "VST": {
   "ticker": "VST",
@@ -157,15 +312,38 @@
   "fcf_yield": 0.01869689703586267,
   "dn_ebitda": 3.686998087954111,
   "div_yield": 0.00779919636973644,
-  "rsi_sem": 52.546237143677224,
-  "dist_sma200": -0.0005516241204002181,
+  "rsi_sem": 52.54623651913228,
+  "dist_sma200": -0.0005516287923447161,
   "sentencia": "ESPERAR",
   "damodaran": "EN SU PRECIO",
   "enlace": "https://github.com/d4negroobreo-lang/Tesis-agentes/blob/main/informes/VST.md",
   "tema": "Eléctricas + IA (USA)",
-  "fecha": "2026-12-31 01:02 UTC",
+  "fecha": "2026-12-31 02:08 UTC",
   "fecha_cierre": "2026-12-29",
-  "error": null
+  "error": null,
+  "score": 59,
+  "cobertura": 88,
+  "detalle": {
+   "calidad": 14.2,
+   "valoracion": 17.7,
+   "crecimiento": 16.4,
+   "solidez": 2.0,
+   "tecnico": 7.0
+  },
+  "bloqueos": [],
+  "entradas": {
+   "niveles": [
+    141.45,
+    133.41,
+    125.37
+   ],
+   "reparto": [
+    40,
+    30,
+    30
+   ],
+   "revision": 105.36
+  }
  },
  "BWXT": {
   "ticker": "BWXT",
@@ -178,15 +356,38 @@
   "fcf_yield": 0.023041785963618038,
   "dn_ebitda": 2.7741816258981484,
   "div_yield": 0.009556657451309639,
-  "rsi_sem": 46.55071970859729,
-  "dist_sma200": -0.17562562680207394,
+  "rsi_sem": 46.55071982621499,
+  "dist_sma200": -0.17562562791974656,
   "sentencia": "ESPERAR",
   "damodaran": "CARA",
   "enlace": "https://github.com/d4negroobreo-lang/Tesis-agentes/blob/main/informes/BWXT.md",
   "tema": "Nuclear / SMR / uranio",
-  "fecha": "2026-12-31 01:02 UTC",
+  "fecha": "2026-12-31 02:08 UTC",
   "fecha_cierre": "2026-12-29",
-  "error": null
+  "error": null,
+  "score": 60,
+  "cobertura": 95,
+  "detalle": {
+   "calidad": 17.9,
+   "valoracion": 5.6,
+   "crecimiento": 17.2,
+   "solidez": 11.5,
+   "tecnico": 4.8
+  },
+  "bloqueos": [],
+  "entradas": {
+   "niveles": [
+    135.12,
+    129.05,
+    122.98
+   ],
+   "reparto": [
+    40,
+    30,
+    30
+   ],
+   "revision": 104.12
+  }
  },
  "RIO": {
   "ticker": "RIO",
@@ -199,15 +400,38 @@
   "fcf_yield": 0.02895321688291016,
   "dn_ebitda": 0.7128819086852043,
   "div_yield": 0.07906616917988286,
-  "rsi_sem": 39.02299073835908,
+  "rsi_sem": 39.02299103963234,
   "dist_sma200": -0.16008373080851246,
   "sentencia": "ESPERAR",
   "damodaran": "BARATA",
   "enlace": "https://github.com/d4negroobreo-lang/Tesis-agentes/blob/main/informes/RIO.md",
   "tema": "Cobre",
-  "fecha": "2026-12-31 01:02 UTC",
+  "fecha": "2026-12-31 02:08 UTC",
   "fecha_cierre": "2026-12-29",
-  "error": null
+  "error": null,
+  "score": 66,
+  "cobertura": 87,
+  "detalle": {
+   "calidad": 22.1,
+   "valoracion": 13.5,
+   "crecimiento": 7.7,
+   "solidez": 12.1,
+   "tecnico": 6.0
+  },
+  "bloqueos": [],
+  "entradas": {
+   "niveles": [
+    76.11,
+    73.99,
+    71.86
+   ],
+   "reparto": [
+    40,
+    30,
+    30
+   ],
+   "revision": 70.45
+  }
  },
  "IVN.TO": {
   "ticker": "IVN.TO",
@@ -226,9 +450,32 @@
   "damodaran": "CARA",
   "enlace": "https://github.com/d4negroobreo-lang/Tesis-agentes/blob/main/informes/IVN_TO.md",
   "tema": "Cobre",
-  "fecha": "2026-12-31 01:02 UTC",
+  "fecha": "2026-12-31 02:08 UTC",
   "fecha_cierre": "2026-12-30",
-  "error": null
+  "error": null,
+  "score": 27,
+  "cobertura": 80,
+  "detalle": {
+   "calidad": 3.7,
+   "valoracion": 0.0,
+   "crecimiento": 4.8,
+   "solidez": 13.6,
+   "tecnico": 5.0
+  },
+  "bloqueos": [],
+  "entradas": {
+   "niveles": [
+    5.7,
+    5.29,
+    4.89
+   ],
+   "reparto": [
+    40,
+    30,
+    30
+   ],
+   "revision": 4.62
+  }
  },
  "IREN": {
   "ticker": "IREN",
@@ -247,9 +494,35 @@
   "damodaran": "N/D",
   "enlace": "https://github.com/d4negroobreo-lang/Tesis-agentes/blob/main/informes/IREN.md",
   "tema": "Eléctricas + IA (USA)",
-  "fecha": "2026-12-31 01:02 UTC",
+  "fecha": "2026-12-31 02:08 UTC",
   "fecha_cierre": "2026-12-29",
-  "error": null
+  "error": null,
+  "score": 16,
+  "cobertura": 72,
+  "detalle": {
+   "calidad": 0.0,
+   "valoracion": 6.5,
+   "crecimiento": 10.0,
+   "solidez": 5.0,
+   "tecnico": 5.0
+  },
+  "bloqueos": [
+   "deuda neta/EBITDA > 4",
+   "quema caja y diluye más de un 10 %"
+  ],
+  "entradas": {
+   "niveles": [
+    12.78,
+    10.76,
+    8.75
+   ],
+   "reparto": [
+    40,
+    30,
+    30
+   ],
+   "revision": 7.4
+  }
  },
  "IDA.DE": {
   "ticker": "IDA.DE",
@@ -268,9 +541,29 @@
   "damodaran": "N/D",
   "enlace": "https://github.com/d4negroobreo-lang/Tesis-agentes/blob/main/informes/IDA_DE.md",
   "tema": "Defensa / España",
-  "fecha": "2026-12-31 01:02 UTC",
+  "fecha": "2026-12-31 02:08 UTC",
   "fecha_cierre": "2026-12-30",
-  "error": null
+  "error": null,
+  "score": 62,
+  "cobertura": 18,
+  "detalle": {
+   "valoracion": 14.4,
+   "tecnico": 6.5
+  },
+  "bloqueos": [],
+  "entradas": {
+   "niveles": [
+    70.8,
+    68.41,
+    66.02
+   ],
+   "reparto": [
+    40,
+    30,
+    30
+   ],
+   "revision": 41.8
+  }
  },
  "VBTC.DE": {
   "ticker": "VBTC.DE",
@@ -285,13 +578,26 @@
   "div_yield": 0.0,
   "rsi_sem": 32.13371122800652,
   "dist_sma200": -0.2666011198099576,
-  "sentencia": "ESPERAR",
+  "sentencia": "DESCARTAR",
   "damodaran": "N/D",
   "enlace": "https://github.com/d4negroobreo-lang/Tesis-agentes/blob/main/informes/VBTC_DE.md",
   "tema": "Cripto",
-  "fecha": "2026-12-31 01:02 UTC",
+  "fecha": "2026-12-31 02:08 UTC",
   "fecha_cierre": "2026-12-29",
-  "error": null
+  "error": null,
+  "entradas": {
+   "niveles": [
+    22.64,
+    21.05,
+    19.46
+   ],
+   "reparto": [
+    40,
+    30,
+    30
+   ],
+   "revision": 18.4
+  }
  },
  "KAP.L": {
   "ticker": "KAP.L",
@@ -310,9 +616,32 @@
   "damodaran": "N/D",
   "enlace": "https://github.com/d4negroobreo-lang/Tesis-agentes/blob/main/informes/KAP_L.md",
   "tema": "Nuclear / SMR / uranio",
-  "fecha": "2026-12-31 01:02 UTC",
+  "fecha": "2026-12-31 02:08 UTC",
   "fecha_cierre": "2026-12-29",
-  "error": null
+  "error": null,
+  "score": 88,
+  "cobertura": 73,
+  "detalle": {
+   "calidad": 25.0,
+   "valoracion": 0.0,
+   "crecimiento": 20.0,
+   "solidez": 15.0,
+   "tecnico": 9.4
+  },
+  "bloqueos": [],
+  "entradas": {
+   "niveles": [
+    52.66,
+    49.3,
+    45.94
+   ],
+   "reparto": [
+    40,
+    30,
+    30
+   ],
+   "revision": 43.7
+  }
  },
  "REMX": {
   "ticker": "REMX",
@@ -325,15 +654,28 @@
   "fcf_yield": null,
   "dn_ebitda": null,
   "div_yield": 0.04892268678781137,
-  "rsi_sem": 35.871667122620295,
+  "rsi_sem": 35.871667122620536,
   "dist_sma200": -0.35112786632892623,
-  "sentencia": "DESCARTAR",
+  "sentencia": "ESPERAR",
   "damodaran": "N/D",
   "enlace": "https://github.com/d4negroobreo-lang/Tesis-agentes/blob/main/informes/REMX.md",
   "tema": "Tierras raras",
-  "fecha": "2026-12-31 01:02 UTC",
+  "fecha": "2026-12-31 02:08 UTC",
   "fecha_cierre": "2026-12-29",
-  "error": null
+  "error": null,
+  "entradas": {
+   "niveles": [
+    46.09,
+    44.23,
+    42.36
+   ],
+   "reparto": [
+    40,
+    30,
+    30
+   ],
+   "revision": 39.27
+  }
  },
  "NVDA": {
   "ticker": "NVDA",
@@ -346,36 +688,82 @@
   "fcf_yield": 0.023577969395753625,
   "dn_ebitda": 0.0030092976921799767,
   "div_yield": 0.005495681940230547,
-  "rsi_sem": 36.43737208072036,
+  "rsi_sem": 36.43737200835593,
   "dist_sma200": -0.2893618088331287,
   "sentencia": "ESPERAR",
   "damodaran": "BARATA",
   "enlace": "https://github.com/d4negroobreo-lang/Tesis-agentes/blob/main/informes/NVDA.md",
   "tema": "Eléctricas + IA (USA)",
-  "fecha": "2026-12-31 01:02 UTC",
+  "fecha": "2026-12-31 02:08 UTC",
   "fecha_cierre": "2026-12-29",
-  "error": null
+  "error": null,
+  "score": 85,
+  "cobertura": 95,
+  "detalle": {
+   "calidad": 25.0,
+   "valoracion": 16.3,
+   "crecimiento": 20.0,
+   "solidez": 15.0,
+   "tecnico": 4.8
+  },
+  "bloqueos": [],
+  "entradas": {
+   "niveles": [
+    133.56,
+    123.74,
+    113.92
+   ],
+   "reparto": [
+    40,
+    30,
+    30
+   ],
+   "revision": 107.38
+  }
  },
  "HL": {
   "ticker": "HL",
   "nombre": "Hecla Mining",
   "peso": 1.76,
   "precio": 11.3100004196167,
-  "rango52_pos": 0.04477761985311019,
+  "rango52_pos": 0.04477761577812313,
   "per_trailing": 13.130953,
   "ev_ebitda": 6.537,
   "fcf_yield": 0.0564510241722025,
   "dn_ebitda": 0.04881177914530207,
   "div_yield": 0.001768346530324692,
-  "rsi_sem": 37.23883076528246,
-  "dist_sma200": -0.30848760426875266,
+  "rsi_sem": 37.23883122971451,
+  "dist_sma200": -0.3084876054783997,
   "sentencia": "ESPERAR",
   "damodaran": "EN SU PRECIO",
   "enlace": "https://github.com/d4negroobreo-lang/Tesis-agentes/blob/main/informes/HL.md",
   "tema": "Oro y plata",
-  "fecha": "2026-12-31 01:02 UTC",
+  "fecha": "2026-12-31 02:08 UTC",
   "fecha_cierre": "2026-12-29",
-  "error": null
+  "error": null,
+  "score": 67,
+  "cobertura": 80,
+  "detalle": {
+   "calidad": 17.2,
+   "valoracion": 17.4,
+   "crecimiento": 13.3,
+   "solidez": 15.0,
+   "tecnico": 4.7
+  },
+  "bloqueos": [],
+  "entradas": {
+   "niveles": [
+    10.87,
+    10.2,
+    9.54
+   ],
+   "reparto": [
+    40,
+    30,
+    30
+   ],
+   "revision": 9.1
+  }
  },
  "NNE": {
   "ticker": "NNE",
@@ -390,55 +778,102 @@
   "div_yield": 0.0,
   "rsi_sem": 30.518343318742424,
   "dist_sma200": -0.564834731547458,
-  "sentencia": "DESCARTAR",
+  "sentencia": "ESPERAR",
   "damodaran": "N/D",
   "enlace": "https://github.com/d4negroobreo-lang/Tesis-agentes/blob/main/informes/NNE.md",
   "tema": "Nuclear / SMR / uranio",
-  "fecha": "2026-12-31 01:02 UTC",
+  "fecha": "2026-12-31 02:08 UTC",
   "fecha_cierre": "2026-12-29",
-  "error": null
+  "error": null,
+  "score": 27,
+  "cobertura": 42,
+  "detalle": {
+   "valoracion": 8.3,
+   "crecimiento": 0.0,
+   "tecnico": 5.0
+  },
+  "bloqueos": [],
+  "entradas": {
+   "niveles": [
+    7.08,
+    6.0,
+    4.91
+   ],
+   "reparto": [
+    40,
+    30,
+    30
+   ],
+   "revision": 4.19
+  }
  },
  "LINK-USD": {
   "ticker": "LINK-USD",
   "nombre": "Chainlink",
   "peso": 0.61,
-  "precio": 7.9039998054504395,
-  "rango52_pos": 0.1317757038463523,
+  "precio": 7.813000202178955,
+  "rango52_pos": 0.12169806792328725,
   "per_trailing": null,
   "ev_ebitda": null,
   "fcf_yield": null,
   "dn_ebitda": null,
   "div_yield": 0.0,
-  "rsi_sem": 39.320606985938575,
-  "dist_sma200": -0.19843319585149555,
+  "rsi_sem": 38.93461446545011,
+  "dist_sma200": -0.20762515876879284,
   "sentencia": "DESCARTAR",
   "damodaran": "N/D",
   "enlace": "https://github.com/d4negroobreo-lang/Tesis-agentes/blob/main/informes/LINK_USD.md",
   "tema": "Cripto",
-  "fecha": "2026-12-31 01:02 UTC",
+  "fecha": "2026-12-31 02:08 UTC",
   "fecha_cierre": "2026-12-31",
-  "error": null
+  "error": null,
+  "entradas": {
+   "niveles": [
+    7.44,
+    6.87,
+    6.31
+   ],
+   "reparto": [
+    40,
+    30,
+    30
+   ],
+   "revision": 5.93
+  }
  },
  "ETH-USD": {
   "ticker": "ETH-USD",
   "nombre": "Ethereum",
   "peso": 0.6,
-  "precio": 1648.739990234375,
-  "rango52_pos": 0.2584769486795594,
+  "precio": 1643.6300048828125,
+  "rango52_pos": 0.2552012691116195,
   "per_trailing": null,
   "ev_ebitda": null,
   "fcf_yield": null,
   "dn_ebitda": null,
   "div_yield": 0.0,
-  "rsi_sem": 38.76648241667699,
-  "dist_sma200": -0.18918095427773052,
+  "rsi_sem": 38.5712846053782,
+  "dist_sma200": -0.1916837916538109,
   "sentencia": "ESPERAR",
   "damodaran": "N/D",
   "enlace": "https://github.com/d4negroobreo-lang/Tesis-agentes/blob/main/informes/ETH_USD.md",
   "tema": "Cripto",
-  "fecha": "2026-12-31 01:02 UTC",
+  "fecha": "2026-12-31 02:08 UTC",
   "fecha_cierre": "2026-12-31",
-  "error": null
+  "error": null,
+  "entradas": {
+   "niveles": [
+    1560.05,
+    1434.69,
+    1309.33
+   ],
+   "reparto": [
+    40,
+    30,
+    30
+   ],
+   "revision": 1161.95
+  }
  },
  "MP": {
   "ticker": "MP",
@@ -457,9 +892,32 @@
   "damodaran": "N/D",
   "enlace": "https://github.com/d4negroobreo-lang/Tesis-agentes/blob/main/informes/MP.md",
   "tema": "Tierras raras",
-  "fecha": "2026-12-31 01:02 UTC",
+  "fecha": "2026-12-31 02:08 UTC",
   "fecha_cierre": "2026-12-29",
-  "error": null
+  "error": null,
+  "score": 22,
+  "cobertura": 80,
+  "detalle": {
+   "calidad": 0.0,
+   "valoracion": 0.0,
+   "crecimiento": 9.8,
+   "solidez": 10.0,
+   "tecnico": 5.0
+  },
+  "bloqueos": [],
+  "entradas": {
+   "niveles": [
+    39.45,
+    34.48,
+    29.5
+   ],
+   "reparto": [
+    40,
+    30,
+    30
+   ],
+   "revision": 26.18
+  }
  },
  "VVMX.DE": {
   "ticker": "VVMX.DE",
@@ -474,13 +932,26 @@
   "div_yield": 0.0,
   "rsi_sem": 38.18679757932804,
   "dist_sma200": -0.3014644099769044,
-  "sentencia": "DESCARTAR",
+  "sentencia": "ESPERAR",
   "damodaran": "N/D",
   "enlace": "https://github.com/d4negroobreo-lang/Tesis-agentes/blob/main/informes/VVMX_DE.md",
   "tema": "Tierras raras",
-  "fecha": "2026-12-31 01:02 UTC",
+  "fecha": "2026-12-31 02:08 UTC",
   "fecha_cierre": "2026-12-29",
-  "error": null
+  "error": null,
+  "entradas": {
+   "niveles": [
+    8.7,
+    8.33,
+    7.96
+   ],
+   "reparto": [
+    40,
+    30,
+    30
+   ],
+   "revision": 7.19
+  }
  },
  "UUUU": {
   "ticker": "UUUU",
@@ -499,9 +970,34 @@
   "damodaran": "N/D",
   "enlace": "https://github.com/d4negroobreo-lang/Tesis-agentes/blob/main/informes/UUUU.md",
   "tema": "Nuclear / SMR / uranio",
-  "fecha": "2026-12-31 01:02 UTC",
+  "fecha": "2026-12-31 02:08 UTC",
   "fecha_cierre": "2026-12-29",
-  "error": null
+  "error": null,
+  "score": 14,
+  "cobertura": 70,
+  "detalle": {
+   "calidad": 0.0,
+   "valoracion": 0.0,
+   "crecimiento": 10.0,
+   "solidez": 15.0,
+   "tecnico": 4.9
+  },
+  "bloqueos": [
+   "quema caja y diluye más de un 10 %"
+  ],
+  "entradas": {
+   "niveles": [
+    6.13,
+    5.3,
+    4.47
+   ],
+   "reparto": [
+    40,
+    30,
+    30
+   ],
+   "revision": 3.91
+  }
  },
  "USAR": {
   "ticker": "USAR",
@@ -520,8 +1016,33 @@
   "damodaran": "N/D",
   "enlace": "https://github.com/d4negroobreo-lang/Tesis-agentes/blob/main/informes/USAR.md",
   "tema": "Tierras raras",
-  "fecha": "2026-12-31 01:02 UTC",
+  "fecha": "2026-12-31 02:08 UTC",
   "fecha_cierre": "2026-12-29",
-  "error": null
+  "error": null,
+  "score": 4,
+  "cobertura": 68,
+  "detalle": {
+   "calidad": 0.0,
+   "valoracion": 0.0,
+   "crecimiento": 0.0,
+   "solidez": 7.5,
+   "tecnico": 4.8
+  },
+  "bloqueos": [
+   "quema caja y diluye más de un 10 %"
+  ],
+  "entradas": {
+   "niveles": [
+    6.46,
+    5.28,
+    4.1
+   ],
+   "reparto": [
+    40,
+    30,
+    30
+   ],
+   "revision": 3.32
+  }
  }
 }

@@ -1,35 +1,39 @@
 {
  "red_team": [
   {
-   "ataque": "Dilución masiva y destrucción de valor en curso",
-   "evidencia": "El número de acciones pasó de 59,4 millones en 2024 a 98,0 millones en 2025, reflejando una dilución interanual del 64,9 % (yfinance, 2026-12-31)."
+   "ataque": "Destrucción masiva de valor operativo: un margen operativo de -3.621,6 % en 2025 demuestra que no es una empresa industrial viable, sino un agujero negro de costes (yfinance, 2026-12-31).",
+   "evidencia": "Margen operativo de -3.621,6 % y EBIT de -298,5 M USD en 2025 (yfinance, 2026-12-31)."
   },
   {
-   "ataque": "Inexistencia operativa y márgenes en pérdidas extremas",
-   "evidencia": "Los ingresos en 2025 fueron de apenas 1,6 M USD con un margen operativo de -3.621,6 % y un margen neto de -19.751,2 % (yfinance, 2026-12-31)."
+   "ataque": "Dilución galopante para los accionistas: el número de acciones salta a 98,0 M en 2025 con una dilución interanual del 64,9 % (yfinance, 2026-12-31).",
+   "evidencia": "Dilución interanual del 64,9 % y salto a 375,3 M de acciones totales según el paquete (yfinance, 2026-12-31)."
   },
   {
-   "ataque": "Quema de caja desbocada frente a ingresos residuales",
-   "evidencia": "El flujo de caja operativo de los últimos 12 meses es de -256,1 M USD frente a unos ingresos de 16,2 M USD (yfinance, 2026-12-31)."
+   "ataque": "Valoración completamente desconectada de la realidad con un EV/Ventas de 127,99x y un FCF yield negativo del -10,3 % (yfinance, 2026-12-31).",
+   "evidencia": "EV/Ventas de 127,99x y FCF de -86,3 M USD con capex de 37,4 M USD en 2025 (yfinance, 2026-12-31)."
   },
   {
-   "ataque": "Expectativas puramente especulativas ajenas a fundamentales",
-   "evidencia": "La subida reciente del 30-33 % en una semana responde a titulares geopolíticos sobre restricciones chinas, sin cambios en el balance deficitario (Google News RSS, 2026-12-30)."
+   "ataque": "Incumplimiento grave de las normas de riesgo de la cartera: el conjunto de especulativas alcanza el 13,38 %, superando el límite máximo estricto del 12,0 % (cartera.json, 2026-12-31).",
+   "evidencia": "Límite de especulativas fijado en máx 12,0 % y nivel actual en 13,38 % (cartera.json, 2026-12-31)."
+  },
+  {
+   "ataque": "Rendimiento comercial insignificante: 1,6 M USD de ingresos en 2025 frente a una capitalización bursátil de 2,49 B USD (yfinance, 2026-12-31).",
+   "evidencia": "Ingresos de 1,6 M USD en 2025 y market cap de 2,49 B USD (yfinance, 2026-12-31)."
   }
  ],
  "veredicto_tras_ataque": "muerta",
  "sentencia": "DESCARTAR",
  "precio_entrada": {
   "rango": "no entrar",
-  "metodo": "La tesis quiebra por fundamentales nulos y quema masiva de caja; no hay múltiplos operativos viables para calcular un suelo.",
+  "metodo": "La tesis muere por destrucción operativa extrema, valoración absurda (EV/Ventas de 127,99x) y por violar el límite de activos especulativos de la cartera (13,38% vs 12% máx).",
   "margen_seguridad": "N/D"
  },
  "tres_argumentos_en_contra": [
-  "1) La empresa carece de operaciones industriales estables, habiendo registrado 0,00 USD de ingresos entre 2022 y 2024 y solo 1,6 M USD en 2025 (yfinance, 2026-12-31).",
-  "2) La quema de caja anual de 256,1 M USD consume con rapidez la liquidez disponible a pesar de las inyecciones de capital (yfinance, 2026-12-31).",
-  "3) El conjunto de activos especulativos de la cartera alcanza el 13,38 %, superando el límite máximo establecido del 12,0 % (cartera.json, 2026-12-31)."
+  "1) Margen operativo delirante de -3.621,6 % en 2025 que evidencia una estructura de costes insostenible (yfinance, 2026-12-31).",
+  "2) Incumplimiento directo de la regla de la cartera: las especulativas suman 13,38 % superando el tope de 12,0 % (cartera.json, 2026-12-31).",
+  "3) Valoración hiperinflada con un EV/Ventas de 127,99x para apenas 1,6 M USD de ingresos (yfinance, 2026-12-31)."
  ],
- "hecho_que_invalida_la_tesis": "Si la quema de caja trimestral supera los 80 M USD o la caja disponible desciende de 500 M USD sin un hito comercial validado en SEC EDGAR.",
- "que_cambiaria_el_veredicto": "Demostrar flujos de caja operativos positivos recurrentes y una reducción drástica de la quema de caja trimestral por debajo de los 10 M USD.",
+ "hecho_que_invalida_la_tesis": "Si la quema de caja trimestral supera los 80 M USD o la dilución interanual vuelve a superar el 50% sin alcanzar ingresos consolidados superiores a 50 M USD anuales.",
+ "que_cambiaria_el_veredicto": "Demostrar un P&L con márgenes operativos normalizados positivos similares a Lynas (24,5%) y cumplir estrictamente el límite de especulativas de la cartera.",
  "confianza": "alta"
 }

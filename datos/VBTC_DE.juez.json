@@ -1,35 +1,35 @@
 {
  "red_team": [
   {
-   "ataque": "Inexistencia de datos financieros y contables tradicionales en el paquete de datos para auditar el activo.",
-   "evidencia": "Estados financieros completos, incluyendo cuenta de resultados y balance a 5 años: N/D (yfinance, 2026-12-31)."
+   "ataque": "Violación del límite global del bucket especulativo en cartera",
+   "evidencia": "El conjunto especulativo alcanza el 13,38%, superando el límite máximo fijado del 12,0% (reglas, 2026-12-31)."
   },
   {
-   "ataque": "Tendencia técnica netamente bajista, cotizando muy por debajo de sus medias móviles de referencia.",
-   "evidencia": "Tendencia general bajista con precio de cierre a -26,7% de la SMA200 y -22,1% de la SMA50 (calculado, 2026-12-29)."
+   "ataque": "Falta absoluta de transparencia fundamental y contable",
+   "evidencia": "Estados financieros corporativos completos, márgenes y ratios tradicionales N/D por falta de contabilidad corporativa tradicional en el ETN (yfinance, 2026-12-31)."
   },
   {
-   "ataque": "Alta volatilidad anualizada que incrementa significativamente el riesgo de la posición en cartera.",
-   "evidencia": "Volatilidad anualizada (1a): 44,8% (calculado, 2026-12-29)."
+   "ataque": "Tendencia técnica bajista prolongada y fuerte castigo en precio",
+   "evidencia": "Precio de cierre a 23,70 EUR frente a una SMA200 de 32,32 EUR (-26,7%) y distancia al máximo de 52 semanas del -46,5% (calculado, 2026-12-29)."
   },
   {
-   "ataque": "Incertidumbre regulatoria y dependencia estricta del marco normativo europeo para criptoactivos.",
-   "evidencia": "Activo sujeto al marco regulatorio de criptoactivos en Europa (yfinance, 2026-12-31)."
+   "ataque": "Alta volatilidad y riesgo de mercado extremo",
+   "evidencia": "Volatilidad anualizada a 1 año del 44,8% y rentabilidad a 1 año del -39,9% (calculado, 2026-12-29)."
   }
  ],
  "veredicto_tras_ataque": "herida",
- "sentencia": "ESPERAR",
+ "sentencia": "DESCARTAR",
  "precio_entrada": {
-  "rango": "20,00 - 21,50 EUR",
-  "metodo": "Soporte técnico situado en el mínimo de las últimas 252 sesiones de 20,89 EUR con un margen de seguridad del 5%",
-  "margen_seguridad": "Proximo al soporte anual de 20,89 EUR (calculado, 2026-12-29)"
+  "rango": "no entrar",
+  "metodo": "La cartera supera el límite conjunto especulativo (13,38% vs 12% máx); no se admiten nuevas compras en esta categoría hasta rebalanceo.",
+  "margen_seguridad": "N/D"
  },
  "tres_argumentos_en_contra": [
-  "1) La tendencia técnica es claramente bajista, situándose el precio un -26,7% por debajo de la SMA200 (calculado, 2026-12-29).",
-  "2) La volatilidad anualizada del activo es muy elevada, alcanzando el 44,8% (calculado, 2026-12-29).",
-  "3) Ausencia total de estados financieros tradicionales, múltiplos históricos y comparables en el paquete de datos (yfinance, 2026-12-31)."
+  "1) El conjunto especulativo de la cartera ya está en el 13,38%, rebasando el límite máximo permitido del 12,0% (reglas, 2026-12-31).",
+  "2) La tendencia técnica es claramente bajista, con el precio un -26,7% por debajo de su SMA200 (32,32 EUR) y una caída interanual del -39,9% (calculado, 2026-12-29).",
+  "3) Ausencia total de estados financieros, ratios de valoración tradicionales o métricas de soporte fundamental al tratarse de un ETN (yfinance, 2026-12-31)."
  ],
- "hecho_que_invalida_la_tesis": "Si el precio perfora de forma consistente el soporte de 20,89 EUR marcando nuevos mínimos anuales (calculado, 2026-12-29).",
- "que_cambiaria_el_veredicto": "Un cambio de tendencia a alcista confirmado superando la SMA200 de 32,32 EUR junto con una estabilización del RSI semanal (calculado, 2026-12-29).",
+ "hecho_que_invalida_la_tesis": "Si el porcentaje conjunto de activos especulativos en cartera se mantiene por encima del límite del 12,0% establecido en las reglas (cartera.json, 2026-12-31).",
+ "que_cambiaria_el_veredicto": "Una reducción previa de otras posiciones especulativas en cartera que sitúe el bloque por debajo del 12% y una reversión técnica sostenida por encima de la SMA200 (32,32 EUR). Confianza: baja.",
  "confianza": "baja"
 }
