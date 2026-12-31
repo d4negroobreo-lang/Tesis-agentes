@@ -318,7 +318,8 @@ def valoracion_actual(info: dict, filas: list) -> dict:
     if v["ev_ebitda"] is None and ev and ult.get("ebitda") and ult["ebitda"] > 0:
         v["ev_ebitda"] = ev / ult["ebitda"]
     v["ev_ventas"] = num(info.get("enterpriseToRevenue"))
-    v["ps"] = div(mcap, num(info.get("totalRevenue")))
+    v["ps"] = num(info.get("priceToSalesTrailing12Months")) or div(mcap, num(info.get("totalRevenue")))
+    v["margen_neto_ttm"] = num(info.get("profitMargins"))
     v["ev_ebit"] = div(ev, ult.get("ebit")) if ult.get("ebit") and ult["ebit"] > 0 else None
 
     fcf = num(info.get("freeCashflow"))
@@ -360,3 +361,43 @@ def valoracion_actual(info: dict, filas: list) -> dict:
     v["institucionales_pct"] = num(info.get("heldPercentInstitutions"))
     v["rentabilidad_5y_media_per"] = None
     return v
+
+
+# ----------------------------------------------------------------------------
+# MÉTODO DAMODARAN: P/S leído junto al margen neto
+# ----------------------------------------------------------------------------
+def damodaran_ps(ps_emp, margen_emp, peers) -> dict:
+    """Damodaran: el P/S no dice nada sin el margen. Se compara el 'PER implícito'
+    (P/S ÷ margen neto) de la empresa con la MEDIANA de sus comparables de sector.
+
+    - ratio_emp = PS / margen_neto  (cuántas veces ventas paga el mercado por cada punto de margen)
+    - mediana  = mediana de ratio de los comparables con margen positivo
+    - si ratio_emp está ≥20 % por debajo de la mediana -> BARATA
+      si está ≥20 % por encima -> CARA; si no -> EN SU PRECIO
+    """
+    import statistics
+    out = {"veredicto": "N/D", "ps": ps_emp, "margen": margen_emp, "ratio": None,
+           "mediana": None, "n": 0, "dif": None, "min": None, "max": None, "motivo": None}
+    if ps_emp is None or margen_emp is None or ps_emp <= 0 or margen_emp <= 0:
+        out["motivo"] = "sin beneficio neto positivo en 12 meses: el P/S no se puede leer con el margen"
+        return out
+    ratios = []
+    for p in (peers or []):
+        psp, mp = p.get("ps"), p.get("margen_neto")
+        if psp and mp and psp > 0 and mp > 0:
+            ratios.append(psp / mp)
+    out["n"] = len(ratios)
+    if len(ratios) < 2:
+        out["motivo"] = "menos de 2 comparables con margen positivo"
+        return out
+    med = statistics.median(ratios)
+    ratio = ps_emp / margen_emp
+    dif = ratio / med - 1
+    out.update(ratio=ratio, mediana=med, dif=dif, min=min(ratios), max=max(ratios))
+    if dif <= -0.20:
+        out["veredicto"] = "BARATA"
+    elif dif >= 0.20:
+        out["veredicto"] = "CARA"
+    else:
+        out["veredicto"] = "EN SU PRECIO"
+    return out
