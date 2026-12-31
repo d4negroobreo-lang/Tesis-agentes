@@ -23,6 +23,7 @@ import metricas as M
 import prompts as P
 from llm import LLM
 import informe as I
+import motor as MO
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DIR_DATOS = os.path.join(RAIZ, "datos")
@@ -144,6 +145,9 @@ def procesar_posicion(pos, cartera, cfg, llm, peers_cache, repo, fecha_hora, mot
         "fecha_cierre": tec.get("fecha_ultimo"),
         "error": datos.get("error"),
     }
+    if pos.get("tipo") == "accion":
+        fila.update(MO.puntuar(T, val, R.metricas_filas(datos), tec))
+    fila["entradas"] = MO.entradas(datos.get("hist"))
     return fila, noticias or []
 
 
@@ -225,7 +229,15 @@ def main():
         e = dict(estado.get(T) or {"ticker": T, "nombre": p["nombre"]})
         e["peso"] = p.get("peso_pct") or 0      # pesos siempre al día desde cartera.json
         e["nombre"] = p["nombre"]
-        filas_dash.append(e)
+        tema = next((k for k, v in U.TEMAS.items() if T in v), None)
+        e["tema"] = tema
+        e["peso_tema"] = sum(x.get("peso_pct") or 0 for x in cartera["posiciones"] if x.get("ticker") in U.TEMAS.get(tema, []))
+        try:
+            with open(os.path.join(DIR_DATOS, nombre_archivo(T) + ".juez.json"), encoding="utf-8") as f:
+                juez = json.load(f)
+        except Exception:
+            juez = None
+        filas_dash.append(MO.decidir(e, cartera, juez))
 
     meta = {"fecha_hora": fecha_hora, "motor": motor,
             "fecha_cierre": max(fechas_cierre) if fechas_cierre else "N/D"}

@@ -192,6 +192,22 @@ def dashboard_html(filas, radar, meta, cartera) -> str:
         etq = {"EN SU PRECIO": "EN PRECIO"}.get(s, s or "—")
         return f'<span class="badge" style="background:{col}" title="Damodaran: P/S 12m vs margen neto 12m frente a 5 comparables">{esc(etq)}</span>'
 
+    top = sorted((f for f in filas if f.get("decision") == "AUMENTAR"), key=lambda f: -f["score"])[:5]
+    opor = "".join(f"<li><b>{esc(f['ticker'])}</b> · {f['score']}/100 · margen hasta el tope: {fnum(f['margen_pp'], 2)} pp</li>"
+                   for f in top) or "<li><b>NO HAY OPORTUNIDADES QUE CUMPLAN LOS CRITERIOS</b></li>"
+    fichas = ""
+    for f in sorted(filas, key=lambda x: -(x.get("peso") or 0)):
+        e = f.get("entradas")
+        ent = (" / ".join(fnum(x, 2) for x in e["niveles"]) + f" (40/30/30) · revisar tesis bajo {fnum(e['revision'], 2)}") if e else "N/D"
+        fichas += (f"<details><summary><b>{esc(f['ticker'])}</b> · {esc(f.get('decision'))} · {esc(f.get('score') if f.get('score') is not None else 'N/D')}</summary>"
+                   f"<p>{esc('; '.join(f.get('motivos') or []))}</p><p>Entradas técnicas (ATR, no es valor razonable): {ent}</p>"
+                   f"<p>Qué cambiaría el veredicto: {esc(f.get('cambiaria'))}</p></details>")
+    for p in cartera.get("posiciones", []):
+        if not p.get("ticker"):
+            fichas += (f"<details><summary><b>{esc(p['nombre'])}</b> · {fnum(p.get('peso_pct'), 2)} %</summary>"
+                       "<p>Fondos de renta variable (EE. UU., Europa, global). Faltan ISIN y pesos: "
+                       "no se calcula solapamiento ni exposición indirecta.</p></details>")
+
     filas_html = []
     for f in sorted(filas, key=lambda x: -(x.get("peso") or 0)):
         enlace = f.get("enlace", "")
@@ -279,6 +295,15 @@ def dashboard_html(filas, radar, meta, cartera) -> str:
     <div class="card"><div class="k" style="color:#f87171">Descartar</div><div class="v">{n_des}</div></div>
     <div class="card"><div class="k">Alertas de límites</div><div class="v">{len(avisos)}</div></div>
     <div class="card"><div class="k">Alertas de noticias</div><div class="v">{len(radar or [])}</div></div>
+  </div>
+
+  <div class="panel">
+    <h2>Oportunidades (máximo 5)</h2>
+    <ul>{opor}</ul>
+  </div>
+  <div class="panel">
+    <h2>Decisiones de cartera</h2>
+    {fichas}
   </div>
 
   <div class="panel">
