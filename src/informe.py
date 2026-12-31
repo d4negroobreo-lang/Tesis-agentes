@@ -200,8 +200,15 @@ def dashboard_html(filas, radar, meta, cartera) -> str:
     for f in sorted(filas, key=lambda x: -(x.get("peso") or 0)):
         e = f.get("entradas")
         ent = (" / ".join(fnum(x, 2) for x in e["niveles"]) + f" (40/30/30) · revisar tesis bajo {fnum(e['revision'], 2)}") if e else "N/D"
+        v = f.get("fv") or {}
+        if v.get("base"):
+            fvt = (f"Valor razonable (modelo) pesimista / base / optimista: {fnum(v['pesimista'], 2)} / {fnum(v['base'], 2)} / {fnum(v['optimista'], 2)}. "
+                   f"Margen de seguridad {fpct(v['margen'], 0, True)}: {v['zona']}. Valor a 5 años {fnum(v['valor_5a'], 2)} "
+                   f"({fpct(v['anual'], 1, True)} anual). Hipótesis: {v['hipotesis']}")
+        else:
+            fvt = "Valor razonable: N/D (" + v.get("motivo", "no aplica o sin calcular") + ")"
         fichas += (f"<details><summary><b>{esc(f['ticker'])}</b> · {esc(f.get('decision'))} · {esc(f.get('score') if f.get('score') is not None else 'N/D')}</summary>"
-                   f"<p>{esc('; '.join(f.get('motivos') or []))}</p><p>Entradas técnicas (ATR, no es valor razonable): {ent}</p>"
+                   f"<p>{esc('; '.join(f.get('motivos') or []))}</p><p>{esc(fvt)}</p><p>Entradas técnicas (ATR, no es valor razonable): {ent}</p>"
                    f"<p>Qué cambiaría el veredicto: {esc(f.get('cambiaria'))}</p></details>")
     for p in cartera.get("posiciones", []):
         if not p.get("ticker"):
