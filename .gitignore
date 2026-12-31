@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+datos/_cache/
+datos/_sec_cik.json
+.DS_Store

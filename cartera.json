@@ -1,0 +1,42 @@
+{
+  "actualizado": "2026-12-31",
+  "moneda_base": "EUR",
+  "limites": {
+    "peso_max_posicion_pct": 8.0,
+    "peso_max_especulativas_pct": 12.0
+  },
+  "notas": [
+    "peso_pct = % sobre el total de la cartera (tal como lo pasaste; suma ~100).",
+    "Los 'Churrascos' se marcan como especulativos=true. Si no es así, cámbialo a false.",
+    "'Cartera independiente' no tiene desglose, así que el sistema no la analiza.",
+    "Para cambiar la cartera: edita este archivo (en GitHub, botón lápiz) y haz commit. Nada más."
+  ],
+  "posiciones": [
+    {"nombre": "Cartera independiente", "simbolo": "-", "ticker": null, "peso_pct": 26.62, "bucket": "Independiente", "especulativa": false, "tipo": "sin_desglose", "pais": null, "peers": [], "nota": "Sin desglose: el sistema no la analiza"},
+    {"nombre": "Freeport-McMoRan", "simbolo": "FCX", "ticker": "FCX", "peso_pct": 8.71, "bucket": "Mineras", "especulativa": false, "tipo": "accion", "pais": "US", "peers": ["SCCO", "BHP", "VALE"], "nota": "Cobre/oro; minera USA"},
+    {"nombre": "Newmont", "simbolo": "Newmont", "ticker": "NEM", "peso_pct": 6.17, "bucket": "Mineras + Plan", "especulativa": false, "tipo": "accion", "pais": "US", "peers": ["AEM", "KGC", "AU"], "nota": "Oro"},
+    {"nombre": "Nueva Expresión Textil", "simbolo": "B02.F", "ticker": "B02.F", "peso_pct": 5.60, "bucket": "Churrascos", "especulativa": true, "tipo": "accion", "pais": "ES", "peers": [], "nota": "Small cap española (Xetra); sin comparables claros"},
+    {"nombre": "Oro físico (ETC iShares)", "simbolo": "IGLN", "ticker": "IGLN.L", "peso_pct": 5.14, "bucket": "Oro + Cripto", "especulativa": false, "tipo": "etf", "pais": "IE", "peers": [], "nota": "Oro físico; se compara con el precio del oro (GC=F) no con 3 empresas"},
+    {"nombre": "Repsol", "simbolo": "Repsol", "ticker": "REP.MC", "peso_pct": 5.08, "bucket": "Energía", "especulativa": false, "tipo": "accion", "pais": "ES", "peers": ["XOM", "CVX", "TTE"], "nota": "Petróleo y gas; aplica regla 5"},
+    {"nombre": "Oracle", "simbolo": "Oracle", "ticker": "ORCL", "peso_pct": 5.06, "bucket": "Energía", "especulativa": false, "tipo": "accion", "pais": "US", "peers": ["MSFT", "SAP", "CRM"], "nota": "Software/nube/IA"},
+    {"nombre": "Vistra", "simbolo": "Vistra", "ticker": "VST", "peso_pct": 4.59, "bucket": "Energía + Plan", "especulativa": false, "tipo": "accion", "pais": "US", "peers": ["CEG", "NRG", "TLN"], "nota": "Generación eléctrica USA"},
+    {"nombre": "Oklo", "simbolo": "Oklo", "ticker": "OKLO", "peso_pct": 3.80, "bucket": "Churrascos", "especulativa": true, "tipo": "accion", "pais": "US", "peers": ["SMR", "NNE", "LEU"], "nota": "Pre-beneficios: aplica regla 6"},
+    {"nombre": "BWX Technologies", "simbolo": "BWXT", "ticker": "BWXT", "peso_pct": 3.56, "bucket": "Energía", "especulativa": false, "tipo": "accion", "pais": "US", "peers": ["LEU", "CW", "SMR"], "nota": "Nuclear (componentes/combustible)"},
+    {"nombre": "Rio Tinto", "simbolo": "Rio Tinto", "ticker": "RIO", "peso_pct": 3.29, "bucket": "Mineras", "especulativa": false, "tipo": "accion", "pais": "GB", "peers": ["BHP", "VALE", "FCX"], "nota": "Hierro/cobre/aluminio"},
+    {"nombre": "Ivanhoe Mines", "simbolo": "Ivanhoe", "ticker": "IVN.TO", "peso_pct": 3.11, "bucket": "Mineras", "especulativa": false, "tipo": "accion", "pais": "CA", "peers": ["FCX", "SCCO", "TECK"], "nota": "Cobre (Kamoa-Kakula, RDC)"},
+    {"nombre": "IREN", "simbolo": "IREN", "ticker": "IREN", "peso_pct": 2.94, "bucket": "Churrascos", "especulativa": true, "tipo": "accion", "pais": "US", "peers": ["RIOT", "MARA", "CORZ"], "nota": "Minería bitcoin + data centers"},
+    {"nombre": "Indra", "simbolo": "IDA.DE", "ticker": "IDA.DE", "peso_pct": 2.58, "bucket": "Energía", "especulativa": false, "tipo": "accion", "pais": "ES", "peers": ["HO.PA", "SAAB-B.ST", "LDO.MI"], "nota": "Defensa/IT española"},
+    {"nombre": "Bitcoin (ETC VanEck)", "simbolo": "VBTC", "ticker": "VBTC.DE", "peso_pct": 2.49, "bucket": "Oro + Cripto", "especulativa": false, "tipo": "cripto", "pais": null, "peers": [], "nota": "ETN de Bitcoin; se compara con BTC-USD"},
+    {"nombre": "Kazatomprom", "simbolo": "Kazatomprom", "ticker": "KAP.L", "peso_pct": 2.17, "bucket": "Energía", "especulativa": false, "tipo": "accion", "pais": "KZ", "peers": ["CCJ", "UEC", "NXE"], "nota": "Uranio; GDR en Londres; Estado accionista (regla 7)"},
+    {"nombre": "REMX (ETF tierras raras)", "simbolo": "REMX", "ticker": "REMX", "peso_pct": 2.00, "bucket": "Mineras", "especulativa": false, "tipo": "etf", "pais": "US", "peers": [], "nota": "ETF; sin comparables empresa a empresa"},
+    {"nombre": "Nvidia", "simbolo": "Nvidia", "ticker": "NVDA", "peso_pct": 1.91, "bucket": "Energía", "especulativa": false, "tipo": "accion", "pais": "US", "peers": ["AMD", "AVGO", "TSM"], "nota": "Semis/IA"},
+    {"nombre": "Hecla Mining", "simbolo": "Hecla", "ticker": "HL", "peso_pct": 1.76, "bucket": "Mineras", "especulativa": false, "tipo": "accion", "pais": "US", "peers": ["CDE", "AG", "PAAS"], "nota": "Plata/oro"},
+    {"nombre": "Nano Nuclear", "simbolo": "Nano Nuclear", "ticker": "NNE", "peso_pct": 1.04, "bucket": "Churrascos", "especulativa": true, "tipo": "accion", "pais": "US", "peers": ["SMR", "OKLO", "LEU"], "nota": "Pre-beneficios: aplica regla 6"},
+    {"nombre": "Chainlink", "simbolo": "Chainlink", "ticker": "LINK-USD", "peso_pct": 0.61, "bucket": "Oro + Cripto", "especulativa": false, "tipo": "cripto", "pais": null, "peers": [], "nota": "Cripto"},
+    {"nombre": "Ethereum", "simbolo": "Ethereum", "ticker": "ETH-USD", "peso_pct": 0.60, "bucket": "Oro + Cripto", "especulativa": false, "tipo": "cripto", "pais": null, "peers": [], "nota": "Cripto"},
+    {"nombre": "MP Materials", "simbolo": "MP Materials", "ticker": "MP", "peso_pct": 0.44, "bucket": "Plan", "especulativa": false, "tipo": "accion", "pais": "US", "peers": ["LYSCF", "USAR", "NEO.TO"], "nota": "Tierras raras"},
+    {"nombre": "VVMX (ETF VanEck Rare Earth)", "simbolo": "VVMX", "ticker": "VVMX.DE", "peso_pct": 0.38, "bucket": "Plan", "especulativa": false, "tipo": "etf", "pais": "IE", "peers": [], "nota": "ETF UCITS de tierras raras (Xetra)"},
+    {"nombre": "Energy Fuels", "simbolo": "Energy Fuels", "ticker": "UUUU", "peso_pct": 0.23, "bucket": "Plan", "especulativa": false, "tipo": "accion", "pais": "US", "peers": ["CCJ", "LEU", "UEC"], "nota": "Uranio + tierras raras"},
+    {"nombre": "USA Rare Earth", "simbolo": "USA Rare Earth", "ticker": "USAR", "peso_pct": 0.12, "bucket": "Plan", "especulativa": false, "tipo": "accion", "pais": "US", "peers": ["MP", "LYSCF", "NEO.TO"], "nota": "Tierras raras"}
+  ]
+}

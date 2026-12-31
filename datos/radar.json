@@ -1,0 +1,23 @@
+[
+ {
+  "ticker": "IVN.TO",
+  "titular": "Sherritt shares nearly double after US strikes Cuba - Mining.com",
+  "fecha": "2026-12-29",
+  "gravedad": "media",
+  "por_que": "titular con palabra de riesgo (filtro automático)"
+ },
+ {
+  "ticker": "KAP.L",
+  "titular": "Kazatomprom y Cameco afrontan limitaciones ante la demanda de uranio - Energynews.pro",
+  "fecha": "2026-12-23",
+  "gravedad": "media",
+  "por_que": "titular con palabra de riesgo (filtro automático)"
+ },
+ {
+  "ticker": "ETH-USD",
+  "titular": "Crypto Market Today, Dec. 28: Bitcoin and Ethereum Slide as U.S. Strikes on Cuba Heighten Geopolitical Tensions Further - The Motley Fool",
+  "fecha": "2026-12-28",
+  "gravedad": "media",
+  "por_que": "titular con palabra de riesgo (filtro automático)"
+ }
+]

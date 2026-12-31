@@ -1,0 +1,15 @@
+{
+  "proveedor_ia": "auto",
+  "modelos_gemini": ["gemini-2.5-flash-lite", "gemini-2.5-flash", "gemini-2.0-flash"],
+  "modelos_groq": ["llama-3.3-70b-versatile"],
+  "pausa_entre_llamadas_s": 5,
+  "max_reintentos": 4,
+  "tickers_por_ejecucion": 0,
+  "modo_rotacion": false,
+  "noticias_por_empresa": 6,
+  "incluir_sec_edgar": true,
+  "timeout_red_s": 30,
+  "usar_5y_media": true,
+  "max_tokens_panel": 6000,
+  "max_tokens_juez": 4000
+}
