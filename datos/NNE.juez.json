@@ -1,35 +1,35 @@
 {
  "red_team": [
   {
-   "ataque": "Dilución masiva y destrucción de valor por emisión de acciones",
-   "evidencia": "Las acciones en circulación pasaron de 28,6 millones en 2022 a 51,9 millones en 2026, con una dilución interanual del 44,6 % en 2025 y del 36,8 % en 2026 (yfinance, 2026-12-30)."
+   "ataque": "Dilución masiva de accionistas para financiar la operativa pre-ingresos.",
+   "evidencia": "El número de acciones pasó de 26,2 M en 2024 a 51,9 M en 2026, con una dilución interanual del 44,6 % en 2025 y del 36,8 % en 2026 (yfinance, cierre 2026-12-31)."
   },
   {
-   "ataque": "Quemadura de caja operativa acelerada sin ingresos consolidados estables",
-   "evidencia": "El flujo de caja operativo fue negativo de -19,6 M USD y el FCF alcanzó -37,1 M USD en 2025, con ingresos marginales de apenas 1,2 M USD en 2026 (yfinance, 2026-12-30)."
+   "ataque": "Insiders vendiendo acciones en plena caída bursátil.",
+   "evidencia": "Se registran ventas de directivos y CEO en noviembre y diciembre de 2026, incluyendo una venta de 1,5k acciones a 7,97 USD el 2024-12-24 (Investing.com, cierre 2026-12-31)."
   },
   {
-   "ataque": "Insiders vendiendo en mínimos y tendencia técnica fuertemente bajista",
-   "evidencia": "El CEO y directores realizaron ventas recientes de acciones (p. ej., director vendiendo 1,5 mil acciones a 7,97 $ el 2026-12-24), mientras la acción cotiza un -57,8 % por debajo de su SMA200 (yfinance, 2026-12-30)."
+   "ataque": "Consumo de caja acelerado y ausencia de ingresos significativos consolidados.",
+   "evidencia": "FCF negativo de -37,1 M USD en 2025 con ingresos mínimos de 1,2 M USD proyectados para 2026 frente a un EBIT negativo de -45,0 M USD en 2025 (yfinance, cierre 2026-12-31)."
   },
   {
-   "ataque": "Incumplimiento de las reglas internas de cartera para activos especulativos",
-   "evidencia": "Las posiciones especulativas suman un 13,38 %, superando el límite conjunto máximo permitido del 12,0 % (cartera.json, 2026-12-30)."
+   "ataque": "Incumplimiento de los límites de riesgo de la cartera para activos especulativos.",
+   "evidencia": "El conjunto de posiciones especulativas alcanza el 13,38 %, superando el límite máximo recomendado del 12,0 % (cartera.json, 2026-12-31)."
   }
  ],
  "veredicto_tras_ataque": "muerta",
  "sentencia": "DESCARTAR",
  "precio_entrada": {
   "rango": "no entrar",
-  "metodo": "La tesis muere por la violación de los límites de riesgo de cartera en especulativas (13,38% vs 12% máx) y la sangría continua de dilución, anulando cualquier atractivo técnico.",
+  "metodo": "La tesis ha muerto por dilución extrema, ventas de insiders y superación de límites de riesgo en cartera.",
   "margen_seguridad": "N/D"
  },
  "tres_argumentos_en_contra": [
-  "1) El bucket de activos especulativos de la cartera ya se encuentra saturado con un 13,38 %, rebasando el límite máximo estricto del 12,0 % (cartera.json, 2026-12-30).",
-  "2) Dilución recurrente extrema del 44,6 % en 2025 y 36,8 % en 2026, elevando los títulos hasta 51,9 millones (yfinance, 2026-12-30).",
-  "3) Flujo de caja libre fuertemente negativo (-37,1 M USD en 2025) con ausencia casi total de ingresos comerciales recurrentes (yfinance, 2026-12-30)."
+  "1) Dilución accionarial severa del 44,6 % en 2025 y 36,8 % en 2026, duplicando el recuento de acciones de 26,2 M a 51,9 M (yfinance, cierre 2026-12-31).",
+  "2) Incumplimiento de la regla de cartera: las posiciones especulativas suman un 13,38 %, rebasando el límite máximo conjunto del 12,0 % (cartera.json, 2026-12-31).",
+  "3) Ventas netas por parte de directivos y el CEO en noviembre y diciembre de 2026 coincidiendo con una caída de la cotización del -69,8 % a 1 año (Investing.com y yfinance, cierre 2026-12-31)."
  ],
- "hecho_que_invalida_la_tesis": "Si el porcentaje total de activos especulativos en cartera supera el 13,38 % o la quema trimestral de caja operativa empeora por encima de -25 M USD sin nuevos contratos comerciales firmes.",
- "que_cambiaria_el_veredicto": "Reducción drástica previa de otras posiciones especulativas en cartera para liberar cupo y demostración de ingresos recurrentes estables mediante informes SEC.",
- "confianza": "alta"
+ "hecho_que_invalida_la_tesis": "Si la dilución anual supera el 20 % adicional o la tasa de consumo de caja (FCF negativo) rebasa los -50 M USD anuales sin nuevos contratos comerciales firmes.",
+ "que_cambiaria_el_veredicto": "Cese total de ventas de directivos, estabilización de la cantidad de acciones sin nuevas emisiones dilutivas y que el peso global de especulativas en cartera baje del 12 %; confianza baja.",
+ "confianza": "baja"
 }

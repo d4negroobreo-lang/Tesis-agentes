@@ -1,30 +1,23 @@
 [
  {
   "ticker": "FCX",
-  "titular": "Los aranceles sorpresa de Trump al cobre disparan las acciones mineras - Invezz",
+  "titular": "Trump impone un arancel de 15% al cobre refinado desde el 1 de enero; Freeport se dispara en preapertura - Yahoo Finanzas",
   "fecha": "2026-12-31",
   "gravedad": "alta",
-  "por_que": "Cambio regulatorio y arancelario relevante que afecta directamente a los márgenes y al negocio de la minera (Invezz, 2026-12-31)."
+  "por_que": "Cambio regulatorio y arancelario de alto impacto en costes y cotización (Yahoo Finanzas, 2026-12-31)"
  },
  {
-  "ticker": "NEM",
-  "titular": "Una mina de Newmont dejó de producir en Santa Cruz: qué se sabe sobre Eureka - Diario Nuevo Día",
-  "fecha": "2026-12-29",
-  "gravedad": "alta",
-  "por_que": "Interrupción de la producción en activo minero que impacta de forma directa en los ingresos (Diario Nuevo Día, 2026-12-29)."
- },
- {
-  "ticker": "B02.F",
-  "titular": "NXT: A €20m convertible financing proposal backs a 2026–2030 industrial expansion plan - TradingView",
-  "fecha": "2026-12-22",
-  "gravedad": "alta",
-  "por_que": "Propuesta de financiación convertible por 20 millones de euros que implica riesgo de dilución para los accionistas actuales (TradingView, 2026-12-22)."
+  "ticker": "BWXT",
+  "titular": "Resumen semanal: BWXT autoriza recompras de acciones por hasta $375 millones y casi cuadruplica su capacidad de producción de TRISO - TradingView",
+  "fecha": "2026-12-28",
+  "gravedad": "media",
+  "por_que": "Anuncio de recompra de acciones y ampliación importante de capacidad productiva (TradingView, 2026-12-28)"
  },
  {
   "ticker": "IVN.TO",
-  "titular": "El regulador de la RDC pide a Kamoa Copper anular una licitación - Energynews.pro",
+  "titular": "El regulador de la RDC pide a Kamoa Copper anular una licitación - energynews.pro",
   "fecha": "2026-12-25",
-  "gravedad": "media",
-  "por_que": "Conflicto regulatorio en la República Democrática del Congo sobre uno de sus proyectos clave de cobre (Energynews.pro, 2026-12-25)."
+  "gravedad": "alta",
+  "por_que": "Intervención de un regulador extranjero afectando a operaciones clave (energynews.pro, 2026-12-25)"
  }
 ]

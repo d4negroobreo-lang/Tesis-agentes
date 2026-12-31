@@ -1,43 +1,39 @@
 {
  "red_team": [
   {
-   "ataque": "Valoración extrema e injustificada frente a competidoras en EV/EBITDA",
-   "evidencia": "EV/EBITDA de 86,17x frente a media 5a de 50,32x y competidoras como Teck (3,65x) o Freeport (9,08x) (yfinance, 2026-12-30)."
+   "ataque": "Valoración excesiva e inconsistente frente al sector",
+   "evidencia": "EV/EBITDA de 86,17x frente a la media de 5 años de 50,32x (+71 %) y competidores como TECK (3,65x) o FCX (9,08x) (yfinance, 2026-12-31)."
   },
   {
-   "ataque": "Destrucción recurrente de Flujo de Caja Libre (FCF)",
-   "evidencia": "FCF negativo de -469,3 M en 2025 y -644,1 M en 2024, impulsado por un capex elevado (yfinance, 2026-12-30)."
+   "ataque": "Quema de caja operativa y capex desbocado",
+   "evidencia": "Flujo de caja libre (FCF) negativo de -469,3 M USD en 2025 tras un capex de 341,8 M USD, acumulando varios ejercicios de destrucción de caja (yfinance, 2026-12-31)."
   },
   {
-   "ataque": "Riesgo geopolítico severo e interferencia regulatoria en la RDC",
-   "evidencia": "El regulador de la República Democrática del Congo pidió anular licitaciones a Kamoa Copper (Google News, 2025-12-25)."
+   "ataque": "Riesgo geopolítico y regulatorio extremo en la RDC",
+   "evidencia": "El regulador de la RDC exige anular una licitación clave a Kamoa Copper, amenazando la continuidad y seguridad jurídica de los activos principales (Google News RSS, 2025-12-25)."
   },
   {
-   "ataque": "Sobreprecio estructural según el modelo Damodaran",
-   "evidencia": "El múltiplo implícito P/S ÷ margen neto es 54,91x, un +193 % por encima de la mediana sectorial de 18,74x (yfinance, 2026-12-30)."
+   "ataque": "Dilución continua del accionista",
+   "evidencia": "El número de acciones ha aumentado hasta 1.379,8 M en 2025, con una dilución interanual del 4,2 % (yfinance, 2026-12-31)."
   },
   {
-   "ataque": "Tendencia técnica bajista profunda sin suelo confirmado",
-   "evidencia": "Precio en 5,97 CAD, un -43,0 % por debajo de la SMA200 (10,47 CAD) y cerca del mínimo de 52 semanas de 5,77 CAD (yfinance, 2026-12-30)."
-  },
-  {
-   "ataque": "Incumplimiento de reglas de cartera por exceso de riesgo especulativo",
-   "evidencia": "El conjunto de posiciones especulativas alcanza el 13,38 %, superando el límite máximo conjunto del 12,0 % (cartera.json, 2026-12-30)."
+   "ataque": "Sobreexposición sectorial en cartera",
+   "evidencia": "La cartera ya acumula un 15,11 % en el tema Cobre y las posiciones especulativas alcanzan el 13,38 %, superando el límite conjunto del 12,0 % (cartera.json, 2026-12-31)."
   }
  ],
- "veredicto_tras_ataque": "muerta",
- "sentencia": "DESCARTAR",
+ "veredicto_tras_ataque": "herida",
+ "sentencia": "ESPERAR",
  "precio_entrada": {
-  "rango": "no entrar",
-  "metodo": "La tesis ha sido tumbada por valoración excesiva, FCF negativo y riesgo regulatorio en la RDC, además de incumplir los límites de la cartera.",
-  "margen_seguridad": "N/D"
+  "rango": "4,50 - 5,20 CAD",
+  "metodo": "Descuento adicional sobre mínimos recientes de 5,77 CAD para compensar el elevado riesgo jurisdiccional y la quema de caja.",
+  "margen_seguridad": "Margen superior al 20 % bajo el soporte actual."
  },
  "tres_argumentos_en_contra": [
-  "1) EV/EBITDA de 86,17x multiplica por más de 8 veces el de competidoras eficientes como Freeport-McMoRan (9,08x) y Teck Resources (3,65x) (yfinance, 2026-12-30).",
-  "2) El flujo de caja libre es crónicamente negativo (-469,3 M en 2025 y -644,1 M en 2024), lo que obliga a depender de financiación o dilución (yfinance, 2026-12-30).",
-  "3) El riesgo jurisdiccional en la RDC se ha materializado con solicitudes regulatorias para anular licitaciones en sus activos clave (Google News, 2025-12-25)."
+  "1) El EV/EBITDA de 86,17x es exorbitantemente superior a la mediana del sector (6,81x en BHP o 3,65x en TECK) (yfinance, 2026-12-31).",
+  "2) La quema de caja libre de -469,3 M USD en 2025 obliga a depender de financiación externa o dilución adicional (yfinance, 2026-12-31).",
+  "3) La intervención regulatoria en la RDC introduce un riesgo jurisdiccional inasumible para una posición no especulativa (Google News RSS, 2025-12-25)."
  ],
- "hecho_que_invalida_la_tesis": "Si el regulador de la RDC expropia o anula formalmente las licencias operativas de Kamoa Copper, la tesis fundamental queda totalmente invalidada.",
- "que_cambiaria_el_veredicto": "Una corrección masiva de valoración que sitúe el EV/EBITDA en línea con la industria (<15x), un FCF consistentemente positivo y la resolución total de los conflictos regulatorios en la RDC. Confianza actual: baja.",
+ "hecho_que_invalida_la_tesis": "Si el gobierno o regulador de la RDC revoca formalmente los derechos de explotación o licencias de Kamoa Copper.",
+ "que_cambiaria_el_veredicto": "Una resolución favorable del conflicto regulatorio en la RDC junto con la demostración de generación de FCF positivo sostenible y un EV/EBITDA por debajo de 20x.",
  "confianza": "baja"
 }

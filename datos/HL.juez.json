@@ -1,39 +1,35 @@
 {
  "red_team": [
   {
-   "ataque": "Violación flagrante de límites de cartera en activos especulativos y concentración excesiva.",
-   "evidencia": "El conjunto de activos especulativos alcanza el 13,38%, incumpliendo el límite máximo conjunto establecido de 12,0% (reglas de cartera, 2026-12-31). Además, el tema de oro y plata acumula un 13,07% (cartera.json, 2026-12-31)."
+   "ataque": "El múltiplo implícito de Damodaran (P/S dividido por margen neto) se sitúa en 19,92x, lo que representa un sobreprecio del 16% frente a la mediana de sus comparables sectoriales (17,11x).",
+   "evidencia": "P/S 12m 4,18x ÷ margen neto 12m 21,0% = 19,92x, mediana 17,11x (yfinance, 2026-12-31)"
   },
   {
-   "ataque": "Historial paupérrimo de retornos para el accionista vía dividendos y dilución constante.",
-   "evidencia": "Historial de recortes frecuentes de dividendo incluyendo 2011, 2014, 2022 y 2025, acumulando una racha de solo 1 año sin recortes (yfinance, cierre 2026-12-30). Dilución interanual del 5,3% en 2025 con 655,8 millones de acciones (yfinance, cierre 2026-12-30)."
+   "ataque": "El valor cotiza en una marcada tendencia bajista, perforando un 30,2% por debajo de su SMA de 200 sesiones y acumulando una caída del 41,7% en el último año, con una volatilidad anualizada extrema del 70,1%.",
+   "evidencia": "Precio 11,35 USD, SMA200 16,27 USD (-30,2%), rentabilidad 1 año -41,7%, volatilidad 70,1% (yfinance, 2026-12-31)"
   },
   {
-   "ataque": "Valoración exigente en P/S ajustado por margen frente a la mediana del sector.",
-   "evidencia": "El múltiplo implícito P/S ÷ margen neto es de 19,35x frente a la mediana de 5 comparables del sector de 16,52x, situándose un +17% por encima (yfinance, cierre 2026-12-30)."
+   "ataque": "Historial crónico de recortes de dividendo, habiendo reducido el pago en 7 ocasiones históricas distintas (incluyendo 2022 y 2025), lo que evidencia la extrema ciclicidad e imprevisibilidad de los retornos al accionista.",
+   "evidencia": "Recortes detectados en 1986, 1988, 2011, 2013, 2014, 2022 y 2025 (yfinance, 2026-12-31)"
   },
   {
-   "ataque": "Tendencia técnica desastrosa sin suelo confirmado.",
-   "evidencia": "Precio de cierre en 11,03 USD, situado un -32,4% por debajo de su media de 200 sesiones (SMA200 en 16,31 USD) con caída del 42,5% en 1 año (yfinance, cierre 2026-12-30)."
-  },
-  {
-   "ataque": "Insiders vendiendo en techos previos muy por encima del precio actual.",
-   "evidencia": "Ventas de oficiales en agosto de 2026 a 20,76-20,97 USD (yfinance, cierre 2026-12-30), muy lejos de los 11,03 USD actuales."
+   "ataque": "Fuerte dilución continuada del recuento de acciones, pasando de 557,3 millones en 2022 a 655,8 millones en 2025, con una tasa de dilución interanual del 5,3% en el último ejercicio cerrado.",
+   "evidencia": "Acciones pasando de 557,3 M (2022) a 655,8 M (2025), dilución del 5,3% en 2025 (yfinance, 2025-12-31)"
   }
  ],
  "veredicto_tras_ataque": "herida",
- "sentencia": "DESCARTRAR",
+ "sentencia": "ESPERAR",
  "precio_entrada": {
-  "rango": "no entrar",
-  "metodo": "La empresa incumple el límite conjunto de activos especulativos de la cartera (13,38% frente al 12% máximo permitido), por lo que está prohibida la compra de más posiciones en esta categoría.",
-  "margen_seguridad": "N/D"
+  "rango": "9,00 - 10,24 USD",
+  "metodo": "Descuento adicional sobre el soporte crítico de mínimos de 52 semanas y la banda inferior de valoración por múltiplos de estrés.",
+  "margen_seguridad": "Exigir un descuento superior al 10% sobre los mínimos actuales (10,24 USD) para compensar la alta volatilidad (70,1%) y la tendencia bajista de fondo."
  },
  "tres_argumentos_en_contra": [
-  "1) Incumplimiento directo de las reglas de gestión de cartera: los activos especulativos suman un 13,38% superando el límite conjunto del 12,0% (cartera.json y reglas, 2026-12-31).",
-  "2) Pobre disciplina de capital histórica con dilución recurrente del 5,3% en 2025 y un historial crónico de recortes de dividendo (yfinance, cierre 2026-12-30).",
-  "3) Sobrevaloración relativa según el método Damodaran: su múltiplo P/S ÷ margen neto (19,35x) supera en un 17% la mediana de sus comparables (16,52x) (yfinance, cierre 2026-12-30)."
+  "1) La valoración relativa según el método Damodaran indica que Hecla cotiza un 16% más cara que la mediana de sus comparables (19,92x frente a 17,11x) (yfinance, 2026-12-31).",
+  "2) La tendencia técnica es claramente bajista, con el precio un 30,2% por debajo de su SMA de 200 sesiones (16,27 USD) y una sangría anual del -41,7% (yfinance, 2026-12-31).",
+  "3) Historial de dilución persistente para el accionista, con un incremento de acciones del 5,3% en 2025 y un aumento desde 557,3 millones en 2022 hasta 655,8 millones en 2025 (yfinance, 2025-12-31)."
  ],
- "hecho_que_invalida_la_tesis": "Si el conjunto de activos especulativos de la cartera se reduce por debajo del 12,0% y el precio de cierre perfora el soporte crítico de los mínimos de 52 semanas en 10,24 USD (yfinance, cierre 2026-12-30).",
- "que_cambiaria_el_veredicto": "Que se libere espacio en la categoría de activos especulativos por debajo del 12% y la acción forme un suelo técnico claro con volumen comprador sostenido.",
- "confianza": "alta"
+ "hecho_que_invalida_la_tesis": "Si el flujo de caja libre (FCF) anual cae por debajo de 0 M o la ratio de deuda neta / EBITDA repunta por encima de 1,50x en los próximos resultados trimestrales.",
+ "que_cambiaria_el_veredicto": "Un cambio de tendencia técnica superando la SMA de 200 sesiones de forma consistente acompañado de una estabilización en el recuento de acciones (fin de la dilución). Confianza baja debido a la alta volatilidad y la falta de datos clave de reservas (AISC).",
+ "confianza": "baja"
 }

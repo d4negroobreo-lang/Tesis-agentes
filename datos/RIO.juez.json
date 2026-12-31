@@ -1,39 +1,35 @@
 {
  "red_team": [
   {
-   "ataque": "Ataque a la valoración: el PER actual de 10,35x y el EV/EBITDA de 6,27x superan la media de 5 años (8,39x y 4,30x respectivamente) en un +23% y +46%",
-   "evidencia": "yfinance, 2026-12-30"
+   "ataque": "Deterioro severo del Flujo de Caja Libre (FCF) que no cubre el dividendo actual.",
+   "evidencia": "El FCF cayó de 9,38 B USD en 2022 a 4,50 B USD en 2025, mientras los dividendos pagados fueron de -6,14 B USD en 2025, resultando en un payout sobre FCF de -136,6% (yfinance, 2026-12-31)."
   },
   {
-   "ataque": "Ataque al flujo de caja libre: deterioro severo del FCF, cayendo desde 9,38 B en 2022 hasta 4,50 B en 2025, mientras el capex se disparó a 12,34 B",
-   "evidencia": "yfinance, 2026-12-30"
+   "ataque": "Explosión de la deuda neta y compresión del ROIC frente al ciclo anterior.",
+   "evidencia": "La deuda neta / EBITDA subió de 0,25x en 2022 a 0,71x en 2025 debido al incremento de la deuda total hasta 23,52 B USD, y el ROIC se redujo del 24,2% al 13,8% en el mismo periodo (yfinance, 2026-12-31)."
   },
   {
-   "ataque": "Ataque al dividendo y cobertura: payout sobre FCF del -136,6% en 2025 y un historial de recortes frecuentes (incluyendo 2025, 2023, 2022, 2020, 2016)",
-   "evidencia": "yfinance, 2026-12-30"
+   "ataque": "Valoración aparentemente barata que oculta un EV/EBITDA superior a su propia media histórica.",
+   "evidencia": "Aunque el múltiplo Damodaran muestra descuento frente a competidoras, el EV/EBITDA actual es de 6,27x, un +46% por encima de su media de 5 años situada en 4,30x (yfinance, 2026-12-31)."
   },
   {
-   "ataque": "Ataque al balance: aumento drástico de la deuda neta/EBITDA hasta 0,71x en 2025 frente a 0,31x en 2024",
-   "evidencia": "yfinance, 2026-12-30"
-  },
-  {
-   "ataque": "Ataque técnico: cotización a 76,35 frente a una SMA200 de 92,25 (-17,2%, tendencia bajista clara) y muy cerca del mínimo de 52 semanas (72,13)",
-   "evidencia": "yfinance, 2026-12-30"
+   "ataque": "Tendencia técnica bajista profunda con el precio cotizando muy por debajo de su media de 200 sesiones.",
+   "evidencia": "El precio de cierre se sitúa en 77,69 USD, un -15,7% por debajo de la SMA200 (92,20 USD) y cerca de los mínimos de 52 semanas (72,13 USD) (yfinance, 2026-12-31)."
   }
  ],
  "veredicto_tras_ataque": "herida",
  "sentencia": "ESPERAR",
  "precio_entrada": {
-  "rango": "68,00 - 72,00",
-  "metodo": "Soporte estricto de mínimos de 52 semanas (72,13) con un descuento adicional del 5% al 10%",
-  "margen_seguridad": "Bajo con los múltiplos actuales frente a sus medias históricas, requiere compresión adicional de precio"
+  "rango": "70,00 - 73,00 USD",
+  "metodo": "Soporte técnico de mínimos de 52 semanas (72,13 USD) y un descuento adicional que compense la tendencia bajista y la presión sobre el FCF.",
+  "margen_seguridad": "Exigir un descuento mayor sobre la media histórica de EV/EBITDA (4,30x) antes de incrementar posición."
  },
  "tres_argumentos_en_contra": [
-  "1) El FCF se ha reducido a más de la mitad entre 2022 (9,38 B) y 2025 (4,50 B) debido al incremento masivo del capex (12,34 B en 2025) (yfinance, 2026-12-30).",
-  "2) La valoración por múltiplos (PER 10,35x y EV/EBITDA 6,27x) cotiza con primas del +23% y +46% frente a sus medias históricas de 5 años (yfinance, 2026-12-30).",
-  "3) El dividendo actual (8,0% yield) no está cubierto por el FCF del último ejercicio, registrando un payout sobre FCF del -136,6% y un historial recurrente de recortes (yfinance, 2026-12-30)."
+  "1) El dividendo actual (7,9% de yield) es insostenible a corto plazo al registrar un payout sobre FCF del -136,6% en 2025 con un FCF reducido a 4,50 B USD (yfinance, 2026-12-31).",
+  "2) La tendencia técnica es claramente bajista, con el precio un -15,7% por debajo de la SMA200 (92,20 USD) y un EV/EBITDA un +46% superior a su media de 5 años (yfinance, 2026-12-31).",
+  "3) Exposición temática excesiva en cartera: el solapamiento en cobre alcanza el 15,11% sumando Freeport-McMoRan e Ivanhoe Mines, limitando el margen para añadir riesgo minero (cartera.json)."
  ],
- "hecho_que_invalida_la_tesis": "Si el FCF de los próximos 12 meses cae por debajo de 3,00 B o la deuda neta/EBITDA supera 1,20x en un cierre trimestral",
- "que_cambiaria_el_veredicto": "Una estabilización del capex que permita recuperar un FCF superior a 7 B y una corrección de precio hacia la zona de soporte fuerte que ajuste la valoración por debajo de su media histórica de EV/EBITDA (4,30x). Confianza: media.",
+ "hecho_que_invalida_la_tesis": "Un recorte oficial del dividendo por parte de la directiva o que la deuda neta / EBITDA supere 1,0x en los próximos resultados anuales.",
+ "que_cambiaria_el_veredicto": "Una estabilización del FCF por encima de 8 B USD anuales, una reducción del capex expansivo y la recuperación técnica por encima de la SMA200 (92,20 USD) con confianza media.",
  "confianza": "media"
 }

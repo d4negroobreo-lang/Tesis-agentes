@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · Bitcoin (ETC VanEck) (VBTC.DE)
-Generado: 2026-12-31 07:35 UTC · Precio de cierre: 2026-12-29 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2026-12-31 18:01 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -20,22 +20,22 @@ Generado: 2026-12-31 07:35 UTC · Precio de cierre: 2026-12-29 · Fuente mercado
 ## 1. Precio y técnico (regla 8)
 | Métrica | Valor | Fuente / nota |
 |---|---|---|
-| Precio último cierre | 23,70 | yfinance (2026-12-29) |
-| Media 200 sesiones (SMA200) | 32,32 | calculado sobre cierres diarios 5a |
-| Distancia a SMA200 | -26,7 % | calculado |
-| Media 50 sesiones (SMA50) | 30,44 | calculado |
-| Distancia a SMA50 | -22,1 % | calculado |
+| Precio último cierre | 24,03 | yfinance (2026-12-30) |
+| Media 200 sesiones (SMA200) | 32,27 | calculado sobre cierres diarios 5a |
+| Distancia a SMA200 | -25,5 % | calculado |
+| Media 50 sesiones (SMA50) | 30,15 | calculado |
+| Distancia a SMA50 | -20,3 % | calculado |
 | Tendencia (precio vs SMA200 y pendiente) | bajista | calculado |
 | Máximo 52 semanas | 44,29 | calculado |
-| Distancia al máximo 52s | -46,5 % | calculado |
+| Distancia al máximo 52s | -45,8 % | calculado |
 | Mínimo 52 semanas | 20,89 | calculado |
-| Distancia al mínimo 52s | +13,4 % | calculado |
-| Posición en el rango 52s (0=mín, 1=máx) | 0,12 | calculado |
-| RSI(14) diario | 40,7 | calculado (Wilder) |
-| RSI(14) semanal | 32,1 | calculado (Wilder) |
-| RSI(14) mensual | 39,3 | calculado |
+| Distancia al mínimo 52s | +15,0 % | calculado |
+| Posición en el rango 52s (0=mín, 1=máx) | 0,13 | calculado |
+| RSI(14) diario | 42,5 | calculado (Wilder) |
+| RSI(14) semanal | 33,2 | calculado (Wilder) |
+| RSI(14) mensual | 39,5 | calculado |
 | Soportes (mínimos 20/60/120/252 sesiones) | 20,89 / 20,89 / 20,89 / 20,89 | calculado |
-| Rentabilidad 1 mes / 6 meses / 1 año | -15,4 % / -14,9 % / -39,9 % | calculado |
+| Rentabilidad 1 mes / 6 meses / 1 año | -16,7 % / -15,5 % / -39,4 % | calculado |
 | Volatilidad anualizada (1a) | 44,8 % | calculado |
 | Volumen medio 60 sesiones | 86,2 k | yfinance |
 
@@ -81,10 +81,6 @@ Sin comparables asignados (ETF, cripto o empresa sin pares claros). N/D.
 **Lectura (3 líneas):** N/D — sin beneficio neto positivo en 12 meses: el P/S no se puede leer con el margen (P/S N/D, margen neto 12m N/D).
 
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
-- [2026-12-29] Por qué invertir en nuestro fondo cotizado en bolsa (ETF) de mineras de oro - VanEck — VanEck
-- [2026-12-19] ETF de Bitcoin: ¿Qué es y cómo comprarlo desde España? - Rankia — Rankia
-- [2026-12-16] Un ETF de BlackRock que.. ¿amortigua las caídas del bitcoin? - www.ocu.org — www.ocu.org
-- [2026-12-14] Los 10 ETFs de ingresos con mayor rendimiento de VanEck. | VanEck Mexico - VanEck — VanEck
 - [2026-12-13] Is Bitcoin’s AI Cryptography Scare Warranted? - VanEck — VanEck
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)

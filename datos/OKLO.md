@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · Oklo (OKLO)
-Generado: 2026-12-31 07:34 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2026-12-31 17:59 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -20,38 +20,38 @@ Generado: 2026-12-31 07:34 UTC · Precio de cierre: 2026-12-30 · Fuente mercado
 ## 1. Precio y técnico (regla 8)
 | Métrica | Valor | Fuente / nota |
 |---|---|---|
-| Precio último cierre | 19,45 | yfinance (2026-12-30) |
-| Media 200 sesiones (SMA200) | 43,52 | calculado sobre cierres diarios 5a |
-| Distancia a SMA200 | -55,3 % | calculado |
-| Media 50 sesiones (SMA50) | 22,24 | calculado |
-| Distancia a SMA50 | -12,5 % | calculado |
+| Precio último cierre | 18,86 | yfinance (2026-12-31) |
+| Media 200 sesiones (SMA200) | 43,31 | calculado sobre cierres diarios 5a |
+| Distancia a SMA200 | -56,5 % | calculado |
+| Media 50 sesiones (SMA50) | 22,07 | calculado |
+| Distancia a SMA50 | -14,5 % | calculado |
 | Tendencia (precio vs SMA200 y pendiente) | bajista | calculado |
 | Máximo 52 semanas | 115,72 | calculado |
-| Distancia al máximo 52s | -83,2 % | calculado |
+| Distancia al máximo 52s | -83,7 % | calculado |
 | Mínimo 52 semanas | 17,28 | calculado |
-| Distancia al mínimo 52s | +12,6 % | calculado |
+| Distancia al mínimo 52s | +9,2 % | calculado |
 | Posición en el rango 52s (0=mín, 1=máx) | 0,02 | calculado |
-| RSI(14) diario | 42,7 | calculado (Wilder) |
-| RSI(14) semanal | 31,2 | calculado (Wilder) |
-| RSI(14) mensual | 40,6 | calculado |
+| RSI(14) diario | 40,4 | calculado (Wilder) |
+| RSI(14) semanal | 30,8 | calculado (Wilder) |
+| RSI(14) mensual | 40,4 | calculado |
 | Soportes (mínimos 20/60/120/252 sesiones) | 17,40 / 17,28 / 17,28 / 17,28 | calculado |
-| Rentabilidad 1 mes / 6 meses / 1 año | -10,1 % / -62,9 % / -73,7 % | calculado |
+| Rentabilidad 1 mes / 6 meses / 1 año | -18,2 % / -64,0 % / -73,7 % | calculado |
 | Volatilidad anualizada (1a) | 92,2 % | calculado |
-| Volumen medio 60 sesiones | 9,7 M | yfinance |
+| Volumen medio 60 sesiones | 9,5 M | yfinance |
 
 ## 2. Valoración (regla 2)
 | Métrica | Actual | Fuente |
 |---|---|---|
-| Capitalización (market cap) | 3,80 B | yfinance |
+| Capitalización (market cap) | 3,68 B | yfinance |
 | Valor empresa (EV) | 1,30 B | yfinance / calculado |
 | PER trailing (últimos 12m) | N/D | yfinance |
-| PER forward (estimado analistas) | -16,47x | yfinance |
+| PER forward (estimado analistas) | -16,21x | yfinance |
 | EV/EBITDA | -4,96x | yfinance / calculado |
 | EV/EBIT | N/D | calculado |
 | EV/Ventas | 423,63x | yfinance |
 | P/FCF (market cap / flujo de caja libre) | N/D | calculado |
-| Rentabilidad del FCF (FCF yield) | -14,5 % | calculado |
-| Precio / valor contable (P/B) | 1,04x | yfinance |
+| Rentabilidad del FCF (FCF yield) | -15,0 % | calculado |
+| Precio / valor contable (P/B) | 1,01x | yfinance |
 | P/NAV (solo mineras) | N/D — requiere NAV por proyecto, no está en Yahoo; revisar informe anual | - |
 | Beta (5 años mensual) | 1,36 | yfinance |
 | Consenso analistas / precio objetivo | none · 23 analistas · objetivo 46,78 | yfinance |
@@ -59,7 +59,7 @@ Generado: 2026-12-31 07:34 UTC · Precio de cierre: 2026-12-30 · Fuente mercado
 **Media de 5 años (aproximada con precio medio de cada ejercicio y estados anuales; N/D en años con pérdidas):**
 | Métrica | Media 5a aprox. | Actual | Actual vs media |
 |---|---|---|---|
-| PER | N/D | -16,47x | N/D |
+| PER | N/D | -16,21x | N/D |
 | EV/EBITDA | N/D | -4,96x | N/D |
 Detalle PER por año: N/D
 Detalle EV/EBITDA por año: N/D
@@ -112,33 +112,33 @@ Notas: ROIC estimado = EBIT × (1 − tasa) / (deuda + patrimonio − caja). Tas
 ## 6. Comparables (3 competidoras) — regla: comparar con 3 competidoras
 | Empresa | Mcap | PER | PER fwd | EV/EBITDA | P/B | Margen op. | Margen neto | Div. yield |
 |---|---|---|---|---|---|---|---|---|
-| NuScale Power Corporation (SMR) | 1,17 B | N/D | -3,98x | 0,78x | 0,58x | N/D | 0,0 % | 0,0 % |
-| Nano Nuclear Energy Inc. (NNE) | 406,5 M | N/D | -6,07x | 2,58x | 0,67x | N/D | 0,0 % | 0,0 % |
-| Centrus Energy Corp. (LEU) | 1,58 B | 22,04x | 17,34x | -187,19x | 1,42x | -2,8 % | 16,8 % | 0,0 % |
-| BWX Technologies, Inc. (BWXT) | 12,55 B | 33,64x | 26,27x | 28,16x | 8,84x | 10,4 % | 10,4 % | 79,0 % |
-| Cameco Corporation (CCJ) | 28,52 B | 99,21x | 39,06x | 36,83x | 5,54x | 12,9 % | 11,4 % | 25,0 % |
-| **Oklo (OKLO)** | 3,80 B | N/D | -16,47x | -4,96x | 1,04x | N/D | N/D | 0 % |
+| NuScale Power Corporation (SMR) | 1,14 B | N/D | -3,88x | 0,78x | 0,56x | N/D | 0,0 % | 0,0 % |
+| Nano Nuclear Energy Inc. (NNE) | 406,2 M | N/D | -6,07x | 2,58x | 0,67x | N/D | 0,0 % | 0,0 % |
+| Centrus Energy Corp. (LEU) | 1,53 B | 21,32x | 16,77x | -187,19x | 1,37x | -2,8 % | 16,8 % | 0,0 % |
+| BWX Technologies, Inc. (BWXT) | 12,34 B | 33,08x | 25,83x | 28,16x | 8,70x | 10,4 % | 10,4 % | 79,0 % |
+| Cameco Corporation (CCJ) | 28,56 B | 99,36x | 39,12x | 36,83x | 5,54x | 12,9 % | 11,4 % | 25,0 % |
+| **Oklo (OKLO)** | 3,68 B | N/D | -16,21x | -4,96x | 1,01x | N/D | N/D | 0 % |
 Fuente: Yahoo Finance vía yfinance, misma fecha de descarga. N/D = sin dato.
 
 ## 6b. P/S vs margen neto — método Damodaran (lectura de 3 líneas)
 | Empresa | P/S 12m | Margen neto 12m | P/S ÷ margen («PER implícito») |
 |---|---|---|---|
-| NuScale Power Corporation (SMR) | 428,77x | 0,0 % | N/D |
-| Nano Nuclear Energy Inc. (NNE) | 338,37x | 0,0 % | N/D |
-| Centrus Energy Corp. (LEU) | 3,48x | 16,8 % | 20,75x |
-| BWX Technologies, Inc. (BWXT) | 3,48x | 10,4 % | 33,47x |
-| Cameco Corporation (CCJ) | 8,20x | 11,4 % | 71,70x |
-| **Oklo (OKLO)** | 1.236,86x | 0,0 % | N/D |
+| NuScale Power Corporation (SMR) | 418,08x | 0,0 % | N/D |
+| Nano Nuclear Energy Inc. (NNE) | 338,15x | 0,0 % | N/D |
+| Centrus Energy Corp. (LEU) | 3,37x | 16,8 % | 20,08x |
+| BWX Technologies, Inc. (BWXT) | 3,43x | 10,4 % | 32,92x |
+| Cameco Corporation (CCJ) | 8,21x | 11,4 % | 71,80x |
+| **Oklo (OKLO)** | 1.199,50x | 0,0 % | N/D |
 Fuente: Yahoo Finance vía yfinance (P/S trailing 12m y margen neto TTM), misma fecha de descarga.
-**Lectura (3 líneas):** N/D — sin beneficio neto positivo en 12 meses: el P/S no se puede leer con el margen (P/S 1.236,86x, margen neto 12m 0,0 %).
+**Lectura (3 líneas):** N/D — sin beneficio neto positivo en 12 meses: el P/S no se puede leer con el margen (P/S 1.199,50x, margen neto 12m 0,0 %).
 
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
+- [2026-12-31] Oklo Is Down 83% From Its January High. What Will It Take to Get Back to $115? - TIKR.com — TIKR.com
 - [2026-12-31] Oklo Is Down 74% in 2026 While GE Vernova Is Up 19%: Which Is the Better Buy? - TIKR.com — TIKR.com
 - [2026-12-30] Oklo Stock Just Gave Back Two Years of Gains - 24/7 Wall St. — 24/7 Wall St.
 - [2026-12-30] Oklo Stock Has 3 Catalysts That Could Drive Its Next Major Move - 24/7 Wall St. — 24/7 Wall St.
 - [2026-12-29] OKLO vs. NNE: Which Nuclear Stock Offers Better Prospects? - TradingView — TradingView
 - [2026-12-29] Oklo, la startup nuclear, lleva sus SMR de 1,5 a 75 MW - El Ecosistema Startup — El Ecosistema Startup
-- [2026-12-29] OKLO vs. NNE: Which Nuclear Stock Offers Better Prospects? - Yahoo Finance — Yahoo Finance
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)
 - 2026-12-21 · Sale at price 22.75 per share. · 88,00 acc · 2,0 k $ · General Counsel

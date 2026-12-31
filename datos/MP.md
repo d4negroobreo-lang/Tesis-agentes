@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · MP Materials (MP)
-Generado: 2026-12-31 07:37 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2026-12-31 18:04 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -20,38 +20,38 @@ Generado: 2026-12-31 07:37 UTC · Precio de cierre: 2026-12-30 · Fuente mercado
 ## 1. Precio y técnico (regla 8)
 | Métrica | Valor | Fuente / nota |
 |---|---|---|
-| Precio último cierre | 42,05 | yfinance (2026-12-30) |
-| Media 200 sesiones (SMA200) | 50,27 | calculado sobre cierres diarios 5a |
-| Distancia a SMA200 | -16,3 % | calculado |
-| Media 50 sesiones (SMA50) | 37,61 | calculado |
-| Distancia a SMA50 | +11,8 % | calculado |
+| Precio último cierre | 41,79 | yfinance (2026-12-31) |
+| Media 200 sesiones (SMA200) | 50,18 | calculado sobre cierres diarios 5a |
+| Distancia a SMA200 | -16,7 % | calculado |
+| Media 50 sesiones (SMA50) | 37,66 | calculado |
+| Distancia a SMA50 | +11,0 % | calculado |
 | Tendencia (precio vs SMA200 y pendiente) | bajista | calculado |
 | Máximo 52 semanas | 76,80 | calculado |
-| Distancia al máximo 52s | -45,2 % | calculado |
+| Distancia al máximo 52s | -45,6 % | calculado |
 | Mínimo 52 semanas | 31,63 | calculado |
-| Distancia al mínimo 52s | +32,9 % | calculado |
+| Distancia al mínimo 52s | +32,1 % | calculado |
 | Posición en el rango 52s (0=mín, 1=máx) | 0,23 | calculado |
-| RSI(14) diario | 60,6 | calculado (Wilder) |
-| RSI(14) semanal | 47,3 | calculado (Wilder) |
-| RSI(14) mensual | 48,3 | calculado |
+| RSI(14) diario | 59,7 | calculado (Wilder) |
+| RSI(14) semanal | 47,0 | calculado (Wilder) |
+| RSI(14) mensual | 48,2 | calculado |
 | Soportes (mínimos 20/60/120/252 sesiones) | 31,63 / 31,63 / 31,63 / 31,63 | calculado |
-| Rentabilidad 1 mes / 6 meses / 1 año | +13,2 % / -22,5 % / -19,0 % | calculado |
-| Volatilidad anualizada (1a) | 69,3 % | calculado |
+| Rentabilidad 1 mes / 6 meses / 1 año | +6,5 % / -21,6 % / -17,1 % | calculado |
+| Volatilidad anualizada (1a) | 69,2 % | calculado |
 | Volumen medio 60 sesiones | 8,6 M | yfinance |
 
 ## 2. Valoración (regla 2)
 | Métrica | Actual | Fuente |
 |---|---|---|
-| Capitalización (market cap) | 7,50 B | yfinance |
+| Capitalización (market cap) | 7,45 B | yfinance |
 | Valor empresa (EV) | 7,56 B | yfinance / calculado |
 | PER trailing (últimos 12m) | N/D | yfinance |
-| PER forward (estimado analistas) | 151,83x | yfinance |
+| PER forward (estimado analistas) | 150,91x | yfinance |
 | EV/EBITDA | 121,23x | yfinance / calculado |
 | EV/EBIT | N/D | calculado |
 | EV/Ventas | 14,57x | yfinance |
 | P/FCF (market cap / flujo de caja libre) | N/D | calculado |
 | Rentabilidad del FCF (FCF yield) | -5,5 % | calculado |
-| Precio / valor contable (P/B) | 3,84x | yfinance |
+| Precio / valor contable (P/B) | 3,82x | yfinance |
 | P/NAV (solo mineras) | N/D — requiere NAV por proyecto, no está en Yahoo; revisar informe anual | - |
 | Beta (5 años mensual) | 2,11 | yfinance |
 | Consenso analistas / precio objetivo | strong_buy · 16 analistas · objetivo 62,94 | yfinance |
@@ -59,7 +59,7 @@ Generado: 2026-12-31 07:37 UTC · Precio de cierre: 2026-12-30 · Fuente mercado
 **Media de 5 años (aproximada con precio medio de cada ejercicio y estados anuales; N/D en años con pérdidas):**
 | Métrica | Media 5a aprox. | Actual | Actual vs media |
 |---|---|---|---|
-| PER | 94,38x | 151,83x | +61 % |
+| PER | 94,38x | 150,91x | +60 % |
 | EV/EBITDA | 354,43x | 121,23x | -66 % |
 Detalle PER por año: 2022: 23,90x, 2023: 164,87x
 Detalle EV/EBITDA por año: 2022: 20,30x, 2023: 39,33x, 2025: 1.003,67x
@@ -100,33 +100,33 @@ No aplica o no se detecta: la empresa tiene beneficio positivo o ingresos signif
 ## 6. Comparables (3 competidoras) — regla: comparar con 3 competidoras
 | Empresa | Mcap | PER | PER fwd | EV/EBITDA | P/B | Margen op. | Margen neto | Div. yield |
 |---|---|---|---|---|---|---|---|---|
-| Lynas Rare Earths Limited (LYSCF) | 10,97 B | 72,60x | N/D | 36,22x | 4,47x | 24,5 % | 22,7 % | 0,0 % |
-| USA Rare Earth, Inc. (USAR) | 2,49 B | N/D | -31,57x | -13,77x | 0,52x | N/D | 0,0 % | 0,0 % |
-| NEO PERFORMANCE MATERIALS IN (NEO.TO) | 1,37 B | 118,44x | 12,98x | 12,19x | 2,02x | 15,5 % | 1,4 % | 1,4 % |
-| Energy Fuels Inc (UUUU) | 1,76 B | N/D | 13,69x | -26,25x | 1,83x | -62,1 % | -100,0 % | 0,0 % |
-| American Resources Corporati (AREC) | 192,6 M | N/D | 2,14x | -8,59x | 2,70x | N/D | N/D | 0,0 % |
-| **MP Materials (MP)** | 7,50 B | N/D | 151,83x | 121,23x | 3,84x | -64,6 % | -38,3 % | 0 % |
+| Lynas Rare Earths Limited (LYSCF) | 11,28 B | 74,67x | N/D | 36,22x | 4,59x | 24,5 % | 22,7 % | 0,0 % |
+| USA Rare Earth, Inc. (USAR) | 2,36 B | N/D | -10,08x | -13,77x | 0,49x | N/D | 0,0 % | 0,0 % |
+| NEO PERFORMANCE MATERIALS IN (NEO.TO) | 1,39 B | 119,96x | 13,14x | 12,19x | 2,04x | 15,5 % | 1,4 % | 1,4 % |
+| Energy Fuels Inc (UUUU) | 1,72 B | N/D | 13,36x | -26,25x | 1,78x | -62,1 % | -100,0 % | 0,0 % |
+| American Resources Corporati (AREC) | 185,9 M | N/D | 2,07x | -8,59x | 2,61x | N/D | N/D | 0,0 % |
+| **MP Materials (MP)** | 7,45 B | N/D | 150,91x | 121,23x | 3,82x | -64,6 % | -38,3 % | 0 % |
 Fuente: Yahoo Finance vía yfinance, misma fecha de descarga. N/D = sin dato.
 
 ## 6b. P/S vs margen neto — método Damodaran (lectura de 3 líneas)
 | Empresa | P/S 12m | Margen neto 12m | P/S ÷ margen («PER implícito») |
 |---|---|---|---|
-| Lynas Rare Earths Limited (LYSCF) | 11,22x | 22,7 % | 49,34x |
-| USA Rare Earth, Inc. (USAR) | 153,95x | 0,0 % | N/D |
-| NEO PERFORMANCE MATERIALS  (NEO.TO) | 2,03x | 1,4 % | 142,61x |
-| Energy Fuels Inc (UUUU) | 15,00x | -100,0 % | N/D |
-| American Resources Corpora (AREC) | 1.995,39x | N/D | N/D |
-| **MP Materials (MP)** | 14,46x | -7,6 % | N/D |
+| Lynas Rare Earths Limited (LYSCF) | 11,54x | 22,7 % | 50,74x |
+| USA Rare Earth, Inc. (USAR) | 145,70x | 0,0 % | N/D |
+| NEO PERFORMANCE MATERIALS  (NEO.TO) | 2,06x | 1,4 % | 144,44x |
+| Energy Fuels Inc (UUUU) | 14,64x | -100,0 % | N/D |
+| American Resources Corpora (AREC) | 1.926,32x | N/D | N/D |
+| **MP Materials (MP)** | 14,37x | -7,6 % | N/D |
 Fuente: Yahoo Finance vía yfinance (P/S trailing 12m y margen neto TTM), misma fecha de descarga.
-**Lectura (3 líneas):** N/D — sin beneficio neto positivo en 12 meses: el P/S no se puede leer con el margen (P/S 14,46x, margen neto 12m -7,6 %).
+**Lectura (3 líneas):** N/D — sin beneficio neto positivo en 12 meses: el P/S no se puede leer con el margen (P/S 14,37x, margen neto 12m -7,6 %).
 
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
+- [2026-12-30] USAR, MP, CRML, UUUU Head For 2026 Losses — Thailand Seeks Myanmar Mine Suspensions As China Weighs Export Curbs - TradingView — TradingView
 - [2026-12-30] MP Materials Stock Is Up $8 On China’s Threat. What Would A Rare Earth Ban Really Pay? - Trefis — Trefis
-- [2026-12-28] MP Materials vs. USA Rare Earth: Which Rare Earth Stock Is the Better Buy in 2027? - Yahoo Finance — Yahoo Finance
-- [2026-12-26] Why MP Materials Stock Soared Nearly 20% This Week - The Motley Fool — The Motley Fool
-- [2026-12-24] Why MP Materials Stock Is Falling Today—and Why Long-Term Investors Should Ignore the Noise - Barron's — Barron's
-- [2026-12-24] Does Rare Earth Export Curbs Change The Bull Case For MP Materials Stock (MP)? - Yahoo Finance — Yahoo Finance
-- [2026-12-24] MP Materials Shed 20% in 2026: This Analyst Says Rare Earths Will Rebound and MP Shares Will Gain 55% - 24/7 Wall St. — 24/7 Wall St.
+- [2026-12-29] ¿Por qué las acciones de MP Materials suben hoy? - Investing.com España — Investing.com España
+- [2026-12-29] China estudia vetar las tierras raras y las mineras se disparan en bolsa: ¿llego tarde para entrar? - Rankia — Rankia
+- [2026-12-29] ¿Por qué sube hoy la acción de MP Materials? - Investing.com México - Finanzas, Bolsa y Forex — Investing.com México - Finanzas, Bolsa y Forex
+- [2026-12-28] MP Materials Stock Climbs as China Weighs Rare Earth Export Ban - TradingView — TradingView
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)
 N/D (sin transacciones recientes de directivos en Yahoo Finance)

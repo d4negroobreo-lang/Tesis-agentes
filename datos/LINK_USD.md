@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · Chainlink (LINK-USD)
-Generado: 2026-12-31 07:37 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2026-12-31 18:03 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -20,30 +20,30 @@ Generado: 2026-12-31 07:37 UTC · Precio de cierre: 2026-12-31 · Fuente mercado
 ## 1. Precio y técnico (regla 8)
 | Métrica | Valor | Fuente / nota |
 |---|---|---|
-| Precio último cierre | 7,77 | yfinance (2026-12-31) |
+| Precio último cierre | 7,36 | yfinance (2026-12-31) |
 | Media 200 sesiones (SMA200) | 9,86 | calculado sobre cierres diarios 5a |
-| Distancia a SMA200 | -21,2 % | calculado |
-| Media 50 sesiones (SMA50) | 8,20 | calculado |
-| Distancia a SMA50 | -5,3 % | calculado |
+| Distancia a SMA200 | -25,3 % | calculado |
+| Media 50 sesiones (SMA50) | 8,19 | calculado |
+| Distancia a SMA50 | -10,2 % | calculado |
 | Tendencia (precio vs SMA200 y pendiente) | bajista | calculado |
 | Máximo 52 semanas | 15,74 | calculado |
-| Distancia al máximo 52s | -50,7 % | calculado |
+| Distancia al máximo 52s | -53,3 % | calculado |
 | Mínimo 52 semanas | 6,71 | calculado |
-| Distancia al mínimo 52s | +15,7 % | calculado |
-| Posición en el rango 52s (0=mín, 1=máx) | 0,12 | calculado |
-| RSI(14) diario | 48,6 | calculado (Wilder) |
-| RSI(14) semanal | 38,7 | calculado (Wilder) |
-| RSI(14) mensual | 41,9 | calculado |
+| Distancia al mínimo 52s | +9,6 % | calculado |
+| Posición en el rango 52s (0=mín, 1=máx) | 0,07 | calculado |
+| RSI(14) diario | 41,0 | calculado (Wilder) |
+| RSI(14) semanal | 37,1 | calculado (Wilder) |
+| RSI(14) mensual | 41,4 | calculado |
 | Soportes (mínimos 20/60/120/252 sesiones) | 6,71 / 6,71 / 6,71 / 6,71 | calculado |
-| Rentabilidad 1 mes / 6 meses / 1 año | +8,4 % / -35,0 % / -17,0 % | calculado |
-| Volatilidad anualizada (1a) | 52,4 % | calculado |
-| Volumen medio 60 sesiones | 252,3 M | yfinance |
+| Rentabilidad 1 mes / 6 meses / 1 año | +2,6 % / -38,4 % / -21,4 % | calculado |
+| Volatilidad anualizada (1a) | 52,5 % | calculado |
+| Volumen medio 60 sesiones | 252,5 M | yfinance |
 
 ## 2. Valoración (regla 2)
 | Métrica | Actual | Fuente |
 |---|---|---|
-| Capitalización (market cap) | 6,03 B | yfinance |
-| Valor empresa (EV) | 6,03 B | yfinance / calculado |
+| Capitalización (market cap) | 5,71 B | yfinance |
+| Valor empresa (EV) | 5,71 B | yfinance / calculado |
 | PER trailing (últimos 12m) | N/D | yfinance |
 | PER forward (estimado analistas) | N/D | yfinance |
 | EV/EBITDA | N/D | yfinance / calculado |
@@ -81,10 +81,10 @@ Sin comparables asignados (ETF, cripto o empresa sin pares claros). N/D.
 **Lectura (3 líneas):** N/D — sin beneficio neto positivo en 12 meses: el P/S no se puede leer con el margen (P/S N/D, margen neto 12m N/D).
 
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
+- [2026-12-30] Precio de Chainlink (LINK) hoy: cotización y gráfico - CoinMarketCap — CoinMarketCap
+- [2026-12-30] Chainlink Price Prediction: LINK Falls Below $8 as ETF Outflows Hit Record – Is $7 Next? - CryptoRank — CryptoRank
 - [2026-12-30] Chainlink or Dogecoin: ChatGPT Predicts Which Could Gain More by 2031 - 24/7 Wall St. — 24/7 Wall St.
 - [2026-12-29] Aave proposal seeks to accelerate $477M leveraged ETH unwind - TradingView — TradingView
-- [2026-12-29] Primera plataforma de transacción de criptomonedas en Vietnam anuncia 16 activos para su futura comercialización - Vietnam+ (VietnamPlus) — Vietnam+ (VietnamPlus)
-- [2026-12-28] Prediction: Could Chainlink Reach $20 Before Hedera Reclaims 15 Cents? - 24/7 Wall St. — 24/7 Wall St.
 - [2026-12-27] 1 FCR a LINK - de Federal Crypto Reserve a Chainlink Tipo de cambio en vivo - Bleap — Bleap
 - [2026-12-27] Gigante de Wall Street definió sus dos criptomoneda favoritas para 2027 - iProUP — iProUP
 

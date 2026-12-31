@@ -4,7 +4,7 @@
    "dia": "2026-12-31",
    "decision": "NO AUMENTAR",
    "score": 63,
-   "precio": 50.029998779296875
+   "precio": 56.31990051269531
   }
  ],
  "NEM": [
@@ -12,7 +12,7 @@
    "dia": "2026-12-31",
    "decision": "NO AUMENTAR",
    "score": 94,
-   "precio": 104.7699966430664
+   "precio": 106.04000091552734
   }
  ],
  "B02.F": [
@@ -20,7 +20,7 @@
    "dia": "2026-12-31",
    "decision": "REVISAR TESIS",
    "score": 27,
-   "precio": 0.9829999804496765
+   "precio": 0.9850000143051147
   }
  ],
  "IGLN.L": [
@@ -28,23 +28,23 @@
    "dia": "2026-12-31",
    "decision": "MANTENER",
    "score": null,
-   "precio": 68.96749877929688
+   "precio": 68.94000244140625
   }
  ],
  "REP.MC": [
   {
    "dia": "2026-12-31",
    "decision": "VIGILAR",
-   "score": 54,
-   "precio": 28.709999084472656
+   "score": 53,
+   "precio": 29.450000762939453
   }
  ],
  "ORCL": [
   {
    "dia": "2026-12-31",
    "decision": "NO AUMENTAR",
-   "score": 60,
-   "precio": 113.41999816894531
+   "score": 59,
+   "precio": 109.83999633789062
   }
  ],
  "VST": [
@@ -52,7 +52,7 @@
    "dia": "2026-12-31",
    "decision": "VIGILAR",
    "score": 58,
-   "precio": 142.47999572753906
+   "precio": 139.42999267578125
   }
  ],
  "OKLO": [
@@ -60,7 +60,7 @@
    "dia": "2026-12-31",
    "decision": "REDUCIR",
    "score": 6,
-   "precio": 19.450000762939453
+   "precio": 18.862499237060547
   }
  ],
  "BWXT": [
@@ -68,7 +68,7 @@
    "dia": "2026-12-31",
    "decision": "MANTENER",
    "score": 60,
-   "precio": 136.9199981689453
+   "precio": 134.64500427246094
   }
  ],
  "RIO": [
@@ -76,29 +76,29 @@
    "dia": "2026-12-31",
    "decision": "NO AUMENTAR",
    "score": 66,
-   "precio": 76.3499984741211
+   "precio": 77.69000244140625
   }
  ],
  "IVN.TO": [
   {
    "dia": "2026-12-31",
-   "decision": "REVISAR TESIS",
+   "decision": "NO AUMENTAR",
    "score": 27,
-   "precio": 5.96999979019165
+   "precio": 6.364999771118164
   }
  ],
  "IREN": [
   {
    "dia": "2026-12-31",
    "decision": "REVISAR TESIS",
-   "score": 13,
-   "precio": 13.039999961853027
+   "score": 17,
+   "precio": 12.585000038146973
   }
  ],
  "IDA.DE": [
   {
    "dia": "2026-12-31",
-   "decision": "NO AUMENTAR",
+   "decision": "VIGILAR",
    "score": 62,
    "precio": 72.4000015258789
   }
@@ -108,7 +108,7 @@
    "dia": "2026-12-31",
    "decision": "MANTENER",
    "score": null,
-   "precio": 23.70199966430664
+   "precio": 24.027999877929688
   }
  ],
  "KAP.L": [
@@ -116,7 +116,7 @@
    "dia": "2026-12-31",
    "decision": "MANTENER",
    "score": 88,
-   "precio": 54.900001525878906
+   "precio": 56.400001525878906
   }
  ],
  "REMX": [
@@ -124,7 +124,7 @@
    "dia": "2026-12-31",
    "decision": "NO AUMENTAR",
    "score": null,
-   "precio": 47.2400016784668
+   "precio": 48.084999084472656
   }
  ],
  "NVDA": [
@@ -132,15 +132,15 @@
    "dia": "2026-12-31",
    "decision": "MANTENER",
    "score": 86,
-   "precio": 136.6699981689453
+   "precio": 134.39999389648438
   }
  ],
  "HL": [
   {
    "dia": "2026-12-31",
    "decision": "NO AUMENTAR",
-   "score": 67,
-   "precio": 11.029999732971191
+   "score": 66,
+   "precio": 11.354999542236328
   }
  ],
  "NNE": [
@@ -148,7 +148,7 @@
    "dia": "2026-12-31",
    "decision": "NO AUMENTAR",
    "score": 27,
-   "precio": 7.53000020980835
+   "precio": 7.519499778747559
   }
  ],
  "LINK-USD": [
@@ -156,7 +156,7 @@
    "dia": "2026-12-31",
    "decision": "MANTENER",
    "score": null,
-   "precio": 7.765999794006348
+   "precio": 7.35699987411499
   }
  ],
  "ETH-USD": [
@@ -164,15 +164,15 @@
    "dia": "2026-12-31",
    "decision": "MANTENER",
    "score": null,
-   "precio": 1645.5999755859375
+   "precio": 1579.969970703125
   }
  ],
  "MP": [
   {
    "dia": "2026-12-31",
-   "decision": "NO AUMENTAR",
+   "decision": "REVISAR TESIS",
    "score": 22,
-   "precio": 42.04999923706055
+   "precio": 41.79499816894531
   }
  ],
  "VVMX.DE": [
@@ -180,7 +180,7 @@
    "dia": "2026-12-31",
    "decision": "NO AUMENTAR",
    "score": null,
-   "precio": 8.944999694824219
+   "precio": 9.04699993133545
   }
  ],
  "UUUU": [
@@ -188,7 +188,7 @@
    "dia": "2026-12-31",
    "decision": "REVISAR TESIS",
    "score": 14,
-   "precio": 6.639999866485596
+   "precio": 6.469799995422363
   }
  ],
  "USAR": [
@@ -196,7 +196,7 @@
    "dia": "2026-12-31",
    "decision": "NO AUMENTAR",
    "score": 5,
-   "precio": 6.630000114440918
+   "precio": 6.28000020980835
   }
  ]
 }

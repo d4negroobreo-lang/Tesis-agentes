@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · VVMX (ETF VanEck Rare Earth) (VVMX.DE)
-Generado: 2026-12-31 07:38 UTC · Precio de cierre: 2026-12-29 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2026-12-31 18:04 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -20,22 +20,22 @@ Generado: 2026-12-31 07:38 UTC · Precio de cierre: 2026-12-29 · Fuente mercado
 ## 1. Precio y técnico (regla 8)
 | Métrica | Valor | Fuente / nota |
 |---|---|---|
-| Precio último cierre | 8,94 | yfinance (2026-12-29) |
-| Media 200 sesiones (SMA200) | 12,81 | calculado sobre cierres diarios 5a |
-| Distancia a SMA200 | -30,1 % | calculado |
-| Media 50 sesiones (SMA50) | 8,68 | calculado |
-| Distancia a SMA50 | +3,1 % | calculado |
+| Precio último cierre | 9,05 | yfinance (2026-12-30) |
+| Media 200 sesiones (SMA200) | 12,77 | calculado sobre cierres diarios 5a |
+| Distancia a SMA200 | -29,2 % | calculado |
+| Media 50 sesiones (SMA50) | 8,67 | calculado |
+| Distancia a SMA50 | +4,4 % | calculado |
 | Tendencia (precio vs SMA200 y pendiente) | bajista | calculado |
 | Máximo 52 semanas | 18,54 | calculado |
-| Distancia al máximo 52s | -51,8 % | calculado |
+| Distancia al máximo 52s | -51,2 % | calculado |
 | Mínimo 52 semanas | 7,44 | calculado |
-| Distancia al mínimo 52s | +20,3 % | calculado |
+| Distancia al mínimo 52s | +21,6 % | calculado |
 | Posición en el rango 52s (0=mín, 1=máx) | 0,14 | calculado |
-| RSI(14) diario | 57,4 | calculado (Wilder) |
-| RSI(14) semanal | 38,2 | calculado (Wilder) |
-| RSI(14) mensual | 42,3 | calculado |
+| RSI(14) diario | 59,0 | calculado (Wilder) |
+| RSI(14) semanal | 38,7 | calculado (Wilder) |
+| RSI(14) mensual | 42,6 | calculado |
 | Soportes (mínimos 20/60/120/252 sesiones) | 7,99 / 7,44 / 7,44 / 7,44 | calculado |
-| Rentabilidad 1 mes / 6 meses / 1 año | +19,4 % / -41,3 % / -28,1 % | calculado |
+| Rentabilidad 1 mes / 6 meses / 1 año | +15,6 % / -39,5 % / -28,0 % | calculado |
 | Volatilidad anualizada (1a) | 44,1 % | calculado |
 | Volumen medio 60 sesiones | 228,3 k | yfinance |
 
@@ -81,12 +81,12 @@ Sin comparables asignados (ETF, cripto o empresa sin pares claros). N/D.
 **Lectura (3 líneas):** N/D — sin beneficio neto positivo en 12 meses: el P/S no se puede leer con el margen (P/S N/D, margen neto 12m N/D).
 
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
-- [2026-12-29] Por qué invertir en nuestro fondo cotizado en bolsa (ETF) de tierras raras - VanEck — VanEck
+- [2026-12-30] Ingresos netos de VanEck Rare Earth and Strategic Metals ETF Shs Cert Deposito Arg Repr 0.076923 - TradingView — TradingView
 - [2026-12-29] Por qué invertir en nuestro fondo cotizado en bolsa (ETF) de mineras de oro - VanEck — VanEck
-- [2026-12-29] Medical Robotics and Bionic Engineering UCITS ETF | CYBO Información general | VanEck Chile - VanEck — VanEck
-- [2026-12-29] ETF de Economía Circular | REUS Información general | VanEck Chile - VanEck — VanEck
+- [2026-12-29] ETF de Economía Circular | REUS Información general | VanEck Peru - VanEck — VanEck
+- [2026-12-29] Por qué invertir en nuestro fondo cotizado en bolsa (ETF) de mineras junior de oro - VanEck — VanEck
+- [2026-12-29] Best Rare Earth Stocks to Buy Now December 2026 - Zacks Investment Research — Zacks Investment Research
 - [2026-12-27] Lista de participaciones ETF de REMX, AMEX:REMX - TradingView — TradingView
-- [2026-12-24] Número de empleados de VanEck Rare Earth and Strategic Metals ETF Shs Thailand Depositary Receipts Repr 1 - TradingView — TradingView
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)
 N/D (sin transacciones recientes de directivos en Yahoo Finance)

@@ -1,35 +1,35 @@
 {
  "red_team": [
   {
-   "ataque": "Riesgo geopolítico extremo y cambios regulatorios en Kazajistán bajo el gobierno de Tokayev",
-   "evidencia": "EU Reporter, 2026-12-28"
+   "ataque": "Riesgo geopolítico extremo y control estatal en Kazajistán con graves acusaciones de corrupción recientes.",
+   "evidencia": "Noticias sobre denuncias de corrupción en la empresa productora y exportadora de uranio (Google News RSS, 2026-12-19) y control gubernamental directo (yfinance, 2026-12-30)."
   },
   {
-   "ataque": "Denuncias recientes de corrupción asociadas a la producción y exportación de uranio",
-   "evidencia": "El Chubut, 2026-12-19"
+   "ataque": "Falta absoluta de transparencia en costes de extracción (AISC) y reservas probadas, impidiendo calcular la vida útil de las minas.",
+   "evidencia": "Costes de extracción (AISC) y reservas y años de vida: N/D (requiere notas operativas del informe anual)."
   },
   {
-   "ataque": "Deterioro interanual del margen operativo (42,6 % en 2025 vs 46,9 % en 2023) y del margen neto (31,6 % en 2025 vs 48,1 % en 2024)",
-   "evidencia": "yfinance, 2026-12-31"
+   "ataque": "Puntaje de exposición al sector ya saturado en cartera y límite de especulativas superado.",
+   "evidencia": "Exposición total al tema 'Nuclear / SMR / uranio': 10,80 % y especulativas en conjunto 13,38 %, superando el límite máximo recomendado del 12,0 % (cartera.json, 2026-12-30)."
   },
   {
-   "ataque": "Disminución significativa de la cobertura de intereses a 53,99x en 2025 frente a 98,05x en 2024",
-   "evidencia": "yfinance, 2026-12-31"
+   "ataque": "Riesgo de liquidez y operativa por restricciones de producción y dependencia de contratos a largo plazo en moneda local (KZT).",
+   "evidencia": "Limitaciones de producción frente al crecimiento de la demanda y exposición al tenge (Google News RSS, 2026-12-23 y yfinance, 2026-12-30)."
   }
  ],
  "veredicto_tras_ataque": "herida",
  "sentencia": "ESPERAR",
  "precio_entrada": {
-  "rango": "49,80 - 52,90",
-  "metodo": "Soportes técnicos de 52 y 252 sesiones",
-  "margen_seguridad": "Alineación con el mínimo de 52 semanas (49,80) y soportes calculados"
+  "rango": "45,00 - 49,80",
+  "metodo": "Soporte técnico clave en mínimos de 52 semanas (49,80) y margen de seguridad adicional del 10% por riesgo jurisdiccional.",
+  "margen_seguridad": "Moderado, condicionado a la resolución del ruido regulatorio y de gobernanza."
  },
  "tres_argumentos_en_contra": [
-  "1) El riesgo geopolítico y regulatorio en Kazajistán (EU Reporter, 2026-12-28) amenaza la estabilidad operativa y la libre repatriación de beneficios.",
-  "2) Las denuncias públicas de corrupción vinculadas a la exportación de uranio (El Chubut, 2026-12-19) introducen un riesgo reputacional y legal severo.",
-  "3) La compresión de márgenes (margen neto cayendo del 48,1 % al 31,6 % en 2025, yfinance 2026-12-31) muestra una pérdida de rentabilidad pese a la fortaleza del sector."
+  "1) El bloque de empresas especulativas en cartera ya alcanza el 13,38 %, superando el límite máximo permitido del 12,0 % (cartera.json, 2026-12-30).",
+  "2) Existen noticias recientes de graves denuncias de corrupción asociadas a la compañía y operaciones de suministro (Google News RSS, 2026-12-19).",
+  "3) Ausencia total de datos críticos en fuentes públicas sobre el AISC (costes de extracción) y el calendario detallado de vencimientos de deuda."
  ],
- "hecho_que_invalida_la_tesis": "Si el gobierno de Kazajistán implementa cambios regulatorios o expropiatorios que reduzcan la participación o dividendo efectivo de Kazatomprom en más de un 20 %, o si prosperan sanciones internacionales sobre sus exportaciones.",
- "que_cambiaria_el_veredicto": "Una clarificación legal sobre los casos de corrupción, estabilización de los márgenes operativos por encima del 44 % y una corrección del precio hacia los soportes de 49,80 para ampliar el margen de seguridad.",
- "confianza": "media"
+ "hecho_que_invalida_la_tesis": "Si el gobierno de Kazajistán implementa cambios regulatorios o fiscales que reduzcan el margen neto por debajo del 15% o si se confirman sanciones internacionales por los casos de corrupción reportados.",
+ "que_cambiaria_el_veredicto": "Disponer del informe anual completo auditado que certifique los costes AISC, el calendario de deuda y una normalización de la gobernanza corporativa, sumado a que la cartera baje su exposición especulativa por debajo del 12%. Confianza: baja.",
+ "confianza": "baja"
 }

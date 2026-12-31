@@ -1,35 +1,35 @@
 {
  "red_team": [
   {
-   "ataque": "Falta absoluta de visibilidad financiera y contable sobre el emisor del ETC.",
-   "evidencia": "N/D (yfinance, 2026-12-31)"
+   "ataque": "Violación del límite de conjunto de posiciones especulativas en cartera.",
+   "evidencia": "El conjunto de posiciones especulativas alcanza un 13.38 %, superando el límite conjunto recomendado del 12.0 % (cartera.json, 2026-12-30)."
   },
   {
-   "ataque": "Tendencia técnica bajista pronunciada con el precio cotizando muy por debajo de la media de 200 sesiones.",
-   "evidencia": "Media 200 sesiones a 32,32 con distancia de -26,7 % y cierre a 23,70 (calculado, 2026-12-29)"
+   "ataque": "Tendencia bajista consolidada y perforación de medias móviles principales.",
+   "evidencia": "Distancia a SMA200 de -25,5 % con tendencia bajista y precio a 24,03 frente a SMA200 de 32,27 (calculado, 2026-12-30)."
   },
   {
-   "ataque": "Infracción de las reglas internas de riesgo de la cartera en el conjunto de activos especulativos.",
-   "evidencia": "Las posiciones especulativas en conjunto suman 13.38 %, superando el límite de la regla de 12.0 % (cartera.json, 2026-12-31)"
+   "ataque": "Falta total de fundamentales y valoración ciega.",
+   "evidencia": "Capitalización, PER, EV/EBITDA, P/FCF y ROIC marcados como N/D (yfinance, 2026-12-30)."
   },
   {
-   "ataque": "Incertidumbre regulatoria elevada inherente a los criptoactivos y sus vehículos de inversión.",
-   "evidencia": "alta incertidumbre regulatoria en criptoactivos (Google News, 2026-12-19)"
+   "ataque": "Riesgo normativo y tecnológico latente no cuantificable.",
+   "evidencia": "Alto riesgo normativo inherente a los criptoactivos y posibles riesgos criptográficos de IA sobre Bitcoin según informe de VanEck (Google News RSS, 2026-12-13)."
   }
  ],
  "veredicto_tras_ataque": "herida",
- "sentencia": "ESPERAR",
+ "sentencia": "DESCARTAR",
  "precio_entrada": {
-  "rango": "20,00 - 21,50",
-  "metodo": "Alineación con el soporte estricto de mínimos de 52 semanas (20,89) para buscar un margen de seguridad técnico adicional",
-  "margen_seguridad": "Aproximadamente 10% por debajo del precio actual de 23,70"
+  "rango": "no entrar",
+  "metodo": "La cartera ya incumple el límite conjunto de especulativas (13.38% vs 12.0% máx) y la tendencia técnica es bajista clara (-25,5% vs SMA200).",
+  "margen_seguridad": "Inexistente por falta de valoración fundamental y exceso de riesgo en el bucket."
  },
  "tres_argumentos_en_contra": [
-  "1) El bloque de activos especulativos de la cartera ya supera el límite máximo permitido del 12% (13,38% actual), lo que prohíbe añadir riesgo (cartera.json, 2026-12-31).",
-  "2) La tendencia técnica es claramente bajista con el precio un 46,5 % por debajo de sus máximos de 52 semanas (calculado, 2026-12-29).",
-  "3) Existe una alta incertidumbre regulatoria en torno a los criptoactivos que puede afectar a la operativa de estos vehículos (Google News, 2026-12-19)."
+  "1) La cartera excede el límite conjunto de activos especulativos (13.38 % frente al 12.0 % máximo permitido), prohibiendo nuevas compras en esta categoría (cartera.json, 2026-12-30).",
+  "2) El activo se encuentra en una fuerte tendencia bajista cotizando un -25,5 % por debajo de su media de 200 sesiones (calculado, 2026-12-30).",
+  "3) Ausencia total de métricas fundamentales de valoración y beneficios al tratarse de un instrumento proxy de criptoactivo (yfinance, 2026-12-30)."
  ],
- "hecho_que_invalida_la_tesis": "Si el conjunto de activos especulativos de la cartera no se reduce por debajo del 12% permitido o si se produce un endurecimiento regulatorio que prohíba la comercialización de ETCs cripto en la UE.",
- "que_cambiaria_el_veredicto": "La resolución de los excesos de riesgo global en la cartera y una estabilización técnica por encima de la media de 200 sesiones. Confianza: baja.",
- "confianza": "baja"
+ "hecho_que_invalida_la_tesis": "Si el porcentaje total de activos especulativos en cartera no se reduce por debajo del 12.0 %, cualquier incremento de posición queda invalidado por las reglas de gestión de riesgo (cartera.json, 2026-12-30).",
+ "que_cambiaria_el_veredicto": "Que el peso conjunto de la categoría especulativa baje holgadamente del 12 % y se produzca un cambio de tendencia técnica rompiendo al alza la SMA200.",
+ "confianza": "alta"
 }

@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · Oro físico (ETC iShares) (IGLN.L)
-Generado: 2026-12-31 07:33 UTC · Precio de cierre: 2026-12-29 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2026-12-31 17:58 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -20,24 +20,24 @@ Generado: 2026-12-31 07:33 UTC · Precio de cierre: 2026-12-29 · Fuente mercado
 ## 1. Precio y técnico (regla 8)
 | Métrica | Valor | Fuente / nota |
 |---|---|---|
-| Precio último cierre | 68,97 | yfinance (2026-12-29) |
-| Media 200 sesiones (SMA200) | 82,39 | calculado sobre cierres diarios 5a |
-| Distancia a SMA200 | -16,3 % | calculado |
-| Media 50 sesiones (SMA50) | 74,11 | calculado |
-| Distancia a SMA50 | -6,9 % | calculado |
+| Precio último cierre | 68,94 | yfinance (2026-12-31) |
+| Media 200 sesiones (SMA200) | 82,11 | calculado sobre cierres diarios 5a |
+| Distancia a SMA200 | -16,0 % | calculado |
+| Media 50 sesiones (SMA50) | 73,63 | calculado |
+| Distancia a SMA50 | -6,4 % | calculado |
 | Tendencia (precio vs SMA200 y pendiente) | bajista | calculado |
 | Máximo 52 semanas | 107,70 | calculado |
 | Distancia al máximo 52s | -36,0 % | calculado |
 | Mínimo 52 semanas | 66,47 | calculado |
 | Distancia al mínimo 52s | +3,7 % | calculado |
 | Posición en el rango 52s (0=mín, 1=máx) | 0,06 | calculado |
-| RSI(14) diario | 38,7 | calculado (Wilder) |
-| RSI(14) semanal | 33,6 | calculado (Wilder) |
-| RSI(14) mensual | 46,9 | calculado |
-| Soportes (mínimos 20/60/120/252 sesiones) | 68,97 / 66,47 / 66,47 / 66,47 | calculado |
-| Rentabilidad 1 mes / 6 meses / 1 año | +2,9 % / -11,8 % / -18,1 % | calculado |
+| RSI(14) diario | 39,7 | calculado (Wilder) |
+| RSI(14) semanal | 33,5 | calculado (Wilder) |
+| RSI(14) mensual | 46,8 | calculado |
+| Soportes (mínimos 20/60/120/252 sesiones) | 68,29 / 66,47 / 66,47 / 66,47 | calculado |
+| Rentabilidad 1 mes / 6 meses / 1 año | -2,0 % / -14,0 % / -17,6 % | calculado |
 | Volatilidad anualizada (1a) | 29,0 % | calculado |
-| Volumen medio 60 sesiones | 441,7 k | yfinance |
+| Volumen medio 60 sesiones | 439,8 k | yfinance |
 
 ## 2. Valoración (regla 2)
 | Métrica | Actual | Fuente |
@@ -81,12 +81,12 @@ Sin comparables asignados (ETF, cripto o empresa sin pares claros). N/D.
 **Lectura (3 líneas):** N/D — sin beneficio neto positivo en 12 meses: el P/S no se puede leer con el margen (P/S N/D, margen neto 12m N/D).
 
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
-- [2026-12-30] Daily Trading Flash: 10 most-traded shares 30 December 2026 - Interactive Investor — Interactive Investor
+- [2026-12-31] Daily Trading Flash: 10 most-traded shares 31 December 2026 - Interactive Investor — Interactive Investor
+- [2026-12-29] Previsión del precio del oro en 2026 y 2027: escenarios, factores clave y cómo invertir desde España - Rankia — Rankia
 - [2026-12-29] The most popular funds of 2026 - Interactive Investor — Interactive Investor
 - [2026-12-28] 1 golden ETF I’m buying for my Stocks and Shares ISA in 2027 - Yahoo Finance UK — Yahoo Finance UK
 - [2026-12-28] WisdomTree Corn - EUR Daily Hedged | JE00B3ZQRP79 | A1PCFL - extraETF — extraETF
 - [2026-12-28] WisdomTree Copper 1x Daily Short | JE00B24DK645 | A0V9XV - extraETF — extraETF
-- [2026-12-28] UBS Bloomberg Commodity CMCI SF UCITS ETF (Acc) EUR-Hedged | IE00BYYLVJ24 | A2DQ70 - extraETF — extraETF
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)
 N/D (sin transacciones recientes de directivos en Yahoo Finance)

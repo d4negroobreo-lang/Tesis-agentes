@@ -1,35 +1,35 @@
 {
  "red_team": [
   {
-   "ataque": "Solapamiento y concentración excesiva en la misma temática dentro de la cartera.",
-   "evidencia": "El tema 'Tierras raras' ya acumula un 2.94 % entre 4 posiciones, incluyendo REMX (2.0 %), MP Materials (0.44 %), VVMX (0.38 %) y USA Rare Earth (0.12 %) (cartera.json, 2026-12-31)."
+   "ataque": "Cero visibilidad contable y de valoración por ser un ETF sin datos corporativos tradicionales en Yahoo Finance.",
+   "evidencia": "EV/EBITDA, PER actual y FCF yield: N/D (yfinance, 2026-12-31)."
   },
   {
-   "ataque": "Falta absoluta de visibilidad fundamental y métricas de valoración al tratarse de un ETF con datos escasos en fuentes públicas.",
-   "evidencia": "EV/EBITDA, PER, P/FCF, P/B y capitalización son N/D (yfinance, 2026-12-31)."
+   "ataque": "Riesgo de concentración excesiva en la temática de tierras raras dentro de la cartera global del inversor.",
+   "evidencia": "El tema 'Tierras raras' acumula 2,94 % entre 4 posiciones (cartera.json, 2026-12-31)."
   },
   {
-   "ataque": "Tendencia técnica bajista profunda a pesar del aparente descuento frente a la media móvil.",
-   "evidencia": "Cotiza un -51,8 % por debajo de máximos de 52 semanas y la tendencia frente a la SMA200 es bajista (calculado, 2026-12-29)."
+   "ataque": "Incumplimiento grave de los límites de riesgo en activos especulativos en el conjunto de la cartera.",
+   "evidencia": "Especulativas en conjunto: 13,38 %, superando el límite de máx. 12,0 % (cartera.json, 2026-12-31)."
   },
   {
-   "ataque": "Inexistencia de retribución al accionista vía dividendos.",
-   "evidencia": "No paga dividendo y no tiene historial (yfinance, 2026-12-31)."
+   "ataque": "Tendencia técnica claramente bajista cotizando muy por debajo de su media móvil de 200 sesiones.",
+   "evidencia": "Precio a 9,05 EUR frente a SMA200 de 12,77 EUR (-29,2 % vs SMA200) con tendencia bajista (calculado, 2026-12-30)."
   }
  ],
- "veredicto_tras_ataque": "herida",
- "sentencia": "ESPERAR",
+ "veredicto_tras_ataque": "muerta",
+ "sentencia": "DESCARTAR",
  "precio_entrada": {
-  "rango": "7,44 - 7,99 EUR",
-  "metodo": "Soportes calculados basados en los mínimos de 20 a 252 sesiones",
-  "margen_seguridad": "Entrar cerca del soporte mínimo de 52 semanas (7,44) para mitigar la tendencia bajista actual."
+  "rango": "no entrar",
+  "metodo": "Se descarta la posición debido a la saturación del límite de riesgo en activos especulativos de la cartera (13,38% vs 12% máximo permitido) y la falta total de métricas fundamentales.",
+  "margen_seguridad": "N/D"
  },
  "tres_argumentos_en_contra": [
-  "1) Solapamiento temático elevado en cartera con otras posiciones como REMX y MP Materials (cartera.json, 2026-12-31).",
-  "2) Ausencia total de datos fundamentales y múltiplos de valoración comparables (yfinance, 2026-12-31).",
-  "3) Fuerte tendencia bajista de largo plazo con el precio un -51,8 % por debajo de máximos de 52 semanas (calculado, 2026-12-29)."
+  "1) El conjunto de activos especulativos de la cartera ya alcanza el 13,38 %, superando el límite máximo estricto del 12,0 % (cartera.json, 2026-12-31).",
+  "2) Ausencia total de métricas financieras fundamentales, balances o cuentas de resultados corporativas al tratarse de un ETF (yfinance, 2026-12-31).",
+  "3) Estructura de precios en tendencia bajista profunda, cotizando un 29,2 % por debajo de la media de 200 sesiones (calculado, 2026-12-30)."
  ],
- "hecho_que_invalida_la_tesis": "Si el fondo sufre una caída adicional por debajo del soporte crítico de 7,44 EUR rompiendo mínimos anuales (calculado, 2026-12-29).",
- "que_cambiaria_el_veredicto": "Disponer de un desglose transparente de participaciones, costes de gestión (TER) competitivos y una ruptura confirmada al alza de la media de 200 sesiones.",
- "confianza": "baja"
+ "hecho_que_invalida_la_tesis": "Que el peso conjunto de los activos especulativos en cartera se mantenga por encima del límite del 12,0% establecido en las reglas (cartera.json, 2026-12-31).",
+ "que_cambiaria_el_veredicto": "Una reestructuración profunda de la cartera que reduzca la exposición especulativa total por debajo del 12% y la publicación de folletos con desglose de valoración transparente.",
+ "confianza": "alta"
 }

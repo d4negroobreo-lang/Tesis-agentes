@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · Kazatomprom (KAP.L)
-Generado: 2026-12-31 07:36 UTC · Precio de cierre: 2026-12-29 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2026-12-31 18:01 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -20,24 +20,24 @@ Generado: 2026-12-31 07:36 UTC · Precio de cierre: 2026-12-29 · Fuente mercado
 ## 1. Precio y técnico (regla 8)
 | Métrica | Valor | Fuente / nota |
 |---|---|---|
-| Precio último cierre | 54,90 | yfinance (2026-12-29) |
+| Precio último cierre | 56,40 | yfinance (2026-12-30) |
 | Media 200 sesiones (SMA200) | N/D | calculado sobre cierres diarios 5a |
 | Distancia a SMA200 | N/D | calculado |
-| Media 50 sesiones (SMA50) | 58,18 | calculado |
-| Distancia a SMA50 | -5,6 % | calculado |
+| Media 50 sesiones (SMA50) | 58,07 | calculado |
+| Distancia a SMA50 | -2,9 % | calculado |
 | Tendencia (precio vs SMA200 y pendiente) | lateral | calculado |
 | Máximo 52 semanas | 77,10 | calculado |
-| Distancia al máximo 52s | -28,8 % | calculado |
+| Distancia al máximo 52s | -26,8 % | calculado |
 | Mínimo 52 semanas | 49,80 | calculado |
-| Distancia al mínimo 52s | +10,2 % | calculado |
-| Posición en el rango 52s (0=mín, 1=máx) | 0,19 | calculado |
-| RSI(14) diario | 44,6 | calculado (Wilder) |
-| RSI(14) semanal | 37,4 | calculado (Wilder) |
+| Distancia al mínimo 52s | +13,3 % | calculado |
+| Posición en el rango 52s (0=mín, 1=máx) | 0,24 | calculado |
+| RSI(14) diario | 50,2 | calculado (Wilder) |
+| RSI(14) semanal | 40,5 | calculado (Wilder) |
 | RSI(14) mensual | N/D | calculado |
-| Soportes (mínimos 20/60/120/252 sesiones) | 52,90 / 49,80 / 49,80 / 49,80 | calculado |
-| Rentabilidad 1 mes / 6 meses / 1 año | +2,0 % / N/D / N/D | calculado |
+| Soportes (mínimos 20/60/120/252 sesiones) | 53,60 / 49,80 / 49,80 / 49,80 | calculado |
+| Rentabilidad 1 mes / 6 meses / 1 año | +0,5 % / N/D / N/D | calculado |
 | Volatilidad anualizada (1a) | 42,9 % | calculado |
-| Volumen medio 60 sesiones | 70,8 k | yfinance |
+| Volumen medio 60 sesiones | 71,4 k | yfinance |
 
 ## 2. Valoración (regla 2)
 | Métrica | Actual | Fuente |
@@ -54,7 +54,7 @@ Generado: 2026-12-31 07:36 UTC · Precio de cierre: 2026-12-29 · Fuente mercado
 | Precio / valor contable (P/B) | 0,00x | yfinance |
 | P/NAV (solo mineras) | N/D — requiere NAV por proyecto, no está en Yahoo; revisar informe anual | - |
 | Beta (5 años mensual) | 0,49 | yfinance |
-| Consenso analistas / precio objetivo | strong_buy · 14 analistas · objetivo 85,51 | yfinance |
+| Consenso analistas / precio objetivo | strong_buy · 14 analistas · objetivo 86,14 | yfinance |
 
 **Media de 5 años (aproximada con precio medio de cada ejercicio y estados anuales; N/D en años con pérdidas):**
 | Métrica | Media 5a aprox. | Actual | Actual vs media |
@@ -96,7 +96,7 @@ Notas: ROIC estimado = EBIT × (1 − tasa) / (deuda + patrimonio − caja). Tas
 |---|---|---|
 | ¿Paga dividendo? | SÍ | yfinance (histórico de dividendos) |
 | DPS últimos 12 meses | 2,730 | yfinance |
-| Rentabilidad por dividendo actual | 5,0 % | calculado (DPS 12m / precio) |
+| Rentabilidad por dividendo actual | 4,8 % | calculado (DPS 12m / precio) |
 | DPS por año | 2026: 2,730 | yfinance |
 | Recortes detectados (>5 % interanual) | ninguno detectado | calculado sobre histórico |
 | Años pagando / racha sin recortes | 1 / 0 | calculado |
@@ -110,28 +110,28 @@ No aplica o no se detecta: la empresa tiene beneficio positivo o ingresos signif
 ## 6. Comparables (3 competidoras) — regla: comparar con 3 competidoras
 | Empresa | Mcap | PER | PER fwd | EV/EBITDA | P/B | Margen op. | Margen neto | Div. yield |
 |---|---|---|---|---|---|---|---|---|
-| Cameco Corporation (CCJ) | 28,52 B | 99,21x | 39,06x | 36,83x | 5,54x | 12,9 % | 11,4 % | 25,0 % |
+| Cameco Corporation (CCJ) | 28,56 B | 99,36x | 39,12x | 36,83x | 5,54x | 12,9 % | 11,4 % | 25,0 % |
 | Uranium Energy Corp. (UEC) | 2,72 B | N/D | -65,76x | -15,84x | 2,06x | N/D | 0,0 % | 0,0 % |
-| Nexgen Energy Ltd. (NXE) | 4,92 B | N/D | -58,35x | -34,33x | 3,51x | 0,0 % | 0,0 % | 0,0 % |
-| Denison Mines Corp (DNN) | 1,73 B | N/D | -51,91x | -31,45x | 6,49x | N/D | 0,0 % | 0,0 % |
-| Energy Fuels Inc (UUUU) | 1,76 B | N/D | 13,69x | -26,25x | 1,83x | -62,1 % | -100,0 % | 0,0 % |
-| **Kazatomprom (KAP.L)** | 7,64 B | 7,99x | 0,01x | -0,12x | 0,00x | 42,6 % | 31,6 % | 5,0 % |
+| Nexgen Energy Ltd. (NXE) | 4,98 B | N/D | -58,08x | -34,33x | 3,56x | 0,0 % | 0,0 % | 0,0 % |
+| Denison Mines Corp (DNN) | 1,77 B | N/D | -53,27x | -31,45x | 6,66x | N/D | 0,0 % | 0,0 % |
+| Energy Fuels Inc (UUUU) | 1,72 B | N/D | 13,36x | -26,25x | 1,78x | -62,1 % | -100,0 % | 0,0 % |
+| **Kazatomprom (KAP.L)** | 7,64 B | 7,99x | 0,01x | -0,12x | 0,00x | 42,6 % | 31,6 % | 4,8 % |
 Fuente: Yahoo Finance vía yfinance, misma fecha de descarga. N/D = sin dato.
 
 ## 6b. P/S vs margen neto — método Damodaran (lectura de 3 líneas)
 | Empresa | P/S 12m | Margen neto 12m | P/S ÷ margen («PER implícito») |
 |---|---|---|---|
-| Cameco Corporation (CCJ) | 8,20x | 11,4 % | 71,70x |
+| Cameco Corporation (CCJ) | 8,21x | 11,4 % | 71,80x |
 | Uranium Energy Corp. (UEC) | 72,92x | 0,0 % | N/D |
 | Nexgen Energy Ltd. (NXE) | N/D | 0,0 % | N/D |
-| Denison Mines Corp (DNN) | 422,42x | 0,0 % | N/D |
-| Energy Fuels Inc (UUUU) | 15,00x | -100,0 % | N/D |
+| Denison Mines Corp (DNN) | 433,50x | 0,0 % | N/D |
+| Energy Fuels Inc (UUUU) | 14,64x | -100,0 % | N/D |
 | **Kazatomprom (KAP.L)** | N/D | 23,7 % | N/D |
 Fuente: Yahoo Finance vía yfinance (P/S trailing 12m y margen neto TTM), misma fecha de descarga.
 **Lectura (3 líneas):** N/D — sin beneficio neto positivo en 12 meses: el P/S no se puede leer con el margen (P/S N/D, margen neto 12m 23,7 %).
 
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
-- [2026-12-28] Power without immunity - how is Tokayev changing the rules of state capitalism in Kazakhstan? - EU Reporter — EU Reporter
+- [2026-12-30] Nucleoeléctrica al rojo vivo: la ambición del Grupo Neuss por apropiarsela - Diario Huarpe — Diario Huarpe
 - [2026-12-23] Kazatomprom y Cameco afrontan limitaciones ante la demanda de uranio - Energynews.pro — Energynews.pro
 - [2026-12-21] Kairos asegura uranio de Kazajistán para 500 MW hasta 2037 - El Ecosistema Startup — El Ecosistema Startup
 - [2026-12-21] Kairos asegura uranio de Kazajistán para sus primeros 500 MW hasta 2037 - DiarioBitcoin — DiarioBitcoin

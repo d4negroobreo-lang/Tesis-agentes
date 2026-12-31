@@ -1,35 +1,35 @@
 {
  "red_team": [
   {
-   "ataque": "Valoración excesiva e inflada frente a su propia media histórica y competidores con PER positivo.",
-   "evidencia": "PER actual de 99,21x frente a media de 5 años de 81,48x (+22 %) y EV/EBITDA de 36,83x frente a 26,76x (+38 %) (yfinance, 2026-12-30). Solo LEU tiene PER positivo entre las competidoras (22,04x)."
+   "ataque": "Valoración excesiva e inflada frente a su propia media histórica de 5 años",
+   "evidencia": "PER actual de 99,20x frente a media de 81,48x y EV/EBITDA de 36,83x frente a media de 26,76x (+38 %) (yfinance, 2026-12-31)"
   },
   {
-   "ataque": "Rentabilidad del flujo de caja libre (FCF yield) ínfima que no compensa el riesgo del sector.",
-   "evidencia": "P/FCF de 144,71x con una rentabilidad del FCF (FCF yield) del 0,7% (yfinance, 2026-12-30)."
+   "ataque": "Rentabilidad del flujo de caja libre (FCF yield) extremadamente baja pese a la subida de ingresos",
+   "evidencia": "P/FCF de 144,68x con una rentabilidad del FCF de apenas el 0,7 % (yfinance, 2026-12-31)"
   },
   {
-   "ataque": "Tendencia técnica bajista pronunciada y fuerte castigo bursátil reciente.",
-   "evidencia": "Cotiza a 65,48 USD, un -29,9 % por debajo de su SMA200 (93,42) y un -51,5 % desde sus máximos de 52 semanas (134,88) (yfinance, 2026-12-30)."
+   "ataque": "Tendencia técnica bajista profunda con el precio cotizando muy por debajo de su media de 200 sesiones",
+   "evidencia": "Precio de 65,47 USD frente a SMA200 de 93,19 USD (-29,7 %) y caída del -51,5 % desde máximos de 52 semanas (yfinance, 2026-12-31)"
   },
   {
-   "ataque": "Ineficiencia en el retorno sobre el capital empleado a pesar de la mejora reciente.",
-   "evidencia": "ROIC de 9,8% en 2025, muy lejos de justificar múltiplos de casi 100x beneficios (yfinance, 2026-12-30)."
+   "ataque": "Falta absoluta de transparencia en costes de extracción y reservas en el paquete de datos analizado",
+   "evidencia": "AISC, lifting cost y reservas probadas NI 43-101 marcados como N/D (yfinance, 2026-12-31)"
   }
  ],
  "veredicto_tras_ataque": "herida",
  "sentencia": "ESPERAR",
  "precio_entrada": {
-  "rango": "45,00 - 52,00 USD",
-  "metodo": "Descuento del 20-30% sobre los mínimos de 52 semanas (56,60 USD) para exigir un margen de seguridad real ante un PER actual de 99,21x.",
-  "margen_seguridad": "Insuficiente al precio actual de 65,48 USD dado el PER de 99,21x y la tendencia bajista."
+  "rango": "56,60 - 60,00 USD",
+  "metodo": "Alineación con el mínimo de 52 semanas (56,60 USD) y soporte técnico clave de corto plazo",
+  "margen_seguridad": "Insuficiente al precio actual dado el EV/EBITDA de 36,83x y FCF yield del 0,7 %"
  },
  "tres_argumentos_en_contra": [
-  "1) El PER actual de 99,21x y el EV/EBITDA de 36,83x están un 22% y un 38% por encima de sus respectivas medias de 5 años (yfinance, 2026-12-30).",
-  "2) La rentabilidad por FCF es del 0,7% (P/FCF de 144,71x), lo que ofrece un retorno pauperrimo para el inversor al precio actual de 65,48 USD (yfinance, 2026-12-30).",
-  "3) El valor se encuentra en clara tendencia bajista cotizando un 29,9% por debajo de su media de 200 sesiones (SMA200: 93,42) y un 51,5% abajo de sus máximos anuales (yfinance, 2026-12-30)."
+  "1) Múltiplos de valoración estirados: EV/EBITDA de 36,83x, un +38 % por encima de su media de 5 años (yfinance, 2026-12-31).",
+  "2) Retorno de caja paupérrimo: FCF yield de solo el 0,7 % con un P/FCF de 144,68x (yfinance, 2026-12-31).",
+  "3) Momentum técnico claramente bajista: la acción cotiza un -29,7 % por debajo de su SMA200 y ha caído un -51,5 % desde máximos (yfinance, 2026-12-31)."
  ],
- "hecho_que_invalida_la_tesis": "Si el precio perfora de forma consistente el soporte de 56,60 USD (mínimo de 52 semanas) con un aumento significativo del volumen medio diario por encima de 3,5 M (yfinance, 2026-12-30).",
- "que_cambiaria_el_veredicto": "Una corrección severa de la cotización hacia la zona de 45-52 USD que comprima el PER por debajo de 40x y ofrezca un FCF yield superior al 3%, acompañado de una estabilización de la media de 200 sesiones. Confianza: baja por la extrema carestía de la valoración actual.",
- "confianza": "baja"
+ "hecho_que_invalida_la_tesis": "Si el precio de mercado perfora el soporte crítico del mínimo de 52 semanas situado en 56,60 USD (yfinance, 2026-12-31)",
+ "que_cambiaria_el_veredicto": "Una corrección adicional del precio hacia la zona de 55-58 USD que comprima el EV/EBITDA por debajo de 25x, o la publicación de informes NI 43-101 que demuestren AISC decrecientes. Confianza: media.",
+ "confianza": "media"
 }

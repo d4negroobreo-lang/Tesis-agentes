@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · IREN (IREN)
-Generado: 2026-12-31 07:35 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2026-12-31 18:00 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -20,38 +20,38 @@ Generado: 2026-12-31 07:35 UTC · Precio de cierre: 2026-12-30 · Fuente mercado
 ## 1. Precio y técnico (regla 8)
 | Métrica | Valor | Fuente / nota |
 |---|---|---|
-| Precio último cierre | 13,04 | yfinance (2026-12-30) |
-| Media 200 sesiones (SMA200) | 38,07 | calculado sobre cierres diarios 5a |
-| Distancia a SMA200 | -65,7 % | calculado |
-| Media 50 sesiones (SMA50) | 17,46 | calculado |
-| Distancia a SMA50 | -25,3 % | calculado |
+| Precio último cierre | 12,59 | yfinance (2026-12-31) |
+| Media 200 sesiones (SMA200) | 37,92 | calculado sobre cierres diarios 5a |
+| Distancia a SMA200 | -66,8 % | calculado |
+| Media 50 sesiones (SMA50) | 17,18 | calculado |
+| Distancia a SMA50 | -26,7 % | calculado |
 | Tendencia (precio vs SMA200 y pendiente) | bajista | calculado |
 | Máximo 52 semanas | 70,71 | calculado |
-| Distancia al máximo 52s | -81,6 % | calculado |
+| Distancia al máximo 52s | -82,2 % | calculado |
 | Mínimo 52 semanas | 11,07 | calculado |
-| Distancia al mínimo 52s | +17,8 % | calculado |
+| Distancia al mínimo 52s | +13,7 % | calculado |
 | Posición en el rango 52s (0=mín, 1=máx) | 0,03 | calculado |
-| RSI(14) diario | 42,5 | calculado (Wilder) |
-| RSI(14) semanal | 33,0 | calculado (Wilder) |
-| RSI(14) mensual | 42,3 | calculado |
+| RSI(14) diario | 40,9 | calculado (Wilder) |
+| RSI(14) semanal | 32,6 | calculado (Wilder) |
+| RSI(14) mensual | 42,1 | calculado |
 | Soportes (mínimos 20/60/120/252 sesiones) | 11,07 / 11,07 / 11,07 / 11,07 | calculado |
-| Rentabilidad 1 mes / 6 meses / 1 año | -12,4 % / -69,9 % / -66,9 % | calculado |
-| Volatilidad anualizada (1a) | 113,1 % | calculado |
+| Rentabilidad 1 mes / 6 meses / 1 año | -20,2 % / -67,6 % / -67,1 % | calculado |
+| Volatilidad anualizada (1a) | 113,2 % | calculado |
 | Volumen medio 60 sesiones | 73,2 M | yfinance |
 
 ## 2. Valoración (regla 2)
 | Métrica | Actual | Fuente |
 |---|---|---|
-| Capitalización (market cap) | 5,53 B | yfinance |
+| Capitalización (market cap) | 5,34 B | yfinance |
 | Valor empresa (EV) | 12,23 B | yfinance / calculado |
 | PER trailing (últimos 12m) | N/D | yfinance |
-| PER forward (estimado analistas) | 48,30x | yfinance |
+| PER forward (estimado analistas) | 27,97x | yfinance |
 | EV/EBITDA | N/D | yfinance / calculado |
 | EV/EBIT | N/D | calculado |
 | EV/Ventas | 17,59x | yfinance |
 | P/FCF (market cap / flujo de caja libre) | N/D | calculado |
 | Rentabilidad del FCF (FCF yield) | N/D | calculado |
-| Precio / valor contable (P/B) | 1,04x | yfinance |
+| Precio / valor contable (P/B) | 1,00x | yfinance |
 | P/NAV (solo mineras) | N/D — requiere NAV por proyecto, no está en Yahoo; revisar informe anual | - |
 | Beta (5 años mensual) | 4,43 | yfinance |
 | Consenso analistas / precio objetivo | buy · 21 analistas · objetivo 48,15 | yfinance |
@@ -59,10 +59,10 @@ Generado: 2026-12-31 07:35 UTC · Precio de cierre: 2026-12-30 · Fuente mercado
 **Media de 5 años (aproximada con precio medio de cada ejercicio y estados anuales; N/D en años con pérdidas):**
 | Métrica | Media 5a aprox. | Actual | Actual vs media |
 |---|---|---|---|
-| PER | 61,85x | 48,30x | -22 % |
-| EV/EBITDA | 52,23x | N/D | N/D |
+| PER | 61,85x | 27,97x | -55 % |
+| EV/EBITDA | 52,19x | N/D | N/D |
 Detalle PER por año: 2025: 61,85x
-Detalle EV/EBITDA por año: 2024: 13,95x, 2025: 27,34x, 2026: 115,39x
+Detalle EV/EBITDA por año: 2024: 13,95x, 2025: 27,34x, 2026: 115,29x
 
 ## 3. Cuenta de resultados y balance — 5 ejercicios (regla 1 y 3)
 | Concepto (moneda de la empresa) | 2022 | 2023 | 2024 | 2025 | 2026 |
@@ -100,25 +100,25 @@ No aplica o no se detecta: la empresa tiene beneficio positivo o ingresos signif
 ## 6. Comparables (3 competidoras) — regla: comparar con 3 competidoras
 | Empresa | Mcap | PER | PER fwd | EV/EBITDA | P/B | Margen op. | Margen neto | Div. yield |
 |---|---|---|---|---|---|---|---|---|
-| Riot Platforms, Inc. (RIOT) | 6,38 B | N/D | -19,82x | -7,21x | 2,99x | -193,9 % | -210,8 % | 0,0 % |
-| MARA Holdings, Inc. (MARA) | 1,73 B | N/D | -4,86x | -2,25x | 0,73x | N/D | 0,0 % | 0,0 % |
-| Core Scientific, Inc. (CORZ) | 3,49 B | N/D | 60,02x | 136,26x | -3,19x | -2,1 % | -18,3 % | 0,0 % |
-| CleanSpark, Inc. (CLSK) | 1,23 B | N/D | -2,74x | -20,02x | 1,57x | -118,6 % | -171,2 % | 0,0 % |
-| Hut 8 Corp. (HUT) | 6,40 B | N/D | -11,16x | -26,23x | 4,18x | -229,9 % | -169,8 % | 0,0 % |
-| **IREN (IREN)** | 5,53 B | N/D | 48,30x | N/D | 1,04x | -53,6 % | -99,4 % | 0 % |
+| Riot Platforms, Inc. (RIOT) | 6,37 B | N/D | -19,81x | -7,21x | 2,99x | -193,9 % | -210,8 % | 0,0 % |
+| MARA Holdings, Inc. (MARA) | 1,70 B | N/D | -4,76x | -2,25x | 0,72x | N/D | 0,0 % | 0,0 % |
+| Core Scientific, Inc. (CORZ) | 3,39 B | N/D | 60,17x | 136,26x | -3,10x | -2,1 % | -18,3 % | 0,0 % |
+| CleanSpark, Inc. (CLSK) | 1,20 B | N/D | -2,67x | -20,02x | 1,53x | -118,6 % | -171,2 % | 0,0 % |
+| Hut 8 Corp. (HUT) | 6,19 B | N/D | -10,79x | -26,23x | 4,05x | -229,9 % | -169,8 % | 0,0 % |
+| **IREN (IREN)** | 5,34 B | N/D | 27,97x | N/D | 1,00x | -53,6 % | -99,4 % | 0 % |
 Fuente: Yahoo Finance vía yfinance, misma fecha de descarga. N/D = sin dato.
 
 ## 6b. P/S vs margen neto — método Damodaran (lectura de 3 líneas)
 | Empresa | P/S 12m | Margen neto 12m | P/S ÷ margen («PER implícito») |
 |---|---|---|---|
-| Riot Platforms, Inc. (RIOT) | 9,44x | -210,8 % | N/D |
-| MARA Holdings, Inc. (MARA) | 2,42x | 0,0 % | N/D |
-| Core Scientific, Inc. (CORZ) | 5,90x | -18,3 % | N/D |
-| CleanSpark, Inc. (CLSK) | 2,14x | -171,2 % | N/D |
-| Hut 8 Corp. (HUT) | 20,96x | -169,8 % | N/D |
-| **IREN (IREN)** | 7,96x | -194,3 % | N/D |
+| Riot Platforms, Inc. (RIOT) | 9,43x | -210,8 % | N/D |
+| MARA Holdings, Inc. (MARA) | 2,37x | 0,0 % | N/D |
+| Core Scientific, Inc. (CORZ) | 5,72x | -18,3 % | N/D |
+| CleanSpark, Inc. (CLSK) | 2,09x | -171,2 % | N/D |
+| Hut 8 Corp. (HUT) | 20,27x | -169,8 % | N/D |
+| **IREN (IREN)** | 7,68x | -194,3 % | N/D |
 Fuente: Yahoo Finance vía yfinance (P/S trailing 12m y margen neto TTM), misma fecha de descarga.
-**Lectura (3 líneas):** N/D — sin beneficio neto positivo en 12 meses: el P/S no se puede leer con el margen (P/S 7,96x, margen neto 12m -194,3 %).
+**Lectura (3 líneas):** N/D — sin beneficio neto positivo en 12 meses: el P/S no se puede leer con el margen (P/S 7,68x, margen neto 12m -194,3 %).
 
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
 - [2026-12-30] IREN Limited: precio objetivo a 12 meses sube a $48.3; potencial subida del 242% - TradingView — TradingView

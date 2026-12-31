@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · Petrobras (ADR) (PBR)
-Generado: 2026-12-31 07:39 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2026-12-31 18:05 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -20,31 +20,31 @@ Generado: 2026-12-31 07:39 UTC · Precio de cierre: 2026-12-30 · Fuente mercado
 ## 1. Precio y técnico (regla 8)
 | Métrica | Valor | Fuente / nota |
 |---|---|---|
-| Precio último cierre | 16,49 | yfinance (2026-12-30) |
-| Media 200 sesiones (SMA200) | 18,11 | calculado sobre cierres diarios 5a |
-| Distancia a SMA200 | -8,9 % | calculado |
-| Media 50 sesiones (SMA50) | 17,45 | calculado |
-| Distancia a SMA50 | -5,5 % | calculado |
+| Precio último cierre | 16,48 | yfinance (2026-12-31) |
+| Media 200 sesiones (SMA200) | 18,10 | calculado sobre cierres diarios 5a |
+| Distancia a SMA200 | -9,0 % | calculado |
+| Media 50 sesiones (SMA50) | 17,29 | calculado |
+| Distancia a SMA50 | -4,7 % | calculado |
 | Tendencia (precio vs SMA200 y pendiente) | bajista | calculado |
 | Máximo 52 semanas | 25,08 | calculado |
-| Distancia al máximo 52s | -34,2 % | calculado |
+| Distancia al máximo 52s | -34,3 % | calculado |
 | Mínimo 52 semanas | 10,46 | calculado |
-| Distancia al mínimo 52s | +57,7 % | calculado |
+| Distancia al mínimo 52s | +57,6 % | calculado |
 | Posición en el rango 52s (0=mín, 1=máx) | 0,41 | calculado |
-| RSI(14) diario | 52,8 | calculado (Wilder) |
-| RSI(14) semanal | 45,5 | calculado (Wilder) |
-| RSI(14) mensual | 54,8 | calculado |
+| RSI(14) diario | 52,6 | calculado (Wilder) |
+| RSI(14) semanal | 45,4 | calculado (Wilder) |
+| RSI(14) mensual | 54,7 | calculado |
 | Soportes (mínimos 20/60/120/252 sesiones) | 14,68 / 14,68 / 14,68 / 10,46 | calculado |
-| Rentabilidad 1 mes / 6 meses / 1 año | +3,5 % / +11,7 % / +56,2 % | calculado |
-| Volatilidad anualizada (1a) | 39,6 % | calculado |
-| Volumen medio 60 sesiones | 22,7 M | yfinance |
+| Rentabilidad 1 mes / 6 meses / 1 año | +2,8 % / +10,8 % / +52,5 % | calculado |
+| Volatilidad anualizada (1a) | 39,5 % | calculado |
+| Volumen medio 60 sesiones | 22,1 M | yfinance |
 
 ## 2. Valoración (regla 2)
 | Métrica | Actual | Fuente |
 |---|---|---|
-| Capitalización (market cap) | 106,27 B | yfinance |
+| Capitalización (market cap) | 106,17 B | yfinance |
 | Valor empresa (EV) | 407,07 B | yfinance / calculado |
-| PER trailing (últimos 12m) | 3,91x | yfinance |
+| PER trailing (últimos 12m) | 3,94x | yfinance |
 | PER forward (estimado analistas) | 3,99x | yfinance |
 | EV/EBITDA | 1,51x | yfinance / calculado |
 | EV/EBIT | 13,18x | calculado |
@@ -59,7 +59,7 @@ Generado: 2026-12-31 07:39 UTC · Precio de cierre: 2026-12-30 · Fuente mercado
 **Media de 5 años (aproximada con precio medio de cada ejercicio y estados anuales; N/D en años con pérdidas):**
 | Métrica | Media 5a aprox. | Actual | Actual vs media |
 |---|---|---|---|
-| PER | 4,17x | 3,91x | -6 % |
+| PER | 4,17x | 3,94x | -5 % |
 | EV/EBITDA | 2,39x | 1,51x | -37 % |
 Detalle PER por año: 2022: 1,00x, 2023: 2,23x, 2024: 9,77x, 2025: 3,66x
 Detalle EV/EBITDA por año: 2022: 1,14x, 2023: 1,98x, 2024: 3,38x, 2025: 3,07x
@@ -110,36 +110,36 @@ No aplica o no se detecta: la empresa tiene beneficio positivo o ingresos signif
 ## 6. Comparables (3 competidoras) — regla: comparar con 3 competidoras
 | Empresa | Mcap | PER | PER fwd | EV/EBITDA | P/B | Margen op. | Margen neto | Div. yield |
 |---|---|---|---|---|---|---|---|---|
-| ExxonMobil Holdings Corporat (XOM) | 660,06 B | 16,65x | 13,29x | 8,84x | 2,48x | 12,9 % | 10,5 % | 2,6 % |
-| Chevron Corporation (CVX) | 415,85 B | 15,65x | 13,11x | 7,61x | 2,14x | 15,0 % | 11,9 % | 3,3 % |
-| Shell PLC (SHEL) | 276,28 B | 8,58x | 8,70x | 4,79x | 1,43x | 15,2 % | 10,2 % | 3,2 % |
-| TotalEnergies SE (TTE) | 186,12 B | 8,53x | 7,02x | 4,49x | 1,42x | 17,0 % | 10,5 % | 4,5 % |
-| BP p.l.c. (BP) | 113,49 B | 13,00x | 7,02x | 10,63x | 7,35x | 13,4 % | 3,8 % | 4,7 % |
-| **Petrobras (ADR) (PBR)** | 106,27 B | 3,91x | 3,99x | 1,51x | 1,06x | 31,1 % | 22,0 % | 9,9 % |
+| ExxonMobil Holdings Corporat (XOM) | 662,22 B | 16,70x | 13,33x | 8,84x | 2,49x | 12,9 % | 10,5 % | 2,6 % |
+| Chevron Corporation (CVX) | 417,47 B | 15,40x | 13,16x | 7,61x | 2,15x | 15,0 % | 11,9 % | 3,3 % |
+| Shell PLC (SHEL) | 276,41 B | 8,58x | 8,82x | 4,79x | 1,43x | 15,2 % | 10,2 % | 3,2 % |
+| TotalEnergies SE (TTE) | 185,01 B | 8,36x | 6,81x | 4,49x | 1,41x | 17,0 % | 10,5 % | 4,5 % |
+| BP p.l.c. (BP) | 113,85 B | 13,04x | 7,04x | 10,63x | 7,37x | 13,4 % | 3,8 % | 4,7 % |
+| **Petrobras (ADR) (PBR)** | 106,17 B | 3,94x | 3,99x | 1,51x | 1,06x | 31,1 % | 22,0 % | 9,9 % |
 Fuente: Yahoo Finance vía yfinance, misma fecha de descarga. N/D = sin dato.
 
 ## 6b. P/S vs margen neto — método Damodaran (lectura de 3 líneas)
 | Empresa | P/S 12m | Margen neto 12m | P/S ÷ margen («PER implícito») |
 |---|---|---|---|
-| ExxonMobil Holdings Corpor (XOM) | 1,70x | 10,5 % | 16,25x |
-| Chevron Corporation (CVX) | 1,83x | 11,9 % | 15,42x |
+| ExxonMobil Holdings Corpor (XOM) | 1,71x | 10,5 % | 16,30x |
+| Chevron Corporation (CVX) | 1,84x | 11,9 % | 15,48x |
 | Shell PLC (SHEL) | 0,86x | 10,2 % | 8,45x |
-| TotalEnergies SE (TTE) | 0,87x | 10,5 % | 8,30x |
-| BP p.l.c. (BP) | 0,48x | 3,8 % | 12,57x |
+| TotalEnergies SE (TTE) | 0,86x | 10,5 % | 8,25x |
+| BP p.l.c. (BP) | 0,48x | 3,8 % | 12,61x |
 | **Petrobras (ADR) (PBR)** | 0,18x | 23,8 % | 0,76x |
 Fuente: Yahoo Finance vía yfinance (P/S trailing 12m y margen neto TTM), misma fecha de descarga.
 **Lectura Damodaran (3 líneas):**
 1) P/S 12m 0,18x ÷ margen neto 12m 23,8 % = 0,76x de múltiplo implícito (P/S ÷ margen).
-2) Mediana de 5 comparables del sector: 12,57x (rango 8,30x–16,25x de P/S ÷ margen).
+2) Mediana de 5 comparables del sector: 12,61x (rango 8,25x–16,30x de P/S ÷ margen).
 3) El múltiplo implícito está -94 % frente a la mediana → **BARATA** (Damodaran: el P/S solo se lee junto al margen; sin ajustar por crecimiento).
 
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
 - [2026-12-30] Petrobras: Lula Panic Has Run Its Course (PBR) - Seeking Alpha — Seeking Alpha
-- [2026-12-29] Petróleo Brasileiro S.A. - Petrobras (PBR-A) Stock Price, News, Quote & History - Yahoo! Finance Canada — Yahoo! Finance Canada
 - [2026-12-28] Form 4 PETROBRAS - PETROLEO BRASILEIRO SA: Jose Joao Abdalla Filho (Director) For: 23 December - Investing.com India — Investing.com India
 - [2026-12-23] Invertir en Brasil desde España: acciones, ETFs y fondos - Rankia — Rankia
 - [2026-12-23] Form 4 PETROBRAS - PETROLEO BRASILEIRO SA: William Franca Da Silva (Chief Product Officer) For: 21 December - Investing.com Canada — Investing.com Canada
 - [2026-12-20] Retirees Are Collecting Big Checks From These High-Yield Energy Stocks Heading Into 2027 - 24/7 Wall St. — 24/7 Wall St.
+- [2026-12-18] $10,000 in Each of These 5 Dividend Stocks Collects More Than $3,600 a Year, With Yields From 6% to Nearly 9% - 24/7 Wall St. — 24/7 Wall St.
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)
 N/D (sin transacciones recientes de directivos en Yahoo Finance)

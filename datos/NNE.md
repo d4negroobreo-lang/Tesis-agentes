@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · Nano Nuclear (NNE)
-Generado: 2026-12-31 07:37 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2026-12-31 18:03 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -20,32 +20,32 @@ Generado: 2026-12-31 07:37 UTC · Precio de cierre: 2026-12-30 · Fuente mercado
 ## 1. Precio y técnico (regla 8)
 | Métrica | Valor | Fuente / nota |
 |---|---|---|
-| Precio último cierre | 7,53 | yfinance (2026-12-30) |
-| Media 200 sesiones (SMA200) | 17,85 | calculado sobre cierres diarios 5a |
-| Distancia a SMA200 | -57,8 % | calculado |
-| Media 50 sesiones (SMA50) | 9,72 | calculado |
-| Distancia a SMA50 | -22,5 % | calculado |
+| Precio último cierre | 7,52 | yfinance (2026-12-31) |
+| Media 200 sesiones (SMA200) | 17,78 | calculado sobre cierres diarios 5a |
+| Distancia a SMA200 | -57,7 % | calculado |
+| Media 50 sesiones (SMA50) | 9,61 | calculado |
+| Distancia a SMA50 | -21,7 % | calculado |
 | Tendencia (precio vs SMA200 y pendiente) | bajista | calculado |
 | Máximo 52 semanas | 38,50 | calculado |
-| Distancia al máximo 52s | -80,4 % | calculado |
+| Distancia al máximo 52s | -80,5 % | calculado |
 | Mínimo 52 semanas | 6,31 | calculado |
-| Distancia al mínimo 52s | +19,3 % | calculado |
+| Distancia al mínimo 52s | +19,2 % | calculado |
 | Posición en el rango 52s (0=mín, 1=máx) | 0,04 | calculado |
 | RSI(14) diario | 41,6 | calculado (Wilder) |
 | RSI(14) semanal | 30,0 | calculado (Wilder) |
 | RSI(14) mensual | 55,1 | calculado |
 | Soportes (mínimos 20/60/120/252 sesiones) | 6,31 / 6,31 / 6,31 / 6,31 | calculado |
-| Rentabilidad 1 mes / 6 meses / 1 año | -26,0 % / -63,7 % / -71,5 % | calculado |
-| Volatilidad anualizada (1a) | 93,4 % | calculado |
+| Rentabilidad 1 mes / 6 meses / 1 año | -28,7 % / -62,5 % / -69,8 % | calculado |
+| Volatilidad anualizada (1a) | 93,2 % | calculado |
 | Volumen medio 60 sesiones | 2,3 M | yfinance |
 
 ## 2. Valoración (regla 2)
 | Métrica | Actual | Fuente |
 |---|---|---|
-| Capitalización (market cap) | 406,5 M | yfinance |
+| Capitalización (market cap) | 405,9 M | yfinance |
 | Valor empresa (EV) | -156,8 M | yfinance / calculado |
 | PER trailing (últimos 12m) | N/D | yfinance |
-| PER forward (estimado analistas) | -6,07x | yfinance |
+| PER forward (estimado analistas) | -6,06x | yfinance |
 | EV/EBITDA | 2,58x | yfinance / calculado |
 | EV/EBIT | N/D | calculado |
 | EV/Ventas | -130,53x | yfinance |
@@ -59,7 +59,7 @@ Generado: 2026-12-31 07:37 UTC · Precio de cierre: 2026-12-30 · Fuente mercado
 **Media de 5 años (aproximada con precio medio de cada ejercicio y estados anuales; N/D en años con pérdidas):**
 | Métrica | Media 5a aprox. | Actual | Actual vs media |
 |---|---|---|---|
-| PER | N/D | -6,07x | N/D |
+| PER | N/D | -6,06x | N/D |
 | EV/EBITDA | N/D | 2,58x | N/D |
 Detalle PER por año: N/D
 Detalle EV/EBITDA por año: N/D
@@ -100,33 +100,33 @@ No aplica o no se detecta: la empresa tiene beneficio positivo o ingresos signif
 ## 6. Comparables (3 competidoras) — regla: comparar con 3 competidoras
 | Empresa | Mcap | PER | PER fwd | EV/EBITDA | P/B | Margen op. | Margen neto | Div. yield |
 |---|---|---|---|---|---|---|---|---|
-| NuScale Power Corporation (SMR) | 1,17 B | N/D | -3,98x | 0,78x | 0,58x | N/D | 0,0 % | 0,0 % |
-| Oklo Inc. (OKLO) | 3,80 B | N/D | -16,47x | -4,96x | 1,04x | N/D | 0,0 % | 0,0 % |
-| Centrus Energy Corp. (LEU) | 1,58 B | 22,04x | 17,34x | -187,19x | 1,42x | -2,8 % | 16,8 % | 0,0 % |
-| BWX Technologies, Inc. (BWXT) | 12,55 B | 33,64x | 26,27x | 28,16x | 8,84x | 10,4 % | 10,4 % | 79,0 % |
-| Cameco Corporation (CCJ) | 28,52 B | 99,21x | 39,06x | 36,83x | 5,54x | 12,9 % | 11,4 % | 25,0 % |
-| **Nano Nuclear (NNE)** | 406,5 M | N/D | -6,07x | 2,58x | 0,67x | N/D | N/D | 0 % |
+| NuScale Power Corporation (SMR) | 1,14 B | N/D | -3,88x | 0,78x | 0,56x | N/D | 0,0 % | 0,0 % |
+| Oklo Inc. (OKLO) | 3,69 B | N/D | -16,22x | -4,96x | 1,01x | N/D | 0,0 % | 0,0 % |
+| Centrus Energy Corp. (LEU) | 1,53 B | 21,32x | 16,77x | -187,19x | 1,37x | -2,8 % | 16,8 % | 0,0 % |
+| BWX Technologies, Inc. (BWXT) | 12,34 B | 33,08x | 25,83x | 28,16x | 8,70x | 10,4 % | 10,4 % | 79,0 % |
+| Cameco Corporation (CCJ) | 28,56 B | 99,36x | 39,12x | 36,83x | 5,54x | 12,9 % | 11,4 % | 25,0 % |
+| **Nano Nuclear (NNE)** | 405,9 M | N/D | -6,06x | 2,58x | 0,67x | N/D | N/D | 0 % |
 Fuente: Yahoo Finance vía yfinance, misma fecha de descarga. N/D = sin dato.
 
 ## 6b. P/S vs margen neto — método Damodaran (lectura de 3 líneas)
 | Empresa | P/S 12m | Margen neto 12m | P/S ÷ margen («PER implícito») |
 |---|---|---|---|
-| NuScale Power Corporation (SMR) | 428,77x | 0,0 % | N/D |
-| Oklo Inc. (OKLO) | 1.236,86x | 0,0 % | N/D |
-| Centrus Energy Corp. (LEU) | 3,48x | 16,8 % | 20,75x |
-| BWX Technologies, Inc. (BWXT) | 3,48x | 10,4 % | 33,47x |
-| Cameco Corporation (CCJ) | 8,20x | 11,4 % | 71,70x |
-| **Nano Nuclear (NNE)** | 338,37x | 0,0 % | N/D |
+| NuScale Power Corporation (SMR) | 418,08x | 0,0 % | N/D |
+| Oklo Inc. (OKLO) | 1.200,29x | 0,0 % | N/D |
+| Centrus Energy Corp. (LEU) | 3,37x | 16,8 % | 20,08x |
+| BWX Technologies, Inc. (BWXT) | 3,43x | 10,4 % | 32,92x |
+| Cameco Corporation (CCJ) | 8,21x | 11,4 % | 71,80x |
+| **Nano Nuclear (NNE)** | 337,90x | 0,0 % | N/D |
 Fuente: Yahoo Finance vía yfinance (P/S trailing 12m y margen neto TTM), misma fecha de descarga.
-**Lectura (3 líneas):** N/D — sin beneficio neto positivo en 12 meses: el P/S no se puede leer con el margen (P/S 338,37x, margen neto 12m 0,0 %).
+**Lectura (3 líneas):** N/D — sin beneficio neto positivo en 12 meses: el P/S no se puede leer con el margen (P/S 337,90x, margen neto 12m 0,0 %).
 
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
+- [2026-12-31] 1 KOc a TWD: Tasa de cambio en tiempo real - WEEX — WEEX
 - [2026-12-30] Why Is Nano Nuclear Energy Inc. (NNE) Down 26.1% Since Last Earnings Report? - Nasdaq — Nasdaq
 - [2026-12-30] Oklo Is Down 5% Today and 73% This Year as NuScale and Other Nuclear Stocks Slide. Can OKLO Stock Hit $25 by 2027? - 24/7 Wall St. — 24/7 Wall St.
 - [2026-12-29] OKLO vs. NNE: Which Nuclear Stock Offers Better Prospects? - TradingView — TradingView
 - [2026-12-28] Director de Nano Nuclear Energy vende 11.829 dólares en acciones - Investing.com España — Investing.com España
 - [2026-12-28] Nano Nuclear Energy director sells $11,829 in company stock - Investing.com — Investing.com
-- [2026-12-27] Agenda Nuclear 2027: el examen industrial que le espera a la Argentina - Chubutline — Chubutline
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)
 - 2026-12-24 · Sale at price 7.97 per share. · 1,5 k acc · 11,8 k $ · Director

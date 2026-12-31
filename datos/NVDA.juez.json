@@ -1,35 +1,35 @@
 {
  "red_team": [
   {
-   "ataque": "Concentración de clientes en hiperescaladores y tensiones geopolíticas con China",
-   "evidencia": "Riesgo divisa USD/EUR y concentración de clientes en hiperescaladores; restricciones de exportación a China y presiones geopolíticas (yfinance y Google News, 2026-12-30)"
+   "ataque": "Desplome técnico y tendencia bajista estructural",
+   "evidencia": "Precio de cierre 134,40 USD frente a la SMA200 de 196,70 USD (-31,7%) y distancia al máximo de 52s del -44,7% (yfinance, 2026-12-31)"
   },
   {
-   "ataque": "Incumplimiento de la regla de exposición sectorial en cartera",
-   "evidencia": "Solapamiento temático 'Eléctricas + IA (USA)': 14,50 % frente al límite especulativo conjunto de 12,0 % (cartera.json, 2026-12-30)"
+   "ataque": "Riesgo regulatorio y geopolítico severo en China",
+   "evidencia": "Restricciones en chips para China mencionadas en noticias recientes que afectan al crecimiento futuro (Google News RSS, 2026-12-30)"
   },
   {
-   "ataque": "Tendencia técnica marcadamente bajista a corto y medio plazo",
-   "evidencia": "Precio último cierre: 136,67 USD; SMA200: 196,93 USD (-30,6 %); tendencia bajista (yfinance, 2026-12-30)"
+   "ataque": "Solapamiento excesivo en temáticas de cartera y concentración",
+   "evidencia": "El tema 'Eléctricas + IA (USA)' acumula un 14,50%, superando el límite conjunto de especulativas/temáticas fijado en el 12,0% (cartera.json, 2026-12-31)"
   },
   {
-   "ataque": "Ventas de acciones por parte de directivos clave",
-   "evidencia": "30,5 mil acciones vendidas por el General Counsel a 127,28-129,16 USD el 2026-12-14 (SEC EDGAR, 2026-12-30)"
+   "ataque": "Ventas de directivos y reducciones tácticas de gestores",
+   "evidencia": "Venta de 30,5k acciones por el General Counsel a ~128 USD el 2026-12-14 y reducciones de posición por gestores (SEC EDGAR y Google News RSS, 2026-12-30)"
   }
  ],
  "veredicto_tras_ataque": "herida",
  "sentencia": "ESPERAR",
  "precio_entrada": {
-  "rango": "118,25 - 125,00 USD",
-  "metodo": "Soporte en el mínimo de 52 semanas (118,25 USD) con margen de seguridad adicional por la tendencia bajista actual",
-  "margen_seguridad": "Descuento superior al 8% sobre el precio de cierre actual y coincidente con el soporte técnico crítico"
+  "rango": "115,00 - 125,00 USD",
+  "metodo": "Soporte estricto en mínimos de 52 semanas (118,25 USD) aplicando un descuento táctico adicional",
+  "margen_seguridad": "Margen de seguridad elevado sobre los mínimos recientes y PER forward de 8,08x"
  },
  "tres_argumentos_en_contra": [
-  "1) El solapamiento en la temática 'Eléctricas + IA (USA)' alcanza el 14,50 %, incumpliendo el límite conjunto permitido de 12,0 % (cartera.json, 2026-12-30).",
-  "2) La cotización se encuentra un -30,6 % por debajo de su SMA200 (196,93 USD) con una tendencia técnica claramente bajista (yfinance, 2026-12-30).",
-  "3) Las restricciones regulatorias y de exportación a China lastran el crecimiento futuro y añaden incertidumbre geopolítica (Google News, 2026-12-30)."
+  "1) La tendencia técnica es claramente bajista con el precio un -31,7% por debajo de su SMA200 (yfinance, 2026-12-31).",
+  "2) Existe un incumplimiento de los límites internos de cartera en la temática conjunta 'Eléctricas + IA (USA)' con un 14,50% frente al 12,0% permitido (cartera.json, 2026-12-31).",
+  "3) Las restricciones geopolíticas a la exportación de chips a China amenazan con comprimir los múltiplos y frenar el crecimiento (Google News RSS, 2026-12-30)."
  ],
- "hecho_que_invalida_la_tesis": "Si el crecimiento interanual de los ingresos en 2027 desciende por debajo del 15% o si se endurecen las restricciones comerciales impidiendo la comercialización en mercados clave.",
- "que_cambiaria_el_veredicto": "Una corrección del precio hacia la zona de soporte (118 USD) que reduzca la valoración a múltiplos aún más atractivos y una reestructuración de la cartera para cumplir estrictamente con el límite de exposición temática del 12 %.",
+ "hecho_que_invalida_la_tesis": "Si el margen operativo anual cae por debajo del 50,0% o si los ingresos trimestrales muestran una contracción interanual superior al 10% en los filings SEC.",
+ "que_cambiaria_el_veredicto": "Una reestructuración de la cartera para cumplir estrictamente con el límite del 12,0% en temáticas asociadas y la superación confirmada de la SMA50 (160,81 USD) con volumen alcista.",
  "confianza": "media"
 }

@@ -1,35 +1,35 @@
 {
  "red_team": [
   {
-   "ataque": "Valoración desorbitada en plena destrucción de valor operativo",
-   "evidencia": "EV/EBITDA de 121,23x y PER forward de 151,83x con márgenes operativos de -64,6 % (yfinance, 2025)."
+   "ataque": "Deterioro operativo crónico y márgenes negativos persistentes.",
+   "evidencia": "Margen neto de -38,3 % y margen operativo de -64,6 % en 2025 (yfinance, 2026-12-31)."
   },
   {
-   "ataque": "Quema de caja libre estructural y recurrente",
-   "evidencia": "Flujo de caja libre negativo de -328,1 M USD en 2025 y -173,1 M USD en 2024, con un capex de 172,4 M USD (yfinance, 2025)."
+   "ataque": "Consumo masivo de efectivo (Cash Burn) estructural.",
+   "evidencia": "Flujo de caja libre (FCF) de -328,1 M USD en 2025 con un capex de 172,4 M USD (yfinance, 2026-12-31)."
   },
   {
-   "ataque": "Pérdida de rentabilidad histórica frente a comparables",
-   "evidencia": "Margen neto de -38,3 % frente al de Lynas Rare Earths del 22,7 % (yfinance, 2025)."
+   "ataque": "Valoración excesiva y desconectada de la realidad financiera actual.",
+   "evidencia": "PER forward de 150,91x y EV/EBITDA de 121,23x con pérdidas operativas (yfinance, 2026-12-31)."
   },
   {
-   "ataque": "Violación de límites de cartera en activos especulativos",
-   "evidencia": "El conjunto de posiciones especulativas alcanza el 13,38 %, superando el límite máximo fijado del 12,0 % (cartera.json, 2026-12-30)."
+   "ataque": "Dependencia absoluta de catalizadores geopolíticos externos y temporales.",
+   "evidencia": "Subidas recientes de cotización impulsadas exclusivamente por la amenaza de veto de exportación de China (Google News RSS, 2026-12-31)."
   }
  ],
- "veredicto_tras_ataque": "herida",
+ "veredicto_tras_ataque": "muerta",
  "sentencia": "DESCARTAR",
  "precio_entrada": {
   "rango": "no entrar",
-  "metodo": "La tesis no sobrevive por múltiplos prohibitivos y quema recurrente de caja; no hay margen de seguridad.",
-  "margen_seguridad": "N/D"
+  "metodo": "La tesis fundamental está quebrada por pérdidas operativas recurrentes y valoración prohibitiva; los rebotes son puramente especulativos.",
+  "margen_seguridad": "Insuficiente o inexistente debido a la falta de beneficios y generación de FCF negativo."
  },
  "tres_argumentos_en_contra": [
-  "1) Múltiplos extremos con un EV/EBITDA de 121,23x y PER forward de 151,83x a pesar de registrar pérdidas operativas (yfinance, 2025 y 2026-12-30).",
-  "2) Deterioro drástico de los márgenes y del FCF, acumulando -328,1 M USD de caja libre negativa en 2025 (yfinance, 2025).",
-  "3) Incumplimiento de las reglas de riesgo de la cartera, con un 13,38 % en activos especulativos frente al 12,0 % máximo permitido (cartera.json, 2026-12-30)."
+  "1) Margen neto negativo de -38,3 % en 2025 frente a la media positiva de años anteriores (yfinance, 2026-12-31).",
+  "2) FCF profundamente negativo (-328,1 M USD en 2025) que destruye caja a pesar de las inversiones (yfinance, 2026-12-31).",
+  "3) Múltiplos desorbitados con un EV/EBITDA de 121,23x y PER forward de 150,91x sin soporte en los fundamentales (yfinance, 2026-12-31)."
  ],
- "hecho_que_invalida_la_tesis": "Si el flujo de caja libre anual no se vuelve positivo (> 0 M USD) en los próximos dos ejercicios fiscales tras el desplome de precios.",
- "que_cambiaria_el_veredicto": "Una normalización sostenida del EV/EBITDA por debajo de 25x acompañada de un flujo de caja operativo positivo y un reequilibrio del bucket especulativo de la cartera por debajo del 12 %. Confianza: baja.",
- "confianza": "baja"
+ "hecho_que_invalida_la_tesis": "Si el margen operativo anual no supera el 0% y el FCF anual no se vuelve positivo (> 0 M USD) al cierre del siguiente ejercicio fiscal.",
+ "que_cambiaria_el_veredicto": "Demostración de rentabilidad operativa sostenida y un FCF positivo recurrente respaldado por contratos a largo plazo, con una valoración EV/EBITDA inferior a 25x.",
+ "confianza": "alta"
 }

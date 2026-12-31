@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · Newmont (NEM)
-Generado: 2026-12-31 07:32 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2026-12-31 17:58 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -20,38 +20,38 @@ Generado: 2026-12-31 07:32 UTC · Precio de cierre: 2026-12-30 · Fuente mercado
 ## 1. Precio y técnico (regla 8)
 | Métrica | Valor | Fuente / nota |
 |---|---|---|
-| Precio último cierre | 104,77 | yfinance (2026-12-30) |
-| Media 200 sesiones (SMA200) | 109,67 | calculado sobre cierres diarios 5a |
-| Distancia a SMA200 | -4,5 % | calculado |
-| Media 50 sesiones (SMA50) | 109,35 | calculado |
-| Distancia a SMA50 | -4,2 % | calculado |
+| Precio último cierre | 106,04 | yfinance (2026-12-31) |
+| Media 200 sesiones (SMA200) | 109,64 | calculado sobre cierres diarios 5a |
+| Distancia a SMA200 | -3,3 % | calculado |
+| Media 50 sesiones (SMA50) | 109,14 | calculado |
+| Distancia a SMA50 | -2,8 % | calculado |
 | Tendencia (precio vs SMA200 y pendiente) | bajista | calculado |
 | Máximo 52 semanas | 134,66 | calculado |
-| Distancia al máximo 52s | -22,2 % | calculado |
+| Distancia al máximo 52s | -21,3 % | calculado |
 | Mínimo 52 semanas | 88,33 | calculado |
-| Distancia al mínimo 52s | +18,6 % | calculado |
-| Posición en el rango 52s (0=mín, 1=máx) | 0,35 | calculado |
-| RSI(14) diario | 44,4 | calculado (Wilder) |
-| RSI(14) semanal | 46,8 | calculado (Wilder) |
-| RSI(14) mensual | 58,3 | calculado |
+| Distancia al mínimo 52s | +20,0 % | calculado |
+| Posición en el rango 52s (0=mín, 1=máx) | 0,38 | calculado |
+| RSI(14) diario | 47,1 | calculado (Wilder) |
+| RSI(14) semanal | 47,5 | calculado (Wilder) |
+| RSI(14) mensual | 58,9 | calculado |
 | Soportes (mínimos 20/60/120/252 sesiones) | 100,42 / 93,66 / 88,33 / 88,33 | calculado |
-| Rentabilidad 1 mes / 6 meses / 1 año | -0,7 % / +12,8 % / +5,9 % | calculado |
+| Rentabilidad 1 mes / 6 meses / 1 año | -0,0 % / +9,8 % / +5,0 % | calculado |
 | Volatilidad anualizada (1a) | 49,1 % | calculado |
-| Volumen medio 60 sesiones | 6,6 M | yfinance |
+| Volumen medio 60 sesiones | 6,5 M | yfinance |
 
 ## 2. Valoración (regla 2)
 | Métrica | Actual | Fuente |
 |---|---|---|
-| Capitalización (market cap) | 108,88 B | yfinance |
+| Capitalización (market cap) | 110,20 B | yfinance |
 | Valor empresa (EV) | 105,81 B | yfinance / calculado |
-| PER trailing (últimos 12m) | 12,15x | yfinance |
-| PER forward (estimado analistas) | 10,53x | yfinance |
+| PER trailing (últimos 12m) | 12,30x | yfinance |
+| PER forward (estimado analistas) | 10,66x | yfinance |
 | EV/EBITDA | 6,01x | yfinance / calculado |
 | EV/EBIT | 9,14x | calculado |
 | EV/Ventas | 3,98x | yfinance |
-| P/FCF (market cap / flujo de caja libre) | 11,89x | calculado |
-| Rentabilidad del FCF (FCF yield) | 8,4 % | calculado |
-| Precio / valor contable (P/B) | 3,06x | yfinance |
+| P/FCF (market cap / flujo de caja libre) | 12,04x | calculado |
+| Rentabilidad del FCF (FCF yield) | 8,3 % | calculado |
+| Precio / valor contable (P/B) | 3,10x | yfinance |
 | P/NAV (solo mineras) | N/D — requiere NAV por proyecto, no está en Yahoo; revisar informe anual | - |
 | Beta (5 años mensual) | 0,57 | yfinance |
 | Consenso analistas / precio objetivo | buy · 14 analistas · objetivo 131,99 | yfinance |
@@ -59,7 +59,7 @@ Generado: 2026-12-31 07:32 UTC · Precio de cierre: 2026-12-30 · Fuente mercado
 **Media de 5 años (aproximada con precio medio de cada ejercicio y estados anuales; N/D en años con pérdidas):**
 | Métrica | Media 5a aprox. | Actual | Actual vs media |
 |---|---|---|---|
-| PER | 12,04x | 12,15x | +1 % |
+| PER | 12,04x | 12,30x | +2 % |
 | EV/EBITDA | 8,86x | 6,01x | -32 % |
 Detalle PER por año: 2024: 13,93x, 2025: 10,15x
 Detalle EV/EBITDA por año: 2022: 11,05x, 2023: 13,27x, 2024: 6,02x, 2025: 5,09x
@@ -110,36 +110,36 @@ No aplica o no se detecta: la empresa tiene beneficio positivo o ingresos signif
 ## 6. Comparables (3 competidoras) — regla: comparar con 3 competidoras
 | Empresa | Mcap | PER | PER fwd | EV/EBITDA | P/B | Margen op. | Margen neto | Div. yield |
 |---|---|---|---|---|---|---|---|---|
-| Agnico Eagle Mines Limited (AEM) | 82,83 B | 13,35x | 15,01x | 7,54x | 2,80x | 60,3 % | 41,0 % | 1,1 % |
-| Kinross Gold Corporation (KGC) | 20,91 B | 6,75x | 7,46x | 3,60x | 2,11x | 51,0 % | 37,6 % | 90,0 % |
-| AngloGold Ashanti PLC (AU) | 36,84 B | 9,47x | 8,45x | 5,11x | 3,93x | 50,4 % | 32,6 % | 5,9 % |
-| Gold Fields Limited (GFI) | 30,94 B | 7,28x | 7,59x | 8,98x | 7,06x | 53,1 % | 38,7 % | 6,1 % |
-| B2Gold Corp (BTG) | 6,16 B | 5,71x | 5,78x | 2,94x | 1,41x | 43,3 % | 31,2 % | 1,7 % |
-| **Newmont (NEM)** | 108,88 B | 12,15x | 10,53x | 6,01x | 3,06x | 48,6 % | 31,3 % | 1,2 % |
+| Agnico Eagle Mines Limited (AEM) | 83,80 B | 13,51x | 15,19x | 7,54x | 2,83x | 60,3 % | 41,0 % | 1,1 % |
+| Kinross Gold Corporation (KGC) | 21,07 B | 6,80x | 7,52x | 3,60x | 2,12x | 51,0 % | 37,6 % | 90,0 % |
+| AngloGold Ashanti PLC (AU) | 37,13 B | 9,55x | 8,13x | 5,11x | 3,96x | 50,4 % | 32,6 % | 5,9 % |
+| Gold Fields Limited (GFI) | 31,04 B | 7,31x | 7,61x | 8,98x | 7,08x | 53,1 % | 38,7 % | 6,1 % |
+| B2Gold Corp (BTG) | 6,24 B | 5,77x | 5,63x | 2,94x | 1,43x | 43,3 % | 31,2 % | 1,7 % |
+| **Newmont (NEM)** | 110,20 B | 12,30x | 10,66x | 6,01x | 3,10x | 48,6 % | 31,3 % | 1,2 % |
 Fuente: Yahoo Finance vía yfinance, misma fecha de descarga. N/D = sin dato.
 
 ## 6b. P/S vs margen neto — método Damodaran (lectura de 3 líneas)
 | Empresa | P/S 12m | Margen neto 12m | P/S ÷ margen («PER implícito») |
 |---|---|---|---|
-| Agnico Eagle Mines Limited (AEM) | 5,50x | 41,0 % | 13,42x |
-| Kinross Gold Corporation (KGC) | 2,48x | 37,6 % | 6,58x |
-| AngloGold Ashanti PLC (AU) | 3,06x | 32,6 % | 9,39x |
-| Gold Fields Limited (GFI) | 2,72x | 38,7 % | 7,04x |
-| B2Gold Corp (BTG) | 1,61x | 31,2 % | 5,15x |
-| **Newmont (NEM)** | 4,09x | 34,7 % | 11,78x |
+| Agnico Eagle Mines Limited (AEM) | 5,57x | 41,0 % | 13,58x |
+| Kinross Gold Corporation (KGC) | 2,50x | 37,6 % | 6,63x |
+| AngloGold Ashanti PLC (AU) | 3,09x | 32,6 % | 9,46x |
+| Gold Fields Limited (GFI) | 2,73x | 38,7 % | 7,06x |
+| B2Gold Corp (BTG) | 1,62x | 31,2 % | 5,21x |
+| **Newmont (NEM)** | 4,14x | 34,7 % | 11,93x |
 Fuente: Yahoo Finance vía yfinance (P/S trailing 12m y margen neto TTM), misma fecha de descarga.
 **Lectura Damodaran (3 líneas):**
-1) P/S 12m 4,09x ÷ margen neto 12m 34,7 % = 11,78x de múltiplo implícito (P/S ÷ margen).
-2) Mediana de 5 comparables del sector: 7,04x (rango 5,15x–13,42x de P/S ÷ margen).
-3) El múltiplo implícito está +67 % frente a la mediana → **CARA** (Damodaran: el P/S solo se lee junto al margen; sin ajustar por crecimiento).
+1) P/S 12m 4,14x ÷ margen neto 12m 34,7 % = 11,93x de múltiplo implícito (P/S ÷ margen).
+2) Mediana de 5 comparables del sector: 7,06x (rango 5,21x–13,58x de P/S ÷ margen).
+3) El múltiplo implícito está +69 % frente a la mediana → **CARA** (Damodaran: el P/S solo se lee junto al margen; sin ajustar por crecimiento).
 
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
+- [2026-12-30] Análisis técnico de Newmont (KALSHI:NEMUSD.P) - TradingView — TradingView
 - [2026-12-30] NEWMONT FONCREAGRO DONA BIENES DE AYUDA HUMANITARIA Y MOTOBOMBAS A INDECI CAJAMARCA PARA REFORZAR LA RESPUESTA ANTE EL FENÓMENO DE EL NIÑO - RCR Peru — RCR Peru
 - [2026-12-30] Newmont Corp. stock outperforms competitors despite losses on the day - MarketWatch — MarketWatch
 - [2026-12-30] Newmont Corporation (NEM) stock price, news, quote and history - Yahoo Finance Singapore — Yahoo Finance Singapore
 - [2026-12-30] Newmont Corporation (NEWM.VI) Stock Price, News, Quote & History - Yahoo! Finance Canada — Yahoo! Finance Canada
 - [2026-12-29] Newmont Corporation (GEM) Cuenta de resultados – EURONEXT:1NEM - TradingView — TradingView
-- [2026-12-29] Una mina de Newmont dejó de producir en Santa Cruz: qué se sabe sobre Eureka - Diario Nuevo Día — Diario Nuevo Día
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)
 - 2026-12-01 · Sale at price 106.74 per share. · 3,9 k acc · 414,4 k $ · Chief Executive Officer

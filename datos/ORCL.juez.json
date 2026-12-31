@@ -1,39 +1,39 @@
 {
  "red_team": [
   {
-   "ataque": "Colapso del Flujo de Caja Libre (FCF) por gasto masivo en capital (Capex)",
-   "evidencia": "El FCF en 2026 cayó a -23,69 B USD debido a un Capex de 55,66 B USD (yfinance, 2026-12-31)."
+   "ataque": "Quema masiva de caja y capex disparado por IA que destruye el FCF",
+   "evidencia": "El Capex se disparó a 55,66 B USD en 2026, llevando el FCF a -23,69 B USD y la rentabilidad del FCF al -15,6% (yfinance, 2026-12-31)."
   },
   {
-   "ataque": "Aumento desmedido de la deuda total y exposición al riesgo financiero",
-   "evidencia": "La deuda total pasó de 90,48 B USD en 2023 a 156,19 B USD en 2026 (yfinance, 2026-12-31)."
-  },
-  {
-   "ataque": "Violación flagrante de los límites de riesgo de la cartera del inversor",
-   "evidencia": "El peso actual de ORCL es 5,06 % (máximo permitido 4,0 %) y la exposición al tema IA/Eléctricas alcanza el 14,50 % frente al límite conjunto del 12,0 % (cartera.json, 2026-12-31)."
+   "ataque": "Aumento exponencial del endeudamiento y baja cobertura",
+   "evidencia": "La deuda total subió a 156,19 B USD y la deuda neta alcanzó 124,90 B USD en 2026 con un ratio deuda neta/EBITDA de 3,83x (yfinance, 2026-12-31)."
   },
   {
    "ataque": "Deterioro severo del margen bruto a pesar del crecimiento de ingresos",
-   "evidencia": "El margen bruto descendió desde el 72,8 % en 2023 hasta el 65,8 % en 2026 (yfinance, 2026-12-31)."
+   "evidencia": "El margen bruto cayó al 65,8% en 2026 desde el 72,8% registrado en 2023 (yfinance, 2026-12-31)."
   },
   {
-   "ataque": "Ventas netas continuas por parte de la directiva y el CEO",
-   "evidencia": "Se registraron ventas de acciones por parte de officers y directores, incluyendo 8,0 k acciones vendidas por el CEO el 23-10-2026 (SEC EDGAR, 2026-12-31)."
+   "ataque": "Ventas de acciones por parte de la directiva en plena caída bursátil",
+   "evidencia": "El CEO vendió 8.000 acciones el 23-10-2026 y otros directivos realizaron ventas recientes (yfinance, 2026-12-31)."
+  },
+  {
+   "ataque": "Incumplimiento de los límites de peso en cartera y sobreexposición sectorial",
+   "evidencia": "El peso actual de ORCL es 5,06% (superando el límite del 4,0%) y el tema Energía + IA acumula 14,50% frente al 12,0% máximo permitido (cartera.json, 2026-12-31)."
   }
  ],
  "veredicto_tras_ataque": "herida",
- "sentencia": "DESCARTRAR",
+ "sentencia": "ESPERAR",
  "precio_entrada": {
-  "rango": "no entrar",
-  "metodo": "La tesis queda invalidada por el incumplimiento de los límites de riesgo de cartera (peso de 5.06 % > 4.0 %) y el FCF profundamente negativo (-23,69 B USD).",
-  "margen_seguridad": "N/D"
+  "rango": "90,00 - 95,00 USD",
+  "metodo": "Soporte en el mínimo de 52 semanas (92,27 USD) y con un descuento adicional sobre el precio actual de 109,84 USD para compensar el FCF negativo",
+  "margen_seguridad": "Insuficiente al precio actual debido a la quema de caja, pero aceptable cerca del mínimo anual"
  },
  "tres_argumentos_en_contra": [
-  "1) El flujo de caja libre es desastrosamente negativo (-23,69 B USD en 2026) arrastrado por un capex disparado a 55,66 B USD (yfinance, 2026-12-31).",
-  "2) La deuda total se ha disparado hasta los 156,19 B USD en 2026, deteriorando significativamente el perfil de riesgo del balance (yfinance, 2026-12-31).",
-  "3) Incumplimiento grave de las reglas de la cartera: la posición actual (5,06 %) supera el límite del 4,0 % y el clúster temático de IA/Eléctricas (14,50 %) excede el tope conjunto del 12,0 % (cartera.json, 2026-12-31)."
+  "1) El flujo de caja libre es profundamente negativo (-23,69 B USD) en 2026 debido a un capex desbocado de 55,66 B USD (yfinance, 2026-12-31).",
+  "2) La deuda neta se ha disparado hasta 124,90 B USD, elevando el riesgo financiero con una deuda neta/EBITDA de 3,83x (yfinance, 2026-12-31).",
+  "3) La posición en cartera (5,06%) incumple la regla de máximo 4,0% y la exposición conjunta al tema de IA supera el límite permitido del 12,0% (cartera.json, 2026-12-31)."
  ],
- "hecho_que_invalida_la_tesis": "Si el FCF anual no vuelve a terreno positivo y por encima de 5 B USD en el ejercicio siguiente, o si la deuda neta/EBITDA supera 4,50x.",
- "que_cambiaria_le_veredicto": "Una reducción drástica del capex no productivo, la estabilización de la deuda por debajo de 90 B USD y el reequilibrio de la cartera para cumplir estrictamente con los límites de peso máximo (4.0 %) y exposición temática (12.0 %). Confianza: baja.",
- "confianza": "baja"
+ "hecho_que_invalida_la_tesis": "Si el FCF trimestral no muestra una reversión hacia terreno positivo y el capex supera los 15.000 millones de USD por trimestre sin un incremento proporcional en los ingresos recurrentes de cloud.",
+ "que_cambiaria_el_veredicto": "Una estabilización del capex que devuelva la empresa a un FCF positivo, una reducción de la deuda neta por debajo de 3x EBITDA, y que el peso en cartera se reduzca por debajo del 4% requerido.",
+ "confianza": "alta"
 }

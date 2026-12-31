@@ -1,35 +1,35 @@
 {
  "red_team": [
   {
-   "ataque": "Deterioro severo de márgenes operativos frente a la competencia integrada",
-   "evidencia": "Margen operativo (EBIT) de Repsol al 4,7 % (yfinance, 2026-12-31), muy por debajo de competidores como TotalEnergies (17,0 %) o Shell (15,2%) y de su propia media histórica de 5 años (aprox. 8,2 %, calculado)."
+   "ataque": "Deterioro severo de márgenes y rentabilidad operativa frente a sus pares.",
+   "evidencia": "Margen operativo (4,7 %) muy inferior al de ExxonMobil (12,9 %), Chevron (15,0 %) y TotalEnergies (17,0 %) (yfinance, cierre 2026-12-30)."
   },
   {
-   "ataque": "Incremento acelerado del apalancamiento financiero",
-   "evidencia": "Deuda neta / EBITDA disparada a 1,65x en 2025, triplicando el nivel de 0,54x registrado en 2022 (yfinance, 2026-12-31)."
+   "ataque": "Aumento significativo del apalancamiento financiero y contracción de la cobertura de intereses.",
+   "evidencia": "Deuda neta / EBITDA subió a 1,65x en 2025 desde 0,54x en 2022, y la cobertura de intereses cayó de 18,30x a 6,97x (yfinance, cierre 2026-12-30)."
   },
   {
-   "ataque": "Historial crónico de recortes drásticos en la retribución al accionista",
-   "evidencia": "Se detectan múltiples recortes de dividendo superiores al 5% interanual en los años 2002, 2010, 2013, 2015, 2016, 2020 y 2021 (yfinance, 2026-12-31)."
+   "ataque": "Historial crónico de recortes de dividendo al accionista (>5 %).",
+   "evidencia": "Se detectaron recortes en 2002, 2010, 2013, 2015, 2016, 2020 y 2021 (yfinance, cierre 2026-12-30)."
   },
   {
-   "ataque": "Caída drástica en la eficiencia del capital empleado (ROIC)",
-   "evidencia": "ROIC estimado desplomándose al 6,5 % en 2025, muy lejos del 14,0 % alcanzado en 2022 y por debajo de su media de 5 años de 9,2 % (yfinance, 2026-12-31)."
+   "ataque": "EV/EBITDA actual superior a su propia media histórica a pesar del bajo PER.",
+   "evidencia": "EV/EBITDA actual de 3,53x frente a la media de 5 años de 2,97x (yfinance, cierre 2026-12-30)."
   }
  ],
  "veredicto_tras_ataque": "herida",
  "sentencia": "ESPERAR",
  "precio_entrada": {
-  "rango": "23,50 - 25,00 EUR",
-  "metodo": "Descuento cercano al soporte técnico clave de 23,68 y media de 200 sesiones (SMA200: 25,61) para compensar la compresión de márgenes (yfinance / calculado, 2026-12-29).",
-  "margen_seguridad": "Insuficiente con el precio actual de 28,71 EUR frente al riesgo de deterioro de beneficios y apalancamiento creciente."
+  "rango": "23,00 - 25,00 EUR",
+  "metodo": "Descuento sobre soportes clave (23,68 EUR) y alineación con la media de 200 sesiones (25,67 EUR)",
+  "margen_seguridad": "Margen insuficiente con el precio actual en 29,45 EUR y EV/EBITDA por encima de la media histórica (yfinance, cierre 2026-12-30)"
  },
  "tres_argumentos_en_contra": [
-  "1) Margen operativo de Repsol (4,7 %) estructuralmente inferior al de sus grandes comparables internacionales como TotalEnergies (17,0 %) o Shell (15,2%) (yfinance, 2026-12-31).",
-  "2) Multiplicación de la deuda neta sobre EBITDA hasta 1,65x en 2025 frente a 0,54x en 2022, erosionando la solidez del balance (yfinance, 2026-12-31).",
-  "3) Historial recurrente de inestabilidad en el dividendo, con 7 recortes importantes detectados en las últimas dos décadas (yfinance, 2026-12-31)."
+  "1) Margen operativo de 4,7 % en 2025 muy rezagado frente a TotalEnergies (17,0 %) o Chevron (15,0 %) (yfinance, cierre 2026-12-30).",
+  "2) Incremento de la deuda neta / EBITDA hasta 1,65x en 2025 desde 0,54x en 2022 (yfinance, cierre 2026-12-30).",
+  "3) Historial recurrente de 7 recortes de dividendo significativos en las últimas dos décadas (yfinance, cierre 2026-12-30)."
  ],
- "hecho_que_invalida_la_tesis": "Si la ratio Deuda Neta / EBITDA supera 2,0x en el próximo ejercicio completo o se anuncia un recorte oficial del dividendo por debajo de los 0,90 EUR por acción.",
- "que_cambiaria_el_veredicto": "Una estabilización del margen operativo por encima del 8% de forma sostenida, una reducción de la deuda neta hacia múltiplos inferiores a 1,0x y una corrección en precio hacia la zona de soportes fuertes.",
+ "hecho_que_invalida_la_tesis": "Si la ratio Deuda Neta / EBITDA supera 2,0x en los resultados trimestrales o si el FCF vuelve a terreno negativo de forma sostenida.",
+ "que_cambiaria_el_veredicto": "Una corrección del precio hacia la zona de soportes (23-25 EUR) que comprima el EV/EBITDA hacia su media histórica de 2,97x, junto con una estabilización de la deuda neta / EBITDA por debajo de 1,5x. Confianza: media.",
  "confianza": "media"
 }

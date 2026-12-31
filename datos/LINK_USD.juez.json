@@ -1,39 +1,35 @@
 {
  "red_team": [
   {
-   "ataque": "Inexistencia total de estados financieros auditados, P&L, balance y flujos de caja.",
+   "ataque": "Inexistencia total de estados financieros auditados, métricas de valoración tradicionales (PER, EV/EBITDA, P/FCF) y desglose de ingresos",
    "evidencia": "N/D (yfinance, 2026-12-31)"
   },
   {
-   "ataque": "Valoración ciega: imposibilidad de calcular PER, EV/EBITDA, P/FCF o P/S.",
-   "evidencia": "N/D (yfinance, 2026-12-31)"
+   "ataque": "Tendencia bajista prolongada con el precio rompiendo medias móviles clave y cotizando un 25,3 % por debajo de la SMA200",
+   "evidencia": "Precio 7,36 USD frente a SMA200 de 9,86 USD (yfinance, 2026-12-31)"
   },
   {
-   "ataque": "Tendencia técnica claramente bajista, cotizando un -21,2% por debajo de su SMA200.",
-   "evidencia": "Media 200 sesiones 9,86 USD vs Cierre 7,77 USD (yfinance, 2026-12-31)"
+   "ataque": "Fuerte presión de venta a corto plazo impulsada por salidas récord en ETFs y caída por debajo del soporte psicológico de los 8 USD",
+   "evidencia": "CryptoRank (Google News RSS, 2026-12-30)"
   },
   {
-   "ataque": "Incumplimiento de la regla de cesta de especulativas en cartera.",
-   "evidencia": "Las posiciones especulativas suman un 13,38% superando el límite del 12,0% (cartera.json, 2026-12-31)"
-  },
-  {
-   "ataque": "Alta volatilidad anualizada combinada con la falta de fundamentales tradicionales.",
-   "evidencia": "Volatilidad anualizada 52,4% (yfinance, 2026-12-31)"
+   "ataque": "Volatilidad anualizada elevada que castiga severamente la posición sin un colchón de fundamentales tradicionales comprobables",
+   "evidencia": "Volatilidad anualizada de 52,5 % (yfinance, 2026-12-31)"
   }
  ],
  "veredicto_tras_ataque": "muerta",
  "sentencia": "DESCARTAR",
  "precio_entrada": {
   "rango": "no entrar",
-  "metodo": "La tesis carece de estados contables básicos y la cartera incumple el límite agregado de activos especulativos.",
+  "metodo": "Tesis descartada por opacidad fundamental absoluta y ausencia de métricas de valoración tradicionales",
   "margen_seguridad": "N/D"
  },
  "tres_argumentos_en_contra": [
-  "1) Falta total de visibilidad contable (sin cuenta de resultados, balance ni flujos de caja) (yfinance, 2026-12-31).",
-  "2) Incumplimiento de las reglas de riesgo de la cartera al superar el límite conjunto de activos especulativos (13,38% vs 12,0% máx.) (cartera.json, 2026-12-31).",
-  "3) Estructura técnica bajista y profunda pérdida de valor respecto al máximo de 52 semanas (-50,7%) y a la SMA200 (-21,2%) (yfinance, 2026-12-31)."
+  "1) Ausencia total de contabilidad tradicional y estados financieros auditados accesibles en las fuentes estándar (yfinance, 2026-12-31).",
+  "2) Estructura técnica claramente bajista, cotizando un 25,3 % por debajo de su media de 200 sesiones (yfinance, 2026-12-31).",
+  "3) Presión vendedora institucional reflejada en salidas récord de ETFs y pérdidas de soportes clave (CryptoRank, 2026-12-30)."
  ],
- "hecho_que_invalida_la_tesis": "Que la cartera mantenga sus activos especulativos totales por encima del límite del 12,0% (cartera.json, 2026-12-31).",
- "que_cambiaria_el_veredicto": "La publicación de estados financieros auditados que permitan calcular múltiplos fundamentales y la reducción de la exposición especulativa total de la cartera por debajo del 12%.",
- "confianza": "alta"
+ "hecho_que_invalida_la_tesis": "Si no se publican estados financieros auditados y métricas de valoración tradicionales verificables en los próximos informes oficiales de la fundación.",
+ "que_cambiaria_el_veredicto": "La disponibilidad de estados financieros auditados completos, flujos de caja positivos recurrentes y una reversión confirmada de la tendencia técnica por encima de la SMA200. Confianza: baja.",
+ "confianza": "baja"
 }
