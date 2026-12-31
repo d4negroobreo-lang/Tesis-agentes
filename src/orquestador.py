@@ -43,6 +43,18 @@ def nombre_archivo(ticker: str) -> str:
     return ticker.replace(".", "_").replace("-", "_")
 
 
+def _norm_sentencia(s):
+    """Normaliza la sentencia del juez (evita erratas del modelo)."""
+    s = (s or "").upper()
+    if "COMPR" in s:
+        return "COMPRAR"
+    if "DESCART" in s or "DESCAR" in s:
+        return "DESCARTAR"
+    if "ESPER" in s:
+        return "ESPERAR"
+    return None
+
+
 def cargar_estado():
     ruta = os.path.join(DIR_DATOS, "estado.json")
     try:
@@ -123,7 +135,7 @@ def procesar_posicion(pos, cartera, cfg, llm, peers_cache, repo, fecha_hora, mot
         "div_yield": divs.get("yield") if divs.get("paga") else 0.0,
         "rsi_sem": tec.get("rsi14_semanal"),
         "dist_sma200": tec.get("dist_sma200"),
-        "sentencia": (juez or {}).get("sentencia") if juez else None,
+        "sentencia": _norm_sentencia((juez or {}).get("sentencia")) if juez else None,
         "enlace": enlace,
         "tema": ctx.get("tema"),
         "fecha": fecha_hora,
