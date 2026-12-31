@@ -1,6 +1,6 @@
-# Resumen de cartera — 2026-12-31 03:07 UTC
+# Resumen de cartera — 2026-12-31 04:07 UTC
 
-*Motor IA: Google Gemini (gemini-3.5-flash-lite) gratis · Cierre de mercado: 2026-12-31 · Posiciones analizadas: 25 · Análisis automatizado con datos públicos gratuitos y un modelo de IA. Puede contener errores u omisiones. No es asesoramiento financiero personalizado.*
+*Motor IA: Google Gemini (gemini-3.5-flash-lite) gratis · Cierre de mercado: 2026-12-30 · Posiciones analizadas: 25 · Análisis automatizado con datos públicos gratuitos y un modelo de IA. Puede contener errores u omisiones. No es asesoramiento financiero personalizado.*
 
 ## Tabla
 | Ticker | Nombre | Peso % | Precio | POS 52s | PER | EV/EBITDA | FCF yield | DN/EBITDA | Div % | RSI sem | vs SMA200 | Veredicto | Damod. (P/S vs margen) |

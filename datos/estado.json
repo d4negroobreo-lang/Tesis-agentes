@@ -1069,5 +1069,95 @@
    "revision": 2.73
   },
   "macd": "bajista"
+ },
+ "CCJ": {
+  "ticker": "CCJ",
+  "nombre": "Cameco",
+  "peso": 0,
+  "precio": 65.4800033569336,
+  "rango52_pos": 0.11342107520879484,
+  "per_trailing": 100.73847,
+  "ev_ebitda": 36.833,
+  "fcf_yield": 0.00691052680179965,
+  "dn_ebitda": -0.10433184202325176,
+  "div_yield": 0.005192424901792523,
+  "rsi_sem": 35.51916429540381,
+  "dist_sma200": -0.2990507380964257,
+  "sentencia": null,
+  "damodaran": "N/D",
+  "enlace": "https://github.com/d4negroobreo-lang/Tesis-agentes/blob/main/informes/CCJ.md",
+  "tema": null,
+  "fecha": "2026-12-31 04:07 UTC",
+  "fecha_cierre": "2026-12-30",
+  "error": null,
+  "score": 57,
+  "cobertura": 95,
+  "detalle": {
+   "calidad": 14.4,
+   "valoracion": 0.7,
+   "crecimiento": 20.0,
+   "solidez": 14.5,
+   "tecnico": 4.9
+  },
+  "bloqueos": [],
+  "entradas": {
+   "niveles": [
+    63.4,
+    60.28,
+    57.16
+   ],
+   "reparto": [
+    40,
+    30,
+    30
+   ],
+   "revision": 54.52
+  },
+  "macd": "bajista"
+ },
+ "PBR": {
+  "ticker": "PBR",
+  "nombre": "Petrobras (ADR)",
+  "peso": 0,
+  "precio": 16.489999771118164,
+  "rango52_pos": 0.4125868502996515,
+  "per_trailing": 3.907583,
+  "ev_ebitda": 1.51,
+  "fcf_yield": null,
+  "dn_ebitda": 1.44100311767517,
+  "div_yield": 0.098544573835965,
+  "rsi_sem": 45.48110434458306,
+  "dist_sma200": -0.08949855785273275,
+  "sentencia": null,
+  "damodaran": "BARATA",
+  "enlace": "https://github.com/d4negroobreo-lang/Tesis-agentes/blob/main/informes/PBR.md",
+  "tema": null,
+  "fecha": "2026-12-31 04:07 UTC",
+  "fecha_cierre": "2026-12-30",
+  "error": null,
+  "score": 71,
+  "cobertura": 87,
+  "detalle": {
+   "calidad": 24.2,
+   "valoracion": 25.0,
+   "crecimiento": 6.7,
+   "solidez": 7.7,
+   "tecnico": 6.4
+  },
+  "bloqueos": [],
+  "entradas": {
+   "niveles": [
+    16.14,
+    15.61,
+    15.08
+   ],
+   "reparto": [
+    40,
+    30,
+    30
+   ],
+   "revision": 10.1
+  },
+  "macd": "bajista"
  }
 }
