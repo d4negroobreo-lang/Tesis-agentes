@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · Ivanhoe Mines (IVN.TO)
-Generado: 2026-12-31 00:36 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2026-12-31 01:08 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -101,18 +101,35 @@ No aplica o no se detecta: la empresa tiene beneficio positivo o ingresos signif
 | Empresa | Mcap | PER | PER fwd | EV/EBITDA | P/B | Margen op. | Margen neto | Div. yield |
 |---|---|---|---|---|---|---|---|---|
 | Freeport-McMoRan, Inc. (FCX) | 71,79 B | 21,02x | 12,31x | 9,08x | 3,42x | 28,6 % | 13,0 % | 1,2 % |
-| Southern Copper Corporation (SCCO) | 119,12 B | 18,59x | 18,50x | 11,01x | 9,08x | 58,6 % | 37,2 % | 3,7 % |
+| Southern Copper Corporation (SCCO) | 119,12 B | 18,59x | 18,50x | 10,91x | 9,08x | 58,6 % | 37,2 % | 3,7 % |
 | Teck Resources Ltd (TECK) | 23,72 B | 8,66x | 12,56x | 3,65x | 1,14x | 37,1 % | 25,2 % | 72,0 % |
+| BHP Group Limited (BHP) | 188,55 B | 19,12x | 15,41x | 6,81x | 3,70x | 42,1 % | 16,7 % | 5,2 % |
+| VALE S.A. (VALE) | 40,30 B | 59,19x | 5,31x | 1,84x | 1,04x | 24,4 % | 1,0 % | 8,8 % |
 | **Ivanhoe Mines (IVN.TO)** | 8,52 B | 39,80x | 13,98x | 86,17x | 1,00x | -21,2 % | 59,2 % | 0 % |
 Fuente: Yahoo Finance vía yfinance, misma fecha de descarga. N/D = sin dato.
 
+## 6b. P/S vs margen neto — método Damodaran (lectura de 3 líneas)
+| Empresa | P/S 12m | Margen neto 12m | P/S ÷ margen («PER implícito») |
+|---|---|---|---|
+| Freeport-McMoRan, Inc. (FCX) | 2,71x | 13,0 % | 20,84x |
+| Southern Copper Corporatio (SCCO) | 6,96x | 37,2 % | 18,74x |
+| Teck Resources Ltd (TECK) | 1,57x | 25,2 % | 6,23x |
+| BHP Group Limited (BHP) | 3,21x | 16,7 % | 19,18x |
+| VALE S.A. (VALE) | 0,19x | 1,0 % | 18,42x |
+| **Ivanhoe Mines (IVN.TO)** | 11,82x | 21,5 % | 54,91x |
+Fuente: Yahoo Finance vía yfinance (P/S trailing 12m y margen neto TTM), misma fecha de descarga.
+**Lectura Damodaran (3 líneas):**
+1) P/S 12m 11,82x ÷ margen neto 12m 21,5 % = 54,91x de múltiplo implícito (P/S ÷ margen).
+2) Mediana de 5 comparables del sector: 18,74x (rango 6,23x–20,84x de P/S ÷ margen).
+3) El múltiplo implícito está +193 % frente a la mediana → **CARA** (Damodaran: el P/S solo se lee junto al margen; sin ajustar por crecimiento).
+
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
+- [2026-12-29] Sherritt shares nearly double after US strikes Cuba - Mining.com — Mining.com
 - [2026-12-28] The big squeeze, train robberies and acid tests: Copper’s most popular stories of 2026 - Mining.com — Mining.com
 - [2026-12-27] (IVN) Stock Analysis and Trading Signals (IVN:CA) - Stock Traders Daily — Stock Traders Daily
 - [2026-12-26] La industria minera del cobre se enfrenta a un déficit de inversión de 332.000 millones de dólares. - Vietnam.vn — Vietnam.vn
 - [2026-12-25] The Loneliest Trade on Wall Street - Brownstone Research — Brownstone Research
 - [2026-12-24] Invertir en cobre desde España: acciones, ETFs, ETCs y riesgos - Rankia — Rankia
-- [2026-12-24] Ivanhoe Mines (IVN) Earnings Dates, Call Summary & Reports - TipRanks — TipRanks
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)
 - 2026-12-16 · Exercise of options at price 2.72 per share. · 90,0 k acc · 245,2 k $ · Director or Senior Officer of Insider or

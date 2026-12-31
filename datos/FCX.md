@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · Freeport-McMoRan (FCX)
-Generado: 2026-12-31 00:32 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2026-12-31 01:02 UTC · Precio de cierre: 2026-12-29 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -20,23 +20,23 @@ Generado: 2026-12-31 00:32 UTC · Precio de cierre: 2026-12-30 · Fuente mercado
 ## 1. Precio y técnico (regla 8)
 | Métrica | Valor | Fuente / nota |
 |---|---|---|
-| Precio último cierre | 50,03 | yfinance (2026-12-30) |
-| Media 200 sesiones (SMA200) | 63,17 | calculado sobre cierres diarios 5a |
-| Distancia a SMA200 | -20,8 % | calculado |
-| Media 50 sesiones (SMA50) | 55,72 | calculado |
-| Distancia a SMA50 | -10,2 % | calculado |
+| Precio último cierre | 50,77 | yfinance (2026-12-29) |
+| Media 200 sesiones (SMA200) | 63,20 | calculado sobre cierres diarios 5a |
+| Distancia a SMA200 | -19,7 % | calculado |
+| Media 50 sesiones (SMA50) | 56,11 | calculado |
+| Distancia a SMA50 | -9,5 % | calculado |
 | Tendencia (precio vs SMA200 y pendiente) | bajista | calculado |
 | Máximo 52 semanas | 80,07 | calculado |
-| Distancia al máximo 52s | -37,5 % | calculado |
+| Distancia al máximo 52s | -36,6 % | calculado |
 | Mínimo 52 semanas | 45,39 | calculado |
-| Distancia al mínimo 52s | +10,2 % | calculado |
-| Posición en el rango 52s (0=mín, 1=máx) | 0,13 | calculado |
-| RSI(14) diario | 41,8 | calculado (Wilder) |
-| RSI(14) semanal | 37,7 | calculado (Wilder) |
-| RSI(14) mensual | 47,3 | calculado |
+| Distancia al mínimo 52s | +11,9 % | calculado |
+| Posición en el rango 52s (0=mín, 1=máx) | 0,16 | calculado |
+| RSI(14) diario | 44,0 | calculado (Wilder) |
+| RSI(14) semanal | 38,4 | calculado (Wilder) |
+| RSI(14) mensual | 47,8 | calculado |
 | Soportes (mínimos 20/60/120/252 sesiones) | 47,10 / 45,39 / 45,39 / 45,39 | calculado |
-| Rentabilidad 1 mes / 6 meses / 1 año | -1,3 % / -17,0 % / -1,9 % | calculado |
-| Volatilidad anualizada (1a) | 50,8 % | calculado |
+| Rentabilidad 1 mes / 6 meses / 1 año | 0,0 % / -18,9 % / -3,4 % | calculado |
+| Volatilidad anualizada (1a) | 50,9 % | calculado |
 | Volumen medio 60 sesiones | 13,3 M | yfinance |
 
 ## 2. Valoración (regla 2)
@@ -110,11 +110,28 @@ No aplica o no se detecta: la empresa tiene beneficio positivo o ingresos signif
 ## 6. Comparables (3 competidoras) — regla: comparar con 3 competidoras
 | Empresa | Mcap | PER | PER fwd | EV/EBITDA | P/B | Margen op. | Margen neto | Div. yield |
 |---|---|---|---|---|---|---|---|---|
-| Southern Copper Corporation (SCCO) | 119,12 B | 18,59x | 18,50x | 11,01x | 9,08x | 58,6 % | 37,2 % | 3,7 % |
+| Southern Copper Corporation (SCCO) | 119,12 B | 18,59x | 18,50x | 10,91x | 9,08x | 58,6 % | 37,2 % | 3,7 % |
 | BHP Group Limited (BHP) | 188,55 B | 19,12x | 15,41x | 6,81x | 3,70x | 42,1 % | 16,7 % | 5,2 % |
 | VALE S.A. (VALE) | 40,30 B | 59,19x | 5,31x | 1,84x | 1,04x | 24,4 % | 1,0 % | 8,8 % |
+| Teck Resources Ltd (TECK) | 23,72 B | 8,66x | 12,56x | 3,65x | 1,14x | 37,1 % | 25,2 % | 72,0 % |
+| ANTOFAGASTA PLC ORD 5P (ANTO.L) | 28,61 B | 23,22x | 20,54x | 6,80x | 3,56x | 42,6 % | 17,8 % | 2,0 % |
 | **Freeport-McMoRan (FCX)** | 71,79 B | 21,02x | 12,31x | 9,08x | 3,42x | 25,1 % | 8,5 % | 1,5 % |
 Fuente: Yahoo Finance vía yfinance, misma fecha de descarga. N/D = sin dato.
+
+## 6b. P/S vs margen neto — método Damodaran (lectura de 3 líneas)
+| Empresa | P/S 12m | Margen neto 12m | P/S ÷ margen («PER implícito») |
+|---|---|---|---|
+| Southern Copper Corporatio (SCCO) | 6,96x | 37,2 % | 18,74x |
+| BHP Group Limited (BHP) | 3,21x | 16,7 % | 19,18x |
+| VALE S.A. (VALE) | 0,19x | 1,0 % | 18,42x |
+| Teck Resources Ltd (TECK) | 1,57x | 25,2 % | 6,23x |
+| ANTOFAGASTA PLC ORD 5P (ANTO.L) | 3,08x | 17,8 % | 17,29x |
+| **Freeport-McMoRan (FCX)** | 2,71x | 13,0 % | 20,84x |
+Fuente: Yahoo Finance vía yfinance (P/S trailing 12m y margen neto TTM), misma fecha de descarga.
+**Lectura Damodaran (3 líneas):**
+1) P/S 12m 2,71x ÷ margen neto 12m 13,0 % = 20,84x de múltiplo implícito (P/S ÷ margen).
+2) Mediana de 5 comparables del sector: 18,42x (rango 6,23x–19,18x de P/S ÷ margen).
+3) El múltiplo implícito está +13 % frente a la mediana → **EN SU PRECIO** (Damodaran: el P/S solo se lee junto al margen; sin ajustar por crecimiento).
 
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
 - [2026-12-30] Freeport-McMoRan Inc. (FCX) stock price, news, quote and history - Yahoo Finance UK — Yahoo Finance UK

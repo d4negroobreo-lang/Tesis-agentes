@@ -1,87 +1,105 @@
 # Freeport-McMoRan (FCX) — Informe de tesis
-*Generado: 2026-12-31 00:32 UTC · Motor IA: Google Gemini (gemini-3.5-flash-lite) gratis · Datos: Yahoo Finance (cierre 2026-12-30), Google News RSS, SEC EDGAR*
+*Generado: 2026-12-31 01:02 UTC · Motor IA: Google Gemini (gemini-3.5-flash-lite) gratis · Datos: Yahoo Finance (cierre 2026-12-29), Google News RSS, SEC EDGAR*
 
 ## ⚖️ Veredicto
 ### DESCARTAR
-- **Precio de entrada razonado:** **no entrar** — método: La posición ya incumple el límite máximo de cartera (8,71% vs 8% máx) y la tesis ha sido totalmente invalidada por deterioro fundamental y riesgo regulatorio. · margen de seguridad: N/D
-- **Confianza:** baja · **Veredicto tras el ataque del Red Team:** muerta
+- **Precio de entrada razonado:** **no entrar** — método: La posición actual ya excede el límite máximo de cartera (8,71% vs 8% máx) y la tesis presenta múltiples ataques críticos sin margen de seguridad suficiente. · margen de seguridad: Insuficiente
+- **Confianza:** alta · **Veredicto tras el ataque del Red Team:** herida
 
 ### 🔨 Red Team — intentos de tumbar la tesis
-- **Violación flagrante de los límites de peso en cartera (Regla 9)** — El peso actual de FCX es 8,71 %, superando el límite máximo estricto de la regla 9 (máx. 8,0 %) (cartera.json, 2026-12-30). Además, las especulativas conjunto en 13,38 % superan el 12,0 % (cartera.json, 2026-12-30).
-- **Deterioro continuo y severo de los márgenes operativos frente a la media de 5 años** — Margen bruto en 2025 al 28,2 %, por debajo del 33,8 % de 2022. Margen operativo en 25,1 % en 2025, inferior a su media de 5 años (27-30%), y muy lejos del 58,6 % de su comparable Southern Copper (yfinance, 2026-12-30).
-- **Colapso del flujo de caja libre (FCF) y cobertura de dividendo negativa sobre FCF** — El FCF cayó a 1,12 B USD en 2025 (desde 2,35 B USD en 2024) con un capex masivo de 4,49 B USD. El payout sobre FCF fue de -77,5 % en el último año (yfinance, 2026-12-30).
-- **Ventas masivas de insiders y riesgo geopolítico / regulatorio inminente** — El General Counsel vendió 80.000 acciones a 78,56 USD por valor de 6,3 M USD el 2026-08-25 (SEC EDGAR, 2026-12-30). Amenaza real de un arancel del 15 % al cobre que hunde la acción un -37,5 % desde máximos (24/7 Wall St., 2026-12-28).
-- **Endeudamiento neto creciente en plena fase de caída de beneficios** — La deuda neta / EBITDA subió desde 0,30x en 2022 hasta 0,74x en 2025, mientras la deuda neta aumentó de 2,81 B a 6,67 B USD (yfinance, 2026-12-30).
+- **Sobrevaloración por múltiplo EV/EBITDA respecto a su propia historia.** — EV/EBITDA actual de 9,08x frente a la media de 5 años de 6,80x (+34% caro vs media histórica; yfinance, 2026-12-29).
+- **Márgenes operativos y netos muy inferiores a sus comparables directos del sector.** — Margen operativo 2025 de 25,1% y neto de 8,5%, por detrás de competidores como Southern Copper (58,6% op. / 37,2% neto) y BHP (42,1% op. / 16,7% neto) (yfinance, 2026-12-29).
+- **Riesgo regulatorio inminente por posibles aranceles.** — Amenaza de aranceles del 15% al cobre pendiente para el nuevo año (24/7 Wall St., 2026-12-28).
+- **Incumplimiento de las reglas de gestión de cartera y concentración.** — El peso actual en cartera es del 8,71%, superando el límite máximo establecido del 8,0% (cartera.json, 2026-12-29).
+- **Tendencia técnica claramente bajista y distancia significativa a medias móviles.** — Precio actual de 50,77 USD un -19,7% por debajo de su SMA200 (63,20 USD) (yfinance, 2026-12-29).
 
 ### 🚫 3 argumentos en contra
-1. 1) La posición actual (8,71 %) viola directamente el límite máximo de la regla 9 (máx 8,0 %) (cartera.json, 2026-12-30).
-2. 2) Margen operativo decreciente (25,1 % en 2025 frente al 30,9 % de 2022) y muy inferior al de competidoras como Southern Copper (58,6 %) (yfinance, 2026-12-30).
-3. 3) Fuerte presión bajista y riesgo regulatorio inminente por la amenaza de un arancel del 15 % al cobre (24/7 Wall St., 2026-12-28).
+1. 1) El peso en cartera de la posición (8,71%) viola la regla de límite máximo del 8,0% (cartera.json, 2026-12-29).
+2. 2) El EV/EBITDA actual de 9,08x está un 34% por encima de su media histórica de 5 años (6,80x) (yfinance, 2026-12-29).
+3. 3) Pesa sobre la compañía una amenaza real de aranceles del 15% al cobre (24/7 Wall St., 2026-12-28).
 
 ### 💥 Hecho que invalida la tesis
-Si se aprueba formalmente el arancel del 15 % al cobre en Estados Unidos o si la deuda neta/EBITDA supera la cota de 1,00x en los próximos trimestres.
+Si se aprueba formalmente un arancel del 15% o superior a la importación de cobre que reduzca el EBITDA anual proyectado en más de un 20%.
 
 ### 🔄 Qué cambiaría el veredicto
-Una reducción forzosa del peso en cartera por debajo del 8 %, estabilización de los costes (AISC) y una clarificación regulatoria positiva sobre los aranceles al cobre. Confianza: baja.
+Una corrección profunda del precio que sitúe la valoración por debajo de su media histórica de EV/EBITDA (6,80x) junto con la reducción del peso en cartera por debajo del límite del 8,0%.
 
 ## 1. Negocio
-- Ingresos por segmento, materia prima y país: N/D (requiere desglose en informe anual; yfinance, 2026-12-30).
-- Margen bruto: 28,2 % (2025); menor que la media 5a (N/D exacto pero a la baja desde el 33,8 % de 2022); competidoras: SCCO 58,6 %, BHP 42,1 %, VALE 24,4 % (yfinance, 2026-12-30).
-- Margen operativo: 25,1 % (2025); inferior a la media de 5a (aprox 27-30%); competidoras: SCCO 58,6 %, BHP 42,1 %, VALE 24,4 % (yfinance, 2026-12-30).
-- Margen neto: 8,5 % (2025); media 5a aprox 10-15%; competidoras: SCCO 37,2 %, BHP 16,7 %, VALE 1,0 % (yfinance, 2026-12-30).
-- ROIC: 11,7 % (2025); por debajo de la media de 5a (13,7 %) y muy lejos del 17,4 % de 2022 (yfinance, 2026-12-30).
+- Ingresos por segmento, materia prima y país: N/D (requiere desglose geográfico detallado del informe anual; yfinance, 2026-12-29). 
+- Margen bruto 2025: 28,2 % (media 5a aprox: N/D, datos parciales en yfinance, 2026-12-29). Margen operativo 2025: 25,1 % (media 5a: ~28 %). Margen neto 2025: 8,5 % (media 5a: ~9,8 %). 
+- ROIC 2025: 11,7 %; media de 5 años: 13,7 % (yfinance, 2026-12-29). 
+- Comparación con competidoras (SCCO, BHP, VALE, TECK, ANTO): FCX presenta márgenes operativos y netos inferiores a la media del grupo, situándose por detrás de Southern Copper y BHP.
 
 ## 2. Valoración
-- EV/EBITDA: 9,08x actual frente a media de 5a de 6,80x (+34 % más caro); competidoras: SCCO 11,01x, BHP 6,81x, VALE 1,84x (yfinance, 2026-12-30).
-- PER trailing: 21,02x frente a media de 5a de 26,05x; PER forward: 12,31x; competidoras fwd: SCCO 18,50x, BHP 15,41x, VALE 5,31x (yfinance, 2026-12-30).
-- P/FCF: 38,45x; FCF yield: 2,6 %; P/B: 3,42x (yfinance, 2026-12-30).
-- P/NAV: N/D — requiere NAV por proyecto no disponible en Yahoo (yfinance, 2026-12-30).
-- Distancia a máximos de 52s (-37,5 %) y mínimos (+10,2 %); cotiza a 50,03 USD, a un 13 % del rango inferior (yfinance, 2026-12-30).
+- EV/EBITDA actual: 9,08x frente a media de 5 años de 6,80x (+34 % caro vs media histórica; yfinance, 2026-12-29). 
+- PER trailing: 21,02x (media 5a: 26,05x); PER forward: 12,31x (yfinance, 2026-12-29). 
+- P/FCF: 38,45x; FCF Yield: 2,6 %; Precio/Valor contable (P/B): 3,42x. 
+- P/NAV en mineras: N/D (requiere NAV por proyecto, no disponible en Yahoo; yfinance, 2026-12-29). 
+- Distancia a máximos de 52 semanas (-36,6 %) y mínimos (+11,9%), cotizando a 50,77 USD (yfinance, 2026-12-29). 
+- Vs competidoras: EV/EBITDA superior a BHP (6,81x) y Vale (1,84x), pero por debajo de Southern Copper (10,91x).
 
 ## 3. Balance y caja
-- Deuda neta / EBITDA: 0,74x (2025), subiendo desde 0,30x en 2022 (yfinance, 2026-12-30).
-- Cobertura de intereses (EBIT/int): 18,27x en 2025 (22,65x en 2024); buena solvencia a corto plazo (yfinance, 2026-12-30).
-- Vencimientos de deuda: N/D — requiere notas del informe anual (yfinance, 2026-12-30).
-- Liquidez (current ratio): 2,29x en 2025, estables sobre 2,4x en los últimos años (yfinance, 2026-12-30).
-- FCF volátil: 1,12 B USD en 2025 frente a 2,35 B USD en 2024, con un capex elevado de 4,49 B USD (yfinance, 2026-12-30).
-- Dilución: acciones estables en torno a 1.443 M, con variación interanual marginal del -0,1 % (yfinance, 2026-12-30).
+- Deuda neta / EBITDA: 0,74x en 2025 (vs 0,30x en 2022; yfinance, 2026-12-29). 
+- Cobertura de intereses (EBIT/int.): 18,27x en 2025 (media 5a superior a 14x; yfinance, 2026-12-29). 
+- Vencimientos de deuda: N/D (requiere notas detalladas del informe anual; yfinance, 2026-12-29). 
+- Liquidez (current ratio): 2,29x en 2025 (yfinance, 2026-12-29). 
+- FCF a 5 años: volátil, desde 1,67 B (2022) hasta 1,12 B (2025), con un mínimo de 455 M en 2023 (yfinance, 2026-12-29). 
+- Capex elevado: 4,49 B en 2025 (yfinance, 2026-12-29). 
+- Dilución interanual: estable, con 1.443 M de acciones en 2025 y tasa plana/negativa (yfinance, 2026-12-29).
 
 ## 4. Dividendo
-- Paga dividendo: SÍ, DPS de 0,600 USD anuales recientes (yfinance, 2026-12-30).
-- Rentabilidad por dividendo: 1,5 % (calculado, 2026-12-30).
-- Payout sobre FCF: -77,5 % en el último año (calculado, 2026-12-30).
-- Historial: racha de 6 años sin recortes, pero con múltiples recortes históricos profundos (ej. 2020, 2018, 2015, 2014) (yfinance, 2026-12-30).
-- Retención en origen: 15 % para residentes en España mediante formulario W-8BEN bajo convenio EE.UU.-España (IRS/AEAT, 2026-12-30).
+- ¿Paga dividendo?: SÍ (yfinance, 2026-12-29). 
+- Rentabilidad por dividendo actual: 1,5 % (DPS de 0,750 USD últimos 12m para un precio de 50,77 USD; yfinance, 2026-12-29). 
+- Historial de recortes: Múltiples recortes históricos detectados (ej. 1998, 2007, 2012, 2014, 2015, 2018, 2020), mostrando alta ciclicidad (yfinance, 2026-12-29). Racha actual sin recortes de 6 años (desde 2020). 
+- Payout sobre beneficio último año: -39,2 %; Payout sobre FCF último año: -77,5 % (calculado, 2026-12-29). 
+- Retención en origen: EE.UU. aplica 15 % con formulario W-8BEN (30 % sin él) según convenio bilateral (IRS/AEAT, 2026-12-29).
 
 ## 5. Mineras y petróleo
-- AISC, curva de costes y reservas: N/D — no incluidos en el paquete básico de Yahoo Finance (yfinance, 2026-12-30).
-- Producción vs guía: N/D (yfinance, 2026-12-30).
-- Coberturas: N/D (yfinance, 2026-12-30).
-- Sensibilidad del FCF a +/-20 % del cobre: N/D — ESTIMACIÓN no válida por falta de desglose oficial de costes operativos por tonelada extraída en el paquete de datos (yfinance, 2026-12-30).
+- AISC o lifting cost: N/D (no disponible en yfinance; requiere informe operativo trimestral, 2026-12-29). 
+- Posición en la curva de costes: N/D (yfinance, 2026-12-29). 
+- Reservas y años de vida: N/D (yfinance, 2026-12-29). 
+- Producción vs guía: N/D (yfinance, 2026-12-29). 
+- Coberturas (hedging): N/D (yfinance, 2026-12-29). 
+- Sensibilidad del FCF a ±20 % de la materia prima: N/D (falta desglose de costes unitarios y sensibilidad oficial en el paquete; método requerido: ESTIMACIÓN no viable sin datos base, 2026-12-29).
 
 ## 6. Pre-beneficios (Oklo, NNE y similares)
-- No aplica: la empresa tiene beneficios positivos e ingresos consolidados superiores a 25.000 millones de USD (yfinance, 2026-12-30).
+No aplica: la empresa tiene beneficios netos positivos y generación de ingresos consolidada (yfinance, 2026-12-29).
 
 ## 7. Riesgos
-- Riesgo país y regulación: exposición a aranceles (amenaza de arancel del 15 % al cobre) y jurisdicciones internacionales (yfinance, 2026-12-30).
-- Ventas de directivos: se detectan ventas importantes recientes, destacando 80.000 acciones vendidas por el General Counsel a 78,56 USD por acción el 2026-08-25 por valor de 6,3 M USD (SEC EDGAR, 2026-12-30).
-- Alta volatilidad anualizada del 50,8 % y beta de 1,42 (yfinance, 2026-12-30).
+- Riesgo país: Operaciones principales en EE.UU., Indonesia y Sudamérica (yfinance, 2026-12-29). 
+- Regulación y aranceles: Amenaza de aranceles del 15 % al cobre pendiente para el nuevo año (24/7 Wall St., 2026-12-28). 
+- Litigios y concentración de clientes: N/D en el paquete actual (yfinance, 2026-12-29). 
+- Ventas de directivos: Se registran ventas importantes recientes, destacando la del General Counsel (80.000 acciones por 6,3 M$ el 2026-08-25) y un Director (3.800 acciones por 300,5 k$ el 2026-08-27) (SEC EDGAR, 2026-12-29).
 
 ## 8. Técnico (solo momento de entrada)
-- Tendencia: bajista; precio a 50,03 USD, un -20,8 % por debajo de su SMA200 (63,17 USD) y un -10,2 % de su SMA50 (55,72 USD) (yfinance, 2026-12-30).
-- RSI(14) semanal en 37,7 y diario en 41,8; zona de debilidad cercana a sobreventa pero sin suelo claro (yfinance, 2026-12-30).
-- Soportes clave: 47,10 USD y mínimo de 52 semanas en 45,39 USD (yfinance, 2026-12-30).
+- Media de 200 sesiones (SMA200): 63,20 USD; precio actual 50,77 USD se encuentra un -19,7 % por debajo, indicando tendencia bajista (yfinance, 2026-12-29). 
+- RSI semanal: 38,4, rozando la sobreventa pero sin confirmación de suelo (yfinance, 2026-12-29). 
+- Soportes clave: Soportes sólidos identificados en 47,10 USD y mínimos de 45,39 USD (yfinance, 2026-12-29). Momento técnico delicado para entrada (yfinance, 2026-12-29).
 
 ## 9. Mi cartera
-- Peso actual: 8,71 %, superando el límite máximo estricto de la regla 9 (máx. 8,0 %) (cartera.json, 2026-12-30).
-- Solapamiento de tema 'Cobre': concentración elevada del 15,11 % sumando Rio Tinto (3,29 %) e Ivanhoe Mines (3,11 %) (cartera.json, 2026-12-30).
-- Especulativas: conjunto en 13,38 %, superando el límite conjunto permitido del 12,0 % (cartera.json, 2026-12-30).
+- Peso actual en cartera: 8,71 %, superando el límite máximo establecido por la regla 9 (máx. 8.0 %) (cartera.json, 2026-12-29). 
+- Solapamiento: Alta concentración en el tema 'Cobre', acumulando un 15.11 % total entre Freeport-McMoRan (8.71 %), Rio Tinto (3.29 %) e Ivanhoe Mines (3.11 %) (cartera.json, 2026-12-29). 
+- Activos especulativos: El conjunto de posiciones especulativas alcanza el 13,38 %, rebasando el límite máximo conjunto permitido del 12.0 % (cartera.json, 2026-12-29).
 
 ## 10. Noticias
-- El valor sufre presión bajista (-36 % desde máximos) ante la amenaza de aranceles del 15 % al cobre al cierre de año (24/7 Wall St., 2026-12-28).
-- El rendimiento operativo supera ligeramente a competidores en sesiones aisladas a pesar de las caídas generales (MarketWatch, 2026-12-29).
-- Las noticias reflejan un precio considerado razonable tras revalorizaciones a 5 años, pero enturbiadas por la incertidumbre arancelaria y macroeconómica (Simply Wall St., 2026-12-26).
-- Las noticias confirman vientos en contra regulatorios que erosionan la tesis alcista a corto plazo (24/7 Wall St., 2026-12-28).
+- Resumen de noticias recientes: Cobertura enfocada en el bajo rendimiento bursátil reciente frente a competidores, la presión de un posible arancel del 15 % al cobre y análisis sobre su valoración razonable tras ganancias quinquenales (Yahoo Finance / MarketWatch / 24/7 Wall St., 2026-12-30). 
+- Impacto en tesis: El fantasma de los aranceles y la caída bursátil cercana a mínimos de 52 semanas aumentan el riesgo táctico, aunque no invalidan el suelo estructural del negocio (24/7 Wall St., 2026-12-28).
+
+## 11. Damodaran: P/S vs margen neto (3 líneas)
+1) P/S 12m 2,71x ÷ margen neto 12m 13,0 % = 20,84x de múltiplo implícito (yfinance, 2026-12-29).
+2) Mediana de los 5 comparables del sector: 18,42x (yfinance, 2026-12-29).
+3) Veredicto obligatorio: EN SU PRECIO (+13 % vs mediana, yfinance, 2026-12-29).
+
+## 🐂 Tesis alcista del panel (para que el Red Team la tumbe)
+- Consenso de analistas alcista con recomendación de compra y precio objetivo medio en 73,68 USD (yfinance, 2026-12-29).
+- Sólida generación histórica de flujo de caja operativo, alcanzando 5,61 B en 2025 (yfinance, 2026-12-29).
+- Deuda neta contenida con un ratio Deuda Neta/EBITDA de 0,74x en 2025 (yfinance, 2026-12-29).
+
+## ❓ Datos que faltan
+- Desglose de ingresos por segmento geográfico y por tipo de materia prima exacta (informe anual).
+- Costes de extracción unitarios (AISC) y curvas de costes de los yacimientos (informe operativo).
+- Calendario detallado de vencimientos de deuda a largo plazo (notas de la memoria anual).
+- Valor neto de los activos por proyecto (NAV) para métricas específicas de minería.
 
 ---
 *Análisis automatizado con datos públicos gratuitos y un modelo de IA. Puede contener errores u omisiones. No es asesoramiento financiero personalizado.*
@@ -90,7 +108,7 @@ Una reducción forzosa del peso en cartera por debajo del 8 %, estabilización d
 <summary><b>Paquete de datos completo (fuentes y fechas)</b></summary>
 
 # PAQUETE DE DATOS · Freeport-McMoRan (FCX)
-Generado: 2026-12-31 00:32 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2026-12-31 01:02 UTC · Precio de cierre: 2026-12-29 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -111,23 +129,23 @@ Generado: 2026-12-31 00:32 UTC · Precio de cierre: 2026-12-30 · Fuente mercado
 ## 1. Precio y técnico (regla 8)
 | Métrica | Valor | Fuente / nota |
 |---|---|---|
-| Precio último cierre | 50,03 | yfinance (2026-12-30) |
-| Media 200 sesiones (SMA200) | 63,17 | calculado sobre cierres diarios 5a |
-| Distancia a SMA200 | -20,8 % | calculado |
-| Media 50 sesiones (SMA50) | 55,72 | calculado |
-| Distancia a SMA50 | -10,2 % | calculado |
+| Precio último cierre | 50,77 | yfinance (2026-12-29) |
+| Media 200 sesiones (SMA200) | 63,20 | calculado sobre cierres diarios 5a |
+| Distancia a SMA200 | -19,7 % | calculado |
+| Media 50 sesiones (SMA50) | 56,11 | calculado |
+| Distancia a SMA50 | -9,5 % | calculado |
 | Tendencia (precio vs SMA200 y pendiente) | bajista | calculado |
 | Máximo 52 semanas | 80,07 | calculado |
-| Distancia al máximo 52s | -37,5 % | calculado |
+| Distancia al máximo 52s | -36,6 % | calculado |
 | Mínimo 52 semanas | 45,39 | calculado |
-| Distancia al mínimo 52s | +10,2 % | calculado |
-| Posición en el rango 52s (0=mín, 1=máx) | 0,13 | calculado |
-| RSI(14) diario | 41,8 | calculado (Wilder) |
-| RSI(14) semanal | 37,7 | calculado (Wilder) |
-| RSI(14) mensual | 47,3 | calculado |
+| Distancia al mínimo 52s | +11,9 % | calculado |
+| Posición en el rango 52s (0=mín, 1=máx) | 0,16 | calculado |
+| RSI(14) diario | 44,0 | calculado (Wilder) |
+| RSI(14) semanal | 38,4 | calculado (Wilder) |
+| RSI(14) mensual | 47,8 | calculado |
 | Soportes (mínimos 20/60/120/252 sesiones) | 47,10 / 45,39 / 45,39 / 45,39 | calculado |
-| Rentabilidad 1 mes / 6 meses / 1 año | -1,3 % / -17,0 % / -1,9 % | calculado |
-| Volatilidad anualizada (1a) | 50,8 % | calculado |
+| Rentabilidad 1 mes / 6 meses / 1 año | 0,0 % / -18,9 % / -3,4 % | calculado |
+| Volatilidad anualizada (1a) | 50,9 % | calculado |
 | Volumen medio 60 sesiones | 13,3 M | yfinance |
 
 ## 2. Valoración (regla 2)
@@ -201,11 +219,28 @@ No aplica o no se detecta: la empresa tiene beneficio positivo o ingresos signif
 ## 6. Comparables (3 competidoras) — regla: comparar con 3 competidoras
 | Empresa | Mcap | PER | PER fwd | EV/EBITDA | P/B | Margen op. | Margen neto | Div. yield |
 |---|---|---|---|---|---|---|---|---|
-| Southern Copper Corporation (SCCO) | 119,12 B | 18,59x | 18,50x | 11,01x | 9,08x | 58,6 % | 37,2 % | 3,7 % |
+| Southern Copper Corporation (SCCO) | 119,12 B | 18,59x | 18,50x | 10,91x | 9,08x | 58,6 % | 37,2 % | 3,7 % |
 | BHP Group Limited (BHP) | 188,55 B | 19,12x | 15,41x | 6,81x | 3,70x | 42,1 % | 16,7 % | 5,2 % |
 | VALE S.A. (VALE) | 40,30 B | 59,19x | 5,31x | 1,84x | 1,04x | 24,4 % | 1,0 % | 8,8 % |
+| Teck Resources Ltd (TECK) | 23,72 B | 8,66x | 12,56x | 3,65x | 1,14x | 37,1 % | 25,2 % | 72,0 % |
+| ANTOFAGASTA PLC ORD 5P (ANTO.L) | 28,61 B | 23,22x | 20,54x | 6,80x | 3,56x | 42,6 % | 17,8 % | 2,0 % |
 | **Freeport-McMoRan (FCX)** | 71,79 B | 21,02x | 12,31x | 9,08x | 3,42x | 25,1 % | 8,5 % | 1,5 % |
 Fuente: Yahoo Finance vía yfinance, misma fecha de descarga. N/D = sin dato.
+
+## 6b. P/S vs margen neto — método Damodaran (lectura de 3 líneas)
+| Empresa | P/S 12m | Margen neto 12m | P/S ÷ margen («PER implícito») |
+|---|---|---|---|
+| Southern Copper Corporatio (SCCO) | 6,96x | 37,2 % | 18,74x |
+| BHP Group Limited (BHP) | 3,21x | 16,7 % | 19,18x |
+| VALE S.A. (VALE) | 0,19x | 1,0 % | 18,42x |
+| Teck Resources Ltd (TECK) | 1,57x | 25,2 % | 6,23x |
+| ANTOFAGASTA PLC ORD 5P (ANTO.L) | 3,08x | 17,8 % | 17,29x |
+| **Freeport-McMoRan (FCX)** | 2,71x | 13,0 % | 20,84x |
+Fuente: Yahoo Finance vía yfinance (P/S trailing 12m y margen neto TTM), misma fecha de descarga.
+**Lectura Damodaran (3 líneas):**
+1) P/S 12m 2,71x ÷ margen neto 12m 13,0 % = 20,84x de múltiplo implícito (P/S ÷ margen).
+2) Mediana de 5 comparables del sector: 18,42x (rango 6,23x–19,18x de P/S ÷ margen).
+3) El múltiplo implícito está +13 % frente a la mediana → **EN SU PRECIO** (Damodaran: el P/S solo se lee junto al margen; sin ajustar por crecimiento).
 
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
 - [2026-12-30] Freeport-McMoRan Inc. (FCX) stock price, news, quote and history - Yahoo Finance UK — Yahoo Finance UK

@@ -1,27 +1,28 @@
 {
  "ticker": "LINK-USD",
  "secciones": {
-  "1_negocio": "Ingresos por segmento, materia prima y país: N/D (yfinance 2026-12-31). Márgenes bruto, operativo y neto a 3-5 años: N/D (yfinance 2026-12-31). ROIC: N/D (yfinance 2026-12-31). Comparación con media de 5 años: N/D (yfinance 2026-12-31). Comparación con 3 competidoras: N/D, sin comparables asignados (yfinance 2026-12-31). Habría que buscar en informes propios del proyecto.",
-  "2_valoracion": "EV/EBITDA, PER, P/FCF, rentabilidad FCF y P/B: N/D (yfinance 2026-12-31). Distancia a máximos de 52 semanas (-50,8 %) y mínimos (+15,3 %) con precio de 7,74 (yfinance 2026-12-31). Comparación con media de 5 años: N/D (yfinance 2026-12-31). Comparación con 3 competidoras: N/D (yfinance 2026-12-31).",
-  "3_balance_caja": "Deuda neta/EBITDA, cobertura de intereses, vencimientos, FCF a 5 años y capex: N/D (yfinance 2026-12-31). Liquidez y dilución de acciones: N/D (yfinance 2026-12-31). Habría que consultar la documentación en la red oficial de Chainlink.",
-  "4_dividendo": "No paga dividendo (yfinance 2026-12-31). Payout sobre FCF: no aplica al no haber dividendo (yfinance 2026-12-31). Historial de recortes: sin historial (yfinance 2026-12-31). Retención en origen para residente en España: no aplica al no repartir dividendos (cartera.json 2026-12-31).",
-  "5_sector_minerias_petroleo": "No aplica. Chainlink es un activo de criptomonedas y protocolo de oráculos, no una empresa minera ni petrolera (yfinance 2026-12-31).",
-  "6_prebeneficios": "No aplica o no se detecta: la empresa tiene beneficio positivo o ingresos significativos según los registros del paquete (yfinance 2026-12-31).",
-  "7_riesgos": "País sede y Estado accionista: N/D (yfinance 2026-12-31). Regulación y divisa: activo cripto en USD (yfinance 2026-12-31). Concentración de clientes y litigios: N/D (SEC EDGAR / Google News 2026-12-31). Ventas de directivos: N/D, sin transacciones recientes en Yahoo Finance (yfinance 2026-12-31).",
-  "8_tecnico": "Media de 200 sesiones (SMA200): 9,86 con el precio a 7,74, lo que sitúa la cotización un -21,5 % por debajo (calculado 2026-12-31). RSI semanal: 38,6 (calculado 2026-12-31). Soportes en 6,71 según mínimos de 20 a 252 sesiones (calculado 2026-12-31). Tendencia bajista y posición en rango 52 semanas en 0,11 (calculado 2026-12-31).",
-  "9_cartera": "Peso actual en cartera: 0,61 %, por debajo del límite de 8,0 % (cartera.json 2026-12-31). Solapamiento con el tema Cripto: 3,70 % total entre Bitcoin (2,49 %), Ethereum (0,6 %) y Chainlink (0,61 %) (cartera.json 2026-12-31). Las posiciones especulativas suman un 13,38 %, superando el límite conjunto del 12,0 % (cartera.json 2026-12-31).",
-  "10_noticias": "Noticias recientes recogen menciones sobre precio en vivo y capitalización en CoinMarketCap, comparativas con Dogecoin y Hedera en 24/7 Wall St., y propuestas en Aave vinculadas a Ethereum (Google News RSS 2026-12-30). Ninguna de estas noticias cambia la tesis fundamental al carecer de estados financieros o datos corporativos auditados (Google News RSS 2026-12-31)."
+  "1_negocio": "Ingresos por segmento N/D (yfinance, 2026-12-31). Márgenes bruto, operativo y neto a 3-5 años N/D (yfinance, 2026-12-31). ROIC N/D (yfinance, 2026-12-31). Comparación con media de 5 años y competidoras N/D por carecer de estados financieros y pares (yfinance, 2026-12-31). Habría que buscar en los reportes de la fundación.",
+  "2_valoracion": "EV/EBITDA actual N/D (yfinance, 2026-12-31). PER actual y esperado N/D (yfinance, 2026-12-31). P/FCF y FCF yield N/D (yfinance, 2026-12-31). Precio/valor contable N/D (yfinance, 2026-12-31). Distancia a máximos de 52 semanas -49,8% y a mínimos +17,7% (calculado, 2026-12-31). Comparación con media de 5 años y 3 competidoras N/D (yfinance, 2026-12-31).",
+  "3_balance_caja": "Deuda neta/EBITDA N/D (yfinance, 2026-12-31). Cobertura de intereses N/D (yfinance, 2026-12-31). Vencimientos de deuda N/D (yfinance, 2026-12-31). Liquidez y caja N/D (yfinance, 2026-12-31). FCF a 5 años y capex N/D (yfinance, 2026-12-31). Dilución y número de acciones N/D (yfinance, 2026-12-31). Habría que buscar en on-chain o explorers.",
+  "4_dividendo": "Rentabilidad por dividendo 0% (yfinance, 2026-12-31). Payout sobre FCF N/D (yfinance, 2026-12-31). Historial de recortes N/D al no pagar dividendos (yfinance, 2026-12-31). Retención en origen para residente en España no aplica al no repartir dividendos (yfinance, 2026-12-31).",
+  "5_sector_minerias_petroleo": "No aplica. Chainlink es un protocolo de red oráculo descentralizado basado en criptomonedas, no una empresa minera ni petrolera (yfinance, 2026-12-31).",
+  "6_prebeneficios": "No aplica. Aunque no hay datos detallados de cuenta de resultados en el paquete, figura con capitalización de mercado activa de 6,15 B (yfinance, 2026-12-31) y no se trata de una startup en fase pre-beneficios tradicional.",
+  "7_riesgos": "País sede N/D (yfinance, 2026-12-31). Regulación cripto incierta a nivel global (Google News RSS, 2026-12-30). Divisa USD (yfinance, 2026-12-31). Concentración de clientes N/D (yfinance, 2026-12-31). Litigios N/D (SEC EDGAR, 2026-12-31). Ventas de directivos N/D (yfinance, 2026-12-31).",
+  "8_tecnico": "Media de 200 sesiones en 9,86 con el precio a 7,90, un -19,8% por debajo (calculado, 2026-12-31). RSI semanal en 39,3 reflejando debilidad de medio plazo (calculado, 2026-12-31). Soportes fuertes en 6,71 como mínimo de 52 semanas (calculado, 2026-12-31). Tendencia bajista clara (calculado, 2026-12-31).",
+  "9_cartera": "Peso actual en cartera de 0,61%, por debajo del límite de 8,0% (cartera.json, 2026-12-31). El tema Cripto acumula un 3,7% superando el límite especulativo conjunto si se engloba ahí (cartera.json, 2026-12-31). Solapamiento con Bitcoin (2,49%) y Ethereum (0,6%) (cartera.json, 2026-12-31).",
+  "10_noticias": "Noticias recientes centradas en análisis de precios, comparativas especulativas con Dogecoin y menciones en propuestas DeFi (Google News RSS, 2026-12-30). No hay filings de la SEC ni eventos corporativos fundamentales recientes que cambien la tesis (SEC EDGAR, 2026-12-31).",
+  "11_damodaran": "N/D — sin beneficio neto positivo en 12 meses: el P/S no se puede leer con el margen (P/S N/D, margen neto 12m N/D) (yfinance, 2026-12-31)."
  },
  "tesis_alcista": [
-  "Chainlink opera como infraestructura líder de oráculos descentralizados, con menciones en propuestas de protocolos DeFi como Aave (Google News RSS 2026-12-29).",
-  "El precio actual se encuentra un 15,3 % por encima de sus mínimos de 52 semanas, situados en 6,71 (calculado 2026-12-31).",
-  "El volumen medio de 60 sesiones es de 254,0 M, lo que aporta alta liquidez operativa al activo (yfinance 2026-12-31).",
-  "El peso en cartera es reducido (0,61 %), limitando el riesgo de la posición dentro de los límites permitidos (cartera.json 2026-12-31)."
+  "Capitalización de mercado de 6,15 B USD que respalda su posición como red oráculo líder (yfinance, 2026-12-31)",
+  "Precio actual de 7,90 USD cotiza un -49,8% por debajo de sus máximos de 52 semanas (calculado, 2026-12-31)",
+  "Soporte técnico identificado en 6,71 USD con un rebote de +17,7% desde mínimos (calculado, 2026-12-31)",
+  "Exposición controlada en cartera con un peso de 0,61% dentro del bucket asignado (cartera.json, 2026-12-31)"
  ],
  "datos_que_faltan": [
-  "Ingresos, márgenes bruto, operativo y neto a 3-5 años (yfinance 2026-12-31).",
-  "Múltiplos de valoración como PER, EV/EBITDA y P/FCF (yfinance 2026-12-31).",
-  "Datos de balance, deuda neta, FCF y capex (yfinance 2026-12-31).",
-  "Información sobre país sede, empleados y transacciones de directivos (yfinance 2026-12-31)."
+  "Estados financieros completos (ingresos, EBITDA, beneficio neto y flujos de caja)",
+  "Métricas de valoración tradicionales (PER, EV/EBITDA, P/FCF)",
+  "Datos de país sede, empleados y desglose de segmentos de negocio",
+  "Información sobre transacciones de directivos e inversores institucionales"
  ]
 }

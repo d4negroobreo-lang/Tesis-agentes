@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · Repsol (REP.MC)
-Generado: 2026-12-31 00:33 UTC · Precio de cierre: 2026-12-29 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2026-12-31 01:03 UTC · Precio de cierre: 2026-12-29 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -113,8 +113,25 @@ No aplica o no se detecta: la empresa tiene beneficio positivo o ingresos signif
 | ExxonMobil Holdings Corporat (XOM) | 660,06 B | 16,65x | 13,29x | 8,84x | 2,48x | 12,9 % | 10,5 % | 2,6 % |
 | Chevron Corporation (CVX) | 415,85 B | 15,34x | 13,11x | 7,61x | 2,14x | 15,0 % | 11,9 % | 3,3 % |
 | TotalEnergies SE (TTE) | 186,12 B | 8,41x | 6,85x | 4,49x | 1,42x | 17,0 % | 10,5 % | 4,5 % |
+| Shell PLC (SHEL) | 276,28 B | 8,58x | 8,81x | 4,79x | 1,43x | 15,2 % | 10,2 % | 3,1 % |
+| BP p.l.c. (BP) | 113,49 B | 13,00x | 7,02x | 10,63x | 7,35x | 13,4 % | 3,8 % | 4,7 % |
 | **Repsol (REP.MC)** | 30,09 B | 5,14x | 5,79x | 3,53x | 1,25x | 4,7 % | 3,5 % | 3,7 % |
 Fuente: Yahoo Finance vía yfinance, misma fecha de descarga. N/D = sin dato.
+
+## 6b. P/S vs margen neto — método Damodaran (lectura de 3 líneas)
+| Empresa | P/S 12m | Margen neto 12m | P/S ÷ margen («PER implícito») |
+|---|---|---|---|
+| ExxonMobil Holdings Corpor (XOM) | 1,70x | 10,5 % | 16,25x |
+| Chevron Corporation (CVX) | 1,83x | 11,9 % | 15,42x |
+| TotalEnergies SE (TTE) | 0,87x | 10,5 % | 8,30x |
+| Shell PLC (SHEL) | 0,86x | 10,2 % | 8,45x |
+| BP p.l.c. (BP) | 0,48x | 3,8 % | 12,57x |
+| **Repsol (REP.MC)** | 0,49x | 9,4 % | 5,25x |
+Fuente: Yahoo Finance vía yfinance (P/S trailing 12m y margen neto TTM), misma fecha de descarga.
+**Lectura Damodaran (3 líneas):**
+1) P/S 12m 0,49x ÷ margen neto 12m 9,4 % = 5,25x de múltiplo implícito (P/S ÷ margen).
+2) Mediana de 5 comparables del sector: 12,57x (rango 8,30x–16,25x de P/S ÷ margen).
+3) El múltiplo implícito está -58 % frente a la mediana → **BARATA** (Damodaran: el P/S solo se lee junto al margen; sin ajustar por crecimiento).
 
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
 - [2026-12-30] Can Repsol's Completed Buyback Sustain Its Shareholder Returns? - TradingView — TradingView

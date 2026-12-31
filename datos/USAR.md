@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · USA Rare Earth (USAR)
-Generado: 2026-12-31 00:40 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2026-12-31 01:13 UTC · Precio de cierre: 2026-12-29 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -20,23 +20,23 @@ Generado: 2026-12-31 00:40 UTC · Precio de cierre: 2026-12-30 · Fuente mercado
 ## 1. Precio y técnico (regla 8)
 | Métrica | Valor | Fuente / nota |
 |---|---|---|
-| Precio último cierre | 6,63 | yfinance (2026-12-30) |
-| Media 200 sesiones (SMA200) | 16,07 | calculado sobre cierres diarios 5a |
-| Distancia a SMA200 | -58,7 % | calculado |
-| Media 50 sesiones (SMA50) | 7,42 | calculado |
-| Distancia a SMA50 | -10,6 % | calculado |
+| Precio último cierre | 7,24 | yfinance (2026-12-29) |
+| Media 200 sesiones (SMA200) | 16,13 | calculado sobre cierres diarios 5a |
+| Distancia a SMA200 | -55,1 % | calculado |
+| Media 50 sesiones (SMA50) | 7,49 | calculado |
+| Distancia a SMA50 | -3,3 % | calculado |
 | Tendencia (precio vs SMA200 y pendiente) | bajista | calculado |
 | Máximo 52 semanas | 32,80 | calculado |
-| Distancia al máximo 52s | -79,8 % | calculado |
+| Distancia al máximo 52s | -77,9 % | calculado |
 | Mínimo 52 semanas | 4,37 | calculado |
-| Distancia al mínimo 52s | +51,7 % | calculado |
-| Posición en el rango 52s (0=mín, 1=máx) | 0,08 | calculado |
-| RSI(14) diario | 50,3 | calculado (Wilder) |
-| RSI(14) semanal | 34,7 | calculado (Wilder) |
-| RSI(14) mensual | 41,3 | calculado |
+| Distancia al mínimo 52s | +65,7 % | calculado |
+| Posición en el rango 52s (0=mín, 1=máx) | 0,10 | calculado |
+| RSI(14) diario | 55,8 | calculado (Wilder) |
+| RSI(14) semanal | 36,9 | calculado (Wilder) |
+| RSI(14) mensual | 42,0 | calculado |
 | Soportes (mínimos 20/60/120/252 sesiones) | 4,37 / 4,37 / 4,37 / 4,37 | calculado |
-| Rentabilidad 1 mes / 6 meses / 1 año | -1,8 % / -66,8 % / -47,8 % | calculado |
-| Volatilidad anualizada (1a) | 105,3 % | calculado |
+| Rentabilidad 1 mes / 6 meses / 1 año | +8,0 % / -66,5 % / -46,4 % | calculado |
+| Volatilidad anualizada (1a) | 105,2 % | calculado |
 | Volumen medio 60 sesiones | 27,5 M | yfinance |
 
 ## 2. Valoración (regla 2)
@@ -115,8 +115,22 @@ Notas: ROIC estimado = EBIT × (1 − tasa) / (deuda + patrimonio − caja). Tas
 | MP Materials Corp. (MP) | 7,50 B | N/D | 151,83x | 121,23x | 3,84x | -12,7 % | -7,6 % | 0,0 % |
 | Lynas Rare Earths Limited (LYSCF) | 11,08 B | 73,33x | N/D | 36,22x | 4,51x | 24,5 % | 22,7 % | 0,0 % |
 | NEO PERFORMANCE MATERIALS IN (NEO.TO) | 1,37 B | 118,44x | 12,98x | 12,19x | 2,02x | 15,5 % | 1,4 % | 1,4 % |
+| Energy Fuels Inc (UUUU) | 1,76 B | N/D | 13,69x | -26,25x | 1,83x | -62,1 % | -100,0 % | 0,0 % |
+| American Resources Corporati (AREC) | 192,6 M | N/D | 2,14x | -8,59x | 2,70x | N/D | N/D | 0,0 % |
 | **USA Rare Earth (USAR)** | 2,49 B | N/D | -10,65x | -13,77x | 0,52x | -3.621,6 % | -19.751,2 % | 0 % |
 Fuente: Yahoo Finance vía yfinance, misma fecha de descarga. N/D = sin dato.
+
+## 6b. P/S vs margen neto — método Damodaran (lectura de 3 líneas)
+| Empresa | P/S 12m | Margen neto 12m | P/S ÷ margen («PER implícito») |
+|---|---|---|---|
+| MP Materials Corp. (MP) | 14,46x | -7,6 % | N/D |
+| Lynas Rare Earths Limited (LYSCF) | 11,33x | 22,7 % | 49,84x |
+| NEO PERFORMANCE MATERIALS  (NEO.TO) | 2,03x | 1,4 % | 142,61x |
+| Energy Fuels Inc (UUUU) | 15,00x | -100,0 % | N/D |
+| American Resources Corpora (AREC) | 1.995,39x | N/D | N/D |
+| **USA Rare Earth (USAR)** | 153,95x | 0,0 % | N/D |
+Fuente: Yahoo Finance vía yfinance (P/S trailing 12m y margen neto TTM), misma fecha de descarga.
+**Lectura (3 líneas):** N/D — sin beneficio neto positivo en 12 meses: el P/S no se puede leer con el margen (P/S 153,95x, margen neto 12m 0,0 %).
 
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
 - [2026-12-30] USA Rare Earth Is Up 33% in a Week. Would a Chinese Export Ban Really Be That Good for It? - TIKR.com — TIKR.com

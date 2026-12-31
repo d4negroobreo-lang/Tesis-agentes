@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · Energy Fuels (UUUU)
-Generado: 2026-12-31 00:40 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2026-12-31 01:12 UTC · Precio de cierre: 2026-12-29 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -20,23 +20,23 @@ Generado: 2026-12-31 00:40 UTC · Precio de cierre: 2026-12-30 · Fuente mercado
 ## 1. Precio y técnico (regla 8)
 | Métrica | Valor | Fuente / nota |
 |---|---|---|
-| Precio último cierre | 6,64 | yfinance (2026-12-30) |
-| Media 200 sesiones (SMA200) | 13,12 | calculado sobre cierres diarios 5a |
-| Distancia a SMA200 | -49,4 % | calculado |
-| Media 50 sesiones (SMA50) | 6,43 | calculado |
-| Distancia a SMA50 | +3,2 % | calculado |
+| Precio último cierre | 6,69 | yfinance (2026-12-29) |
+| Media 200 sesiones (SMA200) | 13,19 | calculado sobre cierres diarios 5a |
+| Distancia a SMA200 | -49,3 % | calculado |
+| Media 50 sesiones (SMA50) | 6,47 | calculado |
+| Distancia a SMA50 | +3,5 % | calculado |
 | Tendencia (precio vs SMA200 y pendiente) | bajista | calculado |
 | Máximo 52 semanas | 27,90 | calculado |
-| Distancia al máximo 52s | -76,2 % | calculado |
+| Distancia al máximo 52s | -76,0 % | calculado |
 | Mínimo 52 semanas | 4,73 | calculado |
-| Distancia al mínimo 52s | +40,4 % | calculado |
+| Distancia al mínimo 52s | +41,4 % | calculado |
 | Posición en el rango 52s (0=mín, 1=máx) | 0,08 | calculado |
-| RSI(14) diario | 56,0 | calculado (Wilder) |
-| RSI(14) semanal | 35,4 | calculado (Wilder) |
-| RSI(14) mensual | 42,3 | calculado |
+| RSI(14) diario | 56,8 | calculado (Wilder) |
+| RSI(14) semanal | 35,5 | calculado (Wilder) |
+| RSI(14) mensual | 42,4 | calculado |
 | Soportes (mínimos 20/60/120/252 sesiones) | 4,99 / 4,73 / 4,73 / 4,73 | calculado |
-| Rentabilidad 1 mes / 6 meses / 1 año | +12,4 % / -53,3 % / -55,9 % | calculado |
-| Volatilidad anualizada (1a) | 84,1 % | calculado |
+| Rentabilidad 1 mes / 6 meses / 1 año | +17,2 % / -53,9 % / -54,3 % | calculado |
+| Volatilidad anualizada (1a) | 84,2 % | calculado |
 | Volumen medio 60 sesiones | 11,6 M | yfinance |
 
 ## 2. Valoración (regla 2)
@@ -115,24 +115,38 @@ Notas: ROIC estimado = EBIT × (1 − tasa) / (deuda + patrimonio − caja). Tas
 | Cameco Corporation (CCJ) | 28,52 B | 99,21x | 39,06x | 36,83x | 5,54x | 12,9 % | 11,4 % | 25,0 % |
 | Centrus Energy Corp. (LEU) | 1,58 B | 22,04x | 17,34x | -187,19x | 1,42x | -2,8 % | 16,8 % | 0,0 % |
 | Uranium Energy Corp. (UEC) | 2,72 B | N/D | -65,76x | -15,84x | 2,06x | N/D | 0,0 % | 0,0 % |
+| Nexgen Energy Ltd. (NXE) | 4,92 B | N/D | -57,32x | -34,33x | 3,51x | 0,0 % | 0,0 % | 0,0 % |
+| Denison Mines Corp (DNN) | 1,73 B | N/D | -51,91x | -31,45x | 6,49x | N/D | 0,0 % | 0,0 % |
 | **Energy Fuels (UUUU)** | 1,76 B | N/D | 13,69x | -26,25x | 1,83x | -153,4 % | -129,9 % | 0 % |
 Fuente: Yahoo Finance vía yfinance, misma fecha de descarga. N/D = sin dato.
 
+## 6b. P/S vs margen neto — método Damodaran (lectura de 3 líneas)
+| Empresa | P/S 12m | Margen neto 12m | P/S ÷ margen («PER implícito») |
+|---|---|---|---|
+| Cameco Corporation (CCJ) | 8,20x | 11,4 % | 71,70x |
+| Centrus Energy Corp. (LEU) | 3,48x | 16,8 % | 20,75x |
+| Uranium Energy Corp. (UEC) | 72,92x | 0,0 % | N/D |
+| Nexgen Energy Ltd. (NXE) | N/D | 0,0 % | N/D |
+| Denison Mines Corp (DNN) | 422,42x | 0,0 % | N/D |
+| **Energy Fuels (UUUU)** | 15,00x | -100,0 % | N/D |
+Fuente: Yahoo Finance vía yfinance (P/S trailing 12m y margen neto TTM), misma fecha de descarga.
+**Lectura (3 líneas):** N/D — sin beneficio neto positivo en 12 meses: el P/S no se puede leer con el margen (P/S 15,00x, margen neto 12m -100,0 %).
+
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
-- [2026-12-30] Precio de acciones, noticias, cotización e historial de Clean Energy Fuels Corp. (WIQ.F) - Yahoo — Yahoo
 - [2026-12-29] Is Trending Stock Energy Fuels Inc (UUUU) a Buy Now? - Yahoo Finance — Yahoo Finance
 - [2026-12-28] Energy Fuels Stock Gains as Investors Weigh Risks of Chinese Export Restrictions - TradingView — TradingView
 - [2026-12-28] Las acciones de tierras raras suben hasta 8% en Wall Street ante la escalada comercial entre Trump y China - Perfil — Perfil
 - [2026-12-28] President Trump's Latest China Move Just Sent This Energy Stock Soaring - TradingView — TradingView
 - [2026-12-28] USAR, MP, UUUU Stocks Jump Overnight After Trump’s China Chip Move: Retail Traders Speculate Nvidia, Micron, Sandisk, Broadcom Could Back US Suppliers - Tradin… — TradingView
+- [2026-12-28] Energy Fuels Stock Price Forecast. Should You Buy UUUU? - StockInvest.us — StockInvest.us
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)
-- 2026-11-03 · Stock Award(Grant) at price 0.00 per share. · 2,1 k acc · 0,00 $ · Director
-- 2026-11-03 · Stock Award(Grant) at price 0.00 per share. · 14,1 k acc · 0,00 $ · Chief Executive Officer
-- 2026-08-04 · Stock Award(Grant) at price 0.00 per share. · 10,8 k acc · 0,00 $ · Officer
-- 2026-07-08 · Purchase at price 12.70 per share. · 4,0 k acc · 50,8 k $ · Director
-- 2026-07-07 · Purchase at price 13.08 per share. · 74,0 k acc · 967,9 k $ · Chief Executive Officer
-- 2026-06-29 · Stock Award(Grant) at price 0.00 per share. · 8,2 k acc · 0,00 $ · Officer
+- 2026-11-03 ·  · 0,00 acc · N/D $ · Director of Issuer
+- 2026-08-05 · Conversion or exchange at price 12.44 per share. · 50,0 k acc · 622,0 k $ · Senior Officer of Issuer
+- 2026-08-05 · Other at price 12.44 per share. · 14,4 k acc · 178,8 k $ · Senior Officer of Issuer
+- 2026-08-03 ·  · 0,00 acc · N/D $ · Senior Officer of Issuer
+- 2026-07-08 · Acquisition in the public market at price 12.70 per share. · 4,0 k acc · 50,8 k $ · Director of Issuer
+- 2026-07-07 · Acquisition in the public market at price 13.08 per share. · 74,0 k acc · 967,9 k $ · Senior Officer of Issuer
 
 ## 9. Avisos de datos
 - Todos los importes están en la moneda de la empresa salvo que se indique.

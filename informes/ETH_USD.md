@@ -1,69 +1,71 @@
 # Ethereum (ETH-USD) — Informe de tesis
-*Generado: 2026-12-31 00:32 UTC · Motor IA: Google Gemini (gemini-3.5-flash-lite) gratis · Datos: Yahoo Finance (cierre 2026-12-31), Google News RSS, SEC EDGAR*
+*Generado: 2026-12-31 01:02 UTC · Motor IA: Google Gemini (gemini-3.5-flash-lite) gratis · Datos: Yahoo Finance (cierre 2026-12-31), Google News RSS, SEC EDGAR*
 
 ## ⚖️ Veredicto
 ### ESPERAR
-- **Precio de entrada razonado:** **1.240,00 - 1.350,00 USD** — método: Soporte técnico clave en mínimos de 52 semanas (1.245,52 USD) · margen de seguridad: Margen del 16% al 23% por debajo del precio actual de cierre (1.623,24 USD)
+- **Precio de entrada razonado:** **1.245,52 - 1.303,34** — método: Soportes clave identificados y mínimos de 52 semanas · margen de seguridad: Distancia adicional a la baja desde el precio actual de 1.648,74 hasta los soportes de 1.303,34 (-20,9 %)
 - **Confianza:** baja · **Veredicto tras el ataque del Red Team:** herida
 
 ### 🔨 Red Team — intentos de tumbar la tesis
-- **Tendencia bajista consolidada y precio por debajo de la media de 200 sesiones.** — Media 200 sesiones en 2.033,30 USD, distancia de -20,2 %, tendencia bajista (calculado sobre cierres diarios 5a, 2026-12-31).
-- **Falta absoluta de estados financieros, múltiplos de valoración tradicionales y comparables, operando a ciegas en fundamentales.** — PER, EV/EBITDA, P/FCF y comparables marcados como N/D (yfinance, 2026-12-31).
-- **Riesgos tecnológicos severos y alertas de seguridad recientes en protocolos del ecosistema.** — Alertas sobre defensas cuánticas y retirada de 400 millones de dólares en ether de Lido tras alerta de seguridad (BeInCrypto / CoinDesk, 2026-12-29).
-- **Incumplimiento de las reglas internas de cartera en el conjunto de posiciones especulativas.** — Las posiciones especulativas del conjunto suman un 13.38 %, superando el límite máximo fijado del 12.0 % (cartera.json / reglas, 2026-12-31).
+- **Inexistencia de métricas fundamentales y valoración ciega** — PER trailing, EV/EBITDA, P/FCF y P/B son N/D (yfinance, 2026-12-31).
+- **Riesgo técnico bajista severo** — Precio en 1.648,74 frente a una SMA200 de 2.033,43 (-18,9 %, tendencia bajista) (calculado, 2026-12-31).
+- **Vulnerabilidades tecnológicas y de seguridad en el ecosistema** — Retirada de 400 millones de dólares en ether por Lido tras alerta de seguridad (CoinDesk, 2026-12-28) y necesidad de defensas cuánticas (BeInCrypto, 2026-12-29).
+- **Exposición regulatoria global incierta** — Exposición regulatoria global creciente en criptoactivos (FXStreet, 2026-12-30).
 
 ### 🚫 3 argumentos en contra
-1. 1) La tendencia técnica es claramente bajista, con el precio un -20,2 % por debajo de la SMA200 (calculado sobre cierres diarios 5a, 2026-12-31).
-2. 2) El conjunto de posiciones especulativas de la cartera ya supera el límite máximo permitido del 12,0% situándose en el 13,38% (cartera.json / reglas, 2026-12-31).
-3. 3) Existen vulnerabilidades técnicas y de seguridad latentes, como alertas sobre defensas cuánticas y retiradas masivas de fondos en protocolos de staking (CoinDesk / BeInCrypto, 2026-12-29).
+1. 1) Tendencia técnica claramente bajista, cotizando un 18,9 % por debajo de la media de 200 sesiones (calculado, 2026-12-31).
+2. 2) Ausencia total de estados financieros tradicionales y múltiplos de valoración fundamentales (yfinance, 2026-12-31).
+3. 3) Incidentes de seguridad recurrentes y riesgos tecnológicos como la retirada masiva de fondos por Lido o la amenaza cuántica (CoinDesk, 2026-12-28; BeInCrypto, 2026-12-29).
 
 ### 💥 Hecho que invalida la tesis
-Si el precio perfora de forma consistente el soporte clave de mínimos de 52 semanas situado en 1.245,52 USD (calculado, 2026-12-31).
+Si el precio perfora el soporte clave y mínimo de 52 semanas situado en 1.245,52 (calculado, 2026-12-31).
 
 ### 🔄 Qué cambiaría el veredicto
-Una reducción del peso total de activos especulativos por debajo del 12% en cartera y una ruptura técnica validada por encima de la media de 200 sesiones (2.033,30 USD). Confianza baja por ausencia de fundamentales.
+Una ruptura al alza de la SMA200 (2.033,43) acompañada de una estabilización regulatoria global y ausencia de alertas de seguridad críticas en el ecosistema.
 
 ## 1. Negocio
-Ingresos por segmento, materia prima y país: N/D (yfinance, 2026-12-31). Márgenes bruto, operativo y neto a 3-5 años: N/D (yfinance, 2026-12-31). ROIC: N/D (yfinance, 2026-12-31). Comparación con media de 5 años y 3 competidoras: N/D al carecer de estados financieros tradicionales y comparables asignados (yfinance, 2026-12-31).
+- Ingresos por segmento, materia prima y país: N/D (yfinance, 2026-12-31), consultar libro blanco o estados de la red. - Márgenes bruto, operativo y neto a 3-5 años: N/D (yfinance, 2026-12-31), se precisan datos contables on-chain. - ROIC: N/D (yfinance, 2026-12-31), no aplica modelo tradicional de capital invertido. - Comparación con media de 5 años y 3 competidoras: N/D (yfinance, 2026-12-31), sin pares comparables estructurados en la fuente.
 
 ## 2. Valoración
-EV/EBITDA, PER, P/FCF, P/B y P/NAV: N/D (yfinance, 2026-12-31). Distancia a máximos de 52 semanas (-42,1 %) y mínimos (+30,3 %) calculada sobre precio de 1.623,24 USD (yfinance, 2026-12-31). Comparación histórica de 5 años y con 3 competidoras: N/D por falta de datos fundamentales y ausencia de pares (yfinance, 2026-12-31).
+- EV/EBITDA, PER actual y esperado, P/FCF, FCF yield y P/B: N/D (yfinance, 2026-12-31), al tratarse de un activo cripto sin beneficios corporativos tradicionales. - P/NAV en mineras: N/D (yfinance, 2026-12-31), no es una empresa minera. - Distancia a máximos de 52 semanas (-41,2 %) y mínimos de 52 semanas (+32,4 %) (calculado, 2026-12-31). - Comparación de múltiplos con media de 5 años y 3 competidoras: N/D (yfinance, 2026-12-31), faltan datos comparables.
 
 ## 3. Balance y caja
-Deuda neta/EBITDA, cobertura de intereses, vencimientos, FCF a 5 años, capex y dilución: N/D por carecer de estados financieros en las fuentes (yfinance, 2026-12-31). Liquidez: N/D, se requiere acceso a datos de la red blockchain (yfinance, 2026-12-31).
+- Deuda neta/EBITDA y cobertura de intereses: N/D (yfinance, 2026-12-31), no aplican ratios corporativos de endeudamiento. - Vencimientos de deuda y capex: N/D (yfinance, 2026-12-31), revisar informes de la Fundación Ethereum. - Liquidez y FCF a 5 años: N/D (yfinance, 2026-12-31), sin estados financieros consolidados en la fuente. - Dilución o número de acciones: N/D (yfinance, 2026-12-31), la emisión de oferta monetaria depende del protocolo de quema y emisión.
 
 ## 4. Dividendo
-No paga dividendo y no cuenta con historial de pagos en la plataforma (yfinance, 2026-12-31). Retención en origen: no aplica al no existir retribución al accionista (yfinance, 2026-12-31).
+- Rentabilidad por dividendo: no paga (yfinance, 2026-12-31). - Payout sobre FCF: no aplica al carecer de pagos y flujo de caja libre corporativo (yfinance, 2026-12-31). - Historial de recortes: sin historial de dividendos (yfinance, 2026-12-31). - Retención en origen para residente en España: no aplica al no existir reparto de dividendos (yfinance, 2026-12-31).
 
 ## 5. Mineras y petróleo
-No aplica: la empresa no es una compañía minera tradicional ni petrolera, sino un activo digital de tipo criptomoneda (yfinance, 2026-12-31).
+No aplica. Ethereum es una red descentralizada de contratos inteligentes y no una empresa minera tradicional ni petrolera (yfinance, 2026-12-31).
 
 ## 6. Pre-beneficios (Oklo, NNE y similares)
-No aplica: Ethereum genera ingresos a través de comisiones de red y no se evalúa bajo la métrica de empresas pre-beneficios tradicionales (yfinance, 2026-12-31).
+No aplica. Ethereum genera ingresos por comisiones de gas y actividad en la red, por lo que no se cataloga como empresa pre-beneficios tradicional (yfinance, 2026-12-31).
 
 ## 7. Riesgos
-País sede, Estado accionista, divisa, concentración y litigios: N/D en los registros estándar (yfinance, 2026-12-31). Ventas de directivos: N/D sin transacciones recientes reportadas (yfinance, 2026-12-31). Regulación y seguridad: alertas sobre defensas cuánticas y retiradas de fondos en protocolos (CoinDesk / BeInCrypto, 2026-12-29).
+- País y Estado accionista: N/D (yfinance, 2026-12-31), red global descentralizada sin sede central. - Regulación, litigios y divisa: exposición regulatoria global creciente en criptoactivos (FXStreet, 2026-12-30). - Concentración de clientes: N/D (yfinance, 2026-12-31). - Ventas de directivos: N/D (yfinance, 2026-12-31), sin transacciones corporativas de directivos registradas.
 
 ## 8. Técnico (solo momento de entrada)
-Precio de cierre en 1.623,24 USD (yfinance, 2026-12-31). Media de 200 sesiones (SMA200): 2.033,30 USD, con distancia de -20,2 % y tendencia bajista (calculado, 2026-12-31). RSI semanal en 37,8 (calculado, 2026-12-31). Soporte clave en mínimos de 52 semanas: 1.245,52 USD (calculado, 2026-12-31).
+- Media de 200 sesiones (SMA200): 2.033,43, con el precio de cierre en 1.648,74 (-18,9 % de distancia, tendencia bajista) (calculado, 2026-12-31). - RSI semanal: 38,8, reflejando debilidad en el medio plazo (calculado, 2026-12-31). - Soportes clave identificados en 1.303,34 y mínimos de 52 semanas en 1.245,52 (calculado, 2026-12-31).
 
 ## 9. Mi cartera
-Peso actual en cartera de 0.6 %, cumpliendo el límite máximo de 8.0 % por valor (cartera.json, 2026-12-31). Solapamiento en el tema 'Cripto' de 3.70 % sumando Bitcoin (2.49 %) y Chainlink (0.61 %) (cartera.json, 2026-12-31). Las posiciones especulativas del conjunto suman un 13.38 %, superando el límite máximo fijado del 12.0 % (reglas, 2026-12-31).
+- Peso actual en cartera: 0,6 %, cumpliendo el límite máximo de 8,0 % por valor (cartera.json, 2026-12-31). - Solapamiento en el tema Cripto: acumula 3,70 % entre 3 posiciones (Bitcoin 2,49 %, Chainlink 0,61 %, Ethereum 0,6 %) (cartera.json, 2026-12-31). - Total de posiciones especulativas: 13,38 %, superando el límite conjunto establecido del 12,0 % (cartera.json, 2026-12-31).
 
 ## 10. Noticias
-Noticias recientes destacan el rebote de precios junto a Bitcoin, el crecimiento de acciones tokenizadas y alertas tecnológicas sobre defensas cuánticas y retiradas de fondos en Lido (FXStreet / Benzinga / CoinDesk, 2026-12-30). Ninguna noticia altera la tesis fundamental de inversión de forma estructural, pero reflejan volatilidad (CoinDesk, 2026-12-30).
+- Noticias recientes destacan alertas de seguridad como la retirada de 400 millones de dólares en ether por parte de Lido tras aviso (CoinDesk, 2026-12-28) y debates sobre defensas cuánticas (BeInCrypto, 2026-12-29). - Movimientos de precios vinculados a rebotes del mercado cripto (FXStreet, 2026-12-30). - Las noticias de seguridad incrementan el riesgo tecnológico pero no invalidan la tesis estructural de adopción (CoinDesk, 2026-12-28).
+
+## 11. Damodaran: P/S vs margen neto (3 líneas)
+N/D — sin beneficio neto positivo en 12 meses: el P/S no se puede leer con el margen (P/S N/D, margen neto 12m N/D).
 
 ## 🐂 Tesis alcista del panel (para que el Red Team la tumbe)
-- Rebote técnico reciente y correlación positiva con el sector cripto impulsan la esperanza alcista a corto plazo (FXStreet, 2026-12-30).
-- Crecimiento notable de los activos tokenizados en la red como nuevo caso de uso institucional (Benzinga, 2026-12-30).
-- Cotiza un 30,3 % por encima de sus mínimos de 52 semanas, mostrando soporte en la zona de 1.245,52 USD (calculado, 2026-12-31).
-- Exposición controlada en cartera del 0,6 %, por debajo del límite máximo permitido de 8 % (cartera.json, 2026-12-31).
+- Ethereum cotiza un 41,2 % por debajo de su máximo de 52 semanas, ofreciendo un punto de entrada atractivo en fase correctiva (yfinance, 2026-12-31).
+- El activo se beneficia de flujos macroeconómicos y rebotes en el mercado de criptomonedas consolidadas (FXStreet, 2026-12-30).
+- Mantiene una posición reducida del 0,6 % en cartera, limitando el riesgo de la asignación (cartera.json, 2026-12-31).
 
 ## ❓ Datos que faltan
-- Estados financieros completos (ingresos, márgenes, ROIC, EBITDA) no disponibles en yfinance.
-- Métricas de valoración tradicionales como PER, EV/EBITDA y FCF yield.
-- Información sobre el país sede oficial y empleados en los registros de yfinance.
-- Datos sobre transacciones de directivos o entidades fundadoras relevantes.
+- Estados financieros corporativos tradicionales (ingresos, márgenes, ROIC).
+- Datos de valoración fundamentales como PER, EV/EBITDA y flujo de caja libre.
+- Información sobre transacciones de directivos e insiders.
+- Desglose de datos por países o segmentos de negocio.
 
 ---
 *Análisis automatizado con datos públicos gratuitos y un modelo de IA. Puede contener errores u omisiones. No es asesoramiento financiero personalizado.*
@@ -72,7 +74,7 @@ Noticias recientes destacan el rebote de precios junto a Bitcoin, el crecimiento
 <summary><b>Paquete de datos completo (fuentes y fechas)</b></summary>
 
 # PAQUETE DE DATOS · Ethereum (ETH-USD)
-Generado: 2026-12-31 00:39 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2026-12-31 01:11 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -93,30 +95,30 @@ Generado: 2026-12-31 00:39 UTC · Precio de cierre: 2026-12-31 · Fuente mercado
 ## 1. Precio y técnico (regla 8)
 | Métrica | Valor | Fuente / nota |
 |---|---|---|
-| Precio último cierre | 1.623,24 | yfinance (2026-12-31) |
-| Media 200 sesiones (SMA200) | 2.033,30 | calculado sobre cierres diarios 5a |
-| Distancia a SMA200 | -20,2 % | calculado |
-| Media 50 sesiones (SMA50) | 1.604,99 | calculado |
-| Distancia a SMA50 | +1,1 % | calculado |
+| Precio último cierre | 1.648,74 | yfinance (2026-12-31) |
+| Media 200 sesiones (SMA200) | 2.033,43 | calculado sobre cierres diarios 5a |
+| Distancia a SMA200 | -18,9 % | calculado |
+| Media 50 sesiones (SMA50) | 1.605,50 | calculado |
+| Distancia a SMA50 | +2,7 % | calculado |
 | Tendencia (precio vs SMA200 y pendiente) | bajista | calculado |
 | Máximo 52 semanas | 2.805,50 | calculado |
-| Distancia al máximo 52s | -42,1 % | calculado |
+| Distancia al máximo 52s | -41,2 % | calculado |
 | Mínimo 52 semanas | 1.245,52 | calculado |
-| Distancia al mínimo 52s | +30,3 % | calculado |
-| Posición en el rango 52s (0=mín, 1=máx) | 0,24 | calculado |
-| RSI(14) diario | 56,3 | calculado (Wilder) |
-| RSI(14) semanal | 37,8 | calculado (Wilder) |
-| RSI(14) mensual | 40,5 | calculado |
+| Distancia al mínimo 52s | +32,4 % | calculado |
+| Posición en el rango 52s (0=mín, 1=máx) | 0,26 | calculado |
+| RSI(14) diario | 58,3 | calculado (Wilder) |
+| RSI(14) semanal | 38,8 | calculado (Wilder) |
+| RSI(14) mensual | 40,7 | calculado |
 | Soportes (mínimos 20/60/120/252 sesiones) | 1.303,34 / 1.245,52 / 1.245,52 / 1.245,52 | calculado |
-| Rentabilidad 1 mes / 6 meses / 1 año | +7,5 % / -35,2 % / -31,7 % | calculado |
-| Volatilidad anualizada (1a) | 46,7 % | calculado |
-| Volumen medio 60 sesiones | 11,94 B | yfinance |
+| Rentabilidad 1 mes / 6 meses / 1 año | +9,2 % / -34,2 % / -30,6 % | calculado |
+| Volatilidad anualizada (1a) | 46,9 % | calculado |
+| Volumen medio 60 sesiones | 11,95 B | yfinance |
 
 ## 2. Valoración (regla 2)
 | Métrica | Actual | Fuente |
 |---|---|---|
-| Capitalización (market cap) | 198,16 B | yfinance |
-| Valor empresa (EV) | 198,16 B | yfinance / calculado |
+| Capitalización (market cap) | 201,75 B | yfinance |
+| Valor empresa (EV) | 201,75 B | yfinance / calculado |
 | PER trailing (últimos 12m) | N/D | yfinance |
 | PER forward (estimado analistas) | N/D | yfinance |
 | EV/EBITDA | N/D | yfinance / calculado |
@@ -149,6 +151,9 @@ No aplica o no se detecta: la empresa tiene beneficio positivo o ingresos signif
 
 ## 6. Comparables (3 competidoras) — regla: comparar con 3 competidoras
 Sin comparables asignados (ETF, cripto o empresa sin pares claros). N/D.
+
+## 6b. P/S vs margen neto — método Damodaran (lectura de 3 líneas)
+**Lectura (3 líneas):** N/D — sin beneficio neto positivo en 12 meses: el P/S no se puede leer con el margen (P/S N/D, margen neto 12m N/D).
 
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
 - [2026-12-30] ¿Hacia dónde se dirigen los precios de BTC, ETH y XRP a partir de ahora? - FXStreet — FXStreet

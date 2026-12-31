@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · Rio Tinto (RIO)
-Generado: 2026-12-31 00:36 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2026-12-31 01:08 UTC · Precio de cierre: 2026-12-29 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -20,22 +20,22 @@ Generado: 2026-12-31 00:36 UTC · Precio de cierre: 2026-12-30 · Fuente mercado
 ## 1. Precio y técnico (regla 8)
 | Métrica | Valor | Fuente / nota |
 |---|---|---|
-| Precio último cierre | 76,35 | yfinance (2026-12-30) |
-| Media 200 sesiones (SMA200) | 92,25 | calculado sobre cierres diarios 5a |
-| Distancia a SMA200 | -17,2 % | calculado |
-| Media 50 sesiones (SMA50) | 79,98 | calculado |
-| Distancia a SMA50 | -4,5 % | calculado |
+| Precio último cierre | 77,53 | yfinance (2026-12-29) |
+| Media 200 sesiones (SMA200) | 92,31 | calculado sobre cierres diarios 5a |
+| Distancia a SMA200 | -16,0 % | calculado |
+| Media 50 sesiones (SMA50) | 80,24 | calculado |
+| Distancia a SMA50 | -3,4 % | calculado |
 | Tendencia (precio vs SMA200 y pendiente) | bajista | calculado |
 | Máximo 52 semanas | 110,16 | calculado |
-| Distancia al máximo 52s | -30,7 % | calculado |
+| Distancia al máximo 52s | -29,6 % | calculado |
 | Mínimo 52 semanas | 72,13 | calculado |
-| Distancia al mínimo 52s | +5,9 % | calculado |
-| Posición en el rango 52s (0=mín, 1=máx) | 0,11 | calculado |
-| RSI(14) diario | 42,3 | calculado (Wilder) |
-| RSI(14) semanal | 37,9 | calculado (Wilder) |
-| RSI(14) mensual | 49,7 | calculado |
+| Distancia al mínimo 52s | +7,5 % | calculado |
+| Posición en el rango 52s (0=mín, 1=máx) | 0,14 | calculado |
+| RSI(14) diario | 46,1 | calculado (Wilder) |
+| RSI(14) semanal | 39,0 | calculado (Wilder) |
+| RSI(14) mensual | 50,5 | calculado |
 | Soportes (mínimos 20/60/120/252 sesiones) | 73,85 / 72,13 / 72,13 / 72,13 | calculado |
-| Rentabilidad 1 mes / 6 meses / 1 año | -1,2 % / -16,4 % / -0,2 % | calculado |
+| Rentabilidad 1 mes / 6 meses / 1 año | +1,4 % / -16,5 % / -1,0 % | calculado |
 | Volatilidad anualizada (1a) | 32,1 % | calculado |
 | Volumen medio 60 sesiones | 2,7 M | yfinance |
 
@@ -96,7 +96,7 @@ Notas: ROIC estimado = EBIT × (1 − tasa) / (deuda + patrimonio − caja). Tas
 |---|---|---|
 | ¿Paga dividendo? | SÍ | yfinance (histórico de dividendos) |
 | DPS últimos 12 meses | 6,130 | yfinance |
-| Rentabilidad por dividendo actual | 8,0 % | calculado (DPS 12m / precio) |
+| Rentabilidad por dividendo actual | 7,9 % | calculado (DPS 12m / precio) |
 | DPS por año | 1990: 0,130, 1991: 0,388, 1992: 0,469, 1993: 0,518, 1994: 0,263, 1995: 0,349, 1996: 0,480, 1997: 0,538, 1998: 0,516, 1999: 0,424, 2000: 0,639, 2001: 0,650, 2002: 0,635, 2003: 0,789, 2004: 0,660, 2005: 0,835, 2006: 1,515, 2007: 1,160, 2008: 1,520, 2009: 6,388, 2010: 0,898, 2011: 1,173, 2012: 1,636, 2013: 1,775, 2014: 2,054, 2015: 2,267, 2016: 1,523, 2017: 2,358, 2018: 3,066, 2019: 6,350, 2020: 3,860, 2021: 9,630, 2022: 7,460, 2023: 4,020, 2024: 4,350, 2025: 3,730, 2026: 4,650 | yfinance |
 | Recortes detectados (>5 % interanual) | 1994: 0,518→0,263; 1999: 0,516→0,424; 2004: 0,789→0,660; 2007: 1,515→1,160; 2010: 6,388→0,898; 2016: 2,267→1,523; 2020: 6,350→3,860; 2022: 9,630→7,460; 2023: 7,460→4,020; 2025: 4,350→3,730 | calculado sobre histórico |
 | Años pagando / racha sin recortes | 37 / 1 | calculado |
@@ -113,8 +113,25 @@ No aplica o no se detecta: la empresa tiene beneficio positivo o ingresos signif
 | BHP Group Limited (BHP) | 188,55 B | 19,12x | 15,41x | 6,81x | 3,70x | 42,1 % | 16,7 % | 5,2 % |
 | VALE S.A. (VALE) | 40,30 B | 59,19x | 5,31x | 1,84x | 1,04x | 24,4 % | 1,0 % | 8,8 % |
 | Freeport-McMoRan, Inc. (FCX) | 71,79 B | 21,02x | 12,31x | 9,08x | 3,42x | 28,6 % | 13,0 % | 1,2 % |
-| **Rio Tinto (RIO)** | 124,18 B | 10,35x | 9,59x | 6,27x | 1,90x | 26,8 % | 17,3 % | 8,0 % |
+| Teck Resources Ltd (TECK) | 23,72 B | 8,66x | 12,56x | 3,65x | 1,14x | 37,1 % | 25,2 % | 72,0 % |
+| Southern Copper Corporation (SCCO) | 119,12 B | 18,59x | 18,50x | 10,91x | 9,08x | 58,6 % | 37,2 % | 3,7 % |
+| **Rio Tinto (RIO)** | 124,18 B | 10,35x | 9,59x | 6,27x | 1,90x | 26,8 % | 17,3 % | 7,9 % |
 Fuente: Yahoo Finance vía yfinance, misma fecha de descarga. N/D = sin dato.
+
+## 6b. P/S vs margen neto — método Damodaran (lectura de 3 líneas)
+| Empresa | P/S 12m | Margen neto 12m | P/S ÷ margen («PER implícito») |
+|---|---|---|---|
+| BHP Group Limited (BHP) | 3,21x | 16,7 % | 19,18x |
+| VALE S.A. (VALE) | 0,19x | 1,0 % | 18,42x |
+| Freeport-McMoRan, Inc. (FCX) | 2,71x | 13,0 % | 20,84x |
+| Teck Resources Ltd (TECK) | 1,57x | 25,2 % | 6,23x |
+| Southern Copper Corporatio (SCCO) | 6,96x | 37,2 % | 18,74x |
+| **Rio Tinto (RIO)** | 2,01x | 19,6 % | 10,26x |
+Fuente: Yahoo Finance vía yfinance (P/S trailing 12m y margen neto TTM), misma fecha de descarga.
+**Lectura Damodaran (3 líneas):**
+1) P/S 12m 2,01x ÷ margen neto 12m 19,6 % = 10,26x de múltiplo implícito (P/S ÷ margen).
+2) Mediana de 5 comparables del sector: 18,74x (rango 6,23x–20,84x de P/S ÷ margen).
+3) El múltiplo implícito está -45 % frente a la mediana → **BARATA** (Damodaran: el P/S solo se lee junto al margen; sin ajustar por crecimiento).
 
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
 - [2026-12-28] Gráfico de rentabilidades estacionales de Rio Tinto PLC (RIO1.DU) - Yahoo — Yahoo

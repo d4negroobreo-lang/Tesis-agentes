@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · Ethereum (ETH-USD)
-Generado: 2026-12-31 00:39 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2026-12-31 01:11 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -20,30 +20,30 @@ Generado: 2026-12-31 00:39 UTC · Precio de cierre: 2026-12-31 · Fuente mercado
 ## 1. Precio y técnico (regla 8)
 | Métrica | Valor | Fuente / nota |
 |---|---|---|
-| Precio último cierre | 1.623,24 | yfinance (2026-12-31) |
-| Media 200 sesiones (SMA200) | 2.033,30 | calculado sobre cierres diarios 5a |
-| Distancia a SMA200 | -20,2 % | calculado |
-| Media 50 sesiones (SMA50) | 1.604,99 | calculado |
-| Distancia a SMA50 | +1,1 % | calculado |
+| Precio último cierre | 1.648,74 | yfinance (2026-12-31) |
+| Media 200 sesiones (SMA200) | 2.033,43 | calculado sobre cierres diarios 5a |
+| Distancia a SMA200 | -18,9 % | calculado |
+| Media 50 sesiones (SMA50) | 1.605,50 | calculado |
+| Distancia a SMA50 | +2,7 % | calculado |
 | Tendencia (precio vs SMA200 y pendiente) | bajista | calculado |
 | Máximo 52 semanas | 2.805,50 | calculado |
-| Distancia al máximo 52s | -42,1 % | calculado |
+| Distancia al máximo 52s | -41,2 % | calculado |
 | Mínimo 52 semanas | 1.245,52 | calculado |
-| Distancia al mínimo 52s | +30,3 % | calculado |
-| Posición en el rango 52s (0=mín, 1=máx) | 0,24 | calculado |
-| RSI(14) diario | 56,3 | calculado (Wilder) |
-| RSI(14) semanal | 37,8 | calculado (Wilder) |
-| RSI(14) mensual | 40,5 | calculado |
+| Distancia al mínimo 52s | +32,4 % | calculado |
+| Posición en el rango 52s (0=mín, 1=máx) | 0,26 | calculado |
+| RSI(14) diario | 58,3 | calculado (Wilder) |
+| RSI(14) semanal | 38,8 | calculado (Wilder) |
+| RSI(14) mensual | 40,7 | calculado |
 | Soportes (mínimos 20/60/120/252 sesiones) | 1.303,34 / 1.245,52 / 1.245,52 / 1.245,52 | calculado |
-| Rentabilidad 1 mes / 6 meses / 1 año | +7,5 % / -35,2 % / -31,7 % | calculado |
-| Volatilidad anualizada (1a) | 46,7 % | calculado |
-| Volumen medio 60 sesiones | 11,94 B | yfinance |
+| Rentabilidad 1 mes / 6 meses / 1 año | +9,2 % / -34,2 % / -30,6 % | calculado |
+| Volatilidad anualizada (1a) | 46,9 % | calculado |
+| Volumen medio 60 sesiones | 11,95 B | yfinance |
 
 ## 2. Valoración (regla 2)
 | Métrica | Actual | Fuente |
 |---|---|---|
-| Capitalización (market cap) | 198,16 B | yfinance |
-| Valor empresa (EV) | 198,16 B | yfinance / calculado |
+| Capitalización (market cap) | 201,75 B | yfinance |
+| Valor empresa (EV) | 201,75 B | yfinance / calculado |
 | PER trailing (últimos 12m) | N/D | yfinance |
 | PER forward (estimado analistas) | N/D | yfinance |
 | EV/EBITDA | N/D | yfinance / calculado |
@@ -76,6 +76,9 @@ No aplica o no se detecta: la empresa tiene beneficio positivo o ingresos signif
 
 ## 6. Comparables (3 competidoras) — regla: comparar con 3 competidoras
 Sin comparables asignados (ETF, cripto o empresa sin pares claros). N/D.
+
+## 6b. P/S vs margen neto — método Damodaran (lectura de 3 líneas)
+**Lectura (3 líneas):** N/D — sin beneficio neto positivo en 12 meses: el P/S no se puede leer con el margen (P/S N/D, margen neto 12m N/D).
 
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
 - [2026-12-30] ¿Hacia dónde se dirigen los precios de BTC, ETH y XRP a partir de ahora? - FXStreet — FXStreet

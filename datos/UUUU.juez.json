@@ -1,39 +1,39 @@
 {
  "red_team": [
   {
-   "ataque": "Ataque 1: Destrucción de valor operativo crónico.",
-   "evidencia": "El margen operativo (EBIT) en 2025 fue de -153,4 %, frente a competidores como Cameco que ostenta un 12,9 % (yfinance, 2025)."
+   "ataque": "Destrucción masiva de valor operativo y quema de caja estructural",
+   "evidencia": "Margen operativo de -153,4 % y flujo de caja libre de -141,3 M USD en 2025 (yfinance, 2025)."
   },
   {
-   "ataque": "Ataque 2: Dilución masiva y repentina del accionista.",
-   "evidencia": "El número de acciones pasó de 172,0 millones en 2024 a 224,7 millones en 2025, lo que representa una dilución interanual del 30,7 % (yfinance, 2025)."
+   "ataque": "Dilución galopante para los accionistas",
+   "evidencia": "Número de acciones de 224,7 M con una dilución interanual del 30,7 % en 2025 (yfinance, 2025)."
   },
   {
-   "ataque": "Ataque 3: Inflación de deuda desproporcionada.",
-   "evidencia": "La deuda total saltó desde 2,2 M USD en 2024 hasta 675,7 M USD en 2025 (yfinance, 2025)."
+   "ataque": "Valoración exigentísima pese a las pérdidas netas",
+   "evidencia": "EV/Ventas de 13,57x y P/B de 1,83x con un margen neto de -129,9 % (yfinance, 2026-12-31)."
   },
   {
-   "ataque": "Ataque 4: Quema acelerada de efectivo e incapacidad de generar FCF.",
-   "evidencia": "El flujo de caja libre (FCF) de 2025 fue de -141,3 M USD, con una rentabilidad de FCF del -5,2 % (yfinance, 2026-12-30)."
+   "ataque": "Endeudamiento reciente desbocado en el balance",
+   "evidencia": "Deuda total disparada hasta 675,7 M USD en 2025 frente a 2,2 M USD en 2024 (yfinance, 2025)."
   },
   {
-   "ataque": "Ataque 5: Violación de reglas internas de cartera en activos especulativos.",
-   "evidencia": "El conjunto de posiciones especulativas alcanza el 13,38 %, superando el límite máximo establecido del 12,0 % (cartera.json, 2026-12-30)."
+   "ataque": "Tendencia técnica bajista profunda y soporte bajo mínimos",
+   "evidencia": "Precio de cierre de 6,69 USD un -49,3 % por debajo de la SMA200 (calculado, 2026-12-29)."
   }
  ],
  "veredicto_tras_ataque": "muerta",
  "sentencia": "DESCARTAR",
  "precio_entrada": {
   "rango": "no entrar",
-  "metodo": "Tesis tumbada por deterioro fundamental y violación de límites de riesgo de cartera.",
-  "margen_seguridad": "N/D"
+  "metodo": "La tesis muere por destrucción de márgenes, dilución extrema del 30,7% y un apalancamiento no compensado por los fundamentales.",
+  "margen_seguridad": "Inexistente"
  },
  "tres_argumentos_en_contra": [
-  "1) Margen operativo catastrófico de -153,4 % en 2025, muy por debajo de competidores como Cameco (12,9 %) (yfinance, 2025).",
-  "2) Explosión de la deuda total hasta los 675,7 M USD en 2025 desde los 2,2 M USD del ejercicio anterior (yfinance, 2025).",
-  "3) Dilución del accionista del 30,7 % en un solo año, elevando las acciones de 172,0 M a 224,7 M (yfinance, 2025)."
+  "1) Margen operativo catastrófico de -153,4 % y flujo de caja libre negativo de -141,3 M USD en 2025 (yfinance, 2025).",
+  "2) Dilución brutal del 30,7 % interanual que pulveriza la participación del accionista (yfinance, 2025).",
+  "3) Incremento explosivo de la deuda total hasta 675,7 M USD en 2025, generando una deuda neta de 611,0 M USD (yfinance, 2025)."
  ],
- "hecho_que_invalida_la_tesis": "Si la deuda total supera los 750 M USD o la quema de caja trimestral se acelera por encima de los 25 M USD sin contratos de suministro firmes.",
- "que_cambiaria_el_veredicto": "Demostrar rentabilidad operativa recurrente positiva sostenida durante al menos dos ejercicios y cese de la dilución accionarial. Confianza actual: baja.",
+ "hecho_que_invalida_la_tesis": "Si el margen operativo anual se mantiene por debajo del -100 % o la dilución de acciones supera el 15 % anual de forma consecutiva.",
+ "que_cambiaria_el_veredicto": "Un giro radical hacia beneficios netos operativos recurrentes positivos, el cese de la dilución accionarial y una reducción drástica de la deuda neta. Confianza baja.",
  "confianza": "baja"
 }

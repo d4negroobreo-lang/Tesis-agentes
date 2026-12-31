@@ -1,67 +1,70 @@
 # Bitcoin (ETC VanEck) (VBTC.DE) — Informe de tesis
-*Generado: 2026-12-31 00:32 UTC · Motor IA: Google Gemini (gemini-3.5-flash-lite) gratis · Datos: Yahoo Finance (cierre 2026-12-29), Google News RSS, SEC EDGAR*
+*Generado: 2026-12-31 01:02 UTC · Motor IA: Google Gemini (gemini-3.5-flash-lite) gratis · Datos: Yahoo Finance (cierre 2026-12-29), Google News RSS, SEC EDGAR*
 
 ## ⚖️ Veredicto
-### DESCARTRAR
-- **Precio de entrada razonado:** **no entrar** — método: La cartera incumple el límite conjunto de activos especulativos (13,38% vs 12% máx). · margen de seguridad: N/D por incumplimiento de reglas de cartera.
-- **Confianza:** alta · **Veredicto tras el ataque del Red Team:** herida
+### ESPERAR
+- **Precio de entrada razonado:** **20,00 - 21,50 EUR** — método: Soporte técnico situado en el mínimo de las últimas 252 sesiones de 20,89 EUR con un margen de seguridad del 5% · margen de seguridad: Proximo al soporte anual de 20,89 EUR (calculado, 2026-12-29)
+- **Confianza:** baja · **Veredicto tras el ataque del Red Team:** herida
 
 ### 🔨 Red Team — intentos de tumbar la tesis
-- **Riesgo de contraparte y emisor del ETN frente a la autocustodia directa.** — Posible riesgo de contraparte del emisor del ETN y del custodio (paquete, 2026-12-31).
-- **Falta absoluta de transparencia en comisiones (TER) y costes ocultos en el paquete de datos.** — Comisiones totales de gestión (TER) aplicadas por el emisor del ETN: N/D (yfinance, 2026-12-31).
-- **Tendencia técnica bajista profunda, cotizando un 26,7 % por debajo de su SMA200.** — Media 200 sesiones (SMA200) es 32,32 frente al precio de cierre de 23,70 EUR (calculado, 2026-12-31).
-- **Violación del límite de conjunto para activos especulativos en la cartera actual.** — El conjunto de posiciones especulativas alcanza el 13.38 %, superando el límite máximo conjunto establecido de 12.0 % (cartera.json, 2026-12-31).
+- **Inexistencia de datos financieros y contables tradicionales en el paquete de datos para auditar el activo.** — Estados financieros completos, incluyendo cuenta de resultados y balance a 5 años: N/D (yfinance, 2026-12-31).
+- **Tendencia técnica netamente bajista, cotizando muy por debajo de sus medias móviles de referencia.** — Tendencia general bajista con precio de cierre a -26,7% de la SMA200 y -22,1% de la SMA50 (calculado, 2026-12-29).
+- **Alta volatilidad anualizada que incrementa significativamente el riesgo de la posición en cartera.** — Volatilidad anualizada (1a): 44,8% (calculado, 2026-12-29).
+- **Incertidumbre regulatoria y dependencia estricta del marco normativo europeo para criptoactivos.** — Activo sujeto al marco regulatorio de criptoactivos en Europa (yfinance, 2026-12-31).
 
 ### 🚫 3 argumentos en contra
-1. 1) El bucket especulativo de la cartera ya supera el límite máximo permitido del 12.0 % situándose en el 13.38 % (cartera.json, 2026-12-31).
-2. 2) El activo se encuentra en clara tendencia bajista cotizando un -46,5 % por debajo de su máximo de 52 semanas (calculado, 2026-12-31).
-3. 3) Ausencia total de datos financieros corporativos y de comisiones de gestión (TER) en el paquete de datos (yfinance, 2026-12-31).
+1. 1) La tendencia técnica es claramente bajista, situándose el precio un -26,7% por debajo de la SMA200 (calculado, 2026-12-29).
+2. 2) La volatilidad anualizada del activo es muy elevada, alcanzando el 44,8% (calculado, 2026-12-29).
+3. 3) Ausencia total de estados financieros tradicionales, múltiplos históricos y comparables en el paquete de datos (yfinance, 2026-12-31).
 
 ### 💥 Hecho que invalida la tesis
-Si el peso conjunto de activos especulativos en cartera se mantiene por encima del 12,0 % (cartera.json, 2026-12-31).
+Si el precio perfora de forma consistente el soporte de 20,89 EUR marcando nuevos mínimos anuales (calculado, 2026-12-29).
 
 ### 🔄 Qué cambiaría el veredicto
-Reducir otros activos especulativos de la cartera para liberar espacio y confirmar comisiones TER bajas en el folleto oficial.
+Un cambio de tendencia a alcista confirmado superando la SMA200 de 32,32 EUR junto con una estabilización del RSI semanal (calculado, 2026-12-29).
 
 ## 1. Negocio
-Al tratarse de un ETN de Bitcoin (VanEck Bitcoin ETN A), no existen ingresos por segmentos, materias primas o países en el sentido tradicional corporativo (yfinance, 2026-12-31). Los márgenes bruto, operativo y neto a 3-5 años y el ROIC no aplican al no ser una empresa operativa con cuenta de resultados estándar (yfinance, 2026-12-31). Tampoco hay datos para comparar con la media de 5 años ni con tres competidoras, ya que no se asignaron pares en el paquete (yfinance, 2026-12-31). Habría que consultar los folletos de emisión del fondo para detalles de estructura y comisiones de gestión.
+Ingresos por segmento: N/D (yfinance, 2026-12-31). Márgenes bruto, operativo y neto a 3-5 años: N/D (yfinance, 2026-12-31). ROIC: N/D (yfinance, 2026-12-31). Comparación con media de 5 años y 3 competidoras: N/D, al tratarse de un ETN de criptomonedas sin estados financieros tradicionales ni competidoras asignadas en el paquete de datos (yfinance, 2026-12-31).
 
 ## 2. Valoración
-La capitalización, valor de empresa (EV), PER trailing y forward, EV/EBITDA, EV/EBIT, EV/Ventas, P/FCF, rentabilidad del FCF y precio/valor contable figuran como N/D (yfinance, 2026-12-31). El P/NAV no aplica por no ser minera (paquete, 2026-12-31). El precio de cierre es 23,70 EUR (yfinance, 2026-12-29), con un máximo a 52 semanas de 44,29 EUR (-46,5 %) y un mínimo de 20,89 EUR (+13,4 %) (calculado, 2026-12-31). No hay datos históricos de múltiplos a 5 años ni competidoras para realizar comparativas de valoración tradicionales (yfinance, 2026-12-31).
+EV/EBITDA, PER actual y esperado, P/FCF, rentabilidad del FCF y P/B: N/D (yfinance, 2026-12-31). P/NAV: N/D, requiere NAV por proyecto no disponible en Yahoo (yfinance, 2026-12-31). Distancia a máximos de 52 semanas: -46,5% (calculado, 2026-12-29). Distancia a mínimos de 52 semanas: +13,4% (calculado, 2026-12-29). Comparación con media de 5 años y competidoras: N/D por falta de datos históricos y pares (yfinance, 2026-12-31).
 
 ## 3. Balance y caja
-La deuda neta sobre EBITDA, la cobertura de intereses, los vencimientos de deuda, la liquidez corporativa, el flujo de caja libre a 5 años, el capex y la dilución por número de acciones no aplican o no están disponibles al tratarse de un ETN respaldado por criptomonedas (yfinance, 2026-12-31). No se aportan estados financieros corporativos tradicionales (paquete, 2026-12-31). Habría que acudir al custodio y al folleto oficial del fondo para verificar el respaldo físico exacto de los criptoactivos y la ausencia de apalancamiento financiero en el vehículo.
+Deuda neta/EBITDA: N/D (yfinance, 2026-12-31). Cobertura de intereses: N/D (yfinance, 2026-12-31). Vencimientos: N/D (yfinance, 2026-12-31). Liquidez: N/D (yfinance, 2026-12-31). FCF a 5 años y capex: N/D, sin estados financieros en el paquete (yfinance, 2026-12-31). Dilución (número de acciones): N/D (yfinance, 2026-12-31).
 
 ## 4. Dividendo
-El activo no paga dividendo y carece de historial de distribución en Yahoo Finance (yfinance, 2026-12-31). La retención en origen no aplica al no existir reparto de rentas (paquete, 2026-12-31). No se pueden calcular métricas de payout sobre FCF ni rentabilidad por dividendo (yfinance, 2026-12-31). Cualquier rendimiento para el inversor proviene exclusivamente de la fluctuación del precio de cotización del subyacente.
+Rentabilidad por dividendo: N/D, no paga dividendo (yfinance, 2026-12-31). Payout sobre FCF: N/D, sin pagos ni FCF reportado (yfinance, 2026-12-31). Historial de recortes: sin historial de dividendos en Yahoo Finance (yfinance, 2026-12-31). Retención en origen para residente en España: no aplica al no repartir dividendos (yfinance, 2026-12-31).
 
 ## 5. Mineras y petróleo
-No aplica. El vehículo es un ETN de Bitcoin (VanEck Bitcoin ETN A) y no una empresa minera o petrolera dedicada a la extracción de materias primas físicas (yfinance, 2026-12-31).
+No aplica. El activo es un ETN de Bitcoin, un instrumento financiero cotizado que replica el subyacente criptográfico y no una empresa minera o petrolera (yfinance, 2026-12-31).
 
 ## 6. Pre-beneficios (Oklo, NNE y similares)
-No aplica. El activo financiero cotiza vinculado al precio de Bitcoin y no es una empresa en fase pre-beneficios o de desarrollo tecnológico con quema de caja operativa (yfinance, 2026-12-31).
+No aplica o no se detecta: la empresa no se clasifica como empresa pre-beneficios tradicional al tratarse de un vehículo de inversión cotizado en bolsa que replica un activo subyacente (yfinance, 2026-12-31).
 
 ## 7. Riesgos
-El país sede de emisión y la divisa financiera constan como N/D en las fuentes automáticas, cotizando en euros (yfinance, 2026-12-31). Existe riesgo regulatorio inherente a los criptoactivos y posibles riesgos de contraparte del emisor del ETN y del custodio (paquete, 2026-12-31). No hay transacciones recientes de directivos registradas en Yahoo Finance (yfinance, 2026-12-31). La concentración de riesgo recae íntegramente en la volatilidad extrema del mercado de criptomonedas.
+País sede y Estado accionista: N/D (yfinance, 2026-12-31). Regulación: activo sujeto al marco regulatorio de criptoactivos en Europa (yfinance, 2026-12-31). Divisa: cotiza en EUR (yfinance, 2026-12-31). Concentración de clientes y litigios: N/D (yfinance, 2026-12-31). Ventas de directivos: N/D, sin transacciones recientes registradas en Yahoo Finance (yfinance, 2026-12-31).
 
 ## 8. Técnico (solo momento de entrada)
-El precio de último cierre es 23,70 EUR (yfinance, 2026-12-29). La media móvil de 200 sesiones (SMA200) es 32,32 EUR y la de 50 sesiones (SMA50) es 30,44 EUR, situándose el precio un -26,7 % y un -22,1 % por debajo respectivamente, con tendencia bajista (calculado, 2026-12-31). El RSI diario está en 40,7 y el semanal en 32,1, reflejando debilidad pero cerca de niveles de sobreventa (calculado, 2026-12-31). El soporte clave se sitúa en el mínimo de 52 semanas de 20,89 EUR (calculado, 2026-12-31).
+Media de 200 sesiones (SMA200): 32,32 EUR, con el precio actual a -26,7% de distancia (calculado, 2026-12-29). RSI semanal: 32,1, en zona próxima a sobreventa (calculado, 2026-12-29). Soportes: 20,89 EUR, correspondiente al mínimo de las últimas 252 sesiones (calculado, 2026-12-29). Tendencia general bajista con un precio de cierre de 23,70 EUR (yfinance, 2026-12-29).
 
 ## 9. Mi cartera
-El peso actual en cartera es del 2.49 %, cumpliendo el límite individual máximo del 8.0 % (cartera.json, 2026-12-31). El tema 'Cripto' acumula un 3.70 % entre tres posiciones (Bitcoin ETC VanEck 2.49 %, Chainlink 0.61 %, Ethereum 0.6 %) (cartera.json, 2026-12-31). El conjunto de posiciones especulativas alcanza el 13.38 %, superando el límite máximo conjunto establecido de 12.0 % (cartera.json, 2026-12-31).
+Peso actual: 2,49 %, cumpliendo el límite máximo del 8,0 % por valor (cartera.json, 2026-12-31). Solapamiento con el tema 'Cripto': acumula un 3,70 % frente a un límite conjunto de 12,0 % para especulativas (cartera.json, 2026-12-31). Otras posiciones solapadas: Chainlink con 0,61 % y Ethereum con 0,6 % (cartera.json, 2026-12-31).
 
 ## 10. Noticias
-Se registran noticias recientes sobre guías de inversión en ETFs de criptomonedas en España por Rankia y análisis de cobertura de caídas por OCU en diciembre de 2026 (Google News RSS, 2026-12-31). VanEck también publica notas sobre criptografía e IA (Google News RSS, 2026-12-31). Ninguna noticia altera la tesis fundamental del activo, limitándose a reflejar el interés general y regulatorio del mercado de cripto-ETFs (Google News RSS, 2026-12-31).
+Noticias recientes centradas en la operativa de ETFs de Bitcoin en España, artículos de divulgación de VanEck y consideraciones sobre criptografía e IA (Google News RSS, 2026-12-31). Ninguna de las noticias recientes altera la tesis cuantitativa o financiera del producto (Google News RSS, 2026-12-31).
+
+## 11. Damodaran: P/S vs margen neto (3 líneas)
+N/D — sin beneficio neto positivo en 12 meses: el P/S no se puede leer con el margen (P/S N/D, margen neto 12m N/D) (yfinance, 2026-12-31).
 
 ## 🐂 Tesis alcista del panel (para que el Red Team la tumbe)
-- Exposición directa a Bitcoin regulada en bolsa europea mediante ETN, con un precio de cierre de 23,70 EUR (yfinance, 2026-12-29).
-- El peso en cartera es del 2.49 %, respetando el límite individual del 8.0 % (cartera.json, 2026-12-31).
-- El RSI semanal se sitúa en 32,1, apuntando a una condición de mercado próxima a la sobreventa técnica (calculado, 2026-12-31).
+- Exposición directa a Bitcoin mediante un vehículo cotizado (ETN) en euros con un peso controlado del 2,49 % en cartera (cartera.json, 2026-12-31).
+- El RSI semanal se sitúa en 32,1, acercándose a niveles de sobreventa técnica (calculado, 2026-12-29).
+- El precio de cierre de 23,70 EUR se encuentra un +13,4 % por encima del mínimo de 52 semanas situado en 20,89 EUR (calculado, 2026-12-29).
 
 ## ❓ Datos que faltan
-- Datos financieros corporativos completos, ingresos y márgenes al tratarse de un vehículo de inversión (yfinance, 2026-12-31).
-- Comisiones totales de gestión (TER) aplicadas por el emisor del ETN (yfinance, 2026-12-31).
-- Detalle exhaustivo de las garantías físicas de custodia subyacente en el folleto oficial (EDGAR, 2026-12-31).
+- Capitalización de mercado y valor empresarial (EV) del ETN (yfinance, 2026-12-31).
+- Estados financieros completos, incluyendo cuenta de resultados y balance a 5 años (yfinance, 2026-12-31).
+- Múltiplos de valoración históricos como PER y EV/EBITDA (yfinance, 2026-12-31).
 
 ---
 *Análisis automatizado con datos públicos gratuitos y un modelo de IA. Puede contener errores u omisiones. No es asesoramiento financiero personalizado.*
@@ -70,7 +73,7 @@ Se registran noticias recientes sobre guías de inversión en ETFs de criptomone
 <summary><b>Paquete de datos completo (fuentes y fechas)</b></summary>
 
 # PAQUETE DE DATOS · Bitcoin (ETC VanEck) (VBTC.DE)
-Generado: 2026-12-31 00:37 UTC · Precio de cierre: 2026-12-29 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2026-12-31 01:09 UTC · Precio de cierre: 2026-12-29 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -148,10 +151,13 @@ No aplica o no se detecta: la empresa tiene beneficio positivo o ingresos signif
 ## 6. Comparables (3 competidoras) — regla: comparar con 3 competidoras
 Sin comparables asignados (ETF, cripto o empresa sin pares claros). N/D.
 
+## 6b. P/S vs margen neto — método Damodaran (lectura de 3 líneas)
+**Lectura (3 líneas):** N/D — sin beneficio neto positivo en 12 meses: el P/S no se puede leer con el margen (P/S N/D, margen neto 12m N/D).
+
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
 - [2026-12-29] Por qué invertir en nuestro fondo cotizado en bolsa (ETF) de mineras de oro - VanEck — VanEck
 - [2026-12-19] ETF de Bitcoin: ¿Qué es y cómo comprarlo desde España? - Rankia — Rankia
-- [2026-12-16] Un ETF de BlackRock que.. ¿amortigua las caídas del bitcoin? - www.ocu.org — www.ocu.org
+- [2026-12-14] Los 10 ETFs de ingresos con mayor rendimiento de VanEck. | VanEck Mexico - VanEck — VanEck
 - [2026-12-13] Is Bitcoin’s AI Cryptography Scare Warranted? - VanEck — VanEck
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)

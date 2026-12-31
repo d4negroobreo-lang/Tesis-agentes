@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · Nano Nuclear (NNE)
-Generado: 2026-12-31 00:38 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2026-12-31 01:11 UTC · Precio de cierre: 2026-12-29 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -20,23 +20,23 @@ Generado: 2026-12-31 00:38 UTC · Precio de cierre: 2026-12-30 · Fuente mercado
 ## 1. Precio y técnico (regla 8)
 | Métrica | Valor | Fuente / nota |
 |---|---|---|
-| Precio último cierre | 7,53 | yfinance (2026-12-30) |
-| Media 200 sesiones (SMA200) | 17,85 | calculado sobre cierres diarios 5a |
-| Distancia a SMA200 | -57,8 % | calculado |
-| Media 50 sesiones (SMA50) | 9,72 | calculado |
-| Distancia a SMA50 | -22,5 % | calculado |
+| Precio último cierre | 7,80 | yfinance (2026-12-29) |
+| Media 200 sesiones (SMA200) | 17,92 | calculado sobre cierres diarios 5a |
+| Distancia a SMA200 | -56,5 % | calculado |
+| Media 50 sesiones (SMA50) | 9,83 | calculado |
+| Distancia a SMA50 | -20,6 % | calculado |
 | Tendencia (precio vs SMA200 y pendiente) | bajista | calculado |
 | Máximo 52 semanas | 38,50 | calculado |
-| Distancia al máximo 52s | -80,4 % | calculado |
+| Distancia al máximo 52s | -79,7 % | calculado |
 | Mínimo 52 semanas | 6,31 | calculado |
-| Distancia al mínimo 52s | +19,3 % | calculado |
-| Posición en el rango 52s (0=mín, 1=máx) | 0,04 | calculado |
-| RSI(14) diario | 41,6 | calculado (Wilder) |
-| RSI(14) semanal | 30,0 | calculado (Wilder) |
-| RSI(14) mensual | 55,1 | calculado |
+| Distancia al mínimo 52s | +23,6 % | calculado |
+| Posición en el rango 52s (0=mín, 1=máx) | 0,05 | calculado |
+| RSI(14) diario | 43,8 | calculado (Wilder) |
+| RSI(14) semanal | 30,5 | calculado (Wilder) |
+| RSI(14) mensual | 55,3 | calculado |
 | Soportes (mínimos 20/60/120/252 sesiones) | 6,31 / 6,31 / 6,31 / 6,31 | calculado |
-| Rentabilidad 1 mes / 6 meses / 1 año | -26,0 % / -63,7 % / -71,5 % | calculado |
-| Volatilidad anualizada (1a) | 93,4 % | calculado |
+| Rentabilidad 1 mes / 6 meses / 1 año | -18,2 % / -63,1 % / -72,6 % | calculado |
+| Volatilidad anualizada (1a) | 93,6 % | calculado |
 | Volumen medio 60 sesiones | 2,3 M | yfinance |
 
 ## 2. Valoración (regla 2)
@@ -103,8 +103,22 @@ No aplica o no se detecta: la empresa tiene beneficio positivo o ingresos signif
 | NuScale Power Corporation (SMR) | 1,17 B | N/D | -3,98x | 0,78x | 0,58x | N/D | 0,0 % | 0,0 % |
 | Oklo Inc. (OKLO) | 3,80 B | N/D | -16,72x | -4,96x | 1,04x | N/D | 0,0 % | 0,0 % |
 | Centrus Energy Corp. (LEU) | 1,58 B | 22,04x | 17,34x | -187,19x | 1,42x | -2,8 % | 16,8 % | 0,0 % |
+| BWX Technologies, Inc. (BWXT) | 12,55 B | 33,64x | 26,27x | 28,16x | 8,84x | 10,4 % | 10,4 % | 78,0 % |
+| Cameco Corporation (CCJ) | 28,52 B | 99,21x | 39,06x | 36,83x | 5,54x | 12,9 % | 11,4 % | 25,0 % |
 | **Nano Nuclear (NNE)** | 406,5 M | N/D | -6,07x | 2,58x | 0,67x | N/D | N/D | 0 % |
 Fuente: Yahoo Finance vía yfinance, misma fecha de descarga. N/D = sin dato.
+
+## 6b. P/S vs margen neto — método Damodaran (lectura de 3 líneas)
+| Empresa | P/S 12m | Margen neto 12m | P/S ÷ margen («PER implícito») |
+|---|---|---|---|
+| NuScale Power Corporation (SMR) | 428,77x | 0,0 % | N/D |
+| Oklo Inc. (OKLO) | 1.236,86x | 0,0 % | N/D |
+| Centrus Energy Corp. (LEU) | 3,48x | 16,8 % | 20,75x |
+| BWX Technologies, Inc. (BWXT) | 3,48x | 10,4 % | 33,47x |
+| Cameco Corporation (CCJ) | 8,20x | 11,4 % | 71,70x |
+| **Nano Nuclear (NNE)** | 338,37x | 0,0 % | N/D |
+Fuente: Yahoo Finance vía yfinance (P/S trailing 12m y margen neto TTM), misma fecha de descarga.
+**Lectura (3 líneas):** N/D — sin beneficio neto positivo en 12 meses: el P/S no se puede leer con el margen (P/S 338,37x, margen neto 12m 0,0 %).
 
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
 - [2026-12-30] Why Is Nano Nuclear Energy Inc. (NNE) Down 26.1% Since Last Earnings Report? - Nasdaq — Nasdaq

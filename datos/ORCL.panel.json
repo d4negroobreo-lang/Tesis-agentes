@@ -1,27 +1,28 @@
 {
  "ticker": "ORCL",
  "secciones": {
-  "1_negocio": "Ingresos 2026: 67,36 B USD (yfinance, 2026-12-30). Ingresos por segmento, materia prima y país: N/D (requiere informe anual SEC). Margen bruto 2026: 65,8 % (yfinance, 2026-12-30); media 5a: N/D. Margen operativo 2026: 33,3 % (yfinance, 2026-12-30); media 5a: N/D. Margen neto 2026: 25,2 % (yfinance, 2026-12-30); media 5a: N/D. ROIC 2026 (estimado): 12,6 % (yfinance, 2026-12-30); media 5a: N/D. Competidoras 2026 (margen operativo / neto): MSFT (47,1 % / 41,2 %), SAP (29,1 % / 20,4 %), CRM (21,5 % / 21,2 %) frente a ORCL (33,3 % / 25,2 %) (yfinance, 2026-12-30).",
-  "2_valoracion": "EV/EBITDA actual: 12,98x vs media 5a aprox. 20,60x (yfinance, 2026-12-30). PER actual: 19,35x vs media 5a aprox. 35,14x (yfinance, 2026-12-30). PER forward: 10,44x (yfinance, 2026-12-30). P/FCF: N/D (yfinance, 2026-12-30). Rentabilidad FCF: -15,1 % (yfinance, 2026-12-30). P/B: 4,67x (yfinance, 2026-12-30). P/NAV: N/D (yfinance, 2026-12-30). Distancia a máximos 52s (-54,4 %) y mínimos (+22,9 %) (yfinance, 2026-12-30). Competidoras PER / EV/EBITDA: MSFT (24,12x / 17,02x), SAP (25,74x / 273,20x), CRM (13,63x / 11,97x) (yfinance, 2026-12-30).",
-  "3_balance_caja": "Deuda neta / EBITDA 2026: 3,83x (yfinance, 2026-12-30); media 5a: N/D. Cobertura de intereses 2026: 5,25x (yfinance, 2026-12-30); media 5a: N/D. Vencimientos de deuda: N/D (requiere notas del informe anual, yfinance, 2026-12-30). Liquidez (current ratio) 2026: 1,12x (yfinance, 2026-12-30). FCF 2026: -23,69 B USD (yfinance, 2026-12-30). Capex 2026: 55,66 B USD (yfinance, 2026-12-30). Dilución interanual 2026: 1,7 % con 2.914,0 M acciones (yfinance, 2026-12-30).",
-  "4_dividendo": "Rentabilidad por dividendo actual: 2,2 % con DPS de 2,500 (yfinance, 2026-12-30). Payout sobre FCF 2026: N/D (yfinance, 2026-12-30). Historial: un recorte detectado en 2013 (0,420 a 0,240), racha actual de 13 años sin recortes (yfinance, 2026-12-30). Retención en origen para residente en España: EE.UU. 15 % con W-8BEN (tabla de tratados IRS/AEAT, verificar caso concreto).",
-  "5_sector_minerias_petroleo": "No aplica. Oracle es una empresa del sector de tecnología y software de infraestructura, no pertenece a minería ni petróleo (yfinance, 2026-12-30).",
-  "6_prebeneficios": "No aplica. La empresa cuenta con ingresos significativos y beneficios netos positivos de 16,98 B USD en 2026 (yfinance, 2026-12-30).",
-  "7_riesgos": "País sede: Estados Unidos; riesgo divisa USD/EUR (yfinance, 2026-12-30). Estado accionista: N/D (yfinance, 2026-12-30). Regulación y litigios: N/D en paquete estándar (yfinance, 2026-12-30). Concentración de clientes: N/D (yfinance, 2026-12-30). Ventas de directivos registradas: múltiples transacciones de venta entre octubre y diciembre de 2026 por parte de officers y directores, incluyendo al CEO (yfinance, 2026-12-30).",
-  "8_tecnico": "Precio de cierre: 113,42 USD (yfinance, 2026-12-30). Media de 200 sesiones (SMA200): 146,72 USD; distancia -22,7 %, tendencia bajista (yfinance, 2026-12-30). RSI semanal: 42,7 (yfinance, 2026-12-30). Soportes en mínimos de 52 semanas: 92,27 USD (yfinance, 2026-12-30).",
-  "9_cartera": "Peso actual en cartera: 5,06 %, dentro del límite máximo del 8 % (cartera.json, 2026-12-30). Solapamiento: tema 'Eléctricas + IA (USA)' acumula 14,50 % entre Oracle (5,06 %), Vistra (4,59 %), IREN (2,94 %) y Nvidia (1,91 %) (cartera.json, 2026-12-30). Valores especulativos en conjunto: 13,38 %, superando el límite máximo recomendado del 12,0 % (cartera.json, 2026-12-30).",
-  "10_noticias": "Noticias recientes destacan la atención de inversores, declaraciones de Michael Burry alertando de riesgos y caídas bursátiles del 39 %, y la subida de la acción por la aprobación de un gasoducto para un centro de datos de OpenAI (Google News RSS / Yahoo Finance, 2026-12-23 y 2026-12-17). Las noticias reflejan un fuerte escrutinio sobre el fuerte incremento de capex para IA.",
-  "tesis_alcista": [
-   "Consenso de analistas en 'strong_buy' con un precio objetivo de 204,25 USD (yfinance, 2026-12-30).",
-   "Crecimiento sólido de ingresos hasta 67,36 B USD y margen neto del 25,2 % en 2026 (yfinance, 2026-12-30).",
-   "Valoración actual atractiva frente a su media histórica, con un PER forward de 10,44x (yfinance, 2026-12-30).",
-   "Impulso estratégico en centros de datos para IA, respaldado por la reciente aprobación de gasoductos para OpenAI (Google News RSS, 2026-12-17)."
-  ],
-  "datos_que_faltan": [
-   "Vencimientos detallados de la deuda y desglose por tramos (yfinance, 2026-12-30).",
-   "Desglose de ingresos por segmento de negocio y distribución geográfica (yfinance, 2026-12-30).",
-   "Detalle completo de litigios pendientes y riesgos regulatorios específicos (yfinance, 2026-12-30).",
-   "Importes exactos en dólares de las transacciones de venta de directivos registradas (yfinance, 2026-12-30)."
-  ]
- }
+  "1_negocio": "- Ingresos por segmento, materia prima y país: N/D (yfinance, 2026-12-31); habría que buscarlo en el informe anual 10-K de la SEC.\n- Margen bruto (2026): 65,8 %, operativo: 33,3 %, neto: 25,2% (yfinance, 2026-12-31).\n- ROIC estimado (2026): 12,6%, frente a su media de 5 años de N/D (yfinance, 2026-12-31).\n- Comparación competidoras (Microsoft, SAP, Salesforce): margen operativo de ORCL (33,3%) supera a Salesforce (21,5%) y SAP (29,1%), pero queda por debajo de Microsoft (47,1%) (yfinance, 2026-12-31).",
+  "2_valoracion": "- EV/EBITDA actual: 12,98x frente a media 5 años de 20,60x (-37%) (yfinance, 2026-12-31).\n- PER actual: 19,35x frente a media 5 años de 35,14x (-45%); PER forward: 10,44x (yfinance, 2026-12-31).\n- P/FCF: N/D; FCF yield: -15,1%; P/B: 4,67x; P/NAV: N/D (yfinance, 2026-12-31).\n- Distancia a máximos de 52 semanas (-53,6%) y mínimos (+24,9%), cotizando a 115,26 USD (yfinance, 2026-12-29).\n- Frente a competidoras (Microsoft 24,12x PER, SAP 25,74x, Salesforce 13,63x), ORCL muestra múltiplos moderados (yfinance, 2026-12-31).",
+  "3_balance_caja": "- Deuda neta / EBITDA: 3,83x en 2026 (frente a 4,04x en 2023) (yfinance, 2026-12-31).\n- Cobertura de intereses (EBIT/int.): 5,25x en 2026, mejorando desde 3,60x en 2023 (yfinance, 2026-12-31).\n- Vencimientos de deuda: N/D (yfinance, 2026-12-31); habría que buscar el desglose en las notas de la SEC.\n- Liquidez (current ratio): 1,12x en 2026 (yfinance, 2026-12-31).\n- FCF 2026: -23,69 B debido a un capex disparado de 55,66 B (yfinance, 2026-12-31).\n- Dilución: número de acciones crece de 2.766 M (2023) a 2.914 M (2026), con una tasa interanual del 1,7% (yfinance, 2026-12-31).",
+  "4_dividendo": "- Paga dividendo: SÍ, con un DPS de 2,500 USD y rentabilidad actual del 2,2% (yfinance, 2026-12-31).\n- Payout sobre beneficio último año: -34,1%; payout sobre FCF: N/D por FCF negativo (yfinance, 2026-12-31).\n- Historial: 18 años pagando, con un recorte histórico detectado en 2013 (0,420 a 0,240) y 13 años de racha sin recortes (yfinance, 2026-12-31).\n- Retención en origen para residente en España: 15% con formulario W-8BEN (Convenio EE.UU.-España) (IRS/AEAT, 2026-12-31).",
+  "5_sector_minerias_petroleo": "No aplica. Oracle Corporation es una empresa tecnológica de software e infraestructura, no pertenece al sector de minería ni petróleo (yfinance, 2026-12-31).",
+  "6_prebeneficios": "No aplica. La empresa cuenta con ingresos significativos de 67,36 B USD y beneficio neto positivo de 16,98 B USD en 2026 (yfinance, 2026-12-31).",
+  "7_riesgos": "- País sede: Estados Unidos (yfinance, 2026-12-31); riesgo regulatorio tecnológico y de IA al alza.\n- Concentración de clientes y litigios: N/D (yfinance, 2026-12-31); requiere revisión detallada del informe anual 10-K.\n- Ventas de directivos registradas recientemente: múltiples transacciones de venta en octubre, noviembre y diciembre de 2026 por parte de officers y directores (SEC EDGAR, 2026-12-31).",
+  "8_tecnico": "- Precio de cierre: 115,26 USD (yfinance, 2026-12-29).\n- Media de 200 sesiones (SMA200): 146,92 USD; distancia del -21,6%, con tendencia bajista (calculado, 2026-12-31).\n- RSI semanal en 43,3 y RSI diario en 52,3 (calculado, 2026-12-31).\n- Soportes clave en los mínimos de 52 semanas situados en 92,27 USD (calculado, 2026-12-31).",
+  "9_cartera": "- Peso actual en cartera: 5.06 %, cumpliendo el límite máximo de 8.0 % por valor (cartera.json, 2026-12-31).\n- Solapamiento temático: El tema 'Eléctricas + IA (USA)' acumula un 14.50 %, superando el límite conjunto recomendado del 12.0% para especulativas/temáticas (cartera.json, 2026-12-31).\n- Posiciones solapadas: Vistra (4.59 %), IREN (2.94 %), Nvidia (1.91 %) (cartera.json, 2026-12-31).",
+  "10_noticias": "- Michael Burry advierte que Oracle podría fracasar tras caer un 39% y califica una decisión de 'catastróficamente estúpida' (Yahoo Finance, 2026-12-23).\n- Las acciones suben puntualmente por la aprobación de un gasoducto para centro de datos de OpenAI (Yahoo Finance, 2026-12-17).\n- Analistas mantienen objetivo medio de 204,25 USD con recomendación de compra fuerte (yfinance, 2026-12-31).",
+  "11_damodaran": "- P/S 12m de 4,58x ÷ margen neto 12m de 22,8% = múltiplo implícito de 20,07x (yfinance, 2026-12-31).\n- Mediana de los 5 comparables del sector: 24,06x (rango 10,77x–58,20x) (yfinance, 2026-12-31).\n- Veredicto obligatorio: EN SU PRECIO (yfinance, 2026-12-31)."
+ },
+ "tesis_alcista": [
+  "Crecimiento sólido de ingresos hasta 67,36 B USD y margen operativo del 33,3% en 2026 (yfinance, 2026-12-31).",
+  "Valoración atractiva con un EV/EBITDA de 12,98x, un 37% por debajo de su media histórica de 5 años (yfinance, 2026-12-31).",
+  "Catalizadores ligados a la inteligencia artificial y centros de datos, respaldados por acuerdos como el gasoducto para OpenAI (Yahoo Finance, 2026-12-17).",
+  "Consenso de analistas alcista con precio objetivo medio de 204,25 USD y recomendación de compra fuerte (yfinance, 2026-12-31)."
+ ],
+ "datos_que_faltan": [
+  "Desglose detallado de ingresos por segmento geográfico y de producto (informe 10-K).",
+  "Calendario exacto y vencimientos específicos de la deuda total de 156,19 B USD (notas de la SEC).",
+  "Flujo de caja libre normalizado descontando el capex masivo de expansión en IA de 2026 (55,66 B USD).",
+  "Detalle de litigios pendientes y concentración de clientes en la división de nube."
+ ]
 }

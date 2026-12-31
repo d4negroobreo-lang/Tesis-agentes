@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · Vistra (VST)
-Generado: 2026-12-31 00:35 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2026-12-31 01:07 UTC · Precio de cierre: 2026-12-29 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -20,23 +20,23 @@ Generado: 2026-12-31 00:35 UTC · Precio de cierre: 2026-12-30 · Fuente mercado
 ## 1. Precio y técnico (regla 8)
 | Métrica | Valor | Fuente / nota |
 |---|---|---|
-| Precio último cierre | 142,48 | yfinance (2026-12-30) |
-| Media 200 sesiones (SMA200) | 146,80 | calculado sobre cierres diarios 5a |
-| Distancia a SMA200 | -2,9 % | calculado |
-| Media 50 sesiones (SMA50) | 134,02 | calculado |
-| Distancia a SMA50 | +6,3 % | calculado |
+| Precio último cierre | 146,81 | yfinance (2026-12-29) |
+| Media 200 sesiones (SMA200) | 146,89 | calculado sobre cierres diarios 5a |
+| Distancia a SMA200 | -0,1 % | calculado |
+| Media 50 sesiones (SMA50) | 134,16 | calculado |
+| Distancia a SMA50 | +9,4 % | calculado |
 | Tendencia (precio vs SMA200 y pendiente) | bajista | calculado |
 | Máximo 52 semanas | 181,48 | calculado |
-| Distancia al máximo 52s | -21,5 % | calculado |
+| Distancia al máximo 52s | -19,1 % | calculado |
 | Mínimo 52 semanas | 110,72 | calculado |
-| Distancia al mínimo 52s | +28,7 % | calculado |
-| Posición en el rango 52s (0=mín, 1=máx) | 0,45 | calculado |
-| RSI(14) diario | 56,0 | calculado (Wilder) |
-| RSI(14) semanal | 50,6 | calculado (Wilder) |
-| RSI(14) mensual | 51,1 | calculado |
+| Distancia al mínimo 52s | +32,6 % | calculado |
+| Posición en el rango 52s (0=mín, 1=máx) | 0,51 | calculado |
+| RSI(14) diario | 62,1 | calculado (Wilder) |
+| RSI(14) semanal | 52,5 | calculado (Wilder) |
+| RSI(14) mensual | 52,4 | calculado |
 | Soportes (mínimos 20/60/120/252 sesiones) | 123,05 / 110,72 / 110,72 / 110,72 | calculado |
-| Rentabilidad 1 mes / 6 meses / 1 año | +12,5 % / -6,7 % / -11,4 % | calculado |
-| Volatilidad anualizada (1a) | 53,8 % | calculado |
+| Rentabilidad 1 mes / 6 meses / 1 año | +19,9 % / -7,2 % / -8,6 % | calculado |
+| Volatilidad anualizada (1a) | 53,7 % | calculado |
 | Volumen medio 60 sesiones | 6,0 M | yfinance |
 
 ## 2. Valoración (regla 2)
@@ -112,17 +112,34 @@ No aplica o no se detecta: la empresa tiene beneficio positivo o ingresos signif
 |---|---|---|---|---|---|---|---|---|
 | Constellation Energy Corpora (CEG) | 95,28 B | 21,78x | 20,25x | 12,49x | 2,91x | 17,9 % | 12,8 % | 61,0 % |
 | NRG Energy, Inc. (NRG) | 22,42 B | 18,66x | 11,37x | 11,21x | 4,85x | 7,9 % | 3,6 % | 1,8 % |
-| Talen Energy Corporation (TLN) | 19,01 B | N/D | 13,58x | 42,45x | 13,09x | 3,3 % | -5,7 % | 0,0 % |
+| Talen Energy Corporation (TLN) | 19,01 B | N/D | 13,58x | 41,94x | 13,09x | 3,3 % | -5,7 % | 0,0 % |
+| American Electric Power Comp (AEP) | 67,99 B | 20,40x | 18,06x | 13,08x | 2,07x | 24,3 % | 14,2 % | 3,1 % |
+| Entergy Corporation (ETR) | 50,44 B | 24,16x | 20,65x | 13,75x | 2,55x | 25,0 % | 14,6 % | 2,5 % |
 | **Vistra (VST)** | 48,36 B | 19,25x | 14,49x | 8,90x | 12,45x | 12,0 % | 4,2 % | 0,8 % |
 Fuente: Yahoo Finance vía yfinance, misma fecha de descarga. N/D = sin dato.
 
+## 6b. P/S vs margen neto — método Damodaran (lectura de 3 líneas)
+| Empresa | P/S 12m | Margen neto 12m | P/S ÷ margen («PER implícito») |
+|---|---|---|---|
+| Constellation Energy Corpo (CEG) | 2,78x | 12,8 % | 21,80x |
+| NRG Energy, Inc. (NRG) | 0,64x | 3,6 % | 17,82x |
+| Talen Energy Corporation (TLN) | 4,24x | -5,7 % | N/D |
+| American Electric Power Co (AEP) | 2,88x | 14,2 % | 20,26x |
+| Entergy Corporation (ETR) | 3,59x | 14,6 % | 24,68x |
+| **Vistra (VST)** | 2,35x | 13,1 % | 17,86x |
+Fuente: Yahoo Finance vía yfinance (P/S trailing 12m y margen neto TTM), misma fecha de descarga.
+**Lectura Damodaran (3 líneas):**
+1) P/S 12m 2,35x ÷ margen neto 12m 13,1 % = 17,86x de múltiplo implícito (P/S ÷ margen).
+2) Mediana de 4 comparables del sector: 21,03x (rango 17,82x–24,68x de P/S ÷ margen).
+3) El múltiplo implícito está -15 % frente a la mediana → **EN SU PRECIO** (Damodaran: el P/S solo se lee junto al margen; sin ajustar por crecimiento).
+
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
-- [2026-12-30] Vistra (VST) Stock Looks Reasonable After Fresh Nuclear Power Deals - Yahoo Finance — Yahoo Finance
+- [2026-12-30] ¿Qué hay detrás del último retroceso del 3,2% de las acciones de Vistra? - Traders Union — Traders Union
+- [2026-12-30] Vistra Energy Corp. (VST) latest stock news and headlines - Yahoo Finance UK — Yahoo Finance UK
+- [2026-12-30] GE Vernova vs. Vistra: Which Power Stock Should You Buy for 2027? - Yahoo Finance — Yahoo Finance
 - [2026-12-30] GE Vernova vs. Vistra: Which Power Stock Should You Buy for 2027? - The Motley Fool — The Motley Fool
 - [2026-12-28] Resumen semanal: Vistra firma un acuerdo de suministro eléctrico a 20 años con Amazon y se suma al estudio de reactores de X-energy - TradingView — TradingView
 - [2026-12-28] Resumen semanal: X-Energy firma un acuerdo con Vistra para un proyecto de reactores y sus ingresos e ingresos por subvenciones aumentan un 118% - TradingView — TradingView
-- [2026-12-28] Bloom Energy vs. Vistra: Which Energy Stock Is a Better Buy for 2027? - The Motley Fool — The Motley Fool
-- [2026-12-27] Vistra Corp. (VST) Stock Forecast & Price Prediction 2026–2030 - CoinCodex — CoinCodex
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)
 - 2026-12-21 · Sale at price 150.00 per share. · 200,00 acc · 30,0 k $ · General Counsel

@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · Chainlink (LINK-USD)
-Generado: 2026-12-31 00:39 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2026-12-31 01:11 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -20,30 +20,30 @@ Generado: 2026-12-31 00:39 UTC · Precio de cierre: 2026-12-31 · Fuente mercado
 ## 1. Precio y técnico (regla 8)
 | Métrica | Valor | Fuente / nota |
 |---|---|---|
-| Precio último cierre | 7,74 | yfinance (2026-12-31) |
+| Precio último cierre | 7,90 | yfinance (2026-12-31) |
 | Media 200 sesiones (SMA200) | 9,86 | calculado sobre cierres diarios 5a |
-| Distancia a SMA200 | -21,5 % | calculado |
+| Distancia a SMA200 | -19,8 % | calculado |
 | Media 50 sesiones (SMA50) | 8,25 | calculado |
-| Distancia a SMA50 | -6,2 % | calculado |
+| Distancia a SMA50 | -4,2 % | calculado |
 | Tendencia (precio vs SMA200 y pendiente) | bajista | calculado |
 | Máximo 52 semanas | 15,74 | calculado |
-| Distancia al máximo 52s | -50,8 % | calculado |
+| Distancia al máximo 52s | -49,8 % | calculado |
 | Mínimo 52 semanas | 6,71 | calculado |
-| Distancia al mínimo 52s | +15,3 % | calculado |
-| Posición en el rango 52s (0=mín, 1=máx) | 0,11 | calculado |
-| RSI(14) diario | 47,9 | calculado (Wilder) |
-| RSI(14) semanal | 38,6 | calculado (Wilder) |
-| RSI(14) mensual | 41,9 | calculado |
+| Distancia al mínimo 52s | +17,7 % | calculado |
+| Posición en el rango 52s (0=mín, 1=máx) | 0,13 | calculado |
+| RSI(14) diario | 50,8 | calculado (Wilder) |
+| RSI(14) semanal | 39,3 | calculado (Wilder) |
+| RSI(14) mensual | 42,1 | calculado |
 | Soportes (mínimos 20/60/120/252 sesiones) | 6,71 / 6,71 / 6,71 / 6,71 | calculado |
-| Rentabilidad 1 mes / 6 meses / 1 año | +2,4 % / -33,4 % / -16,8 % | calculado |
-| Volatilidad anualizada (1a) | 52,5 % | calculado |
-| Volumen medio 60 sesiones | 254,0 M | yfinance |
+| Rentabilidad 1 mes / 6 meses / 1 año | +4,5 % / -32,0 % / -15,0 % | calculado |
+| Volatilidad anualizada (1a) | 52,7 % | calculado |
+| Volumen medio 60 sesiones | 254,1 M | yfinance |
 
 ## 2. Valoración (regla 2)
 | Métrica | Actual | Fuente |
 |---|---|---|
-| Capitalización (market cap) | 6,03 B | yfinance |
-| Valor empresa (EV) | 6,03 B | yfinance / calculado |
+| Capitalización (market cap) | 6,15 B | yfinance |
+| Valor empresa (EV) | 6,15 B | yfinance / calculado |
 | PER trailing (últimos 12m) | N/D | yfinance |
 | PER forward (estimado analistas) | N/D | yfinance |
 | EV/EBITDA | N/D | yfinance / calculado |
@@ -76,6 +76,9 @@ No aplica o no se detecta: la empresa tiene beneficio positivo o ingresos signif
 
 ## 6. Comparables (3 competidoras) — regla: comparar con 3 competidoras
 Sin comparables asignados (ETF, cripto o empresa sin pares claros). N/D.
+
+## 6b. P/S vs margen neto — método Damodaran (lectura de 3 líneas)
+**Lectura (3 líneas):** N/D — sin beneficio neto positivo en 12 meses: el P/S no se puede leer con el margen (P/S N/D, margen neto 12m N/D).
 
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
 - [2026-12-30] Chainlink price today, LINK to USD live price, marketcap and chart - CoinMarketCap — CoinMarketCap

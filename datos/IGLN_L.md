@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · Oro físico (ETC iShares) (IGLN.L)
-Generado: 2026-12-31 00:33 UTC · Precio de cierre: 2026-12-29 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2026-12-31 01:03 UTC · Precio de cierre: 2026-12-29 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -77,13 +77,16 @@ No aplica o no se detecta: la empresa tiene beneficio positivo o ingresos signif
 ## 6. Comparables (3 competidoras) — regla: comparar con 3 competidoras
 Sin comparables asignados (ETF, cripto o empresa sin pares claros). N/D.
 
+## 6b. P/S vs margen neto — método Damodaran (lectura de 3 líneas)
+**Lectura (3 líneas):** N/D — sin beneficio neto positivo en 12 meses: el P/S no se puede leer con el margen (P/S N/D, margen neto 12m N/D).
+
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
 - [2026-12-30] Daily Trading Flash: 10 most-traded shares 30 December 2026 - Interactive Investor — Interactive Investor
 - [2026-12-28] 1 golden ETF I’m buying for my Stocks and Shares ISA in 2027 - Yahoo Finance UK — Yahoo Finance UK
 - [2026-12-28] UBS Bloomberg Commodity CMCI SF UCITS ETF (Acc) EUR-Hedged | IE00BYYLVJ24 | A2DQ70 - extraETF — extraETF
-- [2026-12-25] WisdomTree Enhanced Commodity Carry (Acc) EUR-Hedged | XS3246967098 | A4AQY3 - extraETF — extraETF
-- [2026-12-24] Vanguard FTSE All-World UCITS ETF USD Accumulation (VWRP.L) Stock Price, News, Quote & History - Yahoo! Finance Canada — Yahoo! Finance Canada
-- [2026-12-23] The most popular funds of 2026 - MoneyWeek — MoneyWeek
+- [2026-12-27] Cómo invertir en oro en 2027: 5 formas, costes y dónde comprarlo desde España - Rankia — Rankia
+- [2026-12-25] Mejores Brókers para Invertir en Materias Primas desde España (2026) - Rankia — Rankia
+- [2026-12-25] Mejores ETFs de materias primas 2026 para invertir - Rankia — Rankia
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)
 N/D (sin transacciones recientes de directivos en Yahoo Finance)

@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · REMX (ETF tierras raras) (REMX)
-Generado: 2026-12-31 00:38 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2026-12-31 01:10 UTC · Precio de cierre: 2026-12-29 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -20,23 +20,23 @@ Generado: 2026-12-31 00:38 UTC · Precio de cierre: 2026-12-30 · Fuente mercado
 ## 1. Precio y técnico (regla 8)
 | Métrica | Valor | Fuente / nota |
 |---|---|---|
-| Precio último cierre | 47,24 | yfinance (2026-12-30) |
-| Media 200 sesiones (SMA200) | 72,75 | calculado sobre cierres diarios 5a |
+| Precio último cierre | 47,34 | yfinance (2026-12-29) |
+| Media 200 sesiones (SMA200) | 72,96 | calculado sobre cierres diarios 5a |
 | Distancia a SMA200 | -35,1 % | calculado |
-| Media 50 sesiones (SMA50) | 47,24 | calculado |
+| Media 50 sesiones (SMA50) | 47,34 | calculado |
 | Distancia a SMA50 | +0,0 % | calculado |
 | Tendencia (precio vs SMA200 y pendiente) | bajista | calculado |
 | Máximo 52 semanas | 109,09 | calculado |
-| Distancia al máximo 52s | -56,7 % | calculado |
+| Distancia al máximo 52s | -56,6 % | calculado |
 | Mínimo 52 semanas | 40,52 | calculado |
-| Distancia al mínimo 52s | +16,6 % | calculado |
+| Distancia al mínimo 52s | +16,8 % | calculado |
 | Posición en el rango 52s (0=mín, 1=máx) | 0,10 | calculado |
-| RSI(14) diario | 54,0 | calculado (Wilder) |
-| RSI(14) semanal | 35,7 | calculado (Wilder) |
-| RSI(14) mensual | 41,2 | calculado |
+| RSI(14) diario | 54,6 | calculado (Wilder) |
+| RSI(14) semanal | 35,9 | calculado (Wilder) |
+| RSI(14) mensual | 41,3 | calculado |
 | Soportes (mínimos 20/60/120/252 sesiones) | 42,92 / 40,52 / 40,52 / 40,52 | calculado |
-| Rentabilidad 1 mes / 6 meses / 1 año | +5,2 % / -44,9 % / -34,7 % | calculado |
-| Volatilidad anualizada (1a) | 47,3 % | calculado |
+| Rentabilidad 1 mes / 6 meses / 1 año | +6,6 % / -45,3 % / -36,9 % | calculado |
+| Volatilidad anualizada (1a) | 47,5 % | calculado |
 | Volumen medio 60 sesiones | 988,9 k | yfinance |
 
 ## 2. Valoración (regla 2)
@@ -87,13 +87,16 @@ No aplica o no se detecta: la empresa tiene beneficio positivo o ingresos signif
 ## 6. Comparables (3 competidoras) — regla: comparar con 3 competidoras
 Sin comparables asignados (ETF, cripto o empresa sin pares claros). N/D.
 
+## 6b. P/S vs margen neto — método Damodaran (lectura de 3 líneas)
+**Lectura (3 líneas):** N/D — sin beneficio neto positivo en 12 meses: el P/S no se puede leer con el margen (P/S N/D, margen neto 12m N/D).
+
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
-- [2026-12-30] Ingresos netos de VanEck Rare Earth and Strategic Metals ETF Shs Cert Deposito Arg Repr 0.076923 - TradingView — TradingView
 - [2026-12-30] Basic earnings per share (basic EPS) of VanEck Rare Earth and Strategic Metals ETF Shs Cert Deposito Arg Repr 0.076923 Shs – BCBA:REMX - TradingView — TradingView
+- [2026-12-30] VanEck Rare Earth and Strategic Metals ETF Shs Cert Deposito Arg Repr 0.076923 Shs Dividends – BCBA:REMX - TradingView — TradingView
 - [2026-12-29] Por qué invertir en nuestro fondo cotizado en bolsa (ETF) de tierras raras - VanEck — VanEck
 - [2026-12-29] Critical Metals is up 19.4% as rare earth stocks rally - Opening Bell Daily — Opening Bell Daily
 - [2026-12-27] Lista de participaciones ETF de REMX, AMEX:REMX - TradingView — TradingView
-- [2026-12-24] Rare Earth ETFs Likely to Remain Resilient Despite U.S. Chip Restrictions - TradingView — TradingView
+- [2026-12-27] REMX Top Holdings List & Exposure (VanEck Rare Earth and Strategic Metals ETF) - MarketBeat — MarketBeat
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)
 N/D (sin transacciones recientes de directivos en Yahoo Finance)

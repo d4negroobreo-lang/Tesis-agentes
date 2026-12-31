@@ -1,35 +1,35 @@
 {
  "red_team": [
   {
-   "ataque": "Desaceleración de la demanda y cancelaciones en distribuidores",
-   "evidencia": "Yahoo Finance (2026-12-30) reporta que las acciones caen un 25% en 2026 y los distribuidores están registrando cancelaciones de pedidos."
+   "ataque": "Desaceleración de la demanda y cancelaciones de distribuidores reportadas recientemente.",
+   "evidencia": "Nvidia Stock Is Still Down 25% in 2026, and Now Its Distributors Are Seeing Cancellations (Yahoo Finance, 2026-12-30)."
   },
   {
-   "ataque": "Riesgo geopolítico y restricciones en China",
-   "evidencia": "Invezz y Nasdaq (2026-12-30) señalan los problemas de Nvidia en China y las restricciones a la venta de sus mejores chips de IA."
+   "ataque": "Riesgo geopolítico severo con restricciones y prohibiciones de venta de chips de IA avanzados en China.",
+   "evidencia": "Prediction: Here's Where Nvidia Stock Will Be at the End of 2028 If Its Best AI Chips Stay Off-Limits to China (Nasdaq, 2026-12-30)."
   },
   {
-   "ataque": "Concentración de riesgo en el sector tecnológico y de energía",
-   "evidencia": "cartera.json (2026-12-30) muestra que el tema 'Eléctricas + IA (USA)' ya acumula un 14,50 % en la cartera, superando los límites conjuntos prudenciales."
+   "ataque": "Tendencia técnica bajista profunda con el precio cotizando un 28,9 % por debajo de su media móvil de 200 sesiones.",
+   "evidencia": "Media 200 sesiones (SMA200): 197,16 frente a cierre de 140,11 (yfinance, 2026-12-29)."
   },
   {
-   "ataque": "Tendencia técnica bajista pronunciada y distancia a medias móviles",
-   "evidencia": "yfinance (2026-12-30) sitúa el precio de cierre en 136,67 USD, un -30,6 % por debajo de la SMA200 (196,93 USD) con tendencia bajista."
+   "ataque": "Presión competitiva y de clientes clave como Amazon subiendo los precios de sus chips frente a los propios.",
+   "evidencia": "Amazon sube el precio de los chips de Nvidia, pero no el de los suyos (Investing.com España, 2026-12-30)."
   }
  ],
  "veredicto_tras_ataque": "herida",
  "sentencia": "ESPERAR",
  "precio_entrada": {
-  "rango": "110,00 - 120,00 USD",
-  "metodo": "Descuento sobre el mínimo de 52 semanas (118,25 USD) y búsqueda de soporte técnico sólido.",
-  "margen_seguridad": "Bajo las condiciones actuales de tendencia bajista y cancelaciones en distribuidores, se exige un precio más cercano al suelo técnico para absorber el riesgo regulatorio."
+  "rango": "118,25 USD - 125,00 USD",
+  "metodo": "Soporte clave de mínimos de 52 semanas y margen adicional de seguridad ante la tendencia bajista actual.",
+  "margen_seguridad": "Alto respecto al PER forward de 8,21x, pero condicionado por la volatilidad técnica y riesgo regulatorio en China."
  },
  "tres_argumentos_en_contra": [
-  "1) Cancelaciones reportadas en la cadena de distribución que amenazan la sostenibilidad de los márgenes récord actuales (Yahoo Finance, 2026-12-30).",
-  "2) Restricciones geopolíticas severas para exportar chips avanzados a China, limitando su mercado direccionable (Nasdaq, 2026-12-30).",
-  "3) Alta sobreexposición temática en la cartera actual dentro del clúster de IA y energía, que alcanza el 14,50 % (cartera.json, 2026-12-30)."
+  "1) Las noticias recientes confirman cancelaciones en distribuidores y problemas crecientes de acceso al mercado chino (Yahoo Finance / Nasdaq, 2026-12-30).",
+  "2) La tendencia técnica es claramente bajista, con el valor un -28,9 % por debajo de su SMA200 y una caída interanual del -26,2 % (yfinance, 2026-12-29).",
+  "3) Gran concentración de riesgo geopolítico y dependencia de la demanda de hiperescaladores que empiezan a diseñar chips alternativos (Investing.com España, 2026-12-30)."
  ],
- "hecho_que_invalida_la_tesis": "Si los ingresos trimestrales interanuales muestran una contracción superior al 10 % o el margen bruto desciende por debajo del 65 % en un informe oficial 10-K.",
- "que_cambiaria_el_veredicto": "Una estabilización de la tendencia técnica por encima de la SMA50 (162,44 USD) junto a la resolución de las restricciones comerciales en China.",
+ "hecho_que_invalida_la_tesis": "Si los ingresos trimestrales interanuales muestran un crecimiento negativo o los márgenes netos caen por debajo del 40 % en los próximos resultados publicados.",
+ "que_cambiaria_le_veredicto": "Un cambio de tendencia alcista que recupere la media móvil de 200 sesiones (197,16 USD) acompañado de una resolución favorable de las restricciones comerciales en China. Confianza: media.",
  "confianza": "media"
 }

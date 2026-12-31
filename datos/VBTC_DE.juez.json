@@ -1,35 +1,35 @@
 {
  "red_team": [
   {
-   "ataque": "Riesgo de contraparte y emisor del ETN frente a la autocustodia directa.",
-   "evidencia": "Posible riesgo de contraparte del emisor del ETN y del custodio (paquete, 2026-12-31)."
+   "ataque": "Inexistencia de datos financieros y contables tradicionales en el paquete de datos para auditar el activo.",
+   "evidencia": "Estados financieros completos, incluyendo cuenta de resultados y balance a 5 años: N/D (yfinance, 2026-12-31)."
   },
   {
-   "ataque": "Falta absoluta de transparencia en comisiones (TER) y costes ocultos en el paquete de datos.",
-   "evidencia": "Comisiones totales de gestión (TER) aplicadas por el emisor del ETN: N/D (yfinance, 2026-12-31)."
+   "ataque": "Tendencia técnica netamente bajista, cotizando muy por debajo de sus medias móviles de referencia.",
+   "evidencia": "Tendencia general bajista con precio de cierre a -26,7% de la SMA200 y -22,1% de la SMA50 (calculado, 2026-12-29)."
   },
   {
-   "ataque": "Tendencia técnica bajista profunda, cotizando un 26,7 % por debajo de su SMA200.",
-   "evidencia": "Media 200 sesiones (SMA200) es 32,32 frente al precio de cierre de 23,70 EUR (calculado, 2026-12-31)."
+   "ataque": "Alta volatilidad anualizada que incrementa significativamente el riesgo de la posición en cartera.",
+   "evidencia": "Volatilidad anualizada (1a): 44,8% (calculado, 2026-12-29)."
   },
   {
-   "ataque": "Violación del límite de conjunto para activos especulativos en la cartera actual.",
-   "evidencia": "El conjunto de posiciones especulativas alcanza el 13.38 %, superando el límite máximo conjunto establecido de 12.0 % (cartera.json, 2026-12-31)."
+   "ataque": "Incertidumbre regulatoria y dependencia estricta del marco normativo europeo para criptoactivos.",
+   "evidencia": "Activo sujeto al marco regulatorio de criptoactivos en Europa (yfinance, 2026-12-31)."
   }
  ],
  "veredicto_tras_ataque": "herida",
- "sentencia": "DESCARTRAR",
+ "sentencia": "ESPERAR",
  "precio_entrada": {
-  "rango": "no entrar",
-  "metodo": "La cartera incumple el límite conjunto de activos especulativos (13,38% vs 12% máx).",
-  "margen_seguridad": "N/D por incumplimiento de reglas de cartera."
+  "rango": "20,00 - 21,50 EUR",
+  "metodo": "Soporte técnico situado en el mínimo de las últimas 252 sesiones de 20,89 EUR con un margen de seguridad del 5%",
+  "margen_seguridad": "Proximo al soporte anual de 20,89 EUR (calculado, 2026-12-29)"
  },
  "tres_argumentos_en_contra": [
-  "1) El bucket especulativo de la cartera ya supera el límite máximo permitido del 12.0 % situándose en el 13.38 % (cartera.json, 2026-12-31).",
-  "2) El activo se encuentra en clara tendencia bajista cotizando un -46,5 % por debajo de su máximo de 52 semanas (calculado, 2026-12-31).",
-  "3) Ausencia total de datos financieros corporativos y de comisiones de gestión (TER) en el paquete de datos (yfinance, 2026-12-31)."
+  "1) La tendencia técnica es claramente bajista, situándose el precio un -26,7% por debajo de la SMA200 (calculado, 2026-12-29).",
+  "2) La volatilidad anualizada del activo es muy elevada, alcanzando el 44,8% (calculado, 2026-12-29).",
+  "3) Ausencia total de estados financieros tradicionales, múltiplos históricos y comparables en el paquete de datos (yfinance, 2026-12-31)."
  ],
- "hecho_que_invalida_la_tesis": "Si el peso conjunto de activos especulativos en cartera se mantiene por encima del 12,0 % (cartera.json, 2026-12-31).",
- "que_cambiaria_el_veredicto": "Reducir otros activos especulativos de la cartera para liberar espacio y confirmar comisiones TER bajas en el folleto oficial.",
- "confianza": "alta"
+ "hecho_que_invalida_la_tesis": "Si el precio perfora de forma consistente el soporte de 20,89 EUR marcando nuevos mínimos anuales (calculado, 2026-12-29).",
+ "que_cambiaria_el_veredicto": "Un cambio de tendencia a alcista confirmado superando la SMA200 de 32,32 EUR junto con una estabilización del RSI semanal (calculado, 2026-12-29).",
+ "confianza": "baja"
 }

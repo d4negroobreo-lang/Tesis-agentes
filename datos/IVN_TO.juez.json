@@ -1,39 +1,43 @@
 {
  "red_team": [
   {
-   "ataque": "Valoración desorbitada por EV/EBITDA y flujo de caja libre perpetuamente negativo.",
-   "evidencia": "EV/EBITDA de 86,17x actual frente a media de 5a de 50,32x (yfinance, 2026-12-30) y FCF negativo de -469,3 M en 2025 (yfinance, 2025)."
+   "ataque": "Valoración excesiva e incompatible con los comparables",
+   "evidencia": "EV/EBITDA de 86,17x frente a la mediana sectorial de competidoras como Freeport (9,08x) y BHP (6,81x) (yfinance, 2026-12-30)."
   },
   {
-   "ataque": "Destrucción de valor operativo y margen operativo profundamente negativo comparado con sus pares.",
-   "evidencia": "Margen operativo de -21,2 % en 2025, muy inferior a Freeport (28,6 %) o Southern Copper (58,6 %) (yfinance, 2026-12-30)."
+   "ataque": "Destrucción continua de caja libre operativa",
+   "evidencia": "FCF negativo de -469,3 M USD en 2025 debido a un fuerte capex de 341,8 M USD y flujo operativo negativo (-127,5 M USD) (yfinance, 2026-12-30)."
   },
   {
-   "ataque": "Dilución constante del accionista mediante emisión de nuevas acciones.",
-   "evidencia": "El número de acciones pasó de 1.228,1 M en 2022 a 1.379,8 M en 2025, con una dilución interanual de 4,2 % en 2025 (yfinance, 2025)."
+   "ataque": "Aumento del apalancamiento y deterioro del margen operativo",
+   "evidencia": "Deuda neta / EBITDA sube a 1,69x en 2025 (desde 0,69x en 2024) y margen operativo en negativo (-21,2 %) (yfinance, 2026-12-30)."
   },
   {
-   "ataque": "Fuerte incremento del endeudamiento neto y presión sobre el balance.",
-   "evidencia": "Deuda neta / EBITDA subió a 1,69x en 2025 desde 0,45x en 2022, con deuda total alcanzando 1,27 B (yfinance, 2025)."
+   "ataque": "Dilución constante del accionista",
+   "evidencia": "El número de acciones pasó de 1.324,5 M en 2024 a 1.379,8 M en 2025, un incremento del 4,2 % interanual (yfinance, 2026-12-30)."
   },
   {
-   "ataque": "Riesgo extremo de concentración de exposición al cobre y sobreexposición en cartera.",
-   "evidencia": "El solapamiento por el tema 'Cobre' ya acumula un 15,11 % en cartera con otras posiciones (cartera.json, 2026-12-31)."
+   "ataque": "Tendencia técnica bajista severa y sobreventa profunda",
+   "evidencia": "Cotización a 5,97 CAD, un -43,0 % por debajo de su SMA200 y con un RSI semanal de 27,8 (calculado, 2026-12-30)."
+  },
+  {
+   "ataque": "Método Damodaran indica sobrevaloración extrema",
+   "evidencia": "P/S dividido por margen neto arroja un múltiplo implícito de 54,91x, un +193 % frente a la mediana del sector (yfinance, 2026-12-30)."
   }
  ],
- "veredicto_tras_ataque": "herida",
- "sentencia": "ESPERAR",
+ "veredicto_tras_ataque": "muerta",
+ "sentencia": "DESCARTAR",
  "precio_entrada": {
-  "rango": "4,50 - 5,00 CAD",
-  "metodo": "Descuento adicional sobre mínimos actuales (5,77 CAD) para compensar el FCF negativo y el EV/EBITDA elevado.",
-  "margen_seguridad": "Insuficiente al precio actual dado el FCF negativo y la elevada volatilidad (58,2 %)."
+  "rango": "no entrar",
+  "metodo": "La tesis no sobrevive al Red Team debido a la extrema sobrevaloración (EV/EBITDA de 86x), quema recurrente de caja libre y deterioro operativo.",
+  "margen_seguridad": "Insuficiente frente a los riesgos jurisdiccionales y fundamentales."
  },
  "tres_argumentos_en_contra": [
-  "1) Flujo de caja libre sistemáticamente negativo (-469,3 M en 2025; yfinance, 2025).",
-  "2) EV/EBITDA excesivo de 86,17x frente a la media de sus competidoras (yfinance, 2026-12-30).",
-  "3) Dilución anual recurrente del número de acciones (4,2 % en 2025; yfinance, 2025)."
+  "1) El múltiplo EV/EBITDA de 86,17x duplica con creces la media histórica de 5 años (50,32x) y multiplica por diez a la competencia directa como BHP (6,81x) (yfinance, 2026-12-30).",
+  "2) La empresa quema caja de forma masiva con un FCF de -469,3 M USD en 2025 y un flujo operativo negativo de -127,5 M USD (yfinance, 2026-12-30).",
+  "3) El endeudamiento se acelera, elevando la ratio de deuda neta sobre EBITDA hasta 1,69x en 2025 frente al 0,69x del ejercicio anterior (yfinance, 2026-12-30)."
  ],
- "hecho_que_invalida_la_tesis": "Si el FCF anual no se vuelve positivo (> 0) al cierre del siguiente ejercicio fiscal completo.",
- "que_cambiaria_el_veredicto": "Un FCF positivo sostenido, reducción de la deuda neta/EBITDA por debajo de 1,0x y mayor visibilidad en los costes de extracción (AISC). Confianza: baja.",
- "confianza": "baja"
+ "hecho_que_invalida_la_tesis": "Si el FCF anual de 2026 no logra alcanzar un umbral positivo superior a 0 M USD o si la deuda neta/EBITDA supera 2,5x en los próximos resultados trimestrales.",
+ "que_cambiaria_el_veredicto": "Un cambio drástico hacia la generación positiva de FCF, una reducción sustancial de la valoración EV/EBITDA hacia la media sectorial por debajo de 15x, y una estabilización de la dilución de acciones.",
+ "confianza": "alta"
 }

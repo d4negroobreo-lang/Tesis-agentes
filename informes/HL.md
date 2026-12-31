@@ -1,70 +1,102 @@
 # Hecla Mining (HL) — Informe de tesis
-*Generado: 2026-12-31 00:32 UTC · Motor IA: Google Gemini (gemini-3.5-flash-lite) gratis · Datos: Yahoo Finance (cierre 2026-12-30), Google News RSS, SEC EDGAR*
+*Generado: 2026-12-31 01:02 UTC · Motor IA: Google Gemini (gemini-3.5-flash-lite) gratis · Datos: Yahoo Finance (cierre 2026-12-29), Google News RSS, SEC EDGAR*
 
 ## ⚖️ Veredicto
 ### ESPERAR
-- **Precio de entrada razonado:** **8,50 - 9,50 USD** — método: Descuento adicional sobre mínimos de 52 semanas (10,24 USD) para exigir mayor margen de seguridad ante la tendencia bajista y dilución. · margen de seguridad: Insuficiente al precio actual de 11,03 USD debido al soporte técnico frágil y la volatilidad del 70,1 %.
+- **Precio de entrada razonado:** **9,50 - 10,24 USD** — método: Descuento adicional hacia el soporte crítico y mínimo de 52 semanas para compensar la debilidad técnica y el múltiplo sectorial ajustado · margen de seguridad: Moderado, exigiendo un retesteo de los mínimos anuales para aceptar el riesgo de tendencia bajista
 - **Confianza:** media · **Veredicto tras el ataque del Red Team:** herida
 
 ### 🔨 Red Team — intentos de tumbar la tesis
-- **Dilución constante del accionista** — Número de acciones pasó de 557,3 M en 2022 a 655,8 M en 2025, con una dilución interanual del 5,3 % en 2025 (yfinance, 2025).
-- **Valoración exigente frente a competidoras en P/B** — P/B actual de 2,63x, superior a Coeur Mining (1,10x), First Majestic (1,72x) y Pan American Silver (1,78x) (yfinance, 2026-12-30).
-- **Historial paupérrimo de retribución al accionista con recortes recurrentes** — Recortes de dividendo detectados en 1986, 1988, 2011, 2013, 2014, 2022 y 2025; rentabilidad actual de solo el 0,2 % (yfinance, 2026-12-30).
-- **Tendencia técnica bajista profunda y volatilidad extrema** — Distancia a la SMA200 del -32,4 % y volatilidad anualizada del 70,1 % (yfinance, 2026-12-30).
-- **Solapamiento de cartera y exceso de riesgo en el sector** — El tema 'Oro y plata' acumula un 13,07 % en cartera superando el límite conjunto de especulativas o concentrando demasiado riesgo sectorial (cartera.json, 2026-12-30).
+- **Valoración exigente frente a competidores: EV/EBITDA de 6,54x frente a First Majestic (4,66x) y Pan American (5,55x)** — yfinance, 2026-12-31
+- **P/S implícito (19,35x) un +17% por encima de la mediana del sector (16,52x), lo que indica que ya no está barata** — yfinance, 2026-12-31
+- **Tendencia técnica bajista severa: cotiza un -30,8% por debajo de la SMA200 y ha sufrido una caída de -44,0% en 1 año** — yfinance, 2026-12-29
+- **Historial recurrente de recortes de dividendo (2011, 2014, 2022, 2025), evidenciando falta de fiabilidad para el inversor por rentas** — yfinance, 2026-12-31
+- **Dilución constante de acciones: incremento interanual del 5,3% en 2025 y paso de 557,3M a 655,8M de acciones desde 2022** — yfinance, 2026-12-31
 
 ### 🚫 3 argumentos en contra
-1. 1) La dilución interanual del 5,3 % en 2025 erosiona la propiedad del accionista minoritario (yfinance, 2025).
-2. 2) El P/B de 2,63x encarece la acción frente a sus competidoras directas como Coeur Mining (1,10x) o Pan American Silver (1,78x) (yfinance, 2026-12-30).
-3. 3) La tendencia técnica es claramente bajista con una distancia del -32,4 % respecto a la SMA200 y una volatilidad anualizada del 70,1 % (yfinance, 2026-12-30).
+1. 1) El EV/EBITDA de 6,54x es superior al de competidoras directas como First Majestic (4,66x) y Pan American (5,55x) (yfinance, 2026-12-31).
+2. 2) La tendencia técnica es claramente bajista, un -30,8% por debajo de su SMA200 (yfinance, 2026-12-29).
+3. 3) El múltiplo implícito de Damodaran (P/S dividido por margen neto) es de 19,35x, un 17% por encima de la mediana del sector (yfinance, 2026-12-31).
 
 ### 💥 Hecho que invalida la tesis
-Si la dilución interanual supera el 5,0 % anual de forma sostenida o el FCF anual cae por debajo de 0 M USD en 2026.
+Si la deuda neta/EBITDA vuelve a superar 1,5x o los ingresos trimestrales caen por debajo de los 300 M USD en un entorno de precios estables de los metales.
 
 ### 🔄 Qué cambiaría el veredicto
-Una estabilización técnica por encima de la SMA200 (16,31 USD) acompañada de un cese en la emisión de nuevas acciones y un múltiplo P/B alineado con la media del sector.
+Un cambio de tendencia técnica superando la SMA200 con volumen y una compresión del EV/EBITDA por debajo de 5x.
 
 ## 1. Negocio
-Ingresos por segmento o país: N/D (habría que buscar en el informe anual 10-K). Ingresos totales: 1,42 B USD (yfinance, 2025). Márgenes 2025: bruto 43,7 %, operativo 37,7 %, neto 22,6 % (yfinance, 2025). ROIC estimado 2025: 6,7 % (yfinance, 2025). Media de 5 años: márgenes netos históricamente negativos o bajos (media 5a de ROIC aproximada en terreno negativo/bajo, 2022: -0,0 %, 2023: -0,7 %, 2024: 1,4 %). Competidoras 2025: Coeur Mining (m. op. 30,2 %, m. neto 19,2 %), First Majestic (m. op. 46,9 %, m. neto 22,6 %), Pan American Silver (m. op. 39,0 %, m. neto 35,2 %) (yfinance, 2026-12-30).
+• Ingresos por segmento: 1,42 B USD en 2025 (yfinance, 2026-12-31). Por materia prima y país: N/D (requiere buscar en el informe anual SEC 10-K).
+• Márgenes 2025: margen bruto 43,7 %, margen operativo 37,7 %, margen neto 22,6 % (yfinance, 2026-12-31).
+• Evolución márgenes 3-5 años: margen bruto subió desde 16,2 % en 2022 hasta 43,7 % en 2025; margen neto pasó de -5,3 % en 2022 a 22,6 % en 2025 (yfinance, 2026-12-31).
+• ROIC 2025: 6,7 %, mejorando desde el -0,0 % de 2022 (yfinance, 2026-12-31).
+• Comparación 5a y competidoras: margen neto actual (22,6 %) supera la media de 5 años (en pérdidas o baja) y se alinea con First Majestic (22,6 %), aunque por debajo de Pan American Silver (35,2 %) (yfinance, 2026-12-31).
 
 ## 2. Valoración
-EV/EBITDA actual: 6,54x (media 5a: 13,56x, -52 %). PER actual: 13,13x, forward: 12,92x (media 5a: 52,60x, -75 %). P/FCF: 17,71x. Rentabilidad del FCF: 5,6 %. P/B: 2,63x. P/NAV: N/D (requiere NAV por proyecto del informe anual). Distancia a máximos de 52s (-67,7 %) y mínimos (+7,7 %). Competidoras EV/EBITDA: Coeur 6,10x, First Majestic 4,66x, Pan American 5,55x. Competidoras PER: Coeur 13,02x, First Majestic 13,49x, Pan American 8,39x (yfinance, 2026-12-30).
+• EV/EBITDA actual de 6,54x frente a la media de 5 años de 13,56x (-52 %); PER actual de 13,13x frente a la media de 5 años de 52,60x (-75 %) (yfinance, 2026-12-31).
+• Múltiplos actuales: PER forward 12,92x, P/FCF 17,71x, FCF yield 5,6 %, P/B 2,63x (yfinance, 2026-12-31).
+• P/NAV: N/D (requiere NAV por proyecto del informe anual) (yfinance, 2026-12-31).
+• Distancia a máximos y mínimos de 52 semanas: -66,9 % desde el máximo de 34,14 y +10,4 % sobre el mínimo de 10,24 (yfinance, 2026-12-29).
+• Comparación competidoras: EV/EBITDA de Hecla (6,54x) es superior a First Majestic (4,66x) y Pan American (5,55x), pero inferior a Endeavour Silver (6,87x) (yfinance, 2026-12-31).
 
 ## 3. Balance y caja
-Deuda neta/EBITDA: 0,05x en 2025, mejorando drásticamente desde 2,67x en 2023 (yfinance, 2025). Cobertura de intereses (EBIT/int): 12,52x en 2025 frente a -0,92x en 2023 (yfinance, 2025). Vencimientos de deuda: N/D (requiere notas del informe anual). Liquidez (current ratio): 2,72x (yfinance, 2025). FCF a 5 años: volátil y negativo hasta 2025 (-59,5 M en 2022, -148,4 M en 2023, 3,8 M en 2024, 310,2 M en 2025) (yfinance, 2025). Capex 2025: 252,4 M USD. Dilución: número de acciones pasó de 557,3 M (2022) a 655,8 M (2025), con una dilución interanual del 5,3 % en 2025 (yfinance, 2025).
+• Deuda neta / EBITDA: 0,05x en 2025, drástica mejora desde 2,44x en 2022 (yfinance, 2026-12-31).
+• Cobertura de intereses (EBIT/int.): 12,52x en 2025 frente a -0,05x en 2022 (yfinance, 2026-12-31).
+• Vencimientos de deuda: N/D (requiere notas del informe anual SEC) (yfinance, 2026-12-31).
+• Liquidez (current ratio): 2,72x en 2025 y caja de 301,2 M USD (yfinance, 2026-12-31).
+• FCF y Capex: FCF de 310,2 M USD con un capex de 252,4 M USD en 2025 (yfinance, 2026-12-31).
+• Dilución: 655,8 millones de acciones en 2025, con una dilución interanual del 5,3 % (yfinance, 2026-12-31).
 
 ## 4. Dividendo
-Paga dividendo: SÍ (yfinance, 2026-12-30). DPS últimos 12 meses: 0,020 USD. Rentabilidad por dividendo actual: 0,2 % (yfinance, 2026-12-30). Historial con múltiples recortes (detectados en 1986, 1988, 2011, 2013, 2014, 2022 y 2025). Racha sin recortes: 1 año. Payout sobre beneficio: -3,2 %; payout sobre FCF: -3,3 % (yfinance, 2025). Retención en origen para residente en España: 15 % con formulario W-8BEN (30 % sin él), según convenio fiscal España-EE. UU. (IRS/AEAT, verificar caso concreto).
+• Rentabilidad por dividendo actual: 0,2 % con un DPS de 0,020 USD en los últimos 12 meses (yfinance, 2026-12-31).
+• Historial de recortes: múltiples recortes históricos detectados, incluyendo reducciones significativas en 2011, 2014, 2022 y 2025 (yfinance, 2026-12-31).
+• Payout: -3,3 % sobre el FCF y -3,2 % sobre el beneficio neto en el último ejercicio debido a variaciones contables/caja (yfinance, 2026-12-31).
+• Retención en origen: 15 % para residente en España aplicando el convenio de doble imposición con EE. UU. mediante formulario W-8BEN (IRS/AEAT, 2026-12-31).
 
 ## 5. Mineras y petróleo
-AISC o lifting cost, posición en la curva de costes, reservas y años de vida, producción vs guía y coberturas: N/D (no incluidos en el paquete de datos; habría que buscar en el informe de operaciones y reservas de la compañía). Sensibilidad del FCF a ±20 % de la materia prima: ESTIMACIÓN (método: extrapolando el incremento lineal del EBITDA y FCF de 2025 de 310,2 M USD de FCF con un EV/EBITDA de 6,54x, un cambio del 20 % en el precio del metal podría alterar el FCF en aproximadamente ±40-50 % dada la altaapalancamiento operativo histórico, sujeto a variación de costes). Fuente: yfinance, 2025.
+• AISC, posición en la curva, reservas y años de vida: N/D en las fuentes gratuitas de Yahoo Finance (requiere informe técnico NI 43-101 o informe anual) (yfinance, 2026-12-31).
+• Producción vs guía y coberturas: N/D en el paquete de datos actual (yfinance, 2026-12-31).
+• Sensibilidad del FCF a ±20 % de la materia prima: N/D, falta desglose detallado de costes operativos por onza para aplicar un cálculo riguroso sin inventar cifras (yfinance, 2026-12-31).
 
 ## 6. Pre-beneficios (Oklo, NNE y similares)
-No aplica (empresa con beneficios positivos e ingresos significativos de 1,42 B USD en 2025) (yfinance, 2025).
+No aplica: la empresa cuenta con beneficios netos positivos de 321,2 M USD e ingresos significativos de 1,42 B USD en el ejercicio 2025 (yfinance, 2026-12-31).
 
 ## 7. Riesgos
-País sede: Estados Unidos (yfinance, 2026-12-30). Estado accionista: N/D. Regulación y divisa: exposición al dólar estadounidense y normativa minera de EE. UU. y jurisdicciones secundarias. Concentración de clientes y litigios: N/D (requiere informe 10-K). Ventas de directivos: se registra una venta de 24,0 k acciones por 498,1 k USD por un officer el 2026-08-20, compensada parcialmente por compras de directores en noviembre de 2026 (SEC EDGAR, 2026).
+• País y regulación: Estados Unidos y jurisdicciones mineras estables, sujeto a normativa medioambiental federal y estatal (yfinance, 2026-12-31).
+• Estado accionista / Litigios / Concentración de clientes: N/D en el paquete de datos (yfinance, 2026-12-31).
+• Divisa: exposición principal al dólar estadounidense (USD/USD) (yfinance, 2026-12-31).
+• Transacciones de directivos: se registran compras netas recientes de directores en noviembre de 2026 (107k$ y 125k$) tras ventas previas de oficiales en agosto de 2026 (498k$) (SEC EDGAR, 2026-12-31).
 
 ## 8. Técnico (solo momento de entrada)
-Media de 200 sesiones (SMA200): 16,31 USD (precio a 11,03 USD, -32,4 % de distancia) (yfinance, 2026-12-30). RSI semanal: 36,5, indicando zona próxima a sobreventa pero en tendencia bajista clara (yfinance, 2026-12-30). Soportes clave: mínimos de 52 semanas en 10,24 USD (yfinance, 2026-12-30).
+• Precio de cierre: 11,31 USD (yfinance, 2026-12-29).
+• Tendencia y medias: bajista, cotizando un -30,8 % por debajo de la SMA200 (16,36 USD) y un -12,1 % de la SMA50 (12,87 USD) (yfinance, 2026-12-29).
+• Indicadores de momento: RSI diario en 38,3 y RSI semanal en 37,2, en zonas próximas a sobreventa pero sin confirmación de giro (yfinance, 2026-12-29).
+• Soportes clave: soporte inmediato en 11,16 USD y mínimo de 52 semanas en 10,24 USD (yfinance, 2026-12-29).
 
 ## 9. Mi cartera
-Peso actual en cartera: 1,76 %, dentro del límite máximo del 8,0 % por valor (cartera.json, 2026-12-30). Solapamiento elevado: el tema 'Oro y plata' acumula un 13,07 % entre Newmont (6,17 %), Oro físico ETC (5,14 %) y Hecla Mining (1,76 %) (cartera.json, 2026-12-30). Las especulativas suman un 13,38 %, superando el límite conjunto del 12,0 % (cartera.json, 2026-12-30).
+• Peso actual en cartera: 1,76 %, cumpliendo holgadamente el límite máximo individual del 8,0 % (cartera.json, 2026-12-31).
+• Solapamiento de tema: el tema 'Oro y plata' acumula un 13,07 % a través de tres posiciones (Newmont 6.17 %, Oro físico ETC 5.14 %, Hecla Mining 1.76 %) (cartera.json, 2026-12-31).
+• Especulativas: el bucket de especulativas se sitúa en el 13,38 %, superando el límite conjunto recomendado del 12,0 % (cartera.json, 2026-12-31).
 
 ## 10. Noticias
-Noticias recientes destacan que Hecla cotiza con descuento tras un rally trienal del 143 %, con análisis apuntando a que el suelo de mercado podría estar cerca y comparando sus costes frente a competidores (Seeking Alpha, Motley Fool, Yahoo Finance, 2026-12-30). NVRO Metals validó campaña piloto con relaves de Greens Creek en Australia (Minart, 2026-12-28). Ninguna noticia cambia sustancialmente la tesis financiera cuantitativa del paquete.
+• Resumen de noticias recientes: artículos en Seeking Alpha y Motley Fool discuten si Hecla ha tocado fondo y analizan sus costes de producción de cara a 2027, destacando además validaciones de proyectos piloto en Australia con relaves de Greens Creek (Google News RSS, 2026-12-30).
+• Impacto en la tesis: las noticias reflejan optimismo de mercado sobre la valoración y contención de costes, pero no alteran los fundamentales cuantitativos actuales (Google News RSS, 2026-12-30).
+
+## 11. Damodaran: P/S vs margen neto (3 líneas)
+1) P/S 12m de 4,07x ÷ margen neto 12m de 21,0 % = 19,35x de múltiplo implícito (yfinance, 2026-12-31).
+2) Mediana de los 5 comparables del sector: 16,52x (yfinance, 2026-12-31).
+3) El múltiplo implícito está un +17 % por encima de la mediana → EN SU PRECIO (yfinance, 2026-12-31).
 
 ## 🐂 Tesis alcista del panel (para que el Red Team la tumbe)
-- Fuerte mejora de fundamentales en 2025 con ingresos de 1,42 B USD y un margen operativo del 37,7 % (yfinance, 2025).
-- Reducción notable de la deuda neta/EBITDA hasta 0,05x en 2025 desde niveles superiores a 2,4x en años previos (yfinance, 2025).
-- Valoración atractiva frente a su media histórica, con un EV/EBITDA de 6,54x frente a una media de 5 años de 13,56x (yfinance, 2025).
-- Generación positiva de FCF de 310,2 M USD en 2025, respaldando una rentabilidad del FCF del 5,6 % (yfinance, 2025).
+- Fuerte mejora operativa con un margen neto del 22,6 % y un EBITDA de 701,5 M USD en 2025 (yfinance, 2026-12-31).
+- Desapalancamiento drástico que reduce la deuda neta a 34,2 M USD y sitúa la deuda neta/EBITDA en 0,05x (yfinance, 2026-12-31).
+- Valoración atractiva en múltiplos normalizados, con un EV/EBITDA de 6,54x, un 52 % por debajo de su media histórica a 5 años (yfinance, 2026-12-31).
+- Generación sólida de flujo de caja libre alcanzando 310,2 M USD en el último ejercicio completo (yfinance, 2026-12-31).
 
 ## ❓ Datos que faltan
-- AISC (Coste Sustentable Total) y curva de costes detallada por mina (requiere informe anual o de operaciones).
-- Desglose de ingresos por segmento de materias primas (plata vs oro vs otros metales) y por país (requiere informe 10-K).
-- Calendario exacto de vencimientos de deuda a largo plazo (requiere notas de los estados financieros).
-- NAV (Valor de Activo Neto) por proyecto para calcular el múltiplo P/NAV específico de mineras.
+- Desglose exacto de ingresos por segmento geográfico y por tipo de materia prima (plata vs otros metales) (informe anual SEC 10-K).
+- Calendario detallado de vencimientos de la deuda corporativa (notas del balance SEC 10-K).
+- Costes All-In Sustaining Costs (AISC) por onza para medir la posición exacta en la curva de costes sectorial (informe técnico NI 43-101).
+- Valor Net Asset Value (NAV) por proyecto para calcular el múltiplo P/NAV real (informe de valoración de activos mineros).
 
 ---
 *Análisis automatizado con datos públicos gratuitos y un modelo de IA. Puede contener errores u omisiones. No es asesoramiento financiero personalizado.*
@@ -73,7 +105,7 @@ Noticias recientes destacan que Hecla cotiza con descuento tras un rally trienal
 <summary><b>Paquete de datos completo (fuentes y fechas)</b></summary>
 
 # PAQUETE DE DATOS · Hecla Mining (HL)
-Generado: 2026-12-31 00:38 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2026-12-31 01:11 UTC · Precio de cierre: 2026-12-29 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -94,23 +126,23 @@ Generado: 2026-12-31 00:38 UTC · Precio de cierre: 2026-12-30 · Fuente mercado
 ## 1. Precio y técnico (regla 8)
 | Métrica | Valor | Fuente / nota |
 |---|---|---|
-| Precio último cierre | 11,03 | yfinance (2026-12-30) |
-| Media 200 sesiones (SMA200) | 16,31 | calculado sobre cierres diarios 5a |
-| Distancia a SMA200 | -32,4 % | calculado |
-| Media 50 sesiones (SMA50) | 12,79 | calculado |
-| Distancia a SMA50 | -13,8 % | calculado |
+| Precio último cierre | 11,31 | yfinance (2026-12-29) |
+| Media 200 sesiones (SMA200) | 16,36 | calculado sobre cierres diarios 5a |
+| Distancia a SMA200 | -30,8 % | calculado |
+| Media 50 sesiones (SMA50) | 12,87 | calculado |
+| Distancia a SMA50 | -12,1 % | calculado |
 | Tendencia (precio vs SMA200 y pendiente) | bajista | calculado |
 | Máximo 52 semanas | 34,14 | calculado |
-| Distancia al máximo 52s | -67,7 % | calculado |
+| Distancia al máximo 52s | -66,9 % | calculado |
 | Mínimo 52 semanas | 10,24 | calculado |
-| Distancia al mínimo 52s | +7,7 % | calculado |
-| Posición en el rango 52s (0=mín, 1=máx) | 0,03 | calculado |
-| RSI(14) diario | 35,6 | calculado (Wilder) |
-| RSI(14) semanal | 36,5 | calculado (Wilder) |
-| RSI(14) mensual | 46,3 | calculado |
-| Soportes (mínimos 20/60/120/252 sesiones) | 10,97 / 10,24 / 10,24 / 10,24 | calculado |
-| Rentabilidad 1 mes / 6 meses / 1 año | -10,2 % / -29,2 % / -42,5 % | calculado |
-| Volatilidad anualizada (1a) | 70,1 % | calculado |
+| Distancia al mínimo 52s | +10,4 % | calculado |
+| Posición en el rango 52s (0=mín, 1=máx) | 0,04 | calculado |
+| RSI(14) diario | 38,3 | calculado (Wilder) |
+| RSI(14) semanal | 37,2 | calculado (Wilder) |
+| RSI(14) mensual | 46,8 | calculado |
+| Soportes (mínimos 20/60/120/252 sesiones) | 11,16 / 10,24 / 10,24 / 10,24 | calculado |
+| Rentabilidad 1 mes / 6 meses / 1 año | -6,7 % / -26,7 % / -44,0 % | calculado |
+| Volatilidad anualizada (1a) | 70,2 % | calculado |
 | Volumen medio 60 sesiones | 33,1 M | yfinance |
 
 ## 2. Valoración (regla 2)
@@ -187,8 +219,25 @@ No aplica o no se detecta: la empresa tiene beneficio positivo o ingresos signif
 | Coeur Mining, Inc. (CDE) | 11,45 B | 13,02x | 8,05x | 6,10x | 1,10x | 30,2 % | 19,2 % | 34,0 % |
 | First Majestic Silver Corp. (AG) | 5,25 B | 13,49x | 12,25x | 4,66x | 1,72x | 46,9 % | 22,6 % | 52,0 % |
 | Pan American Silver Corp. (PAAS) | 13,14 B | 8,39x | 9,63x | 5,55x | 1,78x | 39,0 % | 35,2 % | 2,3 % |
+| Endeavour Silver Corporation (EXK) | 2,34 B | 17,58x | 12,17x | 6,87x | 3,17x | 30,2 % | 17,2 % | 0,0 % |
+| Silvercorp Metals Inc. (SVM) | 1,43 B | 34,00x | 4,65x | 4,59x | 1,43x | 54,3 % | 9,9 % | 38,0 % |
 | **Hecla Mining (HL)** | 7,41 B | 13,13x | 12,92x | 6,54x | 2,63x | 37,7 % | 22,6 % | 0,2 % |
 Fuente: Yahoo Finance vía yfinance, misma fecha de descarga. N/D = sin dato.
+
+## 6b. P/S vs margen neto — método Damodaran (lectura de 3 líneas)
+| Empresa | P/S 12m | Margen neto 12m | P/S ÷ margen («PER implícito») |
+|---|---|---|---|
+| Coeur Mining, Inc. (CDE) | 3,18x | 19,2 % | 16,52x |
+| First Majestic Silver Corp (AG) | 3,00x | 22,6 % | 13,28x |
+| Pan American Silver Corp. (PAAS) | 2,95x | 35,2 % | 8,38x |
+| Endeavour Silver Corporati (EXK) | 3,01x | 17,2 % | 17,49x |
+| Silvercorp Metals Inc. (SVM) | 2,96x | 9,9 % | 29,74x |
+| **Hecla Mining (HL)** | 4,07x | 21,0 % | 19,35x |
+Fuente: Yahoo Finance vía yfinance (P/S trailing 12m y margen neto TTM), misma fecha de descarga.
+**Lectura Damodaran (3 líneas):**
+1) P/S 12m 4,07x ÷ margen neto 12m 21,0 % = 19,35x de múltiplo implícito (P/S ÷ margen).
+2) Mediana de 5 comparables del sector: 16,52x (rango 8,38x–29,74x de P/S ÷ margen).
+3) El múltiplo implícito está +17 % frente a la mediana → **EN SU PRECIO** (Damodaran: el P/S solo se lee junto al margen; sin ajustar por crecimiento).
 
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
 - [2026-12-30] Hecla Mining: The Bottom Is Likely In - Seeking Alpha — Seeking Alpha

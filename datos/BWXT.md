@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · BWX Technologies (BWXT)
-Generado: 2026-12-31 00:36 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2026-12-31 01:08 UTC · Precio de cierre: 2026-12-29 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -20,22 +20,22 @@ Generado: 2026-12-31 00:36 UTC · Precio de cierre: 2026-12-30 · Fuente mercado
 ## 1. Precio y técnico (regla 8)
 | Métrica | Valor | Fuente / nota |
 |---|---|---|
-| Precio último cierre | 136,92 | yfinance (2026-12-30) |
-| Media 200 sesiones (SMA200) | 168,49 | calculado sobre cierres diarios 5a |
-| Distancia a SMA200 | -18,7 % | calculado |
-| Media 50 sesiones (SMA50) | 127,56 | calculado |
-| Distancia a SMA50 | +7,3 % | calculado |
+| Precio último cierre | 139,17 | yfinance (2026-12-29) |
+| Media 200 sesiones (SMA200) | 168,82 | calculado sobre cierres diarios 5a |
+| Distancia a SMA200 | -17,6 % | calculado |
+| Media 50 sesiones (SMA50) | 127,53 | calculado |
+| Distancia a SMA50 | +9,1 % | calculado |
 | Tendencia (precio vs SMA200 y pendiente) | bajista | calculado |
 | Máximo 52 semanas | 240,56 | calculado |
-| Distancia al máximo 52s | -43,1 % | calculado |
+| Distancia al máximo 52s | -42,1 % | calculado |
 | Mínimo 52 semanas | 108,17 | calculado |
-| Distancia al mínimo 52s | +26,6 % | calculado |
-| Posición en el rango 52s (0=mín, 1=máx) | 0,22 | calculado |
-| RSI(14) diario | 57,4 | calculado (Wilder) |
-| RSI(14) semanal | 45,5 | calculado (Wilder) |
-| RSI(14) mensual | 46,4 | calculado |
+| Distancia al mínimo 52s | +28,7 % | calculado |
+| Posición en el rango 52s (0=mín, 1=máx) | 0,23 | calculado |
+| RSI(14) diario | 61,3 | calculado (Wilder) |
+| RSI(14) semanal | 46,6 | calculado (Wilder) |
+| RSI(14) mensual | 47,1 | calculado |
 | Soportes (mínimos 20/60/120/252 sesiones) | 123,00 / 108,17 / 108,17 / 108,17 | calculado |
-| Rentabilidad 1 mes / 6 meses / 1 año | +14,2 % / -28,1 % / -21,5 % | calculado |
+| Rentabilidad 1 mes / 6 meses / 1 año | +19,4 % / -28,2 % / -20,3 % | calculado |
 | Volatilidad anualizada (1a) | 46,7 % | calculado |
 | Volumen medio 60 sesiones | 1,2 M | yfinance |
 
@@ -112,9 +112,26 @@ No aplica o no se detecta: la empresa tiene beneficio positivo o ingresos signif
 |---|---|---|---|---|---|---|---|---|
 | Centrus Energy Corp. (LEU) | 1,58 B | 22,04x | 17,34x | -187,19x | 1,42x | -2,8 % | 16,8 % | 0,0 % |
 | Curtiss-Wright Corporation (CW) | 18,10 B | 33,29x | 28,46x | 21,99x | 7,10x | 20,0 % | 14,9 % | 21,0 % |
-| NuScale Power Corporation (SMR) | 1,17 B | N/D | -3,98x | 0,78x | 0,58x | N/D | 0,0 % | 0,0 % |
+| Huntington Ingalls Industrie (HII) | 12,73 B | 17,40x | 15,72x | 12,31x | 2,32x | 6,8 % | 5,4 % | 1,7 % |
+| Transdigm Group Incorporated (TDG) | 70,60 B | 36,42x | 22,97x | 19,27x | -7,06x | 46,5 % | 20,0 % | 0,0 % |
+| L3Harris Technologies, Inc. (LHX) | 51,37 B | 25,69x | 20,26x | 14,46x | 2,54x | 13,3 % | 8,8 % | 1,8 % |
 | **BWX Technologies (BWXT)** | 12,55 B | 33,64x | 26,27x | 28,16x | 8,84x | 10,1 % | 10,3 % | 1,0 % |
 Fuente: Yahoo Finance vía yfinance, misma fecha de descarga. N/D = sin dato.
+
+## 6b. P/S vs margen neto — método Damodaran (lectura de 3 líneas)
+| Empresa | P/S 12m | Margen neto 12m | P/S ÷ margen («PER implícito») |
+|---|---|---|---|
+| Centrus Energy Corp. (LEU) | 3,48x | 16,8 % | 20,75x |
+| Curtiss-Wright Corporation (CW) | 4,84x | 14,9 % | 32,60x |
+| Huntington Ingalls Industr (HII) | 0,94x | 5,4 % | 17,37x |
+| Transdigm Group Incorporat (TDG) | 6,69x | 20,0 % | 33,51x |
+| L3Harris Technologies, Inc (LHX) | 2,20x | 8,8 % | 25,13x |
+| **BWX Technologies (BWXT)** | 3,48x | 10,4 % | 33,47x |
+Fuente: Yahoo Finance vía yfinance (P/S trailing 12m y margen neto TTM), misma fecha de descarga.
+**Lectura Damodaran (3 líneas):**
+1) P/S 12m 3,48x ÷ margen neto 12m 10,4 % = 33,47x de múltiplo implícito (P/S ÷ margen).
+2) Mediana de 5 comparables del sector: 25,13x (rango 17,37x–33,51x de P/S ÷ margen).
+3) El múltiplo implícito está +33 % frente a la mediana → **CARA** (Damodaran: el P/S solo se lee junto al margen; sin ajustar por crecimiento).
 
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
 - [2026-12-28] Resumen semanal: BWXT autoriza recompras de acciones por hasta $375 millones y casi cuadruplica su capacidad de producción de TRISO - TradingView — TradingView

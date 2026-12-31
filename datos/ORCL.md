@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · Oracle (ORCL)
-Generado: 2026-12-31 00:35 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2026-12-31 01:06 UTC · Precio de cierre: 2026-12-29 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -20,22 +20,22 @@ Generado: 2026-12-31 00:35 UTC · Precio de cierre: 2026-12-30 · Fuente mercado
 ## 1. Precio y técnico (regla 8)
 | Métrica | Valor | Fuente / nota |
 |---|---|---|
-| Precio último cierre | 113,42 | yfinance (2026-12-30) |
-| Media 200 sesiones (SMA200) | 146,72 | calculado sobre cierres diarios 5a |
-| Distancia a SMA200 | -22,7 % | calculado |
-| Media 50 sesiones (SMA50) | 115,93 | calculado |
-| Distancia a SMA50 | -2,2 % | calculado |
+| Precio último cierre | 115,26 | yfinance (2026-12-29) |
+| Media 200 sesiones (SMA200) | 146,92 | calculado sobre cierres diarios 5a |
+| Distancia a SMA200 | -21,6 % | calculado |
+| Media 50 sesiones (SMA50) | 116,26 | calculado |
+| Distancia a SMA50 | -0,9 % | calculado |
 | Tendencia (precio vs SMA200 y pendiente) | bajista | calculado |
 | Máximo 52 semanas | 248,46 | calculado |
-| Distancia al máximo 52s | -54,4 % | calculado |
+| Distancia al máximo 52s | -53,6 % | calculado |
 | Mínimo 52 semanas | 92,27 | calculado |
-| Distancia al mínimo 52s | +22,9 % | calculado |
-| Posición en el rango 52s (0=mín, 1=máx) | 0,14 | calculado |
-| RSI(14) diario | 50,1 | calculado (Wilder) |
-| RSI(14) semanal | 42,7 | calculado (Wilder) |
-| RSI(14) mensual | 42,6 | calculado |
+| Distancia al mínimo 52s | +24,9 % | calculado |
+| Posición en el rango 52s (0=mín, 1=máx) | 0,15 | calculado |
+| RSI(14) diario | 52,3 | calculado (Wilder) |
+| RSI(14) semanal | 43,3 | calculado (Wilder) |
+| RSI(14) mensual | 42,9 | calculado |
 | Soportes (mínimos 20/60/120/252 sesiones) | 92,27 / 92,27 / 92,27 / 92,27 | calculado |
-| Rentabilidad 1 mes / 6 meses / 1 año | +2,7 % / -19,8 % / -41,2 % | calculado |
+| Rentabilidad 1 mes / 6 meses / 1 año | +7,6 % / -20,8 % / -41,0 % | calculado |
 | Volatilidad anualizada (1a) | 61,8 % | calculado |
 | Volumen medio 60 sesiones | 35,9 M | yfinance |
 
@@ -61,8 +61,8 @@ Generado: 2026-12-31 00:35 UTC · Precio de cierre: 2026-12-30 · Fuente mercado
 |---|---|---|---|
 | PER | 35,14x | 19,35x | -45 % |
 | EV/EBITDA | 20,60x | 12,98x | -37 % |
-Detalle PER por año: 2023: 32,77x, 2024: 37,00x, 2025: 45,75x, 2026: 25,03x
-Detalle EV/EBITDA por año: 2023: 17,95x, 2024: 20,76x, 2025: 26,81x, 2026: 16,87x
+Detalle PER por año: 2023: 32,77x, 2024: 37,00x, 2025: 45,75x, 2026: 25,06x
+Detalle EV/EBITDA por año: 2023: 17,95x, 2024: 20,76x, 2025: 26,81x, 2026: 16,89x
 
 ## 3. Cuenta de resultados y balance — 5 ejercicios (regla 1 y 3)
 | Concepto (moneda de la empresa) | 2022 | 2023 | 2024 | 2025 | 2026 |
@@ -113,8 +113,25 @@ No aplica o no se detecta: la empresa tiene beneficio positivo o ingresos signif
 | Microsoft Corporation (MSFT) | 3,43 T | 24,12x | 19,08x | 17,02x | 7,30x | 47,1 % | 41,2 % | 85,0 % |
 | SAP  SE (SAP) | 238,55 B | 25,74x | 21,81x | 273,20x | 64,85x | 29,1 % | 20,4 % | 1,4 % |
 | Salesforce, Inc. (CRM) | 121,75 B | 13,63x | 9,50x | 11,97x | 2,97x | 21,5 % | 21,2 % | 1,1 % |
+| ServiceNow, Inc. (NOW) | 84,09 B | 58,29x | 16,93x | 27,17x | 6,42x | 12,8 % | 9,4 % | 0,0 % |
+| Adobe Inc. (ADBE) | 78,54 B | 11,04x | 6,55x | 7,71x | 6,42x | 35,4 % | 27,4 % | 0,0 % |
 | **Oracle (ORCL)** | 356,08 B | 19,35x | 10,44x | 12,98x | 4,67x | 33,3 % | 25,2 % | 2,2 % |
 Fuente: Yahoo Finance vía yfinance, misma fecha de descarga. N/D = sin dato.
+
+## 6b. P/S vs margen neto — método Damodaran (lectura de 3 líneas)
+| Empresa | P/S 12m | Margen neto 12m | P/S ÷ margen («PER implícito») |
+|---|---|---|---|
+| Microsoft Corporation (MSFT) | 9,91x | 41,2 % | 24,06x |
+| SAP  SE (SAP) | 6,06x | 20,4 % | 29,67x |
+| Salesforce, Inc. (CRM) | 2,69x | 21,2 % | 12,67x |
+| ServiceNow, Inc. (NOW) | 5,45x | 9,4 % | 58,20x |
+| Adobe Inc. (ADBE) | 2,95x | 27,4 % | 10,77x |
+| **Oracle (ORCL)** | 4,58x | 22,8 % | 20,07x |
+Fuente: Yahoo Finance vía yfinance (P/S trailing 12m y margen neto TTM), misma fecha de descarga.
+**Lectura Damodaran (3 líneas):**
+1) P/S 12m 4,58x ÷ margen neto 12m 22,8 % = 20,07x de múltiplo implícito (P/S ÷ margen).
+2) Mediana de 5 comparables del sector: 24,06x (rango 10,77x–58,20x de P/S ÷ margen).
+3) El múltiplo implícito está -17 % frente a la mediana → **EN SU PRECIO** (Damodaran: el P/S solo se lee junto al margen; sin ajustar por crecimiento).
 
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
 - [2026-12-29] Oracle (ORCL), Why Is The Stock Getting Attention Now? - Yahoo Finance — Yahoo Finance

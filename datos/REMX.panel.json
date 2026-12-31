@@ -1,27 +1,26 @@
 {
  "ticker": "REMX",
  "secciones": {
-  "1_negocio": "Al tratarse de un ETF, los ingresos por segmento, materia prima y país no aplican de forma directa como en una corporación tradicional; N/D en el paquete (yfinance, 2026-12-30). Margen bruto, operativo, neto y ROIC: N/D, al carecer de estados financieros corporativos consolidados en las fuentes (yfinance, 2026-12-30). Media de 5 años: N/D. Competidoras: N/D, ya que es un fondo cotizado y el paquete no asigna comparables directas (yfinance, 2026-12-30). Para mayor detalle operativo, habría que revisar la composición de activos del fondo directamente en la gestora VanEck.",
-  "2_valoracion": "PER trailing actual: 20,81x (yfinance, 2026-12-30). PER forward, EV/EBITDA, EV/EBIT, EV/Ventas, P/FCF, FCF yield, P/B y P/NAV: N/D (yfinance, 2026-12-30). Distancia al máximo de 52 semanas (109,09 USD): -56,7 %; distancia al mínimo de 52 semanas (40,52 USD): +16,6 %, cotizando a un precio de cierre de 47,24 USD (calculado, 2026-12-30). Media de 5 años para múltiplos: N/D. Competidoras: N/D por tratarse de un ETF (yfinance, 2026-12-30).",
-  "3_balance_caja": "Deuda neta/EBITDA, cobertura de intereses, vencimientos de deuda y capex: N/D, al ser un fondo cotizado y no una empresa operativa (yfinance, 2026-12-30). Liquidez y FCF a 5 años: N/D. Dilución (número de acciones): N/D en el paquete de datos (yfinance, 2026-12-30). Habría que consultar los informes semestrales y anuales de la gestora VanEck para auditar las características internas del fondo y sus costes asociados.",
-  "4_dividendo": "Paga dividendo de forma irregular; DPS últimos 12 meses: 2,316 USD (yfinance, 2026-12-30). Rentabilidad por dividendo actual: 4,9 % (calculado, 2026-12-30). Historial de recortes muy elevado (>5 % interanual en 2012, 2013, 2016, 2019, 2020, 2022, 2024 y 2026) (calculado, 2026-12-30). Años pagando: 15; racha sin recortes: 0 (calculado, 2026-12-30). Payout sobre beneficio y sobre FCF: N/D (calculado, 2026-12-30). Retención en origen para residente en España: EE.UU. 15 % con W-8BEN (tabla de tratados, 2026-12-30).",
-  "5_sector_minerias_petroleo": "No aplica. REMX es un fondo cotizado (ETF) que agrupa a múltiples mineras y empresas de tierras raras, por lo que métricas como AISC, reservas o costes de extracción no se aplican a nivel de fondo individual (yfinance, 2026-12-30).",
-  "6_prebeneficios": "No aplica. REMX es un fondo cotizado con histórico de beneficios y dividendos, no una empresa en fase pre-beneficios (yfinance, 2026-12-30).",
-  "7_riesgos": "País sede y Estado accionista: N/D (yfinance, 2026-12-30). Regulación sujeta a restricciones geopolíticas sobre chips y materias primas críticas en EE.UU. y China (TradingView, 2026-12-24). Divisa de cotización: USD (yfinance, 2026-12-30). Concentración de clientes: N/D. Litigios: N/D. Ventas de directivos: N/D por ser un ETF (Yahoo Finance, 2026-12-30).",
-  "8_tecnico": "Precio último cierre: 47,24 USD (yfinance, 2026-12-30). Media de 200 sesiones (SMA200): 72,75 USD; distancia a SMA200: -35,1 %, con tendencia bajista (calculado, 2026-12-30). Media de 50 sesiones (SMA50): 47,24 USD; distancia: +0,0 % (calculado, 2026-12-30). Máximo 52 semanas: 109,09 USD (-56,7 %) y mínimo: 40,52 USD (+16,6 %) (calculado, 2026-12-30). RSI(14) semanal: 35,7 (calculado, 2026-12-30). Soportes clave en 42,92 y 40,52 USD (calculado, 2026-12-30).",
-  "9_cartera": "Peso actual en cartera: 2.0 %, cumpliendo el límite máximo de 8.0 % por valor (cartera.json, 2026-12-30). El tema 'Tierras raras' acumula un 2.94 % entre REMX (2.0 %), MP Materials (0.44 %), VVMX (0.38 %) y USA Rare Earth (0.12 %) (cartera.json, 2026-12-30). El conjunto de posiciones especulativas alcanza un 13.38 %, incumpliendo el límite conjunto establecido de máximo 12.0 % (reglas, 2026-12-30).",
-  "10_noticias": "Noticias recientes destacan la resiliencia de los ETF de tierras raras frente a restricciones de chips en EE.UU. (TradingView, 2026-12-24), repuntes en acciones del sector como Critical Metals (Opening Bell Daily, 2026-12-29) y argumentarios comerciales de VanEck (VanEck, 2026-12-29). Ninguna noticia altera la tesis de fondo bajista técnica ni resuelve la falta de fundamentales corporativos directos (TradingView, 2026-12-30).",
-  "tesis_alcista": [
-   "Exposición diversificada al mercado estratégico de tierras raras y metales críticos (VanEck, 2026-12-29)",
-   "Resiliencia sectorial demostrada ante restricciones normativas de chips en EE.UU. (TradingView, 2026-12-24)",
-   "Rentabilidad por dividendo actual atractiva del 4,9% basada en los últimos 12 meses (calculado, 2026-12-30)",
-   "Cotización cercana al soporte de 40,52 USD con un RSI semanal en 35,7, apuntando a posible suelo técnico (calculado, 2026-12-30)"
-  ],
-  "datos_que_faltan": [
-   "Estados financieros consolidados y desglose de costes internos del ETF",
-   "Valor Liquidativo (NAV) oficial por parte de la gestora",
-   "Desglose geográfico y por materias primas exactas de la cartera subyacente",
-   "Comisiones de gestión (TER) aplicadas por el fondo"
-  ]
- }
+  "1_negocio": "Ingresos por segmento, materia prima y país: N/D (yfinance, 2026-12-31). Márgenes bruto, operativo y neto a 3-5 años: N/D (yfinance, 2026-12-31). ROIC: N/D (yfinance, 2026-12-31). Comparación con media de 5 años y 3 competidoras: N/D, al tratarse de un ETF sin comparables directos asignados (yfinance, 2026-12-31). Habría que buscar el folleto detallado del fondo en la web de VanEck.",
+  "2_valoracion": "PER trailing: 20,81x (yfinance, 2026-12-29). PER forward, EV/EBITDA, EV/Ventas, P/FCF, FCF yield, P/B y P/NAV: N/D (yfinance, 2026-12-29). Distancia a máximos de 52 semanas (-56,6 %) y mínimos (+16,8 %) sobre cierre de 47,34 USD (yfinance, 2026-12-29). Comparación con media de 5 años y 3 competidoras: N/D por falta de datos históricos y ausencia de competidoras en el paquete (yfinance, 2026-12-29).",
+  "3_balance_caja": "Deuda neta/EBITDA: N/D (yfinance, 2026-12-31). Cobertura de intereses: N/D (yfinance, 2026-12-31). Vencimientos: N/D (yfinance, 2026-12-31). Liquidez y caja: N/D (yfinance, 2026-12-31). FCF a 5 años y capex: N/D (yfinance, 2026-12-31). Dilución y número de acciones: N/D (yfinance, 2026-12-31). Al ser un ETF, estas métricas a nivel corporativo no aplican de forma directa.",
+  "4_dividendo": "Rentabilidad por dividendo actual: 4,9 % con un DPS de 2,316 USD en los últimos 12 meses (yfinance, 2026-12-31). Payout sobre beneficio y FCF: N/D (yfinance, 2026-12-31). Historial con múltiples recortes interanuales significativos (ej. 2012, 2016, 2020, 2022, 2026) y 0 años de racha sin recortes (yfinance, 2026-12-31). Retención en origen para residente en España: 15 % con W-8BEN (tabla de tratados, 2026-12-31).",
+  "5_sector_minerias_petroleo": "No aplica. REMX es un fondo cotizado (ETF) que replica una cesta de empresas del sector de tierras raras y metales estratégicos, no una minera individual (yfinance, 2026-12-31).",
+  "6_prebeneficios": "No aplica. La empresa cotiza con beneficios positivos o ingresos significativos y no se clasifica como pre-beneficios (yfinance, 2026-12-31).",
+  "7_riesgos": "País y Estado accionista: N/D (yfinance, 2026-12-31). Regulación y divisa: exposición global en USD a la industria minera de tierras raras sujeta a alta volatilidad geopolítica (yfinance, 2026-12-31). Concentración de clientes y litigios: N/D (yfinance, 2026-12-31). Ventas de directivos: N/D (yfinance, 2026-12-31).",
+  "8_tecnico": "Media de 200 sesiones (SMA200): 72,96 USD, situándose el precio un -35,1 % por debajo (calculado, 2026-12-29). RSI semanal: 35,9 (calculado, 2026-12-29). Soportes clave en 42,92 y 40,52 USD (calculado, 2026-12-29). Tendencia general bajista a pesar de un rebote mensual del +6,6 % (calculado, 2026-12-29).",
+  "9_cartera": "Peso actual en cartera: 2,0 %, cumpliendo el límite máximo del 8,0 % (cartera.json, 2026-12-31). Exposición total al tema 'Tierras raras': 2,94 % repartido en 4 posiciones (REMX 2.0 %, MP Materials 0.44 %, VVMX 0.38 %, USA Rare Earth 0.12 %) (cartera.json, 2026-12-31). El conjunto de posiciones especulativas asciende al 13,38 %, superando el límite conjunto del 12,0 % (reglas, 2026-12-31).",
+  "10_noticias": "Noticias recientes recogen actualizaciones de dividendos, beneficios por acción (TradingView, 2026-12-30), análisis de participación del ETF (MarketBeat, 2026-12-27) y repuntes en valores mineros críticos (Opening Bell Daily, 2026-12-29). Ninguna de estas noticias altera la tesis estructural del fondo (Google News RSS, 2026-12-30).",
+  "11_damodaran": "N/D — sin beneficio neto positivo en 12 meses: el P/S no se puede leer con el margen (P/S N/D, margen neto 12m N/D) (yfinance, 2026-12-31)."
+ },
+ "tesis_alcista": [
+  "Ofrece una rentabilidad por dividendo actual atractiva del 4,9 % sobre el precio de cierre (yfinance, 2026-12-31).",
+  "Permite diversificar la exposición al sector estratégico de tierras raras mediante una única cesta de valores (VanEck, 2026-12-29).",
+  "Cotiza un -56,6 % por debajo de sus máximos de 52 semanas, lo que ofrece un margen frente a correcciones previas (calculado, 2026-12-29)."
+ ],
+ "datos_que_faltan": [
+  "Capitalización de mercado y valor de empresa exactos del ETF (yfinance, 2026-12-31).",
+  "Márgenes consolidados y desglose de costes operativos del fondo (yfinance, 2026-12-31).",
+  "Historial completo de flujos de caja y ratios de valoración EV/EBITDA (yfinance, 2026-12-31)."
+ ]
 }

@@ -1,30 +1,9 @@
 [
  {
   "ticker": "NEM",
-  "titular": "Una mina de Newmont dejó de producir en Santa Cruz: qué se sabe sobre Eureka - Diario Nuevo Día",
+  "titular": "Una mina de Newmont dejó de producir en Santa Cruz: qué se sabe sobre Eureka",
   "fecha": "2026-12-29",
   "gravedad": "alta",
-  "por_que": "Cese de producción en mina Eureka (Diario Nuevo Día, 2026-12-29), afecta ingresos operativos."
- },
- {
-  "ticker": "REP.MC",
-  "titular": "Repsol wants to sell a quarter of its fossil fuel projects - Energynews.pro",
-  "fecha": "2026-12-28",
-  "gravedad": "media",
-  "por_que": "Intención de desinvertir un 25% de activos fósiles (Energynews.pro, 2026-12-28), cambio estratégico relevante."
- },
- {
-  "ticker": "ORCL",
-  "titular": "‘Oracle Could Fail, Yes,’ Says Michael Burry. Oracle Stock Is Down 39% This Year, and He Says It Did Something ‘Catastrophically Stupid’ - Yahoo Finance",
-  "fecha": "2026-12-23",
-  "gravedad": "alta",
-  "por_que": "Crítica severa de inversor destacado y caída bursátil del 39% (Yahoo Finance, 2026-12-23)."
- },
- {
-  "ticker": "BWXT",
-  "titular": "Resumen semanal: BWXT autoriza recompras de acciones por hasta $375 millones y casi cuadruplica su capacidad de producción de TRISO - TradingView",
-  "fecha": "2026-12-28",
-  "gravedad": "media",
-  "por_que": "Autorización de recompra por 375 millones y expansión de capacidad TRISO (TradingView, 2026-12-28)."
+  "por_que": "Cese de producción en mina (Diario Nuevo Día, 2026-12-29)."
  }
 ]

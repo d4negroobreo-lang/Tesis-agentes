@@ -1,93 +1,69 @@
 # Oklo (OKLO) — Informe de tesis
-*Generado: 2026-12-31 00:32 UTC · Motor IA: Google Gemini (gemini-3.5-flash-lite) gratis · Datos: Yahoo Finance (cierre 2026-12-30), Google News RSS, SEC EDGAR*
+*Generado: 2026-12-31 01:02 UTC · Motor IA: Google Gemini (gemini-3.5-flash-lite) gratis · Datos: Yahoo Finance (cierre 2026-12-29), Google News RSS, SEC EDGAR*
 
 ## ⚖️ Veredicto
-### DESCARTAR
-- **Precio de entrada razonado:** **no entrar** — método: La tesis queda invalidada por el incumplimiento de las reglas de riesgo de cartera (especulativas al 13,38% vs 12% máximo) y la total ausencia de ingresos comerciales. · margen de seguridad: N/D
-- **Confianza:** baja · **Veredicto tras el ataque del Red Team:** muerta
+### ESPERAR
+- **Precio de entrada razonado:** **15,00 - 17,28 USD** — método: Soporte técnico clave de mínimos de 52 semanas (17,28 USD) con descuento adicional del 15% por riesgo de dilución. · margen de seguridad: Insuficiente a los precios actuales debido a la violación de la regla de exposición especulativa en cartera y la ausencia total de ingresos.
+- **Confianza:** alta · **Veredicto tras el ataque del Red Team:** herida
 
 ### 🔨 Red Team — intentos de tumbar la tesis
-- **Inexistencia absoluta de ingresos comerciales estables con un EV/Ventas disparado en 423,63x.** — Ingresos de 0,00 (yfinance, 2025) y EV/Ventas de 423,63x (yfinance, 2026-12-30).
-- **Destrucción masiva de valor mediante dilución accionarial descontrolada superior al 40% anual.** — Dilución interanual del 48,0 % con 146,4 millones de acciones en 2025 frente a 98,9 millones en 2024 (yfinance, 2025).
-- **Consumo de caja acelerado y márgenes operativos profundamente negativos sin comparadores rentables en el sector.** — Flujo de caja operativo de -144,4 M (yfinance, 2026-12-31) y EBIT de -139,3 M (yfinance, 2025).
-- **Violación flagrante de las reglas internas de riesgo por concentración temática y exceso de activos especulativos.** — Solapamiento en tema nuclear del 10,80 % y conjunto de activos especulativos en 13,38 %, superando el límite del 12,0 % (cartera.json, 2026-12-31).
-- **Tendencia técnica bajista extrema, cotizando un 55,3 % por debajo de su media de 200 sesiones.** — Precio de cierre en 19,45 USD frente a una SMA200 de 43,52 USD (yfinance, 2026-12-30).
+- **Ataque 1 (Valoración extrema y ausencia total de ingresos): Oklo cotiza a un EV/Ventas de 423,63x (yfinance, 2026-12-31) y un P/S de 1.236,86x (yfinance, 2026-12-31) sin generar ingresos estables (0,00 en 2025, yfinance, 2026-12-31), lo que implica que toda expectativa alcista descansa en promesas futuras sin validar comercialmente.** — Ingresos 0,00 en 2025 y EV/Ventas 423,63x (yfinance, 2026-12-31).
+- **Ataque 2 (Dilución masiva histórica): La empresa ha incrementado su número de acciones de 98,9 millones a 146,4 millones en un año, registrando una dilución interanual del 48,0 % en 2025 (yfinance, 2026-12-31), destruyendo el valor por acción de los inversores actuales.** — Dilución interanual de 48,0 % en 2025 (yfinance, 2026-12-31).
+- **Ataque 3 (Incumplimiento de reglas de cartera): El conjunto de valores especulativos en cartera alcanza el 13,38 %, superando el límite máximo conjunto permitido del 12,0 % (cartera.json, 2026-12-31), lo que prohíbe añadir más riesgo especulativo.** — Especulativas 13,38 % vs límite de 12,0 % (cartera.json, 2026-12-31).
+- **Ataque 4 (Tendencia técnica bajista profunda): El precio de cierre es 20,23 USD frente a una SMA200 de 43,72 USD, situándose a una distancia del -53,7 % (yfinance, 2026-12-29) y habiendo colapsado un -82,5 % desde sus máximos de 52 semanas (yfinance, 2026-12-29).** — Distancia a SMA200 de -53,7 % y distancia a máximo de 52s de -82,5 % (yfinance, 2026-12-29).
 
 ### 🚫 3 argumentos en contra
-1. 1) El bucket de activos especulatives de la cartera ya se encuentra saturado con un 13,38 % frente al límite máximo conjunto del 12,0 % (cartera.json, 2026-12-31).
-2. 2) La empresa carece por completo de ingresos recurrentes, registrando 0,00 en su facturación anual y un EBIT negativo de -139,3 M (yfinance, 2025).
-3. 3) La dilución interanual del 48,0 % pulveriza de manera sistémica la participación accionarial de los inversores minoristas (yfinance, 2025).
+1. 1) Dilución masiva del 48,0 % en el ejercicio 2025 que castiga al accionista minoritario (yfinance, 2026-12-31).
+2. 2) Incumplimiento de la regla de cartera: el conjunto especulativo alcanza el 13,38 % frente al límite del 12,0 % (cartera.json, 2026-12-31).
+3. 3) Valoración desorbitada con un EV/Ventas de 423,63x y ausencia absoluta de ingresos comerciales estables (yfinance, 2026-12-31).
 
 ### 💥 Hecho que invalida la tesis
-Si el regulador NRC deniega formalmente la solicitud de licencia principal para el diseño del reactor SMR de Oklo.
+Si el conjunto de valores especulativos de la cartera no se reduce por debajo del 12,0 % o la quema de caja anual supera los 200 M USD sin hitos comerciales firmes en SEC EDGAR.
 
 ### 🔄 Qué cambiaría el veredicto
-Una reducción previa de la exposición en activos especulativos por debajo del límite del 12 % junto con la demostración de ingresos comerciales recurrentes auditados en el informe 10-K; confianza actual baja debido al incumplimiento de reglas de cartera.
+Una reducción del peso especulativo total de la cartera por debajo del límite del 12,0 % (cartera.json, 2026-12-31) junto a la firma contrastada de contratos comerciales vinculantes que rebajen el EV/Ventas por debajo de 50x.
 
 ## 1. Negocio
-- Ingresos de 0,00 (yfinance, 2025). Desglose por segmento, materia prima y país: N/D (requiere buscar en el informe anual SEC Form 10-K).
-- Margen bruto, operativo y neto a 3-5 años: N/D por ausencia de ingresos estables (yfinance, 2025).
-- ROIC estimado de -6,2 % en 2025 frente a -10,3 % en 2024; media de 5 años: N/D (yfinance, 2026-12-31).
-- Competidoras (NuScale Power, Nano Nuclear Energy, Centrus Energy): todas con márgenes operativos N/D o negativos, sin comparabilidad directa por fase pre-beneficios (yfinance, 2026-12-31).
+Ingresos de 0,00 en 2025 (yfinance, 2026-12-31). Márgenes bruto, operativo y neto N/D por ausencia de ingresos estables (yfinance, 2026-12-31). ROIC estimado de -6,2 % en 2025 (yfinance, 2026-12-31). Media de 5 años y comparación con NuScale, Nano Nuclear y Centrus: N/D en ROIC histórico y márgenes comparables operativos (yfinance, 2026-12-31).
 
 ## 2. Valoración
-- PER forward de -16,72x y EV/EBITDA de -4,96x (yfinance, 2026-12-30). Media de 5 años: N/D (yfinance, 2026-12-30).
-- P/FCF: N/D; FCF yield de -14,5 % y P/B de 1,04x (yfinance, 2026-12-30).
-- Distancia a máximos de 52 semanas (-83,2 %) y mínimos (+12,6 %) con precio de 19,45 USD (yfinance, 2026-12-30).
-- Competidoras EV/EBITDA: NuScale Power 0,78x, Nano Nuclear 2,58x, Centrus Energy -187,19x (yfinance, 2026-12-31).
+PER forward -16,72x, EV/EBITDA -4,96x, P/B 1,04x (yfinance, 2026-12-31). Distancia a máximos de 52 semanas -82,5% y mínimos +17,1% (yfinance, 2026-12-31). Media de 5 años: N/D (yfinance, 2026-12-31). Comparación con NuScale, Nano Nuclear y Centrus en EV/EBITDA y PER: negativo o N/D (yfinance, 2026-12-31).
 
 ## 3. Balance y caja
-- Deuda neta / EBITDA: N/D por EBITDA negativo y baja deuda (yfinance, 2025).
-- Cobertura de intereses: N/D por EBIT negativo (yfinance, 2025).
-- Vencimientos de deuda: N/D (requiere notas del informe anual SEC EDGAR).
-- Liquidez (current ratio) de 49,08x y caja e inversiones de 1,23 B (yfinance, 2025).
-- FCF de -115,4 M con un capex de 33,2 M y dilución interanual del 48,0 % con 146,4 millones de acciones (yfinance, 2025).
+Deuda neta -787,0 M en 2025 (yfinance, 2026-12-31). Cobertura de intereses: N/D (yfinance, 2026-12-31). Vencimientos de deuda: N/D, requiere notas del informe anual (yfinance, 2026-12-31). Liquidez (current ratio) 49,08x en 2025 (yfinance, 2026-12-31). FCF -115,4 M y Capex 33,2 M en 2025 (yfinance, 2026-12-31). Acciones 146,4 millones con dilución interanual de 48,0 % en 2025 (yfinance, 2026-12-31).
 
 ## 4. Dividendo
-- No paga dividendo ni cuenta con historial de pagos en bolsa (yfinance, 2026-12-31).
-- Payout sobre FCF: N/D por ausencia de dividendo y FCF negativo (yfinance, 2026-12-31).
-- Historial de recortes: N/D por no haber repartido nunca (yfinance, 2026-12-31).
-- Retención en origen para residente en España: no aplica al no haber distribución de efectivo (yfinance, 2026-12-31).
+No paga dividendo (yfinance, 2026-12-31). Historial de recortes: N/D (yfinance, 2026-12-31). Retención en origen para residente en España: no aplica al no repartir dividendos (yfinance, 2026-12-31).
 
 ## 5. Mineras y petróleo
-No aplica. Oklo Inc. es una empresa de tecnologías de fisión avanzada y reactores modulares pequeños (SMR), no una compañía extractiva de minería o petróleo (yfinance, 2026-12-31).
+No aplica. Oklo es una empresa de servicios públicos de energía nuclear (Utilities - Independent Power Producers) y SMR, no una compañía minera ni petrolera (yfinance, 2026-12-31).
 
 ## 6. Pre-beneficios (Oklo, NNE y similares)
-- Caja e inversiones a corto plazo de 2,50 B y deuda total de 4,4 M (yfinance, 2026-12-31).
-- Quema de caja operativa anual de 144,4 M y trimestral de 36,1 M (yfinance, 2026-12-31).
-- Años de autonomía estimados en 17,3 utilizando caja / quema anual (método: división directa entre tesorería y flujo operativo negativo de los últimos 12 meses; yfinance, 2026-12-31).
-- Hitos, licencias y contratos firmes vs cartas de intención: N/D en yfinance; requiere auditoría de filings SEC (yfinance, 2026-12-31).
+Caja e inversiones a corto plazo de 2,50 B (yfinance, 2026-12-31). Gasto operativo trimestral de 66,3 M y quema trimestral de 36,1 M (yfinance, 2026-12-31). Autonomía de 17,3 años (yfinance, 2026-12-31). Hitos y contratos firmes: N/D en Yahoo, requiere revisión de SEC EDGAR (yfinance, 2026-12-31).
 
 ## 7. Riesgos
-- País de sede en Estados Unidos con supervisión regulatoria estricta de la NRC (yfinance, 2026-12-31).
-- Concentración de clientes: N/D por fase de pre-comercialización (yfinance, 2026-12-31).
-- Litigios y Estado accionista: N/D en el paquete actual (SEC EDGAR, 2026-12-31).
-- Ventas de directivos registradas en diciembre de 2026 por parte del General Counsel y officers por volúmenes reducidos entre 2,0 k y 9,5 k USD (SEC EDGAR / transacciones, 2026-12-21).
+País sede Estados Unidos, regulación nuclear estricta de la NRC, concentración de clientes en fase pre-ingresos, sin litigios destacados en el paquete (yfinance, 2026-12-31). Ventas menores de directivos registradas en diciembre de 2026 (filings SEC, 2026-12-31).
 
 ## 8. Técnico (solo momento de entrada)
-- Precio de cierre en 19,45 USD, situado un -55,3 % por debajo de la media de 200 sesiones (SMA200 en 43,52) con tendencia bajista (yfinance, 2026-12-30).
-- RSI semanal en 31,2, apuntando a zona de sobreventa inminente (yfinance, 2026-12-30).
-- Soportes críticos identificados en los mínimos recientes de 17,28 USD (yfinance, 2026-12-30).
+Media de 200 sesiones en 43,72 USD con distancia de -53,7 % (yfinance, 2026-12-29). RSI semanal en 31,9 (yfinance, 2026-12-29). Soportes en 17,40 y 17,28 USD (yfinance, 2026-12-29).
 
 ## 9. Mi cartera
-- Peso actual en cartera del 3,8 %, cumpliendo el límite máximo individual del 8,0 % (cartera.json, 2026-12-31).
-- Solapamiento en el tema 'Nuclear / SMR / uranio' del 10,80 % repartido en 5 posiciones (cartera.json, 2026-12-31).
-- El conjunto de activos especulativos alcanza el 13,38 %, superando el límite máximo conjunto establecido de 12,0 % (cartera.json, 2026-12-31).
+Peso actual de 3,8 %, cumpliendo el límite máximo de 8,0 % (cartera.json, 2026-12-31). Exposición al tema nuclear de 10.80 % entre 5 posiciones (cartera.json, 2026-12-31). El conjunto de valores especulativos alcanza el 13,38 %, superando el límite conjunto del 12,0 % (cartera.json, 2026-12-31).
 
 ## 10. Noticias
-- Cobertura reciente sobre la caída del valor bursátil que borra dos años de ganancias y análisis de catalizadores potenciales (24/7 Wall St., 2026-12-30).
-- Informes comparativos frente a competidoras como Nano Nuclear y menciones al escalado de sus SMR de 1,5 a 75 MW (El Ecosistema Startup, 2026-12-29).
-- Las noticias reflejan presión bajista de mercado pero no invalidan la tesis tecnológica subyacente (Google News RSS, 2026-12-30).
+Noticias recientes destacan la caída de valor desde máximos, catalizadores potenciales y planes de expansión de SMR de 1,5 a 75 MW (Google News RSS, 2026-12-30). Las noticias no alteran la tesis fundamental al mantenerse en fase pre-ingresos (Google News RSS, 2026-12-30).
+
+## 11. Damodaran: P/S vs margen neto (3 líneas)
+N/D — sin beneficio neto positivo en 12 meses: el P/S no se puede leer con el margen (P/S 1.236,86x, margen neto 12m 0,0 %) (yfinance, 2026-12-31).
 
 ## 🐂 Tesis alcista del panel (para que el Red Team la tumbe)
-- Sólida posición de tesorería con 2,50 B en caja y una autonomía estimada superior a 17 años al ritmo de quema actual (yfinance, 2026-12-31).
-- Escalado tecnológico de sus diseños SMR desde 1,5 hasta 75 MW para atender la creciente demanda energética (El Ecosistema Startup, 2026-12-29).
-- Valoración actual deprimida cotizando un -83,2 % por debajo de sus máximos de 52 semanas y cerca de soportes clave (yfinance, 2026-12-30).
+- Sólida posición de caja con 2,50 B y 17,3 años de autonomía financiera estimada (yfinance, 2026-12-31).
+- Interés de mercado creciente en los reactores SMR modulares de hasta 75 MW (Google News RSS, 2026-12-29).
+- Liquidez corriente muy holgada de 49,08x al cierre de 2025 (yfinance, 2026-12-31).
 
 ## ❓ Datos que faltan
-- Desglose detallado de ingresos por segmento geográfico y tipología de contrato en el informe anual SEC Form 10-K.
-- Calendario oficial de hitos regulatorios y aprobación de licencias ante la Comisión Reguladora Nuclear (NRC).
-- Calendario de vencimientos detallado de la deuda a corto y largo plazo en las notas de los estados financieros.
+- Desglose exacto de contratos firmes frente a cartas de intención en los filings de la SEC (SEC EDGAR, 2026-12-31).
+- Calendario detallado de vencimientos de deuda corporativa (informe anual, 2026-12-31).
 
 ---
 *Análisis automatizado con datos públicos gratuitos y un modelo de IA. Puede contener errores u omisiones. No es asesoramiento financiero personalizado.*
@@ -96,7 +72,7 @@ No aplica. Oklo Inc. es una empresa de tecnologías de fisión avanzada y reacto
 <summary><b>Paquete de datos completo (fuentes y fechas)</b></summary>
 
 # PAQUETE DE DATOS · Oklo (OKLO)
-Generado: 2026-12-31 00:35 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2026-12-31 01:08 UTC · Precio de cierre: 2026-12-29 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -117,22 +93,22 @@ Generado: 2026-12-31 00:35 UTC · Precio de cierre: 2026-12-30 · Fuente mercado
 ## 1. Precio y técnico (regla 8)
 | Métrica | Valor | Fuente / nota |
 |---|---|---|
-| Precio último cierre | 19,45 | yfinance (2026-12-30) |
-| Media 200 sesiones (SMA200) | 43,52 | calculado sobre cierres diarios 5a |
-| Distancia a SMA200 | -55,3 % | calculado |
-| Media 50 sesiones (SMA50) | 22,24 | calculado |
-| Distancia a SMA50 | -12,5 % | calculado |
+| Precio último cierre | 20,23 | yfinance (2026-12-29) |
+| Media 200 sesiones (SMA200) | 43,72 | calculado sobre cierres diarios 5a |
+| Distancia a SMA200 | -53,7 % | calculado |
+| Media 50 sesiones (SMA50) | 22,39 | calculado |
+| Distancia a SMA50 | -9,7 % | calculado |
 | Tendencia (precio vs SMA200 y pendiente) | bajista | calculado |
 | Máximo 52 semanas | 115,72 | calculado |
-| Distancia al máximo 52s | -83,2 % | calculado |
+| Distancia al máximo 52s | -82,5 % | calculado |
 | Mínimo 52 semanas | 17,28 | calculado |
-| Distancia al mínimo 52s | +12,6 % | calculado |
-| Posición en el rango 52s (0=mín, 1=máx) | 0,02 | calculado |
-| RSI(14) diario | 42,7 | calculado (Wilder) |
-| RSI(14) semanal | 31,2 | calculado (Wilder) |
-| RSI(14) mensual | 40,6 | calculado |
+| Distancia al mínimo 52s | +17,1 % | calculado |
+| Posición en el rango 52s (0=mín, 1=máx) | 0,03 | calculado |
+| RSI(14) diario | 46,0 | calculado (Wilder) |
+| RSI(14) semanal | 31,9 | calculado (Wilder) |
+| RSI(14) mensual | 40,8 | calculado |
 | Soportes (mínimos 20/60/120/252 sesiones) | 17,40 / 17,28 / 17,28 / 17,28 | calculado |
-| Rentabilidad 1 mes / 6 meses / 1 año | -10,1 % / -62,9 % / -73,7 % | calculado |
+| Rentabilidad 1 mes / 6 meses / 1 año | -3,0 % / -61,3 % / -73,7 % | calculado |
 | Volatilidad anualizada (1a) | 92,2 % | calculado |
 | Volumen medio 60 sesiones | 9,7 M | yfinance |
 
@@ -212,8 +188,22 @@ Notas: ROIC estimado = EBIT × (1 − tasa) / (deuda + patrimonio − caja). Tas
 | NuScale Power Corporation (SMR) | 1,17 B | N/D | -3,98x | 0,78x | 0,58x | N/D | 0,0 % | 0,0 % |
 | Nano Nuclear Energy Inc. (NNE) | 406,5 M | N/D | -6,07x | 2,58x | 0,67x | N/D | 0,0 % | 0,0 % |
 | Centrus Energy Corp. (LEU) | 1,58 B | 22,04x | 17,34x | -187,19x | 1,42x | -2,8 % | 16,8 % | 0,0 % |
+| BWX Technologies, Inc. (BWXT) | 12,55 B | 33,64x | 26,27x | 28,16x | 8,84x | 10,4 % | 10,4 % | 78,0 % |
+| Cameco Corporation (CCJ) | 28,52 B | 99,21x | 39,06x | 36,83x | 5,54x | 12,9 % | 11,4 % | 25,0 % |
 | **Oklo (OKLO)** | 3,80 B | N/D | -16,72x | -4,96x | 1,04x | N/D | N/D | 0 % |
 Fuente: Yahoo Finance vía yfinance, misma fecha de descarga. N/D = sin dato.
+
+## 6b. P/S vs margen neto — método Damodaran (lectura de 3 líneas)
+| Empresa | P/S 12m | Margen neto 12m | P/S ÷ margen («PER implícito») |
+|---|---|---|---|
+| NuScale Power Corporation (SMR) | 428,77x | 0,0 % | N/D |
+| Nano Nuclear Energy Inc. (NNE) | 338,37x | 0,0 % | N/D |
+| Centrus Energy Corp. (LEU) | 3,48x | 16,8 % | 20,75x |
+| BWX Technologies, Inc. (BWXT) | 3,48x | 10,4 % | 33,47x |
+| Cameco Corporation (CCJ) | 8,20x | 11,4 % | 71,70x |
+| **Oklo (OKLO)** | 1.236,86x | 0,0 % | N/D |
+Fuente: Yahoo Finance vía yfinance (P/S trailing 12m y margen neto TTM), misma fecha de descarga.
+**Lectura (3 líneas):** N/D — sin beneficio neto positivo en 12 meses: el P/S no se puede leer con el margen (P/S 1.236,86x, margen neto 12m 0,0 %).
 
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
 - [2026-12-30] Oklo Stock Just Gave Back Two Years of Gains - 24/7 Wall St. — 24/7 Wall St.

@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · Oklo (OKLO)
-Generado: 2026-12-31 00:35 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2026-12-31 01:08 UTC · Precio de cierre: 2026-12-29 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -20,22 +20,22 @@ Generado: 2026-12-31 00:35 UTC · Precio de cierre: 2026-12-30 · Fuente mercado
 ## 1. Precio y técnico (regla 8)
 | Métrica | Valor | Fuente / nota |
 |---|---|---|
-| Precio último cierre | 19,45 | yfinance (2026-12-30) |
-| Media 200 sesiones (SMA200) | 43,52 | calculado sobre cierres diarios 5a |
-| Distancia a SMA200 | -55,3 % | calculado |
-| Media 50 sesiones (SMA50) | 22,24 | calculado |
-| Distancia a SMA50 | -12,5 % | calculado |
+| Precio último cierre | 20,23 | yfinance (2026-12-29) |
+| Media 200 sesiones (SMA200) | 43,72 | calculado sobre cierres diarios 5a |
+| Distancia a SMA200 | -53,7 % | calculado |
+| Media 50 sesiones (SMA50) | 22,39 | calculado |
+| Distancia a SMA50 | -9,7 % | calculado |
 | Tendencia (precio vs SMA200 y pendiente) | bajista | calculado |
 | Máximo 52 semanas | 115,72 | calculado |
-| Distancia al máximo 52s | -83,2 % | calculado |
+| Distancia al máximo 52s | -82,5 % | calculado |
 | Mínimo 52 semanas | 17,28 | calculado |
-| Distancia al mínimo 52s | +12,6 % | calculado |
-| Posición en el rango 52s (0=mín, 1=máx) | 0,02 | calculado |
-| RSI(14) diario | 42,7 | calculado (Wilder) |
-| RSI(14) semanal | 31,2 | calculado (Wilder) |
-| RSI(14) mensual | 40,6 | calculado |
+| Distancia al mínimo 52s | +17,1 % | calculado |
+| Posición en el rango 52s (0=mín, 1=máx) | 0,03 | calculado |
+| RSI(14) diario | 46,0 | calculado (Wilder) |
+| RSI(14) semanal | 31,9 | calculado (Wilder) |
+| RSI(14) mensual | 40,8 | calculado |
 | Soportes (mínimos 20/60/120/252 sesiones) | 17,40 / 17,28 / 17,28 / 17,28 | calculado |
-| Rentabilidad 1 mes / 6 meses / 1 año | -10,1 % / -62,9 % / -73,7 % | calculado |
+| Rentabilidad 1 mes / 6 meses / 1 año | -3,0 % / -61,3 % / -73,7 % | calculado |
 | Volatilidad anualizada (1a) | 92,2 % | calculado |
 | Volumen medio 60 sesiones | 9,7 M | yfinance |
 
@@ -115,8 +115,22 @@ Notas: ROIC estimado = EBIT × (1 − tasa) / (deuda + patrimonio − caja). Tas
 | NuScale Power Corporation (SMR) | 1,17 B | N/D | -3,98x | 0,78x | 0,58x | N/D | 0,0 % | 0,0 % |
 | Nano Nuclear Energy Inc. (NNE) | 406,5 M | N/D | -6,07x | 2,58x | 0,67x | N/D | 0,0 % | 0,0 % |
 | Centrus Energy Corp. (LEU) | 1,58 B | 22,04x | 17,34x | -187,19x | 1,42x | -2,8 % | 16,8 % | 0,0 % |
+| BWX Technologies, Inc. (BWXT) | 12,55 B | 33,64x | 26,27x | 28,16x | 8,84x | 10,4 % | 10,4 % | 78,0 % |
+| Cameco Corporation (CCJ) | 28,52 B | 99,21x | 39,06x | 36,83x | 5,54x | 12,9 % | 11,4 % | 25,0 % |
 | **Oklo (OKLO)** | 3,80 B | N/D | -16,72x | -4,96x | 1,04x | N/D | N/D | 0 % |
 Fuente: Yahoo Finance vía yfinance, misma fecha de descarga. N/D = sin dato.
+
+## 6b. P/S vs margen neto — método Damodaran (lectura de 3 líneas)
+| Empresa | P/S 12m | Margen neto 12m | P/S ÷ margen («PER implícito») |
+|---|---|---|---|
+| NuScale Power Corporation (SMR) | 428,77x | 0,0 % | N/D |
+| Nano Nuclear Energy Inc. (NNE) | 338,37x | 0,0 % | N/D |
+| Centrus Energy Corp. (LEU) | 3,48x | 16,8 % | 20,75x |
+| BWX Technologies, Inc. (BWXT) | 3,48x | 10,4 % | 33,47x |
+| Cameco Corporation (CCJ) | 8,20x | 11,4 % | 71,70x |
+| **Oklo (OKLO)** | 1.236,86x | 0,0 % | N/D |
+Fuente: Yahoo Finance vía yfinance (P/S trailing 12m y margen neto TTM), misma fecha de descarga.
+**Lectura (3 líneas):** N/D — sin beneficio neto positivo en 12 meses: el P/S no se puede leer con el margen (P/S 1.236,86x, margen neto 12m 0,0 %).
 
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
 - [2026-12-30] Oklo Stock Just Gave Back Two Years of Gains - 24/7 Wall St. — 24/7 Wall St.

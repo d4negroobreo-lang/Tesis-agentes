@@ -1,27 +1,28 @@
 {
  "ticker": "IREN",
  "secciones": {
-  "1_negocio": "- Ingresos: 707,0 M USD (yfinance, 2026-12-31); desglose por segmento y materia prima N/D (requiere buscar en informe anual SEC).\n- Márgenes (2026): bruto 62,3 %, operativo (EBIT) -53,6 %, neto -99,4 % (yfinance, 2026-12-31).\n- ROIC (2026): -6,2 % frente a media 5a N/D (yfinance, 2026-12-31).\n- Competidoras (margen operativo y neto): Riot Platforms (-193,9 % / -210,8 %), MARA Holdings (N/D / 0,0 %), Core Scientific (-2,1 % / -18,3 %) (yfinance, 2026-12-31).",
-  "2_valoracion": "- PER forward: 28,98x (yfinance, 2026-12-31); PER trailing N/D (yfinance, 2026-12-31).\n- EV/EBITDA: N/D (yfinance, 2026-12-31); EV/Ventas: 17,59x (yfinance, 2026-12-31).\n- P/B: 1,04x; P/NAV: N/D (yfinance, 2026-12-31).\n- Distancia a máximos de 52s (-81,6 %) y mínimos (+17,8 %) sobre cierre de 13,04 USD (yfinance, 2026-12-30).\n- Competidoras EV/EBITDA y PER fwd: Riot (-7,21x / -19,82x), MARA (-2,25x / -4,86x), Core Scientific (136,26x / 61,91x) (yfinance, 2026-12-31).",
-  "3_balance_caja": "- Deuda neta / EBITDA (2026): 16,24x frente a -13,84x en 2024 (yfinance, 2026-12-31).\n- Cobertura de intereses (2026): -10,96x (yfinance, 2026-12-31).\n- Vencimientos de deuda: N/D (requiere notas del informe anual SEC).\n- FCF (2026): -2,35 B USD; Capex: 4,45 B USD (yfinance, 2026-12-31).\n- Dilución: nº de acciones pasó de 54,8 M en 2023 a 316,1 M en 2026, con dilución del 41,6 % en 2026 (yfinance, 2026-12-31).",
-  "4_dividendo": "- No paga dividendo: sin historial de dividendos en Yahoo Finance (yfinance, 2026-12-31).\n- Payout sobre FCF: N/D por ausencia de pago (yfinance, 2026-12-31).\n- Historial de recortes: N/D por ausencia de pagos previos (yfinance, 2026-12-31).\n- Retención en origen para residente en España: no aplica al no haber distribución (yfinance, 2026-12-31).",
-  "5_sector_minerias_petroleo": "- No aplica: la empresa opera en Financial Services / Capital Markets (yfinance, 2026-12-31) con infraestructura de centros de datos y minería digital, no siendo una empresa tradicional de minería de materias primas extractivas ni petróleo.",
-  "6_prebeneficios": "- No aplica: la empresa registra ingresos significativos de 707,0 M USD en 2026 (yfinance, 2026-12-31).",
-  "7_riesgos": "- País sede: Australia, con operaciones principales en EEUU (yfinance, 2026-12-31).\n- Litigios y concentración de clientes: N/D (requiere revisión de informes regulatorios SEC).\n- Ventas de directivos: no se detectan ventas en las transacciones recientes; solo concesiones de acciones (Stock Awards) el 2026-07-01 para directivos y CEO (SEC EDGAR, 2026-07-01).\n- Alta volatilidad anualizada: 113,1 % (yfinance, 2026-12-30).",
-  "8_tecnico": "- Precio de cierre: 13,04 USD (yfinance, 2026-12-30).\n- SMA200: 38,07 USD; distancia -65,7 %, tendencia bajista (yfinance, 2026-12-30).\n- RSI semanal: 33,0 (yfinance, 2026-12-30).\n- Soporte clave en mínimos de 52 semanas: 11,07 USD (yfinance, 2026-12-30).",
-  "9_cartera": "- Peso actual en cartera: 2,94 %, cumpliendo el límite individual de máx. 8,0 % (cartera.json, 2026-12-31).\n- El tema 'Eléctricas + IA (USA)' acumula un 14,50 % frente al límite especulativo conjunto de 12,0 % (cartera.json, 2026-12-31).\n- Posiciones solapadas en el tema: Oracle (5,06 %), Vistra (4,59 %), IREN (2,94 %), Nvidia (1,91 %) (cartera.json, 2026-12-31).\n- Bucket: Churrascos / SÍ (cartera.json, 2026-12-31).",
-  "10_noticias": "- [2026-12-30] Precio objetivo a 12 meses subido a 48,3 USD por analistas (TradingView, 2026-12-30).\n- [2026-12-28] Confirmados proyectos de IREN por 3,2 GW y analistas recortan precios objetivo en informe semanal (TradingView, 2026-12-28).\n- Estas noticias muestran gran dispersión en las expectativas del mercado pero validan elcatalizador de expansión de capacidad (TradingView, 2026-12-30)."
+  "1_negocio": "- Ingresos 2026: 707,0 M USD (yfinance, 2026-12-31). Margen bruto 2026: 62,3 % (yfinance, 2026-12-31). Margen operativo 2026: -53,6 % (yfinance, 2026-12-31). Margen neto 2026: -99,4 % (yfinance, 2026-12-31). ROIC 2026: -6,2 % (yfinance, 2026-12-31). Media ROIC 5a: N/D (requiere histórico completo en yfinance, 2026-12-31). Segmentos por materia prima o país: N/D (requiere desglose en informe anual, 2026-12-31). Competidoras Riot Platforms, MARA Holdings, Core Scientific (yfinance, 2026-12-31).",
+  "2_valoracion": "- EV/EBITDA actual: N/D (yfinance, 2026-12-31). PER forward: 28,98x (yfinance, 2026-12-31). P/FCF y FCF yield: N/D (yfinance, 2026-12-31). P/B: 1,04x (yfinance, 2026-12-31). P/NAV: N/D (yfinance, 2026-12-31). Distancia a máximos 52s (-80,0 %) y mínimos (+27,6 %) (yfinance, 2026-12-29). Media 5a PER: 61,85x (yfinance, 2026-12-31). Competidoras no aportan PER histórico homogéneo en yfinance (2026-12-31).",
+  "3_balance_caja": "- Deuda neta / EBITDA 2026: 16,24x (yfinance, 2026-12-31). Cobertura de intereses 2026: -10,96x (yfinance, 2026-12-31). Vencimientos de deuda: N/D (requiere notas del informe anual, 2026-12-31). Liquidez (current ratio) 2026: 3,55x (yfinance, 2026-12-31). FCF 2026: -2,35 B USD (yfinance, 2026-12-31). Capex 2026: 4,45 B USD (yfinance, 2026-12-31). Acciones 2026: 316,1 M con dilución interanual del 41,6 % (yfinance, 2026-12-31).",
+  "4_dividendo": "- Rentabilidad por dividendo: 0 % (yfinance, 2026-12-31). Historial de recortes: N/D por ausencia de pagos (yfinance, 2026-12-31). Payout sobre FCF: N/D (yfinance, 2026-12-31). Retención en origen: no aplica al no repartir dividendos (yfinance, 2026-12-31).",
+  "5_sector_minerias_petroleo": "- No aplica. IREN opera en el sector financiero y mercados de capitales / infraestructura digital, no es una minera de materias primas tradicionales ni una petrolera (yfinance, 2026-12-31).",
+  "6_prebeneficios": "- No aplica. La empresa genera ingresos significativos, alcanzando 707,0 M USD en 2026 (yfinance, 2026-12-31).",
+  "7_riesgos": "- País sede: Australia; cotización en USD (yfinance, 2026-12-31). Concentración de clientes y litigios: N/D (requiere revisión de filings SEC EDGAR, 2026-12-31). Ventas de directivos en transacciones recientes: N/D, solo se registran adjudicaciones de acciones (Stock Awards) sin ventas en efectivo (SEC EDGAR, 2026-07-01).",
+  "8_tecnico": "- SMA200: 38,23 USD, distancia -63,1 % (yfinance, 2026-12-29). RSI semanal: 34,0 (yfinance, 2026-12-29). Soportes clave en 11,07 USD (yfinance, 2026-12-29). Tendencia bajista clara con el precio en 14,12 USD (yfinance, 2026-12-29).",
+  "9_cartera": "- Peso actual en cartera: 2,94 %, dentro del límite del 8,0 % (cartera.json, 2026-12-31). Valor clasificado como especulativo en el bucket Churrascos (cartera.json, 2026-12-31). El tema 'Eléctricas + IA (USA)' acumula un 14,50 %, superando el límite conjunto de 12,0 % para especulativas (cartera.json, 2026-12-31). Solapamiento con Oracle (5,06 %), Vistra (4,59 %) y Nvidia (1,91 %) (cartera.json, 2026-12-31).",
+  "10_noticias": "- Objetivo de precio subido a 48,3 USD por analistas con un potencial del 242% (TradingView, 2026-12-30). Confirmación de proyectos por 3,2 GW y recortes puntuales de precio objetivo por analistas (TradingView, 2026-12-28). Estas noticias muestran optimismo en la expansión de capacidad, aunque no anulan el fuerte consumo de caja actual (yfinance, 2026-12-31).",
+  "11_damodaran": "- P/S 12m de IREN en 7,96x y margen neto 12m de -194,3% → múltiplo implícito N/D (yfinance, 2026-12-31).\n- Mediana de los 5 comparables del sector: N/D por ausencia de beneficio neto positivo generalizado (yfinance, 2026-12-31).\n- Veredicto obligatorio: N/D — sin beneficio neto positivo en 12 meses: el P/S no se puede leer con el margen (yfinance, 2026-12-31)."
  },
  "tesis_alcista": [
-  "Precio objetivo de consenso en 48,15 USD, sugiriendo un potencial de revalorización elevado desde los 13,04 USD (yfinance, 2026-12-30).",
-  "Crecimiento sólido de ingresos hasta 707,0 M USD en 2026 y margen bruto del 62,3 % (yfinance, 2026-12-31).",
-  "Confirmación de proyectos de expansión por 3,2 GW alineados con la demanda de IA y centros de datos (TradingView, 2026-12-28).",
-  "Ausencia de ventas de directivos en las últimas transacciones registradas, predominando las asignaciones de acciones (SEC EDGAR, 2026-07-01)."
+  "Ingresos en fuerte crecimiento hasta 707,0 M USD en 2026 (yfinance, 2026-12-31)",
+  "Proyectos confirmados por 3,2 GW que respaldan la tesis de infraestructura de IA (TradingView, 2026-12-28)",
+  "Consenso de analistas con recomendación de compra y precio objetivo medio en 48,15 USD (yfinance, 2026-12-31)",
+  "Margen bruto elevado del 62,3 % en el ejercicio 2026 (yfinance, 2026-12-31)"
  ],
  "datos_que_faltan": [
-  "Calendario exacto y desglose de vencimientos de la deuda (notas del informe anual SEC).",
-  "Desglose detallado de ingresos por segmento de negocio y materia prima.",
-  "Litigios pendientes o reclamaciones regulatorias significativas.",
-  "Cálculo exacto del Net Asset Value (NAV) por proyecto minero o de infraestructura."
+  "Desglose de ingresos por segmento de negocio y por país (informe anual, 2026-12-31)",
+  "Calendario detallado de vencimientos de deuda a largo plazo (notas SEC EDGAR, 2026-12-31)",
+  "Concentración de clientes y posibles litigios abiertos (informe anual SEC EDGAR, 2026-12-31)",
+  "Desglose exacto del Capex de expansión frente a mantenimiento (informe anual, 2026-12-31)"
  ]
 }
