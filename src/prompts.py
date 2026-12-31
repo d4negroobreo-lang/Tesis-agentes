@@ -22,7 +22,8 @@ ESQUEMA_PANEL = """{
     "7_riesgos": "…",
     "8_tecnico": "…",
     "9_cartera": "…",
-    "10_noticias": "…"
+    "10_noticias": "…",
+    "11_damodaran": "…"
   },
   "tesis_alcista": ["punto con dato y fuente", "..."],
   "datos_que_faltan": ["..."]
@@ -56,6 +57,7 @@ Los 10 agentes y qué debe cubrir cada uno (60-110 palabras por sección, bullet
 - A8 TÉCNICO (8_tecnico): media de 200 sesiones, RSI semanal, soportes. Solo para el momento de entrada.
 - A9 CARTERA (9_cartera): peso actual (máx {ctx['max_pos']} %), solapamiento con otras posiciones (tema "{ctx.get('tema') or 'N/D'}" acumula {ctx.get('tema_total', 0)} %: {', '.join(ctx.get('tema_miembros', [])) or 'N/D'}), y especulativas máx {ctx.get('max_especulativas', 12)} % en conjunto (ahora hay {ctx.get('total_especulativas', 0):.2f} %).
 - A10 NOTICIAS (10_noticias): resume las noticias y filings recientes del paquete, y di si alguna cambia la tesis (si no hay noticias: N/D).
+- A11 DAMODARAN (11_damodaran): usa el bloque "6b. P/S vs margen neto — método Damodaran" del paquete (P/S 12m ÷ margen neto 12m frente a la mediana de 5 comparables del sector). En 3 LÍNEAS SIMPLES, con los números: (1) P/S 12m y margen neto 12m → múltiplo implícito; (2) mediana de los 5 comparables; (3) veredicto obligatorio: BARATA / EN SU PRECIO / CARA. Si el bloque dice N/D, dilo en una línea y por qué.
 
 Al final: "tesis_alcista" (máx 4 bullets, cada uno con dato y fuente) y "datos_que_faltan" (máx 4 bullets).
 
