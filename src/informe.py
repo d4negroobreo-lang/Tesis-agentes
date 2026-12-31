@@ -6,6 +6,7 @@ import json
 from datetime import datetime, timezone
 
 from util import fmill, fnum, fpct, fx
+import motor as MO
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DIR_INFORMES = os.path.join(RAIZ, "informes")
@@ -208,6 +209,9 @@ def dashboard_html(filas, radar, meta, cartera) -> str:
                        "<p>Fondos de renta variable (EE. UU., Europa, global). Faltan ISIN y pesos: "
                        "no se calcula solapamiento ni exposición indirecta.</p></details>")
 
+    sec_html = "".join(f"<li>{'⚠️ ' if v > MO.SECTOR_AVISO else ''}{esc(k)}: {fnum(v, 2)} %</li>"
+                       for k, v in MO.sectores(cartera).items())
+
     filas_html = []
     for f in sorted(filas, key=lambda x: -(x.get("peso") or 0)):
         enlace = f.get("enlace", "")
@@ -302,6 +306,8 @@ def dashboard_html(filas, radar, meta, cartera) -> str:
     <ul>{opor}</ul>
   </div>
   <div class="panel">
+    <h2>Exposición por sector (aviso 20 %, máximo 25 %; sin contar fondos)</h2>
+    <ul>{sec_html}</ul>
     <h2>Decisiones de cartera</h2>
     {fichas}
   </div>

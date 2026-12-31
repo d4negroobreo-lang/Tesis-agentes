@@ -10,6 +10,20 @@ GROWTH = {"ORCL", "NVDA", "IREN", "OKLO", "NNE"}
 LIMITES = {"consolidada": 6.0, "growth": 4.0, "especulativa": 2.0, "tema": 30.0}
 
 
+SECTORES = {
+    "Materiales y minería": ["FCX", "NEM", "RIO", "IVN.TO", "HL", "MP", "USAR", "REMX", "VVMX.DE"],
+    "Energía y nuclear": ["REP.MC", "VST", "OKLO", "BWXT", "NNE", "KAP.L", "UUUU"],
+    "Tecnología y defensa": ["ORCL", "NVDA", "IREN", "IDA.DE"],
+}
+SECTOR_AVISO, SECTOR_MAX = 20.0, 25.0
+
+
+def sectores(cartera):
+    """Peso de cada sector. No incluye lo que haya dentro de los fondos de MyInvestor."""
+    return {s: sum(p.get("peso_pct") or 0 for p in cartera["posiciones"] if p.get("ticker") in t)
+            for s, t in SECTORES.items()}
+
+
 def _lin(x, malo, bueno):
     """0 en 'malo', 1 en 'bueno' (sirve en ambos sentidos)."""
     x = num(x)
@@ -99,20 +113,26 @@ def decidir(fila, cartera, juez):
         bloqueos.append("el Red Team da la tesis por muerta")
     sobre = peso > tope
     lleno = (fila.get("peso_tema") or 0) > LIMITES["tema"]
+    sector = next((n for n, t in SECTORES.items() if T in t), None)
+    peso_sector = sectores(cartera).get(sector, 0)
+    sector_lleno = peso_sector > SECTOR_MAX
     motivos = list(bloqueos)
+    if peso_sector > SECTOR_AVISO:
+        motivos.append(f"el sector {sector} pesa {peso_sector:.2f} % (aviso {SECTOR_AVISO:g} %, máximo {SECTOR_MAX:g} %)")
     if sobre:
         motivos.append(f"pesa {peso:.2f} % y el tope de {clase} es {tope:g} %")
     if lleno:
         motivos.append(f"su tema supera el {LIMITES['tema']:g} %")
     fiable = s is not None and cob >= 70
     if pos.get("tipo") != "accion":
-        d = "NO AUMENTAR" if sobre or lleno else "MANTENER"
+        d = "NO AUMENTAR" if sobre or lleno or sector_lleno else "MANTENER"
         motivos.append("sin métricas empresariales: solo límites y exposición")
     elif muerta and fiable and s < 45:
-        d = "VENDER"
+        d = "REVISAR TESIS"
+        motivos.append("sin Fair Value no se recomienda vender")
     elif peso > tope * 1.5:
         d = "REDUCIR"
-    elif bloqueos or sobre or lleno:
+    elif bloqueos or sobre or lleno or sector_lleno:
         d = "NO AUMENTAR"
     elif not fiable:
         d = "VIGILAR"
