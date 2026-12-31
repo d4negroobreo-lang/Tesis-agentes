@@ -77,6 +77,7 @@ def informe_ticker(pos, ctx, paquete, panel, juez, noticias, filings, meta) -> s
             ("8_tecnico", "8. Técnico (solo momento de entrada)"),
             ("9_cartera", "9. Mi cartera"),
             ("10_noticias", "10. Noticias"),
+            ("11_damodaran", "11. Damodaran: P/S vs margen neto (3 líneas)"),
         ]
         for clave, titulo in titulos:
             A(f"## {titulo}")
@@ -118,7 +119,7 @@ def resumen_md(cartera, filas, radar, meta) -> str:
     A("")
     A("## Tabla")
     cab = ["Ticker", "Nombre", "Peso %", "Precio", "POS 52s", "PER", "EV/EBITDA", "FCF yield",
-           "DN/EBITDA", "Div %", "RSI sem", "vs SMA200", "Veredicto"]
+           "DN/EBITDA", "Div %", "RSI sem", "vs SMA200", "Veredicto", "Damod. (P/S vs margen)"]
     tm = []
     for f in filas:
         tm.append([
@@ -126,7 +127,7 @@ def resumen_md(cartera, filas, radar, meta) -> str:
             fnum(f.get("rango52_pos"), 2), fx(f.get("per_trailing")), fx(f.get("ev_ebitda")),
             fpct(f.get("fcf_yield")), fx(f.get("dn_ebitda")), fpct(f.get("div_yield")),
             fnum(f.get("rsi_sem"), 0), fpct(f.get("dist_sma200"), 0, True),
-            (f.get("sentencia") or "—"),
+            (f.get("sentencia") or "—"), (f.get("damodaran") or "—"),
         ])
     A("| " + " | ".join(cab) + " |")
     A("|" + "|".join(["---"] * len(cab)) + "|")
@@ -185,6 +186,12 @@ def dashboard_html(filas, radar, meta, cartera) -> str:
         col = {"COMPRAR": "#16a34a", "ESPERAR": "#d97706", "DESCARTAR": "#dc2626"}.get(s, "#475569")
         return f'<span class="badge" style="background:{col}">{esc(s or "—")}</span>'
 
+    def badge_dm(s):
+        s = (s or "").upper()
+        col = {"BARATA": "#16a34a", "CARA": "#dc2626", "EN SU PRECIO": "#d97706"}.get(s, "#475569")
+        etq = {"EN SU PRECIO": "EN PRECIO"}.get(s, s or "—")
+        return f'<span class="badge" style="background:{col}" title="Damodaran: P/S 12m vs margen neto 12m frente a 5 comparables">{esc(etq)}</span>'
+
     filas_html = []
     for f in sorted(filas, key=lambda x: -(x.get("peso") or 0)):
         enlace = f.get("enlace", "")
@@ -205,6 +212,7 @@ def dashboard_html(filas, radar, meta, cartera) -> str:
             f"<td class='num'>{fnum(f.get('rsi_sem'), 0)}</td>"
             f"<td class='num'>{fpct(f.get('dist_sma200'), 0, True)}</td>"
             f"<td>{badge(f.get('sentencia'))}</td>"
+            f"<td>{badge_dm(f.get('damodaran'))}</td>"
             "</tr>"
         )
 
@@ -282,7 +290,7 @@ def dashboard_html(filas, radar, meta, cartera) -> str:
         <th onclick="ord(3)">Precio</th><th onclick="ord(4)" title="0 = mínimo 52s, 1 = máximo 52s">POS 52s</th>
         <th onclick="ord(5)">PER</th><th onclick="ord(6)">EV/EBITDA</th><th onclick="ord(7)">FCF yield</th>
         <th onclick="ord(8)">DN/EBITDA</th><th onclick="ord(9)">Div %</th><th onclick="ord(10)">RSI sem</th>
-        <th onclick="ord(11)">vs SMA200</th><th onclick="ord(12)">Veredicto</th>
+        <th onclick="ord(11)">vs SMA200</th><th onclick="ord(12)">Veredicto</th><th onclick="ord(13)" title="Damodaran: P/S vs margen neto (5 comparables)">Damod.</th>
       </tr></thead>
       <tbody>{''.join(filas_html)}</tbody>
     </table>
