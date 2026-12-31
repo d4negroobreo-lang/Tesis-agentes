@@ -230,6 +230,8 @@ def dashboard_html(filas, radar, meta, cartera) -> str:
             fnum(f.get("precio"), 2), fx(f.get("per_trailing")), fx(f.get("ev_ebitda")), fpct(f.get("fcf_yield")),
             fx(f.get("dn_ebitda")), fpct(f.get("div_yield")), fnum(f.get("rsi_sem"), 0),
             fpct(f.get("dist_sma200"), 0, True), esc(f.get("macd") or "N/D")))
+        + f"<td class='num'>{esc(f.get('score') if f.get('score') is not None else 'N/D')} ({esc(f.get('cobertura', 0))} %)</td>"
+        + f"<td><b>{esc(f.get('sentencia') or 'N/D')}</b></td><td>{esc(f.get('damodaran') or 'N/D')}</td>"
         + "</tr>" for f in meta.get("evaluacion", []))
 
     filas_html = []
@@ -353,10 +355,10 @@ def dashboard_html(filas, radar, meta, cartera) -> str:
   </div>
 
   <div class="panel">
-    <h2>En evaluación (solo datos, sin peso en cartera)</h2>
+    <h2>En evaluación (sin peso en cartera ni decisión)</h2>
     <div class="scroll"><table>
       <thead><tr><th>Ticker</th><th>Nombre</th><th>Precio</th><th>PER</th><th>EV/EBITDA</th><th>FCF yield</th>
-      <th>DN/EBITDA</th><th>Div %</th><th>RSI sem</th><th>vs SMA200</th><th>MACD sem</th></tr></thead>
+      <th>DN/EBITDA</th><th>Div %</th><th>RSI sem</th><th>vs SMA200</th><th>MACD sem</th><th>Nota (cobertura)</th><th>Veredicto IA</th><th>Damodaran</th></tr></thead>
       <tbody>{ev_html}</tbody>
     </table></div>
   </div>

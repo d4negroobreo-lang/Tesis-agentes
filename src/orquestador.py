@@ -214,13 +214,11 @@ def main():
             estado[T] = err
         time.sleep(0.2)
 
-    # ---------------- en evaluación: solo datos, sin IA, puntuación ni decisión
-    sin_ia = LLM(cfg)
-    sin_ia.provider = "ninguno"
+    # ---------------- en evaluación: con IA y nota, sin peso ni decisión de cartera
     for pos in evaluacion:
         T = pos["ticker"]
         try:
-            fila, _ = procesar_posicion(pos, cartera, cfg, sin_ia, peers_cache, repo, fecha_hora, "modo datos")
+            fila, _ = procesar_posicion(pos, cartera, cfg, llm, peers_cache, repo, fecha_hora, motor)
             estado[T] = fila
             if fila.get("fecha_cierre"):
                 fechas_cierre.append(fila["fecha_cierre"])
