@@ -103,6 +103,7 @@ def procesar_posicion(pos, cartera, cfg, llm, peers_cache, repo, fecha_hora, mot
     val = M.valoracion_actual(datos.get("info") or {}, filas)
     tec = M.tecnico(datos.get("hist")) if datos.get("hist") is not None else {}
     divs = M.dividendos(datos.get("divs"), tec.get("precio") or val.get("precio"), filas)
+    dm = M.damodaran_ps(val.get("ps"), val.get("margen_neto_ttm"), peers)
 
     panel = juez = None
     if llm.disponible():
@@ -136,6 +137,7 @@ def procesar_posicion(pos, cartera, cfg, llm, peers_cache, repo, fecha_hora, mot
         "rsi_sem": tec.get("rsi14_semanal"),
         "dist_sma200": tec.get("dist_sma200"),
         "sentencia": _norm_sentencia((juez or {}).get("sentencia")) if juez else None,
+        "damodaran": dm.get("veredicto"),
         "enlace": enlace,
         "tema": ctx.get("tema"),
         "fecha": fecha_hora,
