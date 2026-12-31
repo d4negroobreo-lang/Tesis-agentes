@@ -1,39 +1,35 @@
 {
  "red_team": [
   {
-   "ataque": "Valoración excesiva frente a su media histórica y competidores.",
-   "evidencia": "PER trailing de 100,74x y EV/EBITDA de 36,83x, un 24% y 38% superiores a sus medias de 5 años respectivamente (yfinance, cierre 2026-12-30)."
+   "ataque": "Valoración excesiva e inflada frente a su propia media histórica y competidores con PER positivo.",
+   "evidencia": "PER actual de 99,21x frente a media de 5 años de 81,48x (+22 %) y EV/EBITDA de 36,83x frente a 26,76x (+38 %) (yfinance, 2026-12-30). Solo LEU tiene PER positivo entre las competidoras (22,04x)."
   },
   {
-   "ataque": "Rentabilidad del flujo de caja libre (FCF yield) muy deprimida.",
-   "evidencia": "Rentabilidad FCF de 0,7% con un P/FCF de 144,71x, lo que no compensa el riesgo del activo (yfinance, cierre 2026-12-30)."
+   "ataque": "Rentabilidad del flujo de caja libre (FCF yield) ínfima que no compensa el riesgo del sector.",
+   "evidencia": "P/FCF de 144,71x con una rentabilidad del FCF (FCF yield) del 0,7% (yfinance, 2026-12-30)."
   },
   {
-   "ataque": "Tendencia técnica claramente bajista y pérdida de impulso.",
-   "evidencia": "Precio de cierre a 65,48 USD, un -29,9% por debajo de su SMA200 (93,42) y una caída del -51,5% desde máximos de 52 semanas (yfinance, cierre 2026-12-30)."
+   "ataque": "Tendencia técnica bajista pronunciada y fuerte castigo bursátil reciente.",
+   "evidencia": "Cotiza a 65,48 USD, un -29,9 % por debajo de su SMA200 (93,42) y un -51,5 % desde sus máximos de 52 semanas (134,88) (yfinance, 2026-12-30)."
   },
   {
-   "ataque": "Historial de inestabilidad en el dividendo y recortes pasados.",
-   "evidencia": "Se detectan recortes importantes de dividendo (>5% interanual) en los años 2012, 2014, 2015 y 2018 (yfinance, cierre 2026-12-30)."
-  },
-  {
-   "ataque": "Limitaciones operativas en la industria del uranio junto a Kazatomprom.",
-   "evidencia": "Alertas sobre limitaciones operativas conjuntas ante la creciente demanda global de uranio (Energynews.pro, 2026-12-23)."
+   "ataque": "Ineficiencia en el retorno sobre el capital empleado a pesar de la mejora reciente.",
+   "evidencia": "ROIC de 9,8% en 2025, muy lejos de justificar múltiplos de casi 100x beneficios (yfinance, 2026-12-30)."
   }
  ],
  "veredicto_tras_ataque": "herida",
  "sentencia": "ESPERAR",
  "precio_entrada": {
-  "rango": "52,00 - 58,00 USD",
-  "metodo": "Descuento adicional sobre soportes técnicos clave y múltiplos más normalizados",
-  "margen_seguridad": "Insuficiente al precio actual de 65,48 USD dado el PER de 100,74x"
+  "rango": "45,00 - 52,00 USD",
+  "metodo": "Descuento del 20-30% sobre los mínimos de 52 semanas (56,60 USD) para exigir un margen de seguridad real ante un PER actual de 99,21x.",
+  "margen_seguridad": "Insuficiente al precio actual de 65,48 USD dado el PER de 99,21x y la tendencia bajista."
  },
  "tres_argumentos_en_contra": [
-  "1) Múltiplos de valoración exigentes: PER de 100,74x y EV/EBITDA de 36,83x superan con holgura sus medias de 5 años (yfinance, cierre 2026-12-30).",
-  "2) Baja rentabilidad por FCF (0,7%) y P/FCF elevado de 144,71x, ofreciendo pobre retribución por caja libre (yfinance, cierre 2026-12-30).",
-  "3) Deterioro técnico profundo con el precio un -29,9% por debajo de la SMA200 y en tendencia bajista (yfinance, cierre 2026-12-30)."
+  "1) El PER actual de 99,21x y el EV/EBITDA de 36,83x están un 22% y un 38% por encima de sus respectivas medias de 5 años (yfinance, 2026-12-30).",
+  "2) La rentabilidad por FCF es del 0,7% (P/FCF de 144,71x), lo que ofrece un retorno pauperrimo para el inversor al precio actual de 65,48 USD (yfinance, 2026-12-30).",
+  "3) El valor se encuentra en clara tendencia bajista cotizando un 29,9% por debajo de su media de 200 sesiones (SMA200: 93,42) y un 51,5% abajo de sus máximos anuales (yfinance, 2026-12-30)."
  ],
- "hecho_que_invalida_la_tesis": "Si el precio de la acción perfora de forma consistente el soporte clave de 56,60 USD (mínimo de 52 semanas) o los múltiplos forward se desvían al alza por debajo de 25x por un desplome de beneficios.",
- "que_cambiaria_el_veredicto": "Una corrección de precio adicional que acerque la valoración a un PER forward inferior a 25x y una estabilización técnica por encima de la SMA200. Confianza: media.",
- "confianza": "media"
+ "hecho_que_invalida_la_tesis": "Si el precio perfora de forma consistente el soporte de 56,60 USD (mínimo de 52 semanas) con un aumento significativo del volumen medio diario por encima de 3,5 M (yfinance, 2026-12-30).",
+ "que_cambiaria_el_veredicto": "Una corrección severa de la cotización hacia la zona de 45-52 USD que comprima el PER por debajo de 40x y ofrezca un FCF yield superior al 3%, acompañado de una estabilización de la media de 200 sesiones. Confianza: baja por la extrema carestía de la valoración actual.",
+ "confianza": "baja"
 }

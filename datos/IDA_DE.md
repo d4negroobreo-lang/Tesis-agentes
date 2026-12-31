@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · Indra (IDA.DE)
-Generado: 2026-12-31 03:11 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2026-12-31 07:35 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -87,9 +87,9 @@ No aplica o no se detecta: la empresa tiene beneficio positivo o ingresos signif
 ## 6. Comparables (3 competidoras) — regla: comparar con 3 competidoras
 | Empresa | Mcap | PER | PER fwd | EV/EBITDA | P/B | Margen op. | Margen neto | Div. yield |
 |---|---|---|---|---|---|---|---|---|
-| THALES (HO.PA) | 59,22 B | 39,68x | 23,31x | 19,47x | 7,39x | 10,4 % | 6,6 % | 1,4 % |
+| THALES (HO.PA) | 59,22 B | 39,85x | 23,31x | 19,47x | 7,39x | 10,4 % | 6,6 % | 1,4 % |
 | SAAB AB ser. B (SAAB-B.ST) | 415,23 B | 55,38x | 77,42x | 35,60x | 7,99x | 10,2 % | 8,1 % | 31,0 % |
-| LEONARDO (LDO.MI) | 36,03 B | 28,66x | 21,43x | 14,88x | 3,62x | 10,2 % | 5,9 % | 100,0 % |
+| LEONARDO (LDO.MI) | 36,03 B | 28,66x | 21,43x | 14,88x | 3,62x | 10,2 % | 5,9 % | 1,0 % |
 | RHEINMETALL AG               (RHM.DE) | 40,27 B | 30,37x | 18,66x | 17,56x | 7,54x | 16,9 % | 7,0 % | 1,3 % |
 | Lockheed Martin Corporation (LMT) | 146,53 B | 22,53x | 19,04x | 16,34x | 14,50x | 10,8 % | 8,2 % | 2,3 % |
 | **Indra (IDA.DE)** | N/D | N/D | N/D | 14,53x | 6,09x | N/D | N/D | 0,3 % |

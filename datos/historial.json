@@ -91,14 +91,14 @@
   {
    "dia": "2026-12-31",
    "decision": "REVISAR TESIS",
-   "score": 16,
+   "score": 13,
    "precio": 13.039999961853027
   }
  ],
  "IDA.DE": [
   {
    "dia": "2026-12-31",
-   "decision": "VIGILAR",
+   "decision": "NO AUMENTAR",
    "score": 62,
    "precio": 72.4000015258789
   }
@@ -146,7 +146,7 @@
  "NNE": [
   {
    "dia": "2026-12-31",
-   "decision": "VIGILAR",
+   "decision": "NO AUMENTAR",
    "score": 27,
    "precio": 7.53000020980835
   }
@@ -156,7 +156,7 @@
    "dia": "2026-12-31",
    "decision": "MANTENER",
    "score": null,
-   "precio": 7.809000015258789
+   "precio": 7.765999794006348
   }
  ],
  "ETH-USD": [
@@ -164,7 +164,7 @@
    "dia": "2026-12-31",
    "decision": "MANTENER",
    "score": null,
-   "precio": 1639.780029296875
+   "precio": 1645.5999755859375
   }
  ],
  "MP": [

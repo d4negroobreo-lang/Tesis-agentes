@@ -1,35 +1,35 @@
 {
  "red_team": [
   {
-   "ataque": "Deterioro severo de la cobertura de intereses y aumento de la deuda neta.",
-   "evidencia": "La cobertura de intereses (EBIT/int.) cayó a 2,14x en 2025 desde 5,04x en 2024, mientras que la deuda neta/EBITDA empeoró hasta 3,69x (yfinance, 2026-12-31)."
+   "ataque": "Valoración excesiva por P/B y rentabilidad de FCF anémica",
+   "evidencia": "P/B de 12,45x frente a CEG (2,91x) y NRG (4,85x); FCF Yield de 1,9% (yfinance, 2026-12-30)."
   },
   {
-   "ataque": "Ventas masivas de insiders en máximos recientes.",
-   "evidencia": "El General Counsel vendió a 150,00 USD el 2026-12-21 y el CFO vendió a ~151,03 USD en septiembre, frente a una única compra menor del CEO a ~135,62 USD (SEC EDGAR, 2026-12-31)."
+   "ataque": "Deterioro severo del balance y cobertura de intereses",
+   "evidencia": "Deuda neta / EBITDA de 3,69x en 2025 (frente a 2,31x en 2024) y cobertura de intereses de 2,14x (estados anuales, 2026-12-30)."
   },
   {
-   "ataque": "Liquidez a corto plazo comprometida por debajo de la unidad.",
-   "evidencia": "La ratio de liquidez (current ratio) se sitúa en 0,78x en 2025, lo que denota tensiones en el fondo de maniobra (yfinance, 2026-12-31)."
+   "ataque": "Liquidez a corto plazo comprometida",
+   "evidencia": "Current ratio de 0,78x en 2025, por debajo de la unidad (estados anuales, 2026-12-30)."
   },
   {
-   "ataque": "Valoración contable extrema frente a competidores directos.",
-   "evidencia": "El ratio P/B alcanza 12,45x, muy por encima de CEG (2,91x) y NRG (4,85x) (yfinance, 2026-12-31)."
+   "ataque": "Insiders vendiendo masivamente en máximos",
+   "evidencia": "Ventas significativas del CFO (20k acc a 151,03 USD) y General Counsel (200 acc a 150 USD) frente a compras testimoniales del CEO (SEC EDGAR, 2026-12-30)."
   }
  ],
  "veredicto_tras_ataque": "herida",
  "sentencia": "ESPERAR",
  "precio_entrada": {
-  "rango": "110,00 - 123,00 USD",
-  "metodo": "Alineación con soportes técnicos clave (mínimos de 123,05 USD y 110,72 USD) y compresión del EV/EBITDA hacia múltiplos más seguros.",
-  "margen_seguridad": "Insuficiente al precio actual de 142,48 USD debido al apalancamiento de 3,69x y las ventas de directivos."
+  "rango": "110,00 - 123,05 USD",
+  "metodo": "Descuento sobre soportes clave identificados y múltiplos normalizados de EV/EBITDA",
+  "margen_seguridad": "Aprox. 15-22% bajo el precio actual para compensar el apalancamiento y el bajo FCF yield"
  },
  "tres_argumentos_en_contra": [
-  "1) La cobertura de intereses se desplomó a 2,14x en 2025 frente a 5,04x en 2024 (yfinance, 2026-12-31).",
-  "2) El ratio de liquidez de 0,78x en 2025 evidencia debilidad en el corto plazo (yfinance, 2026-12-31).",
-  "3) Fuertes ventas netas de directivos en el tramo final de 2026 tras subidas por noticias de IA (SEC EDGAR, 2026-12-31)."
+  "1) El ratio de liquidez (current ratio de 0,78x) y la deuda neta/EBITDA (3,69x) muestran un balance tensionado (estados anuales, 2026-12-30).",
+  "2) La rentabilidad del flujo de caja libre es de apenas un 1,9% con un P/FCF de 53,48x, poco atractivo para el riesgo asumido (yfinance, 2026-12-30).",
+  "3) Intensa actividad vendedora por parte de los directivos (CFO y General Counsel) en el rango de 150-165 USD (SEC EDGAR, 2026-12-30)."
  ],
- "hecho_que_invalida_la_tesis": "Si la cobertura de intereses (EBIT/int.) desciende por debajo de 1,5x en el próximo informe trimestral.",
- "que_cambiaria_el_veredicto": "Una reducción demostrable de la deuda neta que baje la ratio Deuda Neta/EBITDA por debajo de 2,5x y una estabilización de la liquidez (current ratio > 1,0x).",
+ "hecho_que_invalida_la_tesis": "Si la deuda neta / EBITDA supera 4,5x en el próximo ejercicio anual o el current ratio cae por debajo de 0,65x.",
+ "que_cambiaria_el_veredicto": "Una mejora en la conversión de FCF que eleve el FCF Yield por encima del 5% y una reducción de la deuda neta/EBITDA por debajo de 2,5x. Confianza: media.",
  "confianza": "media"
 }

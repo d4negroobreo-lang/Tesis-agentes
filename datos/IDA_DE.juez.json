@@ -1,35 +1,35 @@
 {
  "red_team": [
   {
-   "ataque": "Sobrecompra técnica extrema y distancia insostenible al soporte",
-   "evidencia": "RSI diario en 75,9 (yfinance, 2026-12-30) y distancia a la SMA200 de +27,7 % (calculado, 2026-12-30)"
+   "ataque": "Sobrecompra extrema y agotamiento técnico",
+   "evidencia": "RSI diario de 75,9 (yfinance, 2026-12-30) y cotización a -0,8 % del máximo de 52 semanas (yfinance, 2026-12-30)."
   },
   {
-   "ataque": "Riesgo regulatorio y político grave por litigios con el Gobierno",
-   "evidencia": "Invocación de secreto empresarial ante el Supremo por correos con el Ejecutivo (Vozpópuli, 2026-12-30)"
+   "ataque": "Ceguera contable y ausencia de visibilidad fundamental",
+   "evidencia": "Faltan datos de PER trailing/forward, ROIC, deuda neta/EBITDA y estados financieros históricos de 5 años (yfinance, 2026-12-31)."
   },
   {
-   "ataque": "Incumplimiento de las reglas internas de cartera en activos especulativos",
-   "evidencia": "El conjunto de especulativas de la cartera está en 13,38 %, superando el límite del 12,0 % (cartera.json, 2026-12-30)"
+   "ataque": "Riesgo legal, político y de gobernanza",
+   "evidencia": "Invocación de secreto empresarial ante el Supremo por correos con el Gobierno y presencia estatal relevante (Vozpópuli, 2026-12-30)."
   },
   {
-   "ataque": "Opacidad fundamental total por ausencia de datos financieros clave",
-   "evidencia": "PER trailing, PER forward, capitalización y desglose de FCF en N/D (yfinance, 2026-12-30)"
+   "ataque": "Rentabilidad por dividendo insignificante",
+   "evidencia": "Yield actual de 0,3 % basado en DPS de 0,243 EUR y precio de 72,40 EUR (yfinance, 2026-12-30)."
   }
  ],
- "veredicto_tras_ataque": "herida",
- "sentencia": "DESCARTRAR",
+ "veredicto_tras_ataque": "muerta",
+ "sentencia": "DESCARTAR",
  "precio_entrada": {
   "rango": "no entrar",
-  "metodo": "La sentencia es DESCARTAR debido al incumplimiento de los límites de cartera en activos especulativos y a la opacidad fundamental.",
+  "metodo": "La tesis muere por falta crítica de visibilidad fundamental y sobrecompra extrema con RSI diario en 75,9 sin margen de seguridad.",
   "margen_seguridad": "N/D"
  },
  "tres_argumentos_en_contra": [
-  "1) El conjunto de activos especulativas de la cartera alcanza el 13,38 %, rebasando el límite máximo permitido del 12,0 % (cartera.json, 2026-12-30).",
-  "2) El RSI diario de 75,9 indica una clara sobrecompra a corto plazo (yfinance, 2026-12-30).",
-  "3) Existen tensiones judiciales y políticas con el Estado accionista y cliente principal (Vozpópuli, 2026-12-30)."
+  "1) Ausencia total de datos fundamentales clave como PER, FCF yield y deuda neta/EBITDA en el paquete (yfinance, 2026-12-31).",
+  "2) Fuerte sobrecompra técnica con un RSI diario de 75,9 y precio rozando máximos de 52 semanas a -0,8 % (yfinance, 2026-12-30).",
+  "3) Ruido regulatorio y judicial elevado tras invocar el secreto empresarial ante el Supremo por comunicaciones con el Gobierno (Vozpópuli, 2026-12-30)."
  ],
- "hecho_que_invalida_la_tesis": "Si el conjunto de activos especulativas de la cartera supera el 14% o si un tribunal emite una sanción firme contra Indra por los litigios de secreto empresarial.",
- "que_cambiaria_el_veredicto": "Disponer de los estados financieros completos (PER, FCF, deuda neta) y que la cartera reduzca su exposición especulativa por debajo del 12%. Confianza: baja.",
+ "hecho_que_invalida_la_tesis": "Si la deuda neta/EBITDA oficial supera 3,0x o se confirma una sanción judicial derivada del litigio con el Gobierno ante el Tribunal Supremo.",
+ "que_cambiaria_el_veredicto": "Disponer de los estados financieros auditados de los últimos 5 años, una corrección técnica hacia soportes clave (como la zona de 58,80 EUR) y la clarificación absoluta del riesgo político y judicial.",
  "confianza": "baja"
 }

@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · Ethereum (ETH-USD)
-Generado: 2026-12-31 03:13 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2026-12-31 07:37 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -20,30 +20,30 @@ Generado: 2026-12-31 03:13 UTC · Precio de cierre: 2026-12-31 · Fuente mercado
 ## 1. Precio y técnico (regla 8)
 | Métrica | Valor | Fuente / nota |
 |---|---|---|
-| Precio último cierre | 1.639,78 | yfinance (2026-12-31) |
-| Media 200 sesiones (SMA200) | 2.033,38 | calculado sobre cierres diarios 5a |
-| Distancia a SMA200 | -19,4 % | calculado |
-| Media 50 sesiones (SMA50) | 1.605,32 | calculado |
-| Distancia a SMA50 | +2,1 % | calculado |
+| Precio último cierre | 1.645,60 | yfinance (2026-12-31) |
+| Media 200 sesiones (SMA200) | 2.032,76 | calculado sobre cierres diarios 5a |
+| Distancia a SMA200 | -19,0 % | calculado |
+| Media 50 sesiones (SMA50) | 1.596,21 | calculado |
+| Distancia a SMA50 | +3,1 % | calculado |
 | Tendencia (precio vs SMA200 y pendiente) | bajista | calculado |
 | Máximo 52 semanas | 2.805,50 | calculado |
-| Distancia al máximo 52s | -41,6 % | calculado |
+| Distancia al máximo 52s | -41,3 % | calculado |
 | Mínimo 52 semanas | 1.245,52 | calculado |
-| Distancia al mínimo 52s | +31,7 % | calculado |
-| Posición en el rango 52s (0=mín, 1=máx) | 0,25 | calculado |
-| RSI(14) diario | 57,6 | calculado (Wilder) |
-| RSI(14) semanal | 38,4 | calculado (Wilder) |
+| Distancia al mínimo 52s | +32,1 % | calculado |
+| Posición en el rango 52s (0=mín, 1=máx) | 0,26 | calculado |
+| RSI(14) diario | 58,3 | calculado (Wilder) |
+| RSI(14) semanal | 38,6 | calculado (Wilder) |
 | RSI(14) mensual | 40,7 | calculado |
 | Soportes (mínimos 20/60/120/252 sesiones) | 1.303,34 / 1.245,52 / 1.245,52 / 1.245,52 | calculado |
-| Rentabilidad 1 mes / 6 meses / 1 año | +8,6 % / -34,6 % / -31,0 % | calculado |
-| Volatilidad anualizada (1a) | 46,9 % | calculado |
-| Volumen medio 60 sesiones | 11,96 B | yfinance |
+| Rentabilidad 1 mes / 6 meses / 1 año | +13,6 % / -34,4 % / -29,4 % | calculado |
+| Volatilidad anualizada (1a) | 46,6 % | calculado |
+| Volumen medio 60 sesiones | 12,01 B | yfinance |
 
 ## 2. Valoración (regla 2)
 | Métrica | Actual | Fuente |
 |---|---|---|
-| Capitalización (market cap) | 200,79 B | yfinance |
-| Valor empresa (EV) | 200,79 B | yfinance / calculado |
+| Capitalización (market cap) | 193,68 B | yfinance |
+| Valor empresa (EV) | 193,68 B | yfinance / calculado |
 | PER trailing (últimos 12m) | N/D | yfinance |
 | PER forward (estimado analistas) | N/D | yfinance |
 | EV/EBITDA | N/D | yfinance / calculado |
@@ -83,8 +83,8 @@ Sin comparables asignados (ETF, cripto o empresa sin pares claros). N/D.
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
 - [2026-12-30] ¿Hacia dónde se dirigen los precios de BTC, ETH y XRP a partir de ahora? - FXStreet — FXStreet
 - [2026-12-30] Cripto Hoy: El rebote de Bitcoin, Ethereum y Ripple alimenta la esperanza alcista - FXStreet — FXStreet
-- [2026-12-30] Un ricercatore di Ethereum sostiene un progresso dell’IA che potrebbe indebolire la sicurezza dei wallet crypto - TradingView — TradingView
 - [2026-12-30] Tokenized Stocks Surge Nearly 8-Fold as Bitcoin, Ethereum Enter New Era - Benzinga — Benzinga
+- [2026-12-29] Zcash y Ethereum eligen defensas cuánticas muy diferentes tras advertencia de Estados Unidos - BeInCrypto — BeInCrypto
 - [2026-12-29] Zcash jumps 5% as bitcoin, ether and SOL climb with Asian chip stocks - CoinDesk — CoinDesk
 - [2026-12-28] Noticias de Ethereum: Lido retira de Launchnodes 400 millones de dólares en ether (ETH) tras una alerta de seguridad - CoinDesk — CoinDesk
 

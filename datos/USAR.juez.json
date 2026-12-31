@@ -1,35 +1,35 @@
 {
  "red_team": [
   {
-   "ataque": "Dilución masiva destructora de valor para el accionista",
-   "evidencia": "Aumento de acciones de 59,4 M en 2024 a 98,0 M en 2025, con una dilución interanual del 64,9 % (yfinance, 2026-12-30)."
+   "ataque": "Dilución masiva y destrucción de valor en curso",
+   "evidencia": "Dilución interanual de 64,9 % en 2025, aumentando las acciones de 59,4 M a 98,0 M (yfinance, 2026-12-30)."
   },
   {
-   "ataque": "Quema de caja desbocada e inviabilidad operativa actual",
-   "evidencia": "Flujo de caja operativo de -256,1 M USD y FCF de -86,3 M USD en 2025, con un margen operativo de -3.621,6 % (yfinance, 2026-12-30)."
+   "ataque": "Valoración desbocada frente a ingresos testimoniales",
+   "evidencia": "EV/Ventas de 127,99x y P/S de 153,95x con ingresos marginales de solo 1,6 M USD en 2025 (yfinance, 2026-12-30)."
   },
   {
-   "ataque": "Valoración exagerada por ventas mínimas",
-   "evidencia": "EV/Ventas de 127,99x y P/S de 153,95x para unos ingresos pírricos de 1,6 M USD en 2025 (yfinance, 2026-12-30)."
+   "ataque": "Quema de caja insostenible y márgenes operativos ruinosos",
+   "evidencia": "Flujo de caja operativo de -256,1 M USD (12m) y margen operativo de -3.621,6 % en 2025 (yfinance, 2026-12-30)."
   },
   {
-   "ataque": "Incumplimiento grave de los límites de riesgo del bucket especulativo",
-   "evidencia": "El bucket especulativo conjunto alcanza el 13,38 %, superando el límite máximo conjunto del 12,0 % establecido en las reglas (cartera.json, 2026-12-30)."
+   "ataque": "Desconexión técnica y tendencia bajista severa",
+   "evidencia": "Precio actual a 6,63 USD, un 58,7 % por debajo de su SMA200 (16,07 USD) con una volatilidad anualizada del 105,3 % (yfinance, 2026-12-30)."
   }
  ],
- "veredicto_tras_ataque": "muerta",
- "sentencia": "DESCARTAR",
+ "veredicto_tras_ataque": "herida",
+ "sentencia": "ESPERAR",
  "precio_entrada": {
-  "rango": "no entrar",
-  "metodo": "La tesis muere por destrucción masiva vía dilución (64,9%), márgenes operativos insostenibles (-3.621,6%) y el incumplimiento estricto del límite del bucket especulativo (13,38% vs 12% máx).",
-  "margen_seguridad": "N/D"
+  "rango": "4,37 - 5,00 USD",
+  "metodo": "Soporte técnico de mínimos de 52 semanas (4,37 USD) (yfinance, 2026-12-30)",
+  "margen_seguridad": "Insuficiente a los precios actuales debido a la extrema quema de caja y falta de beneficios comprobados"
  },
  "tres_argumentos_en_contra": [
-  "1) Dilución interanual del 64,9 % en 2025 al dispararse el número de acciones de 59,4 M a 98,0 M (yfinance, 2026-12-30).",
-  "2) Márgenes operativos y netos absurdamente negativos (-3.621,6 % y -19.751,2 % respectivamente en 2025) (yfinance, 2026-12-30).",
-  "3) El bucket especulativo de la cartera ya supera el límite máximo permitido (13,38 % frente al 12,0 % máximo) (cartera.json, 2026-12-30)."
+  "1) Margen operativo de -3.621,6 % y pérdidas netas recurrentes que imposibilitan cualquier valoración fundamental tradicional (yfinance, 2026-12-30).",
+  "2) Dilución histórica del 64,9 % en un solo año, lo que penaliza severamente al inversor minorista (yfinance, 2026-12-30).",
+  "3) Exposición ya cubierta en cartera con un solapamiento del tema de tierras raras del 2,94 % y el límite de activos especulativos superado (cartera.json, 2026-12-30)."
  ],
- "hecho_que_invalida_la_tesis": "Si el bucket especulativo conjunto supera el 12 % y la empresa registra una dilución adicional superior al 20 % sin alcanzar el umbral de 50 M USD en ingresos operativos netos.",
- "que_cambiaria_el_veredicto": "Reducción drástica de la quema de caja por debajo de los 20 millones anuales, estabilización total del recuento de acciones sin dilución y entrada de la cartera en cumplimiento estricto del límite del bucket especulativo.",
- "confianza": "alta"
+ "hecho_que_invalida_la_tesis": "Si la quema de caja trimestral supera los 80 M USD o la autonomía de caja se reduce por debajo de 2 años sin un incremento proporcional en los ingresos comerciales.",
+ "que_cambiaria_el_veredicto": "Un crecimiento sostenido de los ingresos por encima de los 50 M USD anuales con una reducción drástica de la quema de caja operativa y mayor visibilidad en los informes S-K 1300. Confianza: baja.",
+ "confianza": "baja"
 }

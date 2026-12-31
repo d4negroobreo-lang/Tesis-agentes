@@ -1,98 +1,101 @@
 # IREN (IREN) — Informe de tesis
-*Generado: 2026-12-31 03:07 UTC · Motor IA: Google Gemini (gemini-3.5-flash-lite) gratis · Datos: Yahoo Finance (cierre 2026-12-30), Google News RSS, SEC EDGAR*
+*Generado: 2026-12-31 07:32 UTC · Motor IA: Google Gemini (gemini-3.5-flash-lite) gratis · Datos: Yahoo Finance (cierre 2026-12-30), Google News RSS, SEC EDGAR*
 
 ## ⚖️ Veredicto
 ### DESCARTAR
-- **Precio de entrada razonado:** **no entrar** — método: La tesis queda completamente invalidada por destrucción de caja, dilución extrema e incumplimiento de los límites de riesgo de la cartera · margen de seguridad: N/D
-- **Confianza:** alta · **Veredicto tras el ataque del Red Team:** muerta
+- **Precio de entrada razonado:** **no entrar** — método: La tesis quiebra por fundamentales insostenibles, apalancamiento extremo y violación directa de los límites de riesgo de la cartera. · margen de seguridad: N/D
+- **Confianza:** baja · **Veredicto tras el ataque del Red Team:** muerta
 
 ### 🔨 Red Team — intentos de tumbar la tesis
-- **El apalancamiento y la quema de caja destruyen el balance: la deuda neta/EBITDA se dispara a 16,24x en 2026 frente a 1,89x en 2025, y el FCF es devastador (-2,35 B USD con un capex de 4,45 B USD)** — Deuda neta/EBITDA 16,24x y FCF -2,35 B USD (yfinance, 2026-12-30)
-- **Dilución masiva confiscatoria para el accionista actual: el recuento de acciones pasa de 54,8 M en 2023 a 316,1 M en 2026, con una dilución interanual del 41,6%** — 316,1 millones de acciones y dilución interanual del 41,6% (yfinance, 2026-12-30)
-- **Deterioro severo de la rentabilidad operativa y neta: margen operativo del -53,6% y margen neto del -99,4% en 2026** — Margen operativo -53,6% y margen neto -99,4% (yfinance, 2026-12-30)
-- **Violación flagrante de los límites de riesgo de la cartera: la posición actual pesa un 2,94% superando el máximo individual del 2,0%, y las especulativas suman un 13,38% frente al límite del 12,0%** — Peso actual 2,94% y conjunto especulativo 13,38% (cartera.json, 2026-12-30)
+- **Deterioro severo de la rentabilidad operativa y neta a pesar del crecimiento de ingresos.** — Margen operativo del -53,6 % y margen neto del -99,4 % en 2026, frente al 4,4 % y 17,4 % respectivamente en 2025 (yfinance, cierre 2026-12-30).
+- **Quema masiva de caja y dependencia de un endeudamiento y apalancamiento extremos.** — Flujo de caja libre negativo de -2,35 B USD en 2026 impulsado por un capex de 4,45 B USD, llevando la deuda neta a 1,94 B USD y una ratio Deuda Neta / EBITDA de 16,24x (yfinance, cierre 2026-12-30).
+- **Dilución masiva del accionista vía emisión de acciones.** — El número de acciones pasó de 54,8 M en 2023 a 316,1 M en 2026, con un incremento interanual del 41,6 % en 2026 (yfinance, cierre 2026-12-30).
+- **Violación flagrante de las reglas de gestión de cartera y concentración de riesgo temática.** — El peso en cartera es del 2,94 %, superando el límite individual del 2,0 %; las especulativas suman 13,38 % (límite 12 %); y el tema 'Eléctricas + IA (USA)' acumula un 14,50 % (cartera.json, 2026-12-30).
+- **Colapso técnico profundo y tendencia bajista estructural.** — Cotiza a 13,04 USD, un -65,7 % por debajo de la SMA200 (38,07 USD) y un -81,6 % desde su máximo de 52 semanas (70,71 USD) (yfinance, cierre 2026-12-30).
 
 ### 🚫 3 argumentos en contra
-1. 1) Flujo de caja libre fuertemente negativo de -2,35 B USD en 2026 impulsado por un capex desbocado de 4,45 B USD (yfinance, 2026-12-30)
-2. 2) Dilución interanual insostenible del 41,6% con 316,1 millones de acciones emitidas (yfinance, 2026-12-30)
-3. 3) Incumplimiento de las reglas de cartera: el peso individual (2,94%) y el bloque especulativo (13,38%) superan los topes máximos permitidos (cartera.json, 2026-12-30)
+1. 1) El flujo de caja libre es profundamente negativo (-2,35 B USD en 2026) con un capex desbocado de 4,45 B USD que hace insostenible el modelo sin recurrir constantemente a más deuda o dilución (yfinance, cierre 2026-12-30).
+2. 2) La dilución de acciones es confiscatoria para el inversor minorista, multiplicándose desde los 54,8 M en 2023 hasta los 316,1 M en 2026 (yfinance, cierre 2026-12-30).
+3. 3) La posición actual incumple las reglas de la cartera al superar el límite individual del 2,0 % (pesa 2,94 %) y llevar el conjunto especulativo al 13,38 % frente al 12,0 % permitido (cartera.json, 2026-12-30).
 
 ### 💥 Hecho que invalida la tesis
-Si el FCF anual empeora superando los -2,5 B USD o si la dilución interanual vuelve a superar el 40% en el próximo ejercicio
+Si la ratio Deuda Neta / EBITDA supera las 20,0x o la empresa ejecuta una nueva ampliación de capital que incremente el número de acciones en circulación por encima del 50 % interanual.
 
 ### 🔄 Qué cambiaría el veredicto
-Un giro radical hacia la generación de flujo de caja libre positivo, estabilización de la deuda neta/EBITDA por debajo de 3x, cese de la dilución accionarial y adecuación estricta de la posición a los límites de la cartera.
+Un giro radical hacia la generación de FCF positivo sostenido, la reducción drástica de la deuda neta por debajo de 3x EBITDA y el reajuste estricto del peso en cartera por debajo del límite del 2,0 %. Confianza: baja.
 
 ## 1. Negocio
-- Ingresos de 707,0 M USD en 2026, creciendo desde 75,5 M USD en 2023 (yfinance, 2026-12-30). Segmentos y desglose por país: N/D (habría que buscarlo en el informe anual SEC 20-F).
-- Margen bruto del 62,3 % en 2026 (media 5a: N/D), margen operativo del -53,6 % (media 5a: N/D) y margen neto del -99,4 % (media 5a: N/D) (yfinance, 2026-12-30).
-- ROIC estimado de -6,2 % en 2026, frente a -22,3 % en 2023 y 2,4 % en 2025 (yfinance, 2026-12-30).
-- Comparación con competidoras (2026): márgenes operativos y netos negativos generalizados en Riot Platforms, CleanSpark y Hut 8 (yfinance, 2026-12-30).
+- Ingresos de 707,0 M USD en 2026 (yfinance, cierre 2026-12-30), con crecimiento desde los 75,5 M USD de 2023.
+- Margen bruto del 62,3 % en 2026, por debajo del 63,5 % de 2025 pero superior al 28,0 % de 2023 (yfinance, cierre 2026-12-30).
+- Margen operativo (EBIT) negativo del -53,6 % en 2026, contrastando con el 4,4 % de 2025 y la media de 5 años N/D (yfinance, cierre 2026-12-30).
+- Margen neto de -99,4 % en 2026, frente al 17,4 % de 2025 y -15,4 % de 2024 (yfinance, cierre 2026-12-30).
+- ROIC estimado de -6,2 % en 2026, empeorando desde el 2,4 % de 2025 y la media histórica negativa (yfinance, cierre 2026-12-30).
+- Competidoras (RIOT, MARA, CORZ, CLSK, HUT) muestran márgenes operativos y netos también mayoritariamente negativos, sin media de 5 años homogénea disponible (yfinance, cierre 2026-12-30).
 
 ## 2. Valoración
-- EV/EBITDA actual: N/D (yfinance, 2026-12-30); media de 5 años aproximada: 52,23x (yfinance, 2026-12-30).
-- PER forward estimado: 28,98x (yfinance, 2026-12-30); media 5 años: 61,85x (yfinance, 2026-12-30).
-- P/FCF y FCF yield: N/D (yfinance, 2026-12-30).
-- Precio/valor contable (P/B): 1,04x, frente a Riot 2,99x, CleanSpark 1,57x y Hut 8 4,18x (yfinance, 2026-12-30).
-- P/NAV en mineras: N/D (yfinance, 2026-12-30).
-- Distancia a máximos de 52 semanas (-81,6 %) y mínimos (+17,8 %); cotiza a 13,04 USD con un rango de 11,07 a 70,71 USD (yfinance, 2026-12-30).
+- EV/EBITDA actual N/D por volatilidad de beneficios, frente a una media de 5 años aprox. de 52,23x (yfinance, cierre 2026-12-30).
+- PER forward estimado en 48,30x, inferior a su media aproximada de 5 años de 61,85x (yfinance, cierre 2026-12-30).
+- P/FCF y FCF yield N/D por flujo de caja libre negativo (yfinance, cierre 2026-12-30).
+- Precio/valor contable (P/B) de 1,04x, inferior al de competidoras como RIOT (2,99x) o HUT (4,18x) (yfinance, cierre 2026-12-30).
+- Distancia al máximo de 52 semanas (-81,6 %) y al mínimo (+17,8 %), cotizando a 13,04 USD frente a un máximo de 70,71 USD (yfinance, cierre 2026-12-30).
 
 ## 3. Balance y caja
-- Deuda neta / EBITDA: 16,24x en 2026, empeorando desde 1,89x en 2025 (yfinance, 2026-12-30).
-- Cobertura de intereses (EBIT/int.): -10,96x en 2026 frente a 9,47x en 2025 (yfinance, 2026-12-30).
-- Vencimientos de deuda: N/D (requiere notas del informe anual SEC).
-- Liquidez (current ratio): 3,55x en 2026 (yfinance, 2026-12-30).
-- FCF: -2,35 B USD en 2026, con un capex de 4,45 B USD (yfinance, 2026-12-30).
-- Dilución: 316,1 millones de acciones en 2026, con una dilución interanual del 41,6 % (yfinance, 2026-12-30).
+- Deuda neta de 1,94 B USD en 2026, con una ratio Deuda Neta / EBITDA de 16,24x (yfinance, cierre 2026-12-30).
+- Cobertura de intereses (EBIT/int.) negativa de -10,96x en 2026 (yfinance, cierre 2026-12-30).
+- Vencimientos de deuda específicos N/D, requiriendo revisión de notas del informe anual (yfinance, cierre 2026-12-30).
+- Liquidez (current ratio) de 3,55x en 2026, con 5,90 B USD en caja e inversiones (yfinance, cierre 2026-12-30).
+- FCF negativo de -2,35 B USD en 2026, impulsado por un capex de 4,45 B USD (yfinance, cierre 2026-12-30).
+- Dilución interanual masiva: acciones pasan de 54,8 M en 2023 a 316,1 M en 2026, con un incremento del 41,6 % en el último año (yfinance, cierre 2026-12-30).
 
 ## 4. Dividendo
-- La empresa no paga dividendo y carece de historial de pagos en Yahoo Finance (yfinance, 2026-12-30).
-- Payout sobre FCF: N/D por ausencia de dividendo (yfinance, 2026-12-30).
-- Historial de recortes: N/D al no haber repartido nunca (yfinance, 2026-12-30).
-- Retención en origen para residente en España: no aplica al no existir distribución de dividendo (yfinance, 2026-12-30).
+- La empresa no paga dividendo y carece de historial de retribución al accionista en Yahoo Finance (yfinance, cierre 2026-12-30).
+- Payout sobre FCF no aplica al ser negativo el flujo de caja libre (yfinance, cierre 2026-12-30).
+- Retención en origen para residente en España no aplica al no existir pagos de dividendos (yfinance, cierre 2026-12-30).
 
 ## 5. Mineras y petróleo
-No aplica. IREN opera en el sector financiero y de mercados de capitales / criptominería e infraestructura de centros de datos para IA, no siendo una minera tradicional ni una petrolera (yfinance, 2026-12-30).
+No aplica. IREN opera en el sector financiero y de mercados de capitales / infraestructura digital, no en minería tradicional ni petróleo (yfinance, cierre 2026-12-30).
 
 ## 6. Pre-beneficios (Oklo, NNE y similares)
-No aplica. La empresa cuenta con ingresos significativos de 707,0 M USD en 2026 (yfinance, 2026-12-30).
+No aplica. La empresa genera ingresos significativos (707,0 M USD en 2026) y cuenta con actividad comercial consolidada (yfinance, cierre 2026-12-30).
 
 ## 7. Riesgos
-- País sede: Australia, con operaciones expandidas en EE. UU. (yfinance, 2026-12-30).
-- Estado accionista: N/D (yfinance, 2026-12-30).
-- Regulación y divisa: exposición a la regulación de criptoactivos e IA, cotizando y operando en USD (yfinance, 2026-12-30).
-- Concentración de clientes y litigios: N/D en las fuentes estándar (yfinance, 2026-12-30).
-- Ventas de directivos: no se detectan ventas en las transacciones recientes del paquete; solo se registran adjudicaciones de acciones (Stock Awards) el 2026-07-01 para CEO y directores (SEC EDGAR, 2026-07-01).
+- Sede en Australia y cotización en USD, expuesta a riesgo divisa y marco regulatorio internacional (yfinance, cierre 2026-12-30).
+- Alta volatilidad anualizada del 113,1 % y beta mensual de 4,43 (yfinance, cierre 2026-12-30).
+- Transacciones de directivos recientes limitadas a entregas de acciones (Stock Awards) sin ventas en el mercado abierto registradas en el paquete (yfinance, cierre 2026-12-30).
+- Concentración de riesgo en el sector de infraestructura para IA y criptoactivos (yfinance, cierre 2026-12-30).
 
 ## 8. Técnico (solo momento de entrada)
-- Media de 200 sesiones (SMA200): 38,07 USD; precio actual a 13,04 USD, un -65,7 % por debajo (yfinance, 2026-12-30).
-- RSI semanal: 33,0, rozando la zona de sobreventa (yfinance, 2026-12-30).
-- Soportes clave: mínimo de 52 semanas situado en 11,07 USD (yfinance, 2026-12-30).
+- Precio de cierre en 13,04 USD, muy por debajo de la SMA200 (38,07 USD) con una distancia del -65,7 % (yfinance, cierre 2026-12-30).
+- Tendencia claramente bajista con precio inferior a la SMA50 (17,46 USD) y distancia del -25,3 % (yfinance, cierre 2026-12-30).
+- RSI semanal en 33,0, rozando zona de sobreventa, y RSI diario en 42,5 (yfinance, cierre 2026-12-30).
+- Soportes sólidos identificados en el mínimo de 52 semanas de 11,07 USD (yfinance, cierre 2026-12-30).
 
 ## 9. Mi cartera
-- Peso actual en cartera: 2,94 %, superando el límite máximo individual de la regla 9 fijado en 2,0 % (cartera.json, 2026-12-30).
-- Solapamiento: el tema 'Eléctricas + IA (USA)' acumula un 14,50 % entre Oracle (5,06 %), Vistra (4,59 %), IREN (2,94 %) y Nvidia (1,91 %) (cartera.json, 2026-12-30).
-- Conjunto especulativo: las posiciones especulativas alcanzan el 13,38 %, superando el límite conjunto del 12,0 % de la regla 9 (cartera.json, 2026-12-30).
+- Peso actual en cartera de 2,94 %, superando el límite máximo individual del 2,0 % establecido por la regla 9 (cartera.json, 2026-12-30).
+- El conjunto de posiciones especulativas alcanza el 13,38 %, rebasando el límite conjunto del 12,0 % (cartera.json, 2026-12-30).
+- Fuerte solapamiento en el tema 'Eléctricas + IA (USA)', que acumula un 14,50 % a través de Oracle (5,06 %), Vistra (4,59 %), IREN (2,94 %) y Nvidia (1,91 %) (cartera.json, 2026-12-30).
 
 ## 10. Noticias
-- [2026-12-30] El precio objetivo a 12 meses de IREN sube a 48,3 USD según TradingView, sugiriendo un potencial alcista (Google News RSS, 2026-12-30).
-- [2026-12-28] Se confirman proyectos de IREN por 3,2 GW mientras algunos analistas recortes sus precios objetivo (Google News RSS, 2026-12-28).
-- Estas noticias reflejan el optimismo sobre la expansión hacia la infraestructura de IA, aunque coexisten con revisiones mixtas de analistas (Google News RSS, 2026-12-30).
+- Proyectos confirmados de IREN por 3,2 GW y precio objetivo medio revisado al alza por analistas hasta los 48,3 USD (TradingView, 2026-12-30).
+- Las noticias reflejan un potencial alcista teórico elevado según consenso, pero contrastan con el desplome técnico y la quema masiva de caja (TradingView, 2026-12-30).
+- No hay anuncios de quiebra inminente, pero la divergencia entre expectativas de analistas y fundamentales operativos es extrema (TradingView, 2026-12-30).
 
 ## 11. Damodaran: P/S vs margen neto (3 líneas)
-- (1) P/S 12m: 7,96x y margen neto 12m: -194,3 % → múltiplo implícito: N/D (yfinance, 2026-12-30).
-- (2) Mediana de los 5 comparables: N/D por márgenes netos negativos generalizados (yfinance, 2026-12-30).
-- (3) Veredicto obligatorio: N/D — sin beneficio neto positivo en 12 meses: el P/S no se puede leer con el margen (yfinance, 2026-12-30).
+- P/S 12m de 7,96x y margen neto 12m de -194,3 % → múltiplo implícito N/D por beneficio neto negativo (yfinance, cierre 2026-12-30).
+- Mediana de P/S de los 5 comparables (RIOT, MARA, CORZ, CLSK, HUT) N/D para este cruce estricto por pérdidas generalizadas en el sector (yfinance, cierre 2026-12-30).
+- Veredicto obligatorio: N/D — sin beneficio neto positivo en 12 meses, el modelo Damodaran de P/S vs margen no arroja lectura válida (yfinance, cierre 2026-12-30).
 
 ## 🐂 Tesis alcista del panel (para que el Red Team la tumbe)
-- Crecimiento sólido de ingresos hasta 707,0 M USD en 2026 (yfinance, 2026-12-30).
-- Confirmación de proyectos masivos por 3,2 GW orientados al sector de alta demanda en IA (Google News RSS, 2026-12-28).
-- Consenso de analistas alcista con 21 recomendaciones de compra y un precio objetivo medio de 48,15 USD (yfinance, 2026-12-30).
+- Consenso de 21 analistas con precio objetivo en 48,15 USD, sugiriendo un potencial de revalorización significativo desde los 13,04 USD actuales (yfinance, cierre 2026-12-30).
+- Confirmación de proyectos de infraestructura energética por 3,2 GW enfocados en el crecimiento de la demanda de IA (TradingView, 2026-12-30).
+- Crecimiento sólido de ingresos hasta 707,0 M USD en 2026 y margen bruto elevado del 62,3 % (yfinance, cierre 2026-12-30).
+- Posición de liquidez robusta con 5,90 B USD en caja e inversiones tras ampliar capital (yfinance, cierre 2026-12-30).
 
 ## ❓ Datos que faltan
-- Desglose detallado de ingresos por segmento de negocio y por país (requiere informe anual SEC 20-F).
-- Calendario exacto de vencimientos de la deuda financiera (requiere notas de pasivos en SEC EDGAR).
-- Valor Asset NAV (P/NAV) por proyecto de infraestructura (requiere tasación independiente en informe anual).
+- Calendario detallado de vencimientos de deuda a largo plazo en las notas del informe anual (yfinance, cierre 2026-12-30).
+- Desglose pormenorizado de ingresos por segmentos de negocio específicos (computación IA vs minería de bitcoin) (yfinance, cierre 2026-12-30).
+- Valor NAV por proyecto para valorar activos reales de infraestructura (yfinance, cierre 2026-12-30).
+- Detalle de compromisos firmes de gasto en capex frente a opciones renunciables para los próximos ejercicios (yfinance, cierre 2026-12-30).
 
 ---
 *Análisis automatizado con datos públicos gratuitos y un modelo de IA. Puede contener errores u omisiones. No es asesoramiento financiero personalizado.*
@@ -101,7 +104,7 @@ No aplica. La empresa cuenta con ingresos significativos de 707,0 M USD en 2026 
 <summary><b>Paquete de datos completo (fuentes y fechas)</b></summary>
 
 # PAQUETE DE DATOS · IREN (IREN)
-Generado: 2026-12-31 03:10 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2026-12-31 07:35 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -147,7 +150,7 @@ Generado: 2026-12-31 03:10 UTC · Precio de cierre: 2026-12-30 · Fuente mercado
 | Capitalización (market cap) | 5,53 B | yfinance |
 | Valor empresa (EV) | 12,23 B | yfinance / calculado |
 | PER trailing (últimos 12m) | N/D | yfinance |
-| PER forward (estimado analistas) | 28,98x | yfinance |
+| PER forward (estimado analistas) | 48,30x | yfinance |
 | EV/EBITDA | N/D | yfinance / calculado |
 | EV/EBIT | N/D | calculado |
 | EV/Ventas | 17,59x | yfinance |
@@ -161,7 +164,7 @@ Generado: 2026-12-31 03:10 UTC · Precio de cierre: 2026-12-30 · Fuente mercado
 **Media de 5 años (aproximada con precio medio de cada ejercicio y estados anuales; N/D en años con pérdidas):**
 | Métrica | Media 5a aprox. | Actual | Actual vs media |
 |---|---|---|---|
-| PER | 61,85x | 28,98x | -53 % |
+| PER | 61,85x | 48,30x | -22 % |
 | EV/EBITDA | 52,23x | N/D | N/D |
 Detalle PER por año: 2025: 61,85x
 Detalle EV/EBITDA por año: 2024: 13,95x, 2025: 27,34x, 2026: 115,39x
@@ -204,10 +207,10 @@ No aplica o no se detecta: la empresa tiene beneficio positivo o ingresos signif
 |---|---|---|---|---|---|---|---|---|
 | Riot Platforms, Inc. (RIOT) | 6,38 B | N/D | -19,82x | -7,21x | 2,99x | -193,9 % | -210,8 % | 0,0 % |
 | MARA Holdings, Inc. (MARA) | 1,73 B | N/D | -4,86x | -2,25x | 0,73x | N/D | 0,0 % | 0,0 % |
-| Core Scientific, Inc. (CORZ) | 3,49 B | N/D | 61,91x | 136,26x | -3,19x | -2,1 % | -18,3 % | 0,0 % |
+| Core Scientific, Inc. (CORZ) | 3,49 B | N/D | 60,02x | 136,26x | -3,19x | -2,1 % | -18,3 % | 0,0 % |
 | CleanSpark, Inc. (CLSK) | 1,23 B | N/D | -2,74x | -20,02x | 1,57x | -118,6 % | -171,2 % | 0,0 % |
 | Hut 8 Corp. (HUT) | 6,40 B | N/D | -11,16x | -26,23x | 4,18x | -229,9 % | -169,8 % | 0,0 % |
-| **IREN (IREN)** | 5,53 B | N/D | 28,98x | N/D | 1,04x | -53,6 % | -99,4 % | 0 % |
+| **IREN (IREN)** | 5,53 B | N/D | 48,30x | N/D | 1,04x | -53,6 % | -99,4 % | 0 % |
 Fuente: Yahoo Finance vía yfinance, misma fecha de descarga. N/D = sin dato.
 
 ## 6b. P/S vs margen neto — método Damodaran (lectura de 3 líneas)
@@ -225,10 +228,10 @@ Fuente: Yahoo Finance vía yfinance (P/S trailing 12m y margen neto TTM), misma 
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
 - [2026-12-30] IREN Limited: precio objetivo a 12 meses sube a $48.3; potencial subida del 242% - TradingView — TradingView
 - [2026-12-30] IREN Limited Stock 12‑Month Price Target Raised to $48.3, Implies 242% Upside - TradingView — TradingView
+- [2026-12-30] IREN Limited: 12-Monats-Kursziel auf $48,3 angehoben, Aufwärtspotenzial von 242% - TradingView — TradingView
 - [2026-12-29] Estado de resultados de Blackstone Minerals Ltd (B9S.HA) - Yahoo — Yahoo
 - [2026-12-28] Cadena de opciones de Yokohama Rubber Co Ltd (YRB.HA) - Yahoo — Yahoo
 - [2026-12-28] Resumen semanal: Confirman proyectos de IREN por 3.2 GW y analistas recortan sus precios objetivo - TradingView — TradingView
-- [2026-12-28] Weekly Recap: IREN's 3.2 GW projects confirmed and analyst targets cut - TradingView — TradingView
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)
 - 2026-07-01 · Stock Award(Grant) at price 0.00 per share. · 6,7 k acc · 0,00 $ · Director

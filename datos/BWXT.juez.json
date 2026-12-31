@@ -1,35 +1,39 @@
 {
  "red_team": [
   {
-   "ataque": "Ataque 1 (Valoración exigente): EV/EBITDA actual de 28,16x frente a la media de 5 años de 19,73x (+43%) y PER de 33,64x frente a 29,62x (+14%) (yfinance, 2026-12-30). Demasiado cara.",
-   "evidencia": "EV/EBITDA 28,16x vs 19,73x media 5a (yfinance, 2026-12-30)."
+   "ataque": "Ataque a la valoración: el EV/EBITDA de 28,16x supera en un 43% su media de 5 años (19,73x), y el P/B de 8,84x es exacerbadamente superior al de competidoras como HII (2,32x) y LEU (1,42x).",
+   "evidencia": "yfinance, cierre 2026-12-30"
   },
   {
-   "ataque": "Ataque 2 (Deterioro de márgenes): El margen operativo (EBIT) lleva en descenso continuo desde el 13,8 % en 2022 hasta el 10,1 % en 2025 (yfinance, 2026-12-30). Operativamente es menos rentable.",
-   "evidencia": "Margen EBIT 13,8% (2022) vs 10,1% (2025) (yfinance, 2026-12-30)."
+   "ataque": "Ataque a la calidad operativa y márgenes: el margen operativo ha sufrido un deterioro constante, bajando desde el 13,8% en 2022 hasta el 10,1% en 2025, quedando muy por detrás de Curtiss-Wright (20,0%) y Transdigm (46,5%).",
+   "evidencia": "yfinance, cierre 2026-12-30"
   },
   {
-   "ataque": "Ataque 3 (Aumento de endeudamiento): La deuda neta / EBITDA subió hasta 2,77x en 2025, superando la media de 5 años de 2,56x y empeorando desde el 2,05x de 2024 (yfinance, 2026-12-30).",
-   "evidencia": "Deuda neta / EBITDA de 2,77x en 2025 (yfinance, 2026-12-30)."
+   "ataque": "Ataque al balance y apalancamiento: la deuda neta/EBITDA escaló hasta 2,77x en 2025 desde 2,05x en 2024, mientras la deuda total casi se duplicó hasta 2,02 B USD frente a 1,06 B USD previos.",
+   "evidencia": "yfinance, cierre 2026-12-30"
   },
   {
-   "ataque": "Ataque 4 (Insiders vendiendo en máximos): El CEO vendió 10.000 acciones por 1,7 M USD en agosto de 2026 y otras 10.000 por 2,0 M USD en mayo de 2026 (SEC EDGAR, 2026-12-30). Falta de alineación con el precio actual.",
-   "evidencia": "Ventas del CEO de 20.000 acciones acumuladas en 2026 (SEC EDGAR, 2026-12-30)."
+   "ataque": "Ataque a las señales internas (insider trading): el CEO ha realizado ventas masivas de acciones por valor de 3,7 M USD en dos tramos recientes (mayo y agosto de 2026) a precios superiores al actual.",
+   "evidencia": "SEC EDGAR, 2026-12-30"
+  },
+  {
+   "ataque": "Ataque al método Damodaran: el múltiplo implícito de P/S dividido por margen neto es de 33,47x, un +33% por encima de la mediana del sector (25,13x), dictaminando claramente que la acción está CARA.",
+   "evidencia": "yfinance, cierre 2026-12-30"
   }
  ],
  "veredicto_tras_ataque": "herida",
  "sentencia": "ESPERAR",
  "precio_entrada": {
-  "rango": "105,00 - 120,00 USD",
-  "metodo": "Descuento sobre valoración actual para buscar un EV/EBITDA histórico de ~20x y acercarse al mínimo de 52 semanas (108,17 USD).",
-  "margen_seguridad": "Medio-bajo al precio actual de 136,92 USD, requiere corrección adicional."
+  "rango": "108,17 - 123,00 USD",
+  "metodo": "Alineación con soportes técnicos clave y mínimo de 52 semanas, buscando un reajuste de la valoración hacia su media histórica de EV/EBITDA.",
+  "margen_seguridad": "Insuficiente al precio actual de 136,92 USD dado el PER de 33,64x y el deterioro del margen operativo."
  },
  "tres_argumentos_en_contra": [
-  "1) El EV/EBITDA de 28,16x está un +43 % por encima de su media histórica de 5 años (19,73x) (yfinance, 2026-12-30).",
-  "2) El margen operativo ha empeorado año tras año desde el 13,8 % en 2022 hasta el 10,1 % en 2025 (yfinance, 2026-12-30).",
-  "3) El ratio de deuda neta / EBITDA se ha elevado hasta 2,77x en 2025, incrementando el apalancamiento financiero (yfinance, 2026-12-30)."
+  "1) El EV/EBITDA actual (28,16x) está un +43% por encima de su media histórica de 5 años (19,73x) (yfinance, cierre 2026-12-30).",
+  "2) El margen operativo ha caído de forma continua desde el 13,8% en 2022 hasta el 10,1% en 2025 (yfinance, cierre 2026-12-30).",
+  "3) El CEO ha vendido activamente 20.000 acciones por un total de 3,7 M USD durante 2026 (SEC EDGAR, 2026-12-30)."
  ],
- "hecho_que_invalida_la_tesis": "Si el margen operativo (EBIT) cae por debajo del 9,0 % o la deuda neta / EBITDA supera de forma sostenida las 3,0x en los próximos resultados anuales.",
- "que_cambiaria_el_veredicto": "Una corrección de precio profunda hacia la zona de 110 USD que comprima los múltiplos EV/EBITDA cerca de su media histórica y una recuperación constatada del margen operativo hacia niveles del 12-13%. Confianza: media.",
+ "hecho_que_invalida_la_tesis": "Si la deuda neta / EBITDA supera 3,50x o el margen operativo desciende por debajo del 9,0% en los próximos resultados anuales.",
+ "que_cambiaria_el_veredicto": "Una corrección profunda del precio hacia el rango de soporte (108-123 USD) que comprima el EV/EBITDA hacia su media de 5 años, acompañada de una estabilización al alza del margen operativo.",
  "confianza": "media"
 }

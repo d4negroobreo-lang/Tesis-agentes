@@ -1,35 +1,35 @@
 {
  "red_team": [
   {
-   "ataque": "Exposición sobreconcentrada al sector de metales preciosos dentro de la cartera.",
-   "evidencia": "El tema 'Oro y plata' acumula un 13,07% (cartera.json, 2026-12-31) sumando Newmont (6,17%), IGLN.L (5,14%) y Hecla Mining (1,76%)."
+   "ataque": "Tendencia técnica bajista profunda con un descuento del -36,0 % respecto a máximos de 52 semanas y un RSI semanal en 33,6 cercano a la sobreventa, lo que indica un momentum negativo persistente (yfinance, 2026-12-29).",
+   "evidencia": "Precio de cierre 68,97 frente a máximo de 52 semanas de 107,70 (yfinance, 2026-12-29)."
   },
   {
-   "ataque": "Tendencia técnica bajista prolongada con el activo cotizando muy por debajo de su media móvil.",
-   "evidencia": "Precio de cierre a 68,97 frente a una SMA200 de 82,39 (-16,3%) con tendencia bajista (calculado, 2026-12-29)."
+   "ataque": "Concentración excesiva de riesgo en el tema 'Oro y plata' dentro de la cartera, alcanzando un 13,07 % acumulado entre Newmont (6.17 %), oro físico IGLN.L (5.14 %) y Hecla Mining (1.76 %) (cartera.json, 2026-12-31).",
+   "evidencia": "Peso actual de IGLN.L en cartera del 5.14 % (cartera.json, 2026-12-31)."
   },
   {
-   "ataque": "Ausencia absoluta de rentabilidad por dividendo o generación de flujos de caja operativos propios.",
-   "evidencia": "No paga dividendo y carece de cuenta de resultados tradicional al ser un ETC (yfinance, 2026-12-31)."
+   "ataque": "Ausencia total de fundamentales operativos corporativos, flujos de caja y múltiplos de valoración tradicionales, lo que impide calcular un margen de seguridad financiero clásico (yfinance, 2026-12-31).",
+   "evidencia": "PER, EV/EBITDA, FCF yield y P/B indicados como N/D al tratarse de un ETC (yfinance, 2026-12-31)."
   },
   {
-   "ataque": "Caída severa desde máximos anuales que indica un momentum negativo de corto y medio plazo.",
-   "evidencia": "Distancia al máximo de 52 semanas de -36,0% sobre un máximo de 107,70 (calculado, 2026-12-29)."
+   "ataque": "Volatilidad anualizada elevada del 29,0 % a 1 año para un activo teóricamente defensivo (yfinance, 2026-12-29).",
+   "evidencia": "Volatilidad anualizada (1a) del 29,0 % (yfinance, 2026-12-29)."
   }
  ],
  "veredicto_tras_ataque": "herida",
  "sentencia": "ESPERAR",
  "precio_entrada": {
-  "rango": "65,00 - 67,00",
-  "metodo": "Alineación con el soporte estricto de mínimos de 52 semanas (66,47) y mayor compresión del RSI semanal.",
-  "margen_seguridad": "Bajo, limitado a la cercanía del mínimo anual (+3,7% actual) y con tendencia bajista de fondo."
+  "rango": "66,47 - 68,00",
+  "metodo": "Soporte técnico clave de mínimos de 52 semanas situado en 66,47 (yfinance, 2026-12-29)",
+  "margen_seguridad": "Entorno al 3,7 % de distancia sobre el mínimo anual para asegurar suelo técnico (yfinance, 2026-12-29)"
  },
  "tres_argumentos_en_contra": [
-  "1) La exposición total al tema 'Oro y plata' en la cartera ya alcanza el 13,07%, sobrepasando la diversificación prudente por temáticas (cartera.json, 2026-12-31).",
-  "2) La tendencia de precio es claramente bajista, situándose un -16,3% por debajo de su media móvil de 200 sesiones (calculado, 2026-12-29).",
-  "3) El activo acumula una caída del -18,1% en el último año y del -11,8% en los últimos 6 meses (calculado, 2026-12-29)."
+  "1) La exposición total al tema 'Oro y plata' ya suma un elevado 13,07 % en la cartera, generando solapamiento con Newmont y Hecla Mining (cartera.json, 2026-12-31).",
+  "2) La tendencia técnica es claramente bajista, cotizando un -16,3 % por debajo de la media de 200 sesiones (yfinance, 2026-12-29).",
+  "3) Alta volatilidad anualizada del 29,0 % a 1 año que contradice la baja volatilidad esperada en un activo refugio (yfinance, 2026-12-29)."
  ],
- "hecho_que_invalida_la_tesis": "Si el precio rompe a la baja el soporte crítico de 66,47 (mínimo de 52 semanas) con un incremento sostenido del volumen diario por encima de la media de 60 sesiones (441,7 k).",
- "que_cambiaria_el_veredicto": "Un cambio a tendencia alcista consolidada superando la SMA200 (82,39) y una reducción del peso temático conjunto de oro y plata por debajo del 10%. Confianza: media.",
+ "hecho_que_invalida_la_tesis": "Si el precio perfora de forma consistente el soporte de los 66,47 USD alcanzando nuevos mínimos de 52 semanas (yfinance, 2026-12-29).",
+ "que_cambiaria_el_veredicto": "Una reversión de la tendencia bajista con superación de la SMA50 (74,11 USD) y una reducción de la exposición conjunta al sector de metales preciosos en cartera por debajo del 10 %.",
  "confianza": "media"
 }

@@ -1,39 +1,35 @@
 {
  "red_team": [
   {
-   "ataque": "Valoración desorbitada e injustificada frente a competidores",
-   "evidencia": "P/S de 1.236,86x (yfinance, 2026-12-30) con un margen neto del 0,0% y sin ingresos operativos estables, superando ampliamente a competidores como NuScale (428,77x) y BWXT (3,48x)."
+   "ataque": "Valoración desorbitada a pesar de la caída del 83,2%",
+   "evidencia": "EV/Ventas de 423,63x y P/S trailing de 1.236,86x (yfinance, 2026-12-30)."
   },
   {
-   "ataque": "Dilución masiva de accionistas ya ejecutada y esperada",
-   "evidencia": "El número de acciones pasó de 70,3 millones en 2022 a 146,4 millones en 2025, con una dilución interanual del 48,0% en 2025 (yfinance, 2026-12-30)."
+   "ataque": "Dilución masiva de accionistas ya demostrada en el pasado reciente",
+   "evidencia": "Dilución interanual del 48,0% en 2025 y del 40,7% en 2024, pasando de 70,3 M a 195,3 M de acciones (yfinance, 2026-12-30)."
   },
   {
-   "ataque": "Ausencia absoluta de ingresos comerciales y dependencia de expectativas",
-   "evidencia": "Ingresos de 0,00 USD en 2025, 2024, 2023 y 2022, con un EBIT negativo de -139,3 M USD en 2025 (yfinance, 2026-12-30)."
+   "ataque": "Cero ingresos significativos y dependencia absoluta de expectativas futuras",
+   "evidencia": "Ingresos de 0,00 en 2022-2025 y 3,1 M en los últimos 12m (yfinance, 2026-12-30)."
   },
   {
-   "ataque": "Violación flagrante de las normas de gestión de riesgo de la cartera",
-   "evidencia": "El peso actual de Oklo en cartera es del 3,8%, superando el límite máximo individual del 2,0%, y el bucket especulativo conjunto alcanza el 13,38%, rebasando el límite del 12,0% (cartera.json, 2026-12-30)."
-  },
-  {
-   "ataque": "Insiders vendiendo acciones en plena caída técnica",
-   "evidencia": "Transacciones de venta por parte del General Counsel y oficiales entre el 11 y el 21 de diciembre de 2026 a precios entre 18,92 y 22,75 USD (SEC EDGAR, 2026-12-30)."
+   "ataque": "Incumplimiento grave de las reglas de gestión de cartera del inversor",
+   "evidencia": "Peso actual en cartera de 3,8% frente al límite máximo de 2,0%, y bucket especulativo en 13,38% frente al límite conjunto de 12,0% (cartera.json, 2026-12-30)."
   }
  ],
  "veredicto_tras_ataque": "muerta",
  "sentencia": "DESCARTAR",
  "precio_entrada": {
   "rango": "no entrar",
-  "metodo": "La tesis queda totalmente invalidada por el riesgo regulatorio, la inexistencia de ingresos y el incumplimiento grave de los límites de riesgo de la cartera (regla 9).",
+  "metodo": "La tesis muere por fundamentales, incumplimiento severo de reglas de cartera y valoración extrema sin ingresos.",
   "margen_seguridad": "N/D"
  },
  "tres_argumentos_en_contra": [
-  "1) Valoración extrema con un P/S de 1.236,86x sin un solo dólar de ingresos recurrentes consolidados (yfinance, 2026-12-30).",
-  "2) Incumplimiento directo de los límites de riesgo de cartera: la posición actual (3,8%) dobla el máximo permitido (2,0%) y el bucket especulativo (13,38%) supera el tope del 12,0% (cartera.json, 2026-12-30).",
-  "3) Historial de dilución galopante del 48,0% interanual en 2025 que destruye el valor por acción para el inversor minorista (yfinance, 2026-12-30)."
+  "1) Valoración extrema con un EV/Ventas de 423,63x y un P/S de 1.236,86x (yfinance, 2026-12-30).",
+  "2) Historial reciente de dilución brutal para los accionistas, con un incremento de acciones del 48,0% en 2025 (yfinance, 2026-12-30).",
+  "3) Incumplimiento directo de los límites de riesgo de la cartera: peso del 3,8% frente al 2,0% permitido y exceso en el bucket especulativo (cartera.json, 2026-12-30)."
  ],
- "hecho_que_invalida_la_tesis": "Si la Comisión Reguladora Nuclear (NRC) deniega formalmente las solicitudes de licencia o retrasa la primera puesta en marcha comercial operativa más allá de los supuestos implícitos en caja, la empresa se quedará sin catalizadores fundamentales.",
- "que_cambiaria_el_veredicto": "Una reducción forzosa del peso en cartera por debajo del 2,0%, una estabilización de la dilución accionarial, y la demostración de ingresos comerciales recurrentes positivos.",
- "confianza": "alta"
+ "hecho_que_invalida_la_tesis": "Si la quema de caja anual supera los 200 M USD o la caja desciende por debajo de 1,0 B sin contratos comerciales firmes que garanticen ingresos recurrentes.",
+ "que_cambiaria_el_veredicto": "Contratos comerciales plurianuales firmes (no cartas de intención) que validen el modelo de negocio, un freno absoluto a la dilución de acciones y que el peso en cartera se reduzca por debajo del límite del 2,0% establecido en las reglas. Confianza: baja.",
+ "confianza": "baja"
 }

@@ -1,39 +1,35 @@
 {
  "red_team": [
   {
-   "ataque": "Pérdidas operativas crónicas y margen operativo desastroso",
-   "evidencia": "Margen operativo (EBIT) de -153,4 % en 2025, con un EBIT negativo de -101,2 M USD (yfinance, 2026-12-30)."
+   "ataque": "Dilución masiva de accionistas para financiar las operaciones ante la quema de caja crónica.",
+   "evidencia": "El número de acciones en circulación aumentó un 30,7 % en 2025, pasando de 172,0 M a 224,7 M (yfinance, 2025)."
   },
   {
-   "ataque": "Destrucción masiva de valor mediante flujos de caja libres negativos recurrentes",
-   "evidencia": "FCF de -141,3 M USD en 2025 y -75,0 M USD en 2024 (yfinance, 2026-12-30)."
+   "ataque": "Deterioro severo en la rentabilidad operativa y destrucción sistemática de flujo de caja libre.",
+   "evidencia": "Margen operativo del -153,4 % y FCF negativo de -141,3 M en 2025 (yfinance, 2025)."
   },
   {
-   "ataque": "Dilución brutal para los accionistas actuales",
-   "evidencia": "Las acciones en circulación pasaron de 172,0 M en 2024 a 224,7 M en 2025, lo que supone una dilución interanual del 30,7 % (yfinance, 2026-12-30)."
+   "ataque": "Endeudamiento desproporcionado acumulado en el último ejercicio fiscal sin desglose de vencimientos.",
+   "evidencia": "Deuda total disparada hasta los 675,7 M en 2025 frente a los 2,2 M de 2024 (yfinance, 2025)."
   },
   {
-   "ataque": "Explosión de la deuda financiera",
-   "evidencia": "La deuda total saltó desde 2,2 M USD en 2024 hasta 675,7 M USD en 2025 (yfinance, 2026-12-30)."
-  },
-  {
-   "ataque": "Tendencia técnica bajista extrema y pérdida de la media de 200 sesiones",
-   "evidencia": "Precio de cierre a 6,64 USD, un -49,4 % por debajo de la SMA200 situada en 13,12 USD, y un descenso del 55,9 % en el último año (yfinance, 2026-12-30)."
+   "ataque": "Valoración de la acción desalineada con sus fundamentales y castigada por el mercado.",
+   "evidencia": "Cotización actual a 6,64 USD, un -49,4 % por debajo de su SMA200 (13,12 USD) y caída del 76,2 % desde máximos de 52 semanas (yfinance, 2026-12-30)."
   }
  ],
  "veredicto_tras_ataque": "muerta",
  "sentencia": "DESCARTAR",
  "precio_entrada": {
   "rango": "no entrar",
-  "metodo": "La tesis fundamental está quebrada por pérdidas operativas crónicas, quema masiva de caja y dilución extrema; ningún múltiplo justifica la compra.",
+  "metodo": "Tesis invalidada por destrucción de FCF, dilución extrema del 30,7% y apalancamiento repentino a 675,7 M de deuda total sin visibilidad de beneficios.",
   "margen_seguridad": "N/D"
  },
  "tres_argumentos_en_contra": [
-  "1) La compañía registra pérdidas operativas crónicas con un margen EBIT de -153,4 % en 2025 (yfinance, 2026-12-30).",
-  "2) Dilución brutal del 30,7 % en un solo año, elevando las acciones de 172,0 M a 224,7 M en 2025 (yfinance, 2026-12-30).",
-  "3) Incremento explosivo de la deuda total hasta los 675,7 M USD en 2025 frente a los 2,2 M USD del ejercicio anterior (yfinance, 2026-12-30)."
+  "1) La dilución interanual del 30,7 % en 2025 destruye el valor para el accionista minoritario (yfinance, 2025).",
+  "2) El flujo de caja libre es crónicamente negativo, alcanzando -141,3 M USD en 2025 (yfinance, 2025).",
+  "3) La deuda total se disparó a 675,7 M USD en 2025, un incremento exponencial injustificado desde los 2,2 M USD de 2024 (yfinance, 2025)."
  ],
- "hecho_que_invalida_la_tesis": "Si el FCF anual consolidado no alcanza terreno positivo (> 0 USD) o la dilución de acciones supera el 15 % adicional en los próximos 12 meses.",
- "que_cambiaria_el_veredicto": "Demostrar una senda clara de rentabilidad operativa recurrente, reducción de la deuda y cese de la dilución accionarial.",
+ "hecho_que_invalida_la_tesis": "Si el flujo de caja operativo anual no alcanza al menos un valor positivo superior a 50 M USD y la dilución de acciones supera el 15 % anual en los próximos resultados auditados.",
+ "que_cambiaria_el_veredicto": "Un cambio drástico hacia la rentabilidad neta positiva sostenida, la estabilización de la deuda por debajo de 50 M USD y el cese de emisiones masivas de acciones.",
  "confianza": "alta"
 }

@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · Nano Nuclear (NNE)
-Generado: 2026-12-31 03:13 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2026-12-31 07:37 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -101,9 +101,9 @@ No aplica o no se detecta: la empresa tiene beneficio positivo o ingresos signif
 | Empresa | Mcap | PER | PER fwd | EV/EBITDA | P/B | Margen op. | Margen neto | Div. yield |
 |---|---|---|---|---|---|---|---|---|
 | NuScale Power Corporation (SMR) | 1,17 B | N/D | -3,98x | 0,78x | 0,58x | N/D | 0,0 % | 0,0 % |
-| Oklo Inc. (OKLO) | 3,80 B | N/D | -16,72x | -4,96x | 1,04x | N/D | 0,0 % | 0,0 % |
+| Oklo Inc. (OKLO) | 3,80 B | N/D | -16,47x | -4,96x | 1,04x | N/D | 0,0 % | 0,0 % |
 | Centrus Energy Corp. (LEU) | 1,58 B | 22,04x | 17,34x | -187,19x | 1,42x | -2,8 % | 16,8 % | 0,0 % |
-| BWX Technologies, Inc. (BWXT) | 12,55 B | 33,64x | 26,27x | 28,16x | 8,84x | 10,4 % | 10,4 % | 78,0 % |
+| BWX Technologies, Inc. (BWXT) | 12,55 B | 33,64x | 26,27x | 28,16x | 8,84x | 10,4 % | 10,4 % | 79,0 % |
 | Cameco Corporation (CCJ) | 28,52 B | 99,21x | 39,06x | 36,83x | 5,54x | 12,9 % | 11,4 % | 25,0 % |
 | **Nano Nuclear (NNE)** | 406,5 M | N/D | -6,07x | 2,58x | 0,67x | N/D | N/D | 0 % |
 Fuente: Yahoo Finance vía yfinance, misma fecha de descarga. N/D = sin dato.
@@ -124,9 +124,9 @@ Fuente: Yahoo Finance vía yfinance (P/S trailing 12m y margen neto TTM), misma 
 - [2026-12-30] Why Is Nano Nuclear Energy Inc. (NNE) Down 26.1% Since Last Earnings Report? - Nasdaq — Nasdaq
 - [2026-12-30] Oklo Is Down 5% Today and 73% This Year as NuScale and Other Nuclear Stocks Slide. Can OKLO Stock Hit $25 by 2027? - 24/7 Wall St. — 24/7 Wall St.
 - [2026-12-29] OKLO vs. NNE: Which Nuclear Stock Offers Better Prospects? - TradingView — TradingView
-- [2026-12-29] OKLO vs. NNE: Which Nuclear Stock Offers Better Prospects? - Yahoo Finance — Yahoo Finance
 - [2026-12-28] Director de Nano Nuclear Energy vende 11.829 dólares en acciones - Investing.com España — Investing.com España
 - [2026-12-28] Nano Nuclear Energy director sells $11,829 in company stock - Investing.com — Investing.com
+- [2026-12-27] Agenda Nuclear 2027: el examen industrial que le espera a la Argentina - Chubutline — Chubutline
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)
 - 2026-12-24 · Sale at price 7.97 per share. · 1,5 k acc · 11,8 k $ · Director

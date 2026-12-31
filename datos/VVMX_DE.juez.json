@@ -1,35 +1,35 @@
 {
  "red_team": [
   {
-   "ataque": "Solapamiento y concentración excesiva en la misma temática dentro de la cartera actual.",
-   "evidencia": "El tema 'Tierras raras' ya acumula un 2,94 % a través de 4 posiciones, incluyendo otro ETF mayor (REMX 2,0 %) y acciones individuales (cartera.json, 2026-12-31)."
+   "ataque": "Solapamiento y concentración excesiva en la misma temática dentro de la cartera.",
+   "evidencia": "El tema 'Tierras raras' ya acumula un 2.94 % entre 4 posiciones, incluyendo REMX (2.0 %), MP Materials (0.44 %), VVMX (0.38 %) y USA Rare Earth (0.12 %) (cartera.json, 2026-12-31)."
   },
   {
-   "ataque": "Incertidumbre total sobre los costes internos (TER) y composición exacta de la cesta sin acceso directo al folleto oficial.",
-   "evidencia": "No se dispone del desglose exacto de participaciones ni de ratios fundamentales de valoración en el paquete de datos (yfinance, 2026-12-31)."
+   "ataque": "Falta absoluta de visibilidad fundamental y métricas de valoración al tratarse de un ETF con datos escasos en fuentes públicas.",
+   "evidencia": "EV/EBITDA, PER, P/FCF, P/B y capitalización son N/D (yfinance, 2026-12-31)."
   },
   {
-   "ataque": "Tendencia técnica bajista prolongada con el precio un -30,1 % por debajo de la media móvil de 200 sesiones.",
-   "evidencia": "Precio de cierre 8,94 EUR frente a una SMA200 de 12,81 EUR (calculado sobre cierres diarios 5a, 2026-12-31)."
+   "ataque": "Tendencia técnica bajista profunda a pesar del aparente descuento frente a la media móvil.",
+   "evidencia": "Cotiza un -51,8 % por debajo de máximos de 52 semanas y la tendencia frente a la SMA200 es bajista (calculado, 2026-12-29)."
   },
   {
-   "ataque": "Falta completa de historial de beneficios, PER, EV/EBITDA o métricas tradicionales al tratarse de un fondo cotizado.",
-   "evidencia": "Capitalización, EV, PER trailing y forward figuran como N/D (yfinance, 2026-12-31)."
+   "ataque": "Inexistencia de retribución al accionista vía dividendos.",
+   "evidencia": "No paga dividendo y no tiene historial (yfinance, 2026-12-31)."
   }
  ],
  "veredicto_tras_ataque": "herida",
  "sentencia": "ESPERAR",
  "precio_entrada": {
   "rango": "7,44 - 7,99 EUR",
-  "metodo": "Soporte técnico basado en los mínimos recientes de 52 semanas y soportes calculados.",
-  "margen_seguridad": "Compra en la zona de mínimos anuales para compensar la falta de visibilidad fundamental."
+  "metodo": "Soportes calculados basados en los mínimos de 20 a 252 sesiones",
+  "margen_seguridad": "Entrar cerca del soporte mínimo de 52 semanas (7,44) para mitigar la tendencia bajista actual."
  },
  "tres_argumentos_en_contra": [
-  "1) Solapamiento innecesario del 2,94 % en la misma temática de tierras raras con el ETF REMX (cartera.json, 2026-12-31).",
-  "2) Tendencia bajista estructural con el precio un -30,1 % por debajo de la SMA200 de 12,81 EUR (calculado, 2026-12-31).",
-  "3) Ausencia total de datos fundamentales, valoración y desglose de costes (TER) en el paquete (yfinance, 2026-12-31)."
+  "1) Solapamiento temático elevado en cartera con otras posiciones como REMX y MP Materials (cartera.json, 2026-12-31).",
+  "2) Ausencia total de datos fundamentales y múltiplos de valoración comparables (yfinance, 2026-12-31).",
+  "3) Fuerte tendencia bajista de largo plazo con el precio un -51,8 % por debajo de máximos de 52 semanas (calculado, 2026-12-29)."
  ],
- "hecho_que_invalida_la_tesis": "Si el fondo rompe a la baja el soporte crítico de 7,44 EUR marcados en el mínimo de 52 semanas (calculado, 2026-12-31).",
- "que_cambiaria_el_veredicto": "Disponer del folleto completo con el TER bajo, un desglose de participaciones de alta calidad y una ruptura alcista confirmada de la SMA200.",
+ "hecho_que_invalida_la_tesis": "Si el fondo sufre una caída adicional por debajo del soporte crítico de 7,44 EUR rompiendo mínimos anuales (calculado, 2026-12-29).",
+ "que_cambiaria_el_veredicto": "Disponer de un desglose transparente de participaciones, costes de gestión (TER) competitivos y una ruptura confirmada al alza de la media de 200 sesiones.",
  "confianza": "baja"
 }

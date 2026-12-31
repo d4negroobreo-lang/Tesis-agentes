@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · Oklo (OKLO)
-Generado: 2026-12-31 03:09 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2026-12-31 07:34 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -45,7 +45,7 @@ Generado: 2026-12-31 03:09 UTC · Precio de cierre: 2026-12-30 · Fuente mercado
 | Capitalización (market cap) | 3,80 B | yfinance |
 | Valor empresa (EV) | 1,30 B | yfinance / calculado |
 | PER trailing (últimos 12m) | N/D | yfinance |
-| PER forward (estimado analistas) | -16,72x | yfinance |
+| PER forward (estimado analistas) | -16,47x | yfinance |
 | EV/EBITDA | -4,96x | yfinance / calculado |
 | EV/EBIT | N/D | calculado |
 | EV/Ventas | 423,63x | yfinance |
@@ -59,7 +59,7 @@ Generado: 2026-12-31 03:09 UTC · Precio de cierre: 2026-12-30 · Fuente mercado
 **Media de 5 años (aproximada con precio medio de cada ejercicio y estados anuales; N/D en años con pérdidas):**
 | Métrica | Media 5a aprox. | Actual | Actual vs media |
 |---|---|---|---|
-| PER | N/D | -16,72x | N/D |
+| PER | N/D | -16,47x | N/D |
 | EV/EBITDA | N/D | -4,96x | N/D |
 Detalle PER por año: N/D
 Detalle EV/EBITDA por año: N/D
@@ -115,9 +115,9 @@ Notas: ROIC estimado = EBIT × (1 − tasa) / (deuda + patrimonio − caja). Tas
 | NuScale Power Corporation (SMR) | 1,17 B | N/D | -3,98x | 0,78x | 0,58x | N/D | 0,0 % | 0,0 % |
 | Nano Nuclear Energy Inc. (NNE) | 406,5 M | N/D | -6,07x | 2,58x | 0,67x | N/D | 0,0 % | 0,0 % |
 | Centrus Energy Corp. (LEU) | 1,58 B | 22,04x | 17,34x | -187,19x | 1,42x | -2,8 % | 16,8 % | 0,0 % |
-| BWX Technologies, Inc. (BWXT) | 12,55 B | 33,64x | 26,27x | 28,16x | 8,84x | 10,4 % | 10,4 % | 78,0 % |
+| BWX Technologies, Inc. (BWXT) | 12,55 B | 33,64x | 26,27x | 28,16x | 8,84x | 10,4 % | 10,4 % | 79,0 % |
 | Cameco Corporation (CCJ) | 28,52 B | 99,21x | 39,06x | 36,83x | 5,54x | 12,9 % | 11,4 % | 25,0 % |
-| **Oklo (OKLO)** | 3,80 B | N/D | -16,72x | -4,96x | 1,04x | N/D | N/D | 0 % |
+| **Oklo (OKLO)** | 3,80 B | N/D | -16,47x | -4,96x | 1,04x | N/D | N/D | 0 % |
 Fuente: Yahoo Finance vía yfinance, misma fecha de descarga. N/D = sin dato.
 
 ## 6b. P/S vs margen neto — método Damodaran (lectura de 3 líneas)
@@ -133,12 +133,12 @@ Fuente: Yahoo Finance vía yfinance (P/S trailing 12m y margen neto TTM), misma 
 **Lectura (3 líneas):** N/D — sin beneficio neto positivo en 12 meses: el P/S no se puede leer con el margen (P/S 1.236,86x, margen neto 12m 0,0 %).
 
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
+- [2026-12-31] Oklo Is Down 74% in 2026 While GE Vernova Is Up 19%: Which Is the Better Buy? - TIKR.com — TIKR.com
 - [2026-12-30] Oklo Stock Just Gave Back Two Years of Gains - 24/7 Wall St. — 24/7 Wall St.
 - [2026-12-30] Oklo Stock Has 3 Catalysts That Could Drive Its Next Major Move - 24/7 Wall St. — 24/7 Wall St.
 - [2026-12-29] OKLO vs. NNE: Which Nuclear Stock Offers Better Prospects? - TradingView — TradingView
 - [2026-12-29] Oklo, la startup nuclear, lleva sus SMR de 1,5 a 75 MW - El Ecosistema Startup — El Ecosistema Startup
 - [2026-12-29] OKLO vs. NNE: Which Nuclear Stock Offers Better Prospects? - Yahoo Finance — Yahoo Finance
-- [2026-12-25] Oklo Is Up 10% in a Week While Vistra Is Up 14%: Which Is the Better Buy? - TIKR.com — TIKR.com
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)
 - 2026-12-21 · Sale at price 22.75 per share. · 88,00 acc · 2,0 k $ · General Counsel

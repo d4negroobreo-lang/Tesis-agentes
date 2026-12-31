@@ -1,35 +1,39 @@
 {
  "red_team": [
   {
-   "ataque": "El apalancamiento y la quema de caja destruyen el balance: la deuda neta/EBITDA se dispara a 16,24x en 2026 frente a 1,89x en 2025, y el FCF es devastador (-2,35 B USD con un capex de 4,45 B USD)",
-   "evidencia": "Deuda neta/EBITDA 16,24x y FCF -2,35 B USD (yfinance, 2026-12-30)"
+   "ataque": "Deterioro severo de la rentabilidad operativa y neta a pesar del crecimiento de ingresos.",
+   "evidencia": "Margen operativo del -53,6 % y margen neto del -99,4 % en 2026, frente al 4,4 % y 17,4 % respectivamente en 2025 (yfinance, cierre 2026-12-30)."
   },
   {
-   "ataque": "Dilución masiva confiscatoria para el accionista actual: el recuento de acciones pasa de 54,8 M en 2023 a 316,1 M en 2026, con una dilución interanual del 41,6%",
-   "evidencia": "316,1 millones de acciones y dilución interanual del 41,6% (yfinance, 2026-12-30)"
+   "ataque": "Quema masiva de caja y dependencia de un endeudamiento y apalancamiento extremos.",
+   "evidencia": "Flujo de caja libre negativo de -2,35 B USD en 2026 impulsado por un capex de 4,45 B USD, llevando la deuda neta a 1,94 B USD y una ratio Deuda Neta / EBITDA de 16,24x (yfinance, cierre 2026-12-30)."
   },
   {
-   "ataque": "Deterioro severo de la rentabilidad operativa y neta: margen operativo del -53,6% y margen neto del -99,4% en 2026",
-   "evidencia": "Margen operativo -53,6% y margen neto -99,4% (yfinance, 2026-12-30)"
+   "ataque": "Dilución masiva del accionista vía emisión de acciones.",
+   "evidencia": "El número de acciones pasó de 54,8 M en 2023 a 316,1 M en 2026, con un incremento interanual del 41,6 % en 2026 (yfinance, cierre 2026-12-30)."
   },
   {
-   "ataque": "Violación flagrante de los límites de riesgo de la cartera: la posición actual pesa un 2,94% superando el máximo individual del 2,0%, y las especulativas suman un 13,38% frente al límite del 12,0%",
-   "evidencia": "Peso actual 2,94% y conjunto especulativo 13,38% (cartera.json, 2026-12-30)"
+   "ataque": "Violación flagrante de las reglas de gestión de cartera y concentración de riesgo temática.",
+   "evidencia": "El peso en cartera es del 2,94 %, superando el límite individual del 2,0 %; las especulativas suman 13,38 % (límite 12 %); y el tema 'Eléctricas + IA (USA)' acumula un 14,50 % (cartera.json, 2026-12-30)."
+  },
+  {
+   "ataque": "Colapso técnico profundo y tendencia bajista estructural.",
+   "evidencia": "Cotiza a 13,04 USD, un -65,7 % por debajo de la SMA200 (38,07 USD) y un -81,6 % desde su máximo de 52 semanas (70,71 USD) (yfinance, cierre 2026-12-30)."
   }
  ],
  "veredicto_tras_ataque": "muerta",
  "sentencia": "DESCARTAR",
  "precio_entrada": {
   "rango": "no entrar",
-  "metodo": "La tesis queda completamente invalidada por destrucción de caja, dilución extrema e incumplimiento de los límites de riesgo de la cartera",
+  "metodo": "La tesis quiebra por fundamentales insostenibles, apalancamiento extremo y violación directa de los límites de riesgo de la cartera.",
   "margen_seguridad": "N/D"
  },
  "tres_argumentos_en_contra": [
-  "1) Flujo de caja libre fuertemente negativo de -2,35 B USD en 2026 impulsado por un capex desbocado de 4,45 B USD (yfinance, 2026-12-30)",
-  "2) Dilución interanual insostenible del 41,6% con 316,1 millones de acciones emitidas (yfinance, 2026-12-30)",
-  "3) Incumplimiento de las reglas de cartera: el peso individual (2,94%) y el bloque especulativo (13,38%) superan los topes máximos permitidos (cartera.json, 2026-12-30)"
+  "1) El flujo de caja libre es profundamente negativo (-2,35 B USD en 2026) con un capex desbocado de 4,45 B USD que hace insostenible el modelo sin recurrir constantemente a más deuda o dilución (yfinance, cierre 2026-12-30).",
+  "2) La dilución de acciones es confiscatoria para el inversor minorista, multiplicándose desde los 54,8 M en 2023 hasta los 316,1 M en 2026 (yfinance, cierre 2026-12-30).",
+  "3) La posición actual incumple las reglas de la cartera al superar el límite individual del 2,0 % (pesa 2,94 %) y llevar el conjunto especulativo al 13,38 % frente al 12,0 % permitido (cartera.json, 2026-12-30)."
  ],
- "hecho_que_invalida_la_tesis": "Si el FCF anual empeora superando los -2,5 B USD o si la dilución interanual vuelve a superar el 40% en el próximo ejercicio",
- "que_cambiaria_el_veredicto": "Un giro radical hacia la generación de flujo de caja libre positivo, estabilización de la deuda neta/EBITDA por debajo de 3x, cese de la dilución accionarial y adecuación estricta de la posición a los límites de la cartera.",
- "confianza": "alta"
+ "hecho_que_invalida_la_tesis": "Si la ratio Deuda Neta / EBITDA supera las 20,0x o la empresa ejecuta una nueva ampliación de capital que incremente el número de acciones en circulación por encima del 50 % interanual.",
+ "que_cambiaria_el_veredicto": "Un giro radical hacia la generación de FCF positivo sostenido, la reducción drástica de la deuda neta por debajo de 3x EBITDA y el reajuste estricto del peso en cartera por debajo del límite del 2,0 %. Confianza: baja.",
+ "confianza": "baja"
 }

@@ -1,39 +1,35 @@
 {
  "red_team": [
   {
-   "ataque": "Márgenes operativos y netos pésimos frente a competidores del sector.",
-   "evidencia": "Margen operativo de Repsol del 4,7 % y neto del 3,5 %, muy por debajo de TotalEnergies (17,0 % operativo y 10,5 % neto) y Chevron (15,0 % operativo y 11,9 % neto) (yfinance, 2026-12-31)."
+   "ataque": "Deterioro severo de márgenes operativos frente a la competencia integrada",
+   "evidencia": "Margen operativo (EBIT) de Repsol al 4,7 % (yfinance, 2026-12-31), muy por debajo de competidores como TotalEnergies (17,0 %) o Shell (15,2%) y de su propia media histórica de 5 años (aprox. 8,2 %, calculado)."
   },
   {
-   "ataque": "Deterioro alarmante de la estructura de deuda en el último lustro.",
-   "evidencia": "Deuda neta / EBITDA escaló desde 0,54x en 2022 hasta 1,65x en 2025, y la cobertura de intereses cayó de 18,30x a 6,97x (yfinance, 2026-12-31)."
+   "ataque": "Incremento acelerado del apalancamiento financiero",
+   "evidencia": "Deuda neta / EBITDA disparada a 1,65x en 2025, triplicando el nivel de 0,54x registrado en 2022 (yfinance, 2026-12-31)."
   },
   {
-   "ataque": "Historial crónico de recortes en el dividendo.",
-   "evidencia": "Se detectan 7 recortes de dividendo desde el año 2000 (2002, 2010, 2013, 2015, 2016, 2020 y 2021) (yfinance, 2026-12-31)."
+   "ataque": "Historial crónico de recortes drásticos en la retribución al accionista",
+   "evidencia": "Se detectan múltiples recortes de dividendo superiores al 5% interanual en los años 2002, 2010, 2013, 2015, 2016, 2020 y 2021 (yfinance, 2026-12-31)."
   },
   {
-   "ataque": "Rentabilidad del capital (ROIC) en caída libre.",
-   "evidencia": "ROIC decreciente desde el 14,0 % en 2022 hasta el 6,5 % en 2025 (yfinance, 2026-12-31)."
-  },
-  {
-   "ataque": "Incumplimiento de las reglas estrictas de gestión de riesgos de la cartera en activos especulativos.",
-   "evidencia": "El conjunto especulativo se sitúa en el 13,38 %, superando el límite estricto del 12,0 % (cartera.json, 2026-12-31)."
+   "ataque": "Caída drástica en la eficiencia del capital empleado (ROIC)",
+   "evidencia": "ROIC estimado desplomándose al 6,5 % en 2025, muy lejos del 14,0 % alcanzado en 2022 y por debajo de su media de 5 años de 9,2 % (yfinance, 2026-12-31)."
   }
  ],
  "veredicto_tras_ataque": "herida",
  "sentencia": "ESPERAR",
  "precio_entrada": {
-  "rango": "23,68 - 25,55",
-  "metodo": "Soportes técnicos clave calculados en base a mínimos de 120 sesiones y soportes recientes (yfinance, 2026-12-29).",
-  "margen_seguridad": "Descuento superior al 10-15 % frente al precio actual de 28,71 para compensar el deterioro de márgenes y deuda."
+  "rango": "23,50 - 25,00 EUR",
+  "metodo": "Descuento cercano al soporte técnico clave de 23,68 y media de 200 sesiones (SMA200: 25,61) para compensar la compresión de márgenes (yfinance / calculado, 2026-12-29).",
+  "margen_seguridad": "Insuficiente con el precio actual de 28,71 EUR frente al riesgo de deterioro de beneficios y apalancamiento creciente."
  },
  "tres_argumentos_en_contra": [
-  "1) Los márgenes operativos y netos son notablemente inferiores a los de la media de sus competidoras integradas (yfinance, 2026-12-31).",
-  "2) El apalancamiento financiero se ha triplicado en tres años, elevando la deuda neta / EBITDA hasta 1,65x en 2025 (yfinance, 2026-12-31).",
-  "3) La compañía cuenta con un historial recurrente de 7 recortes de dividendo en periodos de tensión cíclica (yfinance, 2026-12-31)."
+  "1) Margen operativo de Repsol (4,7 %) estructuralmente inferior al de sus grandes comparables internacionales como TotalEnergies (17,0 %) o Shell (15,2%) (yfinance, 2026-12-31).",
+  "2) Multiplicación de la deuda neta sobre EBITDA hasta 1,65x en 2025 frente a 0,54x en 2022, erosionando la solidez del balance (yfinance, 2026-12-31).",
+  "3) Historial recurrente de inestabilidad en el dividendo, con 7 recortes importantes detectados en las últimas dos décadas (yfinance, 2026-12-31)."
  ],
- "hecho_que_invalida_la_tesis": "Si la ratio de deuda neta / EBITDA supera 2,0x en los resultados del próximo ejercicio o se anuncia un recorte oficial en el dividendo base.",
- "que_cambiaria_el_veredicto": "Una estabilización sostenida del ROIC por encima del 10 % junto con una reducción de la deuda neta por debajo de 1,0x EBITDA. Confianza: baja.",
- "confianza": "baja"
+ "hecho_que_invalida_la_tesis": "Si la ratio Deuda Neta / EBITDA supera 2,0x en el próximo ejercicio completo o se anuncia un recorte oficial del dividendo por debajo de los 0,90 EUR por acción.",
+ "que_cambiaria_el_veredicto": "Una estabilización del margen operativo por encima del 8% de forma sostenida, una reducción de la deuda neta hacia múltiplos inferiores a 1,0x y una corrección en precio hacia la zona de soportes fuertes.",
+ "confianza": "media"
 }

@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · Petrobras (ADR) (PBR)
-Generado: 2026-12-31 04:13 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2026-12-31 07:39 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -44,7 +44,7 @@ Generado: 2026-12-31 04:13 UTC · Precio de cierre: 2026-12-30 · Fuente mercado
 |---|---|---|
 | Capitalización (market cap) | 106,27 B | yfinance |
 | Valor empresa (EV) | 407,07 B | yfinance / calculado |
-| PER trailing (últimos 12m) | 3,94x | yfinance |
+| PER trailing (últimos 12m) | 3,91x | yfinance |
 | PER forward (estimado analistas) | 3,99x | yfinance |
 | EV/EBITDA | 1,51x | yfinance / calculado |
 | EV/EBIT | 13,18x | calculado |
@@ -59,7 +59,7 @@ Generado: 2026-12-31 04:13 UTC · Precio de cierre: 2026-12-30 · Fuente mercado
 **Media de 5 años (aproximada con precio medio de cada ejercicio y estados anuales; N/D en años con pérdidas):**
 | Métrica | Media 5a aprox. | Actual | Actual vs media |
 |---|---|---|---|
-| PER | 4,17x | 3,94x | -5 % |
+| PER | 4,17x | 3,91x | -6 % |
 | EV/EBITDA | 2,39x | 1,51x | -37 % |
 Detalle PER por año: 2022: 1,00x, 2023: 2,23x, 2024: 9,77x, 2025: 3,66x
 Detalle EV/EBITDA por año: 2022: 1,14x, 2023: 1,98x, 2024: 3,38x, 2025: 3,07x
@@ -111,11 +111,11 @@ No aplica o no se detecta: la empresa tiene beneficio positivo o ingresos signif
 | Empresa | Mcap | PER | PER fwd | EV/EBITDA | P/B | Margen op. | Margen neto | Div. yield |
 |---|---|---|---|---|---|---|---|---|
 | ExxonMobil Holdings Corporat (XOM) | 660,06 B | 16,65x | 13,29x | 8,84x | 2,48x | 12,9 % | 10,5 % | 2,6 % |
-| Chevron Corporation (CVX) | 415,85 B | 15,34x | 13,11x | 7,61x | 2,14x | 15,0 % | 11,9 % | 3,3 % |
-| Shell PLC (SHEL) | 276,28 B | 8,58x | 8,81x | 4,79x | 1,43x | 15,2 % | 10,2 % | 3,2 % |
-| TotalEnergies SE (TTE) | 186,12 B | 8,41x | 6,85x | 4,49x | 1,42x | 17,0 % | 10,5 % | 4,5 % |
-| BP p.l.c. (BP) | 113,49 B | 13,04x | 7,02x | 10,63x | 7,35x | 13,4 % | 3,8 % | 4,7 % |
-| **Petrobras (ADR) (PBR)** | 106,27 B | 3,94x | 3,99x | 1,51x | 1,06x | 31,1 % | 22,0 % | 9,9 % |
+| Chevron Corporation (CVX) | 415,85 B | 15,65x | 13,11x | 7,61x | 2,14x | 15,0 % | 11,9 % | 3,3 % |
+| Shell PLC (SHEL) | 276,28 B | 8,58x | 8,70x | 4,79x | 1,43x | 15,2 % | 10,2 % | 3,2 % |
+| TotalEnergies SE (TTE) | 186,12 B | 8,53x | 7,02x | 4,49x | 1,42x | 17,0 % | 10,5 % | 4,5 % |
+| BP p.l.c. (BP) | 113,49 B | 13,00x | 7,02x | 10,63x | 7,35x | 13,4 % | 3,8 % | 4,7 % |
+| **Petrobras (ADR) (PBR)** | 106,27 B | 3,91x | 3,99x | 1,51x | 1,06x | 31,1 % | 22,0 % | 9,9 % |
 Fuente: Yahoo Finance vía yfinance, misma fecha de descarga. N/D = sin dato.
 
 ## 6b. P/S vs margen neto — método Damodaran (lectura de 3 líneas)

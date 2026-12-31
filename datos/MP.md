@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · MP Materials (MP)
-Generado: 2026-12-31 03:14 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2026-12-31 07:37 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -100,8 +100,8 @@ No aplica o no se detecta: la empresa tiene beneficio positivo o ingresos signif
 ## 6. Comparables (3 competidoras) — regla: comparar con 3 competidoras
 | Empresa | Mcap | PER | PER fwd | EV/EBITDA | P/B | Margen op. | Margen neto | Div. yield |
 |---|---|---|---|---|---|---|---|---|
-| Lynas Rare Earths Limited (LYSCF) | 11,08 B | 73,33x | N/D | 36,22x | 4,51x | 24,5 % | 22,7 % | 0,0 % |
-| USA Rare Earth, Inc. (USAR) | 2,49 B | N/D | -10,65x | -13,77x | 0,52x | N/D | 0,0 % | 0,0 % |
+| Lynas Rare Earths Limited (LYSCF) | 10,97 B | 72,60x | N/D | 36,22x | 4,47x | 24,5 % | 22,7 % | 0,0 % |
+| USA Rare Earth, Inc. (USAR) | 2,49 B | N/D | -31,57x | -13,77x | 0,52x | N/D | 0,0 % | 0,0 % |
 | NEO PERFORMANCE MATERIALS IN (NEO.TO) | 1,37 B | 118,44x | 12,98x | 12,19x | 2,02x | 15,5 % | 1,4 % | 1,4 % |
 | Energy Fuels Inc (UUUU) | 1,76 B | N/D | 13,69x | -26,25x | 1,83x | -62,1 % | -100,0 % | 0,0 % |
 | American Resources Corporati (AREC) | 192,6 M | N/D | 2,14x | -8,59x | 2,70x | N/D | N/D | 0,0 % |
@@ -111,7 +111,7 @@ Fuente: Yahoo Finance vía yfinance, misma fecha de descarga. N/D = sin dato.
 ## 6b. P/S vs margen neto — método Damodaran (lectura de 3 líneas)
 | Empresa | P/S 12m | Margen neto 12m | P/S ÷ margen («PER implícito») |
 |---|---|---|---|
-| Lynas Rare Earths Limited (LYSCF) | 11,33x | 22,7 % | 49,84x |
+| Lynas Rare Earths Limited (LYSCF) | 11,22x | 22,7 % | 49,34x |
 | USA Rare Earth, Inc. (USAR) | 153,95x | 0,0 % | N/D |
 | NEO PERFORMANCE MATERIALS  (NEO.TO) | 2,03x | 1,4 % | 142,61x |
 | Energy Fuels Inc (UUUU) | 15,00x | -100,0 % | N/D |
@@ -121,12 +121,12 @@ Fuente: Yahoo Finance vía yfinance (P/S trailing 12m y margen neto TTM), misma 
 **Lectura (3 líneas):** N/D — sin beneficio neto positivo en 12 meses: el P/S no se puede leer con el margen (P/S 14,46x, margen neto 12m -7,6 %).
 
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
-- [2026-12-30] USAR, MP, CRML, UUUU Head For 2026 Losses — Thailand Seeks Myanmar Mine Suspensions As China Weighs Export Curbs - TradingView — TradingView
 - [2026-12-30] MP Materials Stock Is Up $8 On China’s Threat. What Would A Rare Earth Ban Really Pay? - Trefis — Trefis
-- [2026-12-29] ¿Por qué las acciones de MP Materials suben hoy? - Investing.com España — Investing.com España
-- [2026-12-29] ¿Por qué sube hoy la acción de MP Materials? - Investing.com México - Finanzas, Bolsa y Forex — Investing.com México - Finanzas, Bolsa y Forex
-- [2026-12-28] MP Materials Stock Climbs as China Weighs Rare Earth Export Ban - TradingView — TradingView
-- [2026-12-28] Resumen semanal: La producción de MP aumenta un 41% y recibe financiación pública y una garantía de precios - TradingView — TradingView
+- [2026-12-28] MP Materials vs. USA Rare Earth: Which Rare Earth Stock Is the Better Buy in 2027? - Yahoo Finance — Yahoo Finance
+- [2026-12-26] Why MP Materials Stock Soared Nearly 20% This Week - The Motley Fool — The Motley Fool
+- [2026-12-24] Why MP Materials Stock Is Falling Today—and Why Long-Term Investors Should Ignore the Noise - Barron's — Barron's
+- [2026-12-24] Does Rare Earth Export Curbs Change The Bull Case For MP Materials Stock (MP)? - Yahoo Finance — Yahoo Finance
+- [2026-12-24] MP Materials Shed 20% in 2026: This Analyst Says Rare Earths Will Rebound and MP Shares Will Gain 55% - 24/7 Wall St. — 24/7 Wall St.
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)
 N/D (sin transacciones recientes de directivos en Yahoo Finance)

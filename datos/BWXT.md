@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · BWX Technologies (BWXT)
-Generado: 2026-12-31 03:10 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2026-12-31 07:34 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -112,7 +112,7 @@ No aplica o no se detecta: la empresa tiene beneficio positivo o ingresos signif
 |---|---|---|---|---|---|---|---|---|
 | Centrus Energy Corp. (LEU) | 1,58 B | 22,04x | 17,34x | -187,19x | 1,42x | -2,8 % | 16,8 % | 0,0 % |
 | Curtiss-Wright Corporation (CW) | 18,10 B | 33,29x | 28,46x | 21,99x | 7,10x | 20,0 % | 14,9 % | 21,0 % |
-| Huntington Ingalls Industrie (HII) | 12,73 B | 17,40x | 15,72x | 12,31x | 2,32x | 6,8 % | 5,4 % | 1,7 % |
+| Huntington Ingalls Industrie (HII) | 12,73 B | 17,40x | 15,72x | 12,31x | 2,32x | 6,8 % | 5,4 % | 1,8 % |
 | Transdigm Group Incorporated (TDG) | 70,60 B | 36,42x | 22,97x | 19,27x | -7,06x | 46,5 % | 20,0 % | 0,0 % |
 | L3Harris Technologies, Inc. (LHX) | 51,37 B | 25,69x | 20,26x | 14,46x | 2,54x | 13,3 % | 8,8 % | 1,8 % |
 | **BWX Technologies (BWXT)** | 12,55 B | 33,64x | 26,27x | 28,16x | 8,84x | 10,1 % | 10,3 % | 1,0 % |
@@ -134,12 +134,12 @@ Fuente: Yahoo Finance vía yfinance (P/S trailing 12m y margen neto TTM), misma 
 3) El múltiplo implícito está +33 % frente a la mediana → **CARA** (Damodaran: el P/S solo se lee junto al margen; sin ajustar por crecimiento).
 
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
+- [2026-12-31] Cathie Wood and 4 Other Big Funds Bought BWX Last Quarter, While 8 Sold. Who’s Right? - TIKR.com — TIKR.com
+- [2026-12-30] Can XE's Project Drive Growth in the Advanced Nuclear Energy Market? - TradingView — TradingView
 - [2026-12-28] Resumen semanal: BWXT autoriza recompras de acciones por hasta $375 millones y casi cuadruplica su capacidad de producción de TRISO - TradingView — TradingView
 - [2026-12-28] BWX Technologies, Inc. (BWXT) stock price, news, quote and history - Yahoo Finance - Yahoo Finance Singapore — Yahoo Finance Singapore
 - [2026-12-27] Forget NuScale: BWX Technologies Is the Smarter Nuclear Stock to Buy for 2027 - The Motley Fool — The Motley Fool
 - [2026-12-23] BWXT casi cuadruplicará su capacidad de combustible nuclear TRISO en Virginia - Energynews.pro — Energynews.pro
-- [2026-12-23] 5 acciones en el foco este miércoles: KBH, TDTH, BWXT, SRXH, BWB - Benzinga España — Benzinga España
-- [2026-12-23] BWXT: BWX Technologies Inc Latest Stock Price, Analysis, News and Trading Ideas - Stocktwits — Stocktwits
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)
 - 2026-12-01 ·  · 1,1 k acc · N/D $ · General Counsel

@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · Ivanhoe Mines (IVN.TO)
-Generado: 2026-12-31 03:10 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2026-12-31 07:35 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -44,7 +44,7 @@ Generado: 2026-12-31 03:10 UTC · Precio de cierre: 2026-12-30 · Fuente mercado
 |---|---|---|
 | Capitalización (market cap) | 8,52 B | yfinance |
 | Valor empresa (EV) | 9,14 B | yfinance / calculado |
-| PER trailing (últimos 12m) | 39,80x | yfinance |
+| PER trailing (últimos 12m) | 37,31x | yfinance |
 | PER forward (estimado analistas) | 13,98x | yfinance |
 | EV/EBITDA | 86,17x | yfinance / calculado |
 | EV/EBIT | 36,70x | calculado |
@@ -59,7 +59,7 @@ Generado: 2026-12-31 03:10 UTC · Precio de cierre: 2026-12-30 · Fuente mercado
 **Media de 5 años (aproximada con precio medio de cada ejercicio y estados anuales; N/D en años con pérdidas):**
 | Métrica | Media 5a aprox. | Actual | Actual vs media |
 |---|---|---|---|
-| PER | 62,08x | 39,80x | -36 % |
+| PER | 62,08x | 37,31x | -40 % |
 | EV/EBITDA | 50,32x | 86,17x | +71 % |
 Detalle PER por año: 2022: 30,37x, 2023: 45,74x, 2024: 103,50x, 2025: 68,70x
 Detalle EV/EBITDA por año: 2022: 38,66x, 2023: 38,90x, 2024: 61,28x, 2025: 62,43x
@@ -101,11 +101,11 @@ No aplica o no se detecta: la empresa tiene beneficio positivo o ingresos signif
 | Empresa | Mcap | PER | PER fwd | EV/EBITDA | P/B | Margen op. | Margen neto | Div. yield |
 |---|---|---|---|---|---|---|---|---|
 | Freeport-McMoRan, Inc. (FCX) | 71,79 B | 21,02x | 12,31x | 9,08x | 3,42x | 28,6 % | 13,0 % | 1,2 % |
-| Southern Copper Corporation (SCCO) | 119,12 B | 18,59x | 18,50x | 10,91x | 9,08x | 58,6 % | 37,2 % | 3,7 % |
+| Southern Copper Corporation (SCCO) | 119,12 B | 18,59x | 19,02x | 10,91x | 9,08x | 58,6 % | 37,2 % | 3,7 % |
 | Teck Resources Ltd (TECK) | 23,72 B | 8,66x | 12,56x | 3,65x | 1,14x | 37,1 % | 25,2 % | 72,0 % |
-| BHP Group Limited (BHP) | 188,55 B | 19,12x | 15,41x | 6,81x | 3,70x | 42,1 % | 16,7 % | 5,2 % |
-| VALE S.A. (VALE) | 40,30 B | 59,19x | 5,31x | 1,84x | 1,04x | 24,4 % | 1,0 % | 8,8 % |
-| **Ivanhoe Mines (IVN.TO)** | 8,52 B | 39,80x | 13,98x | 86,17x | 1,00x | -21,2 % | 59,2 % | 0 % |
+| BHP Group Limited (BHP) | 188,55 B | 19,22x | 15,41x | 6,81x | 3,70x | 42,1 % | 16,7 % | 5,3 % |
+| VALE S.A. (VALE) | 40,30 B | 59,19x | 5,82x | 1,84x | 1,04x | 24,4 % | 1,0 % | 8,9 % |
+| **Ivanhoe Mines (IVN.TO)** | 8,52 B | 37,31x | 13,98x | 86,17x | 1,00x | -21,2 % | 59,2 % | 0 % |
 Fuente: Yahoo Finance vía yfinance, misma fecha de descarga. N/D = sin dato.
 
 ## 6b. P/S vs margen neto — método Damodaran (lectura de 3 líneas)
@@ -124,10 +124,10 @@ Fuente: Yahoo Finance vía yfinance (P/S trailing 12m y margen neto TTM), misma 
 3) El múltiplo implícito está +193 % frente a la mediana → **CARA** (Damodaran: el P/S solo se lee junto al margen; sin ajustar por crecimiento).
 
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
-- [2026-12-29] Sherritt shares nearly double after US strikes Cuba - Mining.com — Mining.com
+- [2026-12-30] (IVN) Strategic Equity Report (IVN:CA) - Stock Traders Daily — Stock Traders Daily
 - [2026-12-28] The big squeeze, train robberies and acid tests: Copper’s most popular stories of 2026 - Mining.com — Mining.com
-- [2026-12-27] (IVN) Stock Analysis and Trading Signals (IVN:CA) - Stock Traders Daily — Stock Traders Daily
 - [2026-12-26] La industria minera del cobre se enfrenta a un déficit de inversión de 332.000 millones de dólares. - Vietnam.vn — Vietnam.vn
+- [2026-12-25] El regulador de la RDC pide a Kamoa Copper anular una licitación - Energynews.pro — Energynews.pro
 - [2026-12-25] The Loneliest Trade on Wall Street - Brownstone Research — Brownstone Research
 - [2026-12-24] Invertir en cobre desde España: acciones, ETFs, ETCs y riesgos - Rankia — Rankia
 

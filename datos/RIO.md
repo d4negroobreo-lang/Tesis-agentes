@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · Rio Tinto (RIO)
-Generado: 2026-12-31 03:10 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2026-12-31 07:34 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -110,11 +110,11 @@ No aplica o no se detecta: la empresa tiene beneficio positivo o ingresos signif
 ## 6. Comparables (3 competidoras) — regla: comparar con 3 competidoras
 | Empresa | Mcap | PER | PER fwd | EV/EBITDA | P/B | Margen op. | Margen neto | Div. yield |
 |---|---|---|---|---|---|---|---|---|
-| BHP Group Limited (BHP) | 188,55 B | 19,12x | 15,41x | 6,81x | 3,70x | 42,1 % | 16,7 % | 5,2 % |
-| VALE S.A. (VALE) | 40,30 B | 59,19x | 5,31x | 1,84x | 1,04x | 24,4 % | 1,0 % | 8,8 % |
+| BHP Group Limited (BHP) | 188,55 B | 19,22x | 15,41x | 6,81x | 3,70x | 42,1 % | 16,7 % | 5,3 % |
+| VALE S.A. (VALE) | 40,30 B | 59,19x | 5,82x | 1,84x | 1,04x | 24,4 % | 1,0 % | 8,9 % |
 | Freeport-McMoRan, Inc. (FCX) | 71,79 B | 21,02x | 12,31x | 9,08x | 3,42x | 28,6 % | 13,0 % | 1,2 % |
 | Teck Resources Ltd (TECK) | 23,72 B | 8,66x | 12,56x | 3,65x | 1,14x | 37,1 % | 25,2 % | 72,0 % |
-| Southern Copper Corporation (SCCO) | 119,12 B | 18,59x | 18,50x | 10,91x | 9,08x | 58,6 % | 37,2 % | 3,7 % |
+| Southern Copper Corporation (SCCO) | 119,12 B | 18,59x | 19,02x | 10,91x | 9,08x | 58,6 % | 37,2 % | 3,7 % |
 | **Rio Tinto (RIO)** | 124,18 B | 10,35x | 9,59x | 6,27x | 1,90x | 26,8 % | 17,3 % | 8,0 % |
 Fuente: Yahoo Finance vía yfinance, misma fecha de descarga. N/D = sin dato.
 
@@ -136,10 +136,10 @@ Fuente: Yahoo Finance vía yfinance (P/S trailing 12m y margen neto TTM), misma 
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
 - [2026-12-28] Gráfico de rentabilidades estacionales de Rio Tinto PLC (RIO1.DU) - Yahoo — Yahoo
 - [2026-12-25] La nueva geografía minera: BHP, Lundin, Rio Tinto y Glencore trazan la agenda del cobre argentino, y el litio suma jugadores de China, Francia y Corea - Shale24 — Shale24
+- [2026-12-24] Rio Tinto Stock Price Forecast. Should You Buy RIO.L? - StockInvest.us — StockInvest.us
+- [2026-12-24] Rio Tinto Plc (RIO) Stock Price and Data - Business Insider — Business Insider
+- [2026-12-24] Rio Tinto Raises Valuation Signal for McEwen Copper; Implies $9.40 per MUX Share - Briefs Finance — Briefs Finance
 - [2026-12-23] Simon Trott, de la granja familiar en Australia a conducir Rio Tinto: el plan para llegar a 1 millón de toneladas de cobre en 2030 - Shale24 — Shale24
-- [2026-12-22] Rio Tinto prevé aumentar la producción de mineral de hierro y cobre el próximo año - Acermetal — Acermetal
-- [2026-12-22] Resultados Elecciones Generales 2026 en La Granada de Río-Tinto | 29N - Leonoticias — Leonoticias
-- [2026-12-20] Revelan que la lluvia estratifica el río Tinto y altera el viaje de metales al Atlántico - Huelva Información — Huelva Información
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)
 - 2026-11-13 ·  · 0,00 acc · N/D $ · 

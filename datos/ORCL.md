@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · Oracle (ORCL)
-Generado: 2026-12-31 03:09 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2026-12-31 07:33 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -110,7 +110,7 @@ No aplica o no se detecta: la empresa tiene beneficio positivo o ingresos signif
 ## 6. Comparables (3 competidoras) — regla: comparar con 3 competidoras
 | Empresa | Mcap | PER | PER fwd | EV/EBITDA | P/B | Margen op. | Margen neto | Div. yield |
 |---|---|---|---|---|---|---|---|---|
-| Microsoft Corporation (MSFT) | 3,43 T | 24,12x | 19,08x | 17,02x | 7,30x | 47,1 % | 41,2 % | 85,0 % |
+| Microsoft Corporation (MSFT) | 3,43 T | 24,12x | 19,04x | 17,02x | 7,30x | 47,1 % | 41,2 % | 85,0 % |
 | SAP  SE (SAP) | 238,55 B | 25,74x | 21,81x | 273,20x | 64,85x | 29,1 % | 20,4 % | 1,4 % |
 | Salesforce, Inc. (CRM) | 121,75 B | 13,63x | 9,50x | 11,97x | 2,97x | 21,5 % | 21,2 % | 1,1 % |
 | ServiceNow, Inc. (NOW) | 84,09 B | 58,29x | 16,93x | 27,17x | 6,42x | 12,8 % | 9,4 % | 0,0 % |
@@ -135,9 +135,9 @@ Fuente: Yahoo Finance vía yfinance (P/S trailing 12m y margen neto TTM), misma 
 
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
 - [2026-12-29] Oracle (ORCL), Why Is The Stock Getting Attention Now? - Yahoo Finance — Yahoo Finance
-- [2026-12-23] ‘Oracle Could Fail, Yes,’ Says Michael Burry. Oracle Stock Is Down 39% This Year, and He Says It Did Something ‘Catastrophically Stupid’ - Yahoo Finance — Yahoo Finance
 - [2026-12-17] Acciones de Oracle (ORCL): ¿qué hace la empresa y cómo comprarlas desde España? - Rankia — Rankia
 - [2026-12-17] Prediction: This Will Be Oracle’s Stock Price at the End of 2027 - Nasdaq — Nasdaq
+- [2026-12-17] Prediction: Oracle Stock Will Trade At This Price by the End of 2027 (Hint: It Will Make a Big Move) - Nasdaq — Nasdaq
 - [2026-12-17] Oracle stock rises on OpenAI data center gas pipeline approval - Yahoo Finance — Yahoo Finance
 - [2026-12-16] Has Oracle Stock Finally Hit Bottom? What the Charts Tell Us. - Barron's — Barron's
 

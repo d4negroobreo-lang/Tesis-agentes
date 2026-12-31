@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · IREN (IREN)
-Generado: 2026-12-31 03:10 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2026-12-31 07:35 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -45,7 +45,7 @@ Generado: 2026-12-31 03:10 UTC · Precio de cierre: 2026-12-30 · Fuente mercado
 | Capitalización (market cap) | 5,53 B | yfinance |
 | Valor empresa (EV) | 12,23 B | yfinance / calculado |
 | PER trailing (últimos 12m) | N/D | yfinance |
-| PER forward (estimado analistas) | 28,98x | yfinance |
+| PER forward (estimado analistas) | 48,30x | yfinance |
 | EV/EBITDA | N/D | yfinance / calculado |
 | EV/EBIT | N/D | calculado |
 | EV/Ventas | 17,59x | yfinance |
@@ -59,7 +59,7 @@ Generado: 2026-12-31 03:10 UTC · Precio de cierre: 2026-12-30 · Fuente mercado
 **Media de 5 años (aproximada con precio medio de cada ejercicio y estados anuales; N/D en años con pérdidas):**
 | Métrica | Media 5a aprox. | Actual | Actual vs media |
 |---|---|---|---|
-| PER | 61,85x | 28,98x | -53 % |
+| PER | 61,85x | 48,30x | -22 % |
 | EV/EBITDA | 52,23x | N/D | N/D |
 Detalle PER por año: 2025: 61,85x
 Detalle EV/EBITDA por año: 2024: 13,95x, 2025: 27,34x, 2026: 115,39x
@@ -102,10 +102,10 @@ No aplica o no se detecta: la empresa tiene beneficio positivo o ingresos signif
 |---|---|---|---|---|---|---|---|---|
 | Riot Platforms, Inc. (RIOT) | 6,38 B | N/D | -19,82x | -7,21x | 2,99x | -193,9 % | -210,8 % | 0,0 % |
 | MARA Holdings, Inc. (MARA) | 1,73 B | N/D | -4,86x | -2,25x | 0,73x | N/D | 0,0 % | 0,0 % |
-| Core Scientific, Inc. (CORZ) | 3,49 B | N/D | 61,91x | 136,26x | -3,19x | -2,1 % | -18,3 % | 0,0 % |
+| Core Scientific, Inc. (CORZ) | 3,49 B | N/D | 60,02x | 136,26x | -3,19x | -2,1 % | -18,3 % | 0,0 % |
 | CleanSpark, Inc. (CLSK) | 1,23 B | N/D | -2,74x | -20,02x | 1,57x | -118,6 % | -171,2 % | 0,0 % |
 | Hut 8 Corp. (HUT) | 6,40 B | N/D | -11,16x | -26,23x | 4,18x | -229,9 % | -169,8 % | 0,0 % |
-| **IREN (IREN)** | 5,53 B | N/D | 28,98x | N/D | 1,04x | -53,6 % | -99,4 % | 0 % |
+| **IREN (IREN)** | 5,53 B | N/D | 48,30x | N/D | 1,04x | -53,6 % | -99,4 % | 0 % |
 Fuente: Yahoo Finance vía yfinance, misma fecha de descarga. N/D = sin dato.
 
 ## 6b. P/S vs margen neto — método Damodaran (lectura de 3 líneas)
@@ -123,10 +123,10 @@ Fuente: Yahoo Finance vía yfinance (P/S trailing 12m y margen neto TTM), misma 
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
 - [2026-12-30] IREN Limited: precio objetivo a 12 meses sube a $48.3; potencial subida del 242% - TradingView — TradingView
 - [2026-12-30] IREN Limited Stock 12‑Month Price Target Raised to $48.3, Implies 242% Upside - TradingView — TradingView
+- [2026-12-30] IREN Limited: 12-Monats-Kursziel auf $48,3 angehoben, Aufwärtspotenzial von 242% - TradingView — TradingView
 - [2026-12-29] Estado de resultados de Blackstone Minerals Ltd (B9S.HA) - Yahoo — Yahoo
 - [2026-12-28] Cadena de opciones de Yokohama Rubber Co Ltd (YRB.HA) - Yahoo — Yahoo
 - [2026-12-28] Resumen semanal: Confirman proyectos de IREN por 3.2 GW y analistas recortan sus precios objetivo - TradingView — TradingView
-- [2026-12-28] Weekly Recap: IREN's 3.2 GW projects confirmed and analyst targets cut - TradingView — TradingView
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)
 - 2026-07-01 · Stock Award(Grant) at price 0.00 per share. · 6,7 k acc · 0,00 $ · Director

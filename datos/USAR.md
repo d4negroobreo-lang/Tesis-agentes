@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · USA Rare Earth (USAR)
-Generado: 2026-12-31 03:15 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2026-12-31 07:38 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -45,7 +45,7 @@ Generado: 2026-12-31 03:15 UTC · Precio de cierre: 2026-12-30 · Fuente mercado
 | Capitalización (market cap) | 2,49 B | yfinance |
 | Valor empresa (EV) | 2,07 B | yfinance / calculado |
 | PER trailing (últimos 12m) | N/D | yfinance |
-| PER forward (estimado analistas) | -10,65x | yfinance |
+| PER forward (estimado analistas) | -31,57x | yfinance |
 | EV/EBITDA | -13,77x | yfinance / calculado |
 | EV/EBIT | N/D | calculado |
 | EV/Ventas | 127,99x | yfinance |
@@ -59,7 +59,7 @@ Generado: 2026-12-31 03:15 UTC · Precio de cierre: 2026-12-30 · Fuente mercado
 **Media de 5 años (aproximada con precio medio de cada ejercicio y estados anuales; N/D en años con pérdidas):**
 | Métrica | Media 5a aprox. | Actual | Actual vs media |
 |---|---|---|---|
-| PER | N/D | -10,65x | N/D |
+| PER | N/D | -31,57x | N/D |
 | EV/EBITDA | N/D | -13,77x | N/D |
 Detalle PER por año: N/D
 Detalle EV/EBITDA por año: N/D
@@ -113,18 +113,18 @@ Notas: ROIC estimado = EBIT × (1 − tasa) / (deuda + patrimonio − caja). Tas
 | Empresa | Mcap | PER | PER fwd | EV/EBITDA | P/B | Margen op. | Margen neto | Div. yield |
 |---|---|---|---|---|---|---|---|---|
 | MP Materials Corp. (MP) | 7,50 B | N/D | 151,83x | 121,23x | 3,84x | -12,7 % | -7,6 % | 0,0 % |
-| Lynas Rare Earths Limited (LYSCF) | 11,08 B | 73,33x | N/D | 36,22x | 4,51x | 24,5 % | 22,7 % | 0,0 % |
+| Lynas Rare Earths Limited (LYSCF) | 10,97 B | 72,60x | N/D | 36,22x | 4,47x | 24,5 % | 22,7 % | 0,0 % |
 | NEO PERFORMANCE MATERIALS IN (NEO.TO) | 1,37 B | 118,44x | 12,98x | 12,19x | 2,02x | 15,5 % | 1,4 % | 1,4 % |
 | Energy Fuels Inc (UUUU) | 1,76 B | N/D | 13,69x | -26,25x | 1,83x | -62,1 % | -100,0 % | 0,0 % |
 | American Resources Corporati (AREC) | 192,6 M | N/D | 2,14x | -8,59x | 2,70x | N/D | N/D | 0,0 % |
-| **USA Rare Earth (USAR)** | 2,49 B | N/D | -10,65x | -13,77x | 0,52x | -3.621,6 % | -19.751,2 % | 0 % |
+| **USA Rare Earth (USAR)** | 2,49 B | N/D | -31,57x | -13,77x | 0,52x | -3.621,6 % | -19.751,2 % | 0 % |
 Fuente: Yahoo Finance vía yfinance, misma fecha de descarga. N/D = sin dato.
 
 ## 6b. P/S vs margen neto — método Damodaran (lectura de 3 líneas)
 | Empresa | P/S 12m | Margen neto 12m | P/S ÷ margen («PER implícito») |
 |---|---|---|---|
 | MP Materials Corp. (MP) | 14,46x | -7,6 % | N/D |
-| Lynas Rare Earths Limited (LYSCF) | 11,33x | 22,7 % | 49,84x |
+| Lynas Rare Earths Limited (LYSCF) | 11,22x | 22,7 % | 49,34x |
 | NEO PERFORMANCE MATERIALS  (NEO.TO) | 2,03x | 1,4 % | 142,61x |
 | Energy Fuels Inc (UUUU) | 15,00x | -100,0 % | N/D |
 | American Resources Corpora (AREC) | 1.995,39x | N/D | N/D |
@@ -137,8 +137,8 @@ Fuente: Yahoo Finance vía yfinance (P/S trailing 12m y margen neto TTM), misma 
 - [2026-12-30] Datos clave: USA Rare Earth registra sus primeros ingresos por imanes; las restricciones chinas a las exportaciones limitan la producción - TradingView — TradingView
 - [2026-12-30] USA Rare Earth Stock Is Falling Today. What Comes Next? - Yahoo Finance — Yahoo Finance
 - [2026-12-30] USA Rare Earth Stock Surges 30% With $1.6 Billion At Risk - Forbes — Forbes
-- [2026-12-30] USA Rare Earth Stock Is Falling Today. What Comes Next? - The Motley Fool — The Motley Fool
 - [2026-12-30] USA Rare Earth Stock Is Falling Today. What Comes Next? - Nasdaq — Nasdaq
+- [2026-12-29] ¿Por qué se dispara hoy la acción de USA Rare Earth? - Investing.com España — Investing.com España
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)
 - 2026-12-16 · Purchase at price 4.66 per share. · 600,0 k acc · 2,8 M $ · Director

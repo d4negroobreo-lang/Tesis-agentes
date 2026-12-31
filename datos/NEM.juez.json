@@ -1,39 +1,39 @@
 {
  "red_team": [
   {
-   "ataque": "Sobrevaloración sectorial por método Damodaran (P/S dividido por margen neto)",
-   "evidencia": "El múltiplo implícito de Newmont es 11,78x frente a la mediana de 5 comparables de 7,04x (+67%), lo que indica que cotiza cara frente al sector (yfinance, 2026-12-30)."
+   "ataque": "Valoración exigente según el marco Damodaran: el múltiplo implícito P/S ÷ margen neto es de 11,78x frente a la mediana sectorial de 7,04x (+67%), lo que indica sobrevaloración frente a comparables (yfinance, 2026-12-30).",
+   "evidencia": "P/S 12m 4,09x ÷ margen neto 12m 34,7% = 11,78x; mediana de 5 comparables = 7,04x (yfinance, 2026-12-30)."
   },
   {
-   "ataque": "Incumplimiento directo de los límites de riesgo de la cartera",
-   "evidencia": "El peso actual en cartera es 6,17%, superando el límite máximo establecido de la regla 9 (máx. 6,0%), y la exposición acumulada al tema 'Oro y plata' alcanza el 13,07% (cartera.json, 2026-12-30)."
+   "ataque": "Ventas de acciones por parte del CEO y altos oficiales entre octubre y diciembre de 2026 a precios de entre 106,74 $ y 123,00 $, coincidiendo con la zona alta del rango anual (transacciones SEC, 2026-12-01).",
+   "evidencia": "CEO y oficiales vendieron acciones en octubre, noviembre y diciembre de 2026 (transacciones SEC, 2026-12-01)."
   },
   {
-   "ataque": "Problemas operativos y cese de producción en activos mineros",
-   "evidencia": "Cese temporal de producción en la mina Eureka en Santa Cruz, Argentina (Diario Nuevo Día, 2026-12-29)."
+   "ataque": "Historial crónico de recortes de dividendo: 9 recortes interanuales superiores al 5% detectados desde 1995 (1995, 1997, 1998, 2013, 2014, 2015, 2020, 2023 y 2024), lo que invalida su consideración como dividendo refugio o fiable (calculado, 2026-12-30).",
+   "evidencia": "Recortes interanuales >5% en 1995, 1997, 1998, 2013, 2014, 2015, 2020, 2023 y 2024 (calculado, 2026-12-30)."
   },
   {
-   "ataque": "Ventas intensivas de acciones por parte de la cúpula directiva",
-   "evidencia": "Múltiples ventas recientes del CEO y otros oficiales entre septiembre y diciembre de 2026 a precios entre 106,74 $ y 123,00 $ (filings SEC EDGAR, 2026-12-08)."
+   "ataque": "Incumplimiento de las reglas de cartera: el peso actual de la posición es del 6,17%, superando el límite máximo del 6,0%, y el bloque de especulativas/riesgo sectorial excede los límites conjuntos (cartera.json, 2026-12-30).",
+   "evidencia": "Peso actual en cartera 6,17% vs límite máx 6,0% (cartera.json, 2026-12-30)."
   },
   {
-   "ataque": "Historial errático de dividendos con recortes severos pasados",
-   "evidencia": "Múltiples recortes históricos del dividendo detectados (últimos en 2023 y 2024), rompiendo la estabilidad para rentistas (yfinance, 2026-12-30)."
+   "ataque": "Fricciones operativas recientes con el cese temporal de producción en la mina Eureka en Santa Cruz, evidenciando la volatilidad inherente de los activos mineros (Google News RSS, 2026-12-30).",
+   "evidencia": "Cese temporal de producción en la mina Eureka en Santa Cruz (Google News RSS, 2026-12-30)."
   }
  ],
  "veredicto_tras_ataque": "herida",
- "sentencia": "DESCARTAR",
+ "sentencia": "ESPERAR",
  "precio_entrada": {
-  "rango": "no entrar",
-  "metodo": "La empresa incumple el límite máximo de peso en cartera (6,17% vs 6,0% máx) y está sobrevalorada un +67% en su múltiplo implícito frente a la mediana sectorial.",
-  "margen_seguridad": "Insuficiente bajo las restricciones actuales de cartera."
+  "rango": "88,33 $ – 93,66 $",
+  "metodo": "Soportes técnicos clave de 252 sesiones y coincidencia con mínimos de 52 semanas (calculado, 2026-12-30).",
+  "margen_seguridad": "Descuento del 10%-15% sobre el precio de cierre actual (104,77 $) para compensar la sobrevaloración sectorial (Damodaran: CARA)."
  },
  "tres_argumentos_en_contra": [
-  "1) El peso en cartera (6,17%) infringe abiertamente la regla 9 que limita cada valor al 6,0% máximo (cartera.json, 2026-12-30).",
-  "2) Según el análisis Damodaran de P/S ajustado por margen neto, Newmont cotiza un +67% más cara que la mediana de sus comparables (yfinance, 2026-12-30).",
-  "3) Insiders (CEO y oficiales) han realizado ventas netas continuas de acciones entre 106,74 $ y 123,00 $ en los últimos meses (filings SEC EDGAR, 2026-12-08)."
+  "1) El múltiplo implícito Damodaran (P/S ÷ margen) de 11,78x se sitúa un 67% por encima de la mediana de sus comparables (7,04x), lo que denota un precio caro (yfinance, 2026-12-30).",
+  "2) Insiders (CEO y oficiales) han realizado ventas netas de acciones de forma consecutiva entre octubre y diciembre de 2026 en el rango de 106,74 $ a 123,00 $ (transacciones SEC, 2026-12-01).",
+  "3) Incumplimiento actual de la regla de diversificación de cartera al registrar un peso del 6,17% frente al límite máximo permitido del 6,0% (cartera.json, 2026-12-30)."
  ],
- "hecho_que_invalida_la_tesis": "Si la ratio de deuda neta sobre EBITDA vuelve a superar 1,5x o si se confirman nuevos cierres indefinidos en activos principales que reduzcan el FCF anual por debajo de 3.000 millones de USD.",
- "que_cambiaria_el_veredicto": "Una corrección severa del precio de la acción que reduzca el EV/EBITDA por debajo de 5,0x, junto con una reducción voluntaria previa de la posición en cartera para cumplir estrictamente con el límite del 6,0%.",
- "confianza": "alta"
+ "hecho_que_invalida_la_tesis": "Si el flujo de caja libre (FCF) anual desciende por debajo de 4,00 B USD o el ratio de deuda neta/EBITDA vuelve a superar 1,50x en los próximos resultados trimestrales.",
+ "que_cambiaria_el_veredicto": "Una corrección en el precio de mercado hacia la zona de soporte (88$-93$) que alinee la valoración con la mediana sectorial de Damodaran y reduzca el peso en cartera por debajo del límite reglamentario del 6,0%.",
+ "confianza": "media"
 }

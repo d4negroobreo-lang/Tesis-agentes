@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · Repsol (REP.MC)
-Generado: 2026-12-31 03:08 UTC · Precio de cierre: 2026-12-29 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2026-12-31 07:33 UTC · Precio de cierre: 2026-12-29 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -37,7 +37,7 @@ Generado: 2026-12-31 03:08 UTC · Precio de cierre: 2026-12-29 · Fuente mercado
 | Soportes (mínimos 20/60/120/252 sesiones) | 25,55 / 25,55 / 23,68 / 14,95 | calculado |
 | Rentabilidad 1 mes / 6 meses / 1 año | +3,3 % / +31,8 % / +78,8 % | calculado |
 | Volatilidad anualizada (1a) | 35,6 % | calculado |
-| Volumen medio 60 sesiones | 3,5 M | yfinance |
+| Volumen medio 60 sesiones | 3,4 M | yfinance |
 
 ## 2. Valoración (regla 2)
 | Métrica | Actual | Fuente |
@@ -97,7 +97,7 @@ Notas: ROIC estimado = EBIT × (1 − tasa) / (deuda + patrimonio − caja). Tas
 | ¿Paga dividendo? | SÍ | yfinance (histórico de dividendos) |
 | DPS últimos 12 meses | 1,051 | yfinance |
 | Rentabilidad por dividendo actual | 3,7 % | calculado (DPS 12m / precio) |
-| DPS por año | 2000: 0,420, 2001: 0,500, 2002: 0,210, 2003: 0,310, 2004: 0,400, 2005: 0,500, 2006: 0,600, 2007: 0,895, 2008: 1,291, 2009: 1,475, 2010: 0,425, 2011: 1,050, 2012: 1,595, 2013: 0,962, 2014: 1,957, 2015: 0,950, 2016: 0,627, 2017: 0,814, 2018: 0,896, 2019: 0,929, 2020: 0,780, 2021: 0,300, 2022: 0,630, 2023: 0,700, 2024: 0,900, 2025: 0,975, 2026: 1,051 | yfinance |
+| DPS por año | 2000: 0,420, 2001: 0,500, 2002: 0,210, 2003: 0,310, 2004: 0,400, 2005: 0,500, 2006: 0,600, 2007: 0,895, 2008: 1,292, 2009: 1,475, 2010: 0,425, 2011: 1,050, 2012: 1,595, 2013: 0,962, 2014: 1,957, 2015: 0,950, 2016: 0,627, 2017: 0,814, 2018: 0,896, 2019: 0,929, 2020: 0,780, 2021: 0,300, 2022: 0,630, 2023: 0,700, 2024: 0,900, 2025: 0,975, 2026: 1,051 | yfinance |
 | Recortes detectados (>5 % interanual) | 2002: 0,500→0,210; 2010: 1,475→0,425; 2013: 1,595→0,962; 2015: 1,957→0,950; 2016: 0,950→0,627; 2020: 0,929→0,780; 2021: 0,780→0,300 | calculado sobre histórico |
 | Años pagando / racha sin recortes | 27 / 5 | calculado |
 | Payout sobre beneficio (último año) | -63,0 % | calculado |
@@ -111,9 +111,9 @@ No aplica o no se detecta: la empresa tiene beneficio positivo o ingresos signif
 | Empresa | Mcap | PER | PER fwd | EV/EBITDA | P/B | Margen op. | Margen neto | Div. yield |
 |---|---|---|---|---|---|---|---|---|
 | ExxonMobil Holdings Corporat (XOM) | 660,06 B | 16,65x | 13,29x | 8,84x | 2,48x | 12,9 % | 10,5 % | 2,6 % |
-| Chevron Corporation (CVX) | 415,85 B | 15,34x | 13,11x | 7,61x | 2,14x | 15,0 % | 11,9 % | 3,3 % |
-| TotalEnergies SE (TTE) | 186,12 B | 8,41x | 6,85x | 4,49x | 1,42x | 17,0 % | 10,5 % | 4,5 % |
-| Shell PLC (SHEL) | 276,28 B | 8,58x | 8,81x | 4,79x | 1,43x | 15,2 % | 10,2 % | 3,1 % |
+| Chevron Corporation (CVX) | 415,85 B | 15,65x | 13,11x | 7,61x | 2,14x | 15,0 % | 11,9 % | 3,3 % |
+| TotalEnergies SE (TTE) | 186,12 B | 8,53x | 7,02x | 4,49x | 1,42x | 17,0 % | 10,5 % | 4,5 % |
+| Shell PLC (SHEL) | 276,28 B | 8,58x | 8,70x | 4,79x | 1,43x | 15,2 % | 10,2 % | 3,2 % |
 | BP p.l.c. (BP) | 113,49 B | 13,00x | 7,02x | 10,63x | 7,35x | 13,4 % | 3,8 % | 4,7 % |
 | **Repsol (REP.MC)** | 30,09 B | 5,14x | 5,79x | 3,53x | 1,25x | 4,7 % | 3,5 % | 3,7 % |
 Fuente: Yahoo Finance vía yfinance, misma fecha de descarga. N/D = sin dato.
@@ -137,9 +137,9 @@ Fuente: Yahoo Finance vía yfinance (P/S trailing 12m y margen neto TTM), misma 
 - [2026-12-30] Can Repsol's Completed Buyback Sustain Its Shareholder Returns? - TradingView — TradingView
 - [2026-12-30] Can Repsol's Completed Buyback Sustain Its Shareholder Returns? - Zacks Investment Research — Zacks Investment Research
 - [2026-12-30] Is Repsol a Buy as Its Low Valuation Meets Earnings Risks? - Yahoo Finance — Yahoo Finance
-- [2026-12-28] Repsol wants to sell a quarter of its fossil fuel projects - Energynews.pro — Energynews.pro
-- [2026-12-28] Weekly Recap: Repsol completes €950 million buyback and sets €0.56 dividend - TradingView — TradingView
+- [2026-12-30] ETFs Investing in Repsol SA (TAH) Stocks - TradingView — TradingView
 - [2026-12-28] 3 Top-Ranked Energy Stocks to Buy for Potential Gains in 2027 - Yahoo Finance — Yahoo Finance
+- [2026-12-23] Endesa o Repsol: comparativa de precios de luz, gas y servicios - Roams.es — Roams.es
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)
 N/D (sin transacciones recientes de directivos en Yahoo Finance)

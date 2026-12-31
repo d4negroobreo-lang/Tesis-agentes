@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · Hecla Mining (HL)
-Generado: 2026-12-31 03:12 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2026-12-31 07:36 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -110,11 +110,11 @@ No aplica o no se detecta: la empresa tiene beneficio positivo o ingresos signif
 ## 6. Comparables (3 competidoras) — regla: comparar con 3 competidoras
 | Empresa | Mcap | PER | PER fwd | EV/EBITDA | P/B | Margen op. | Margen neto | Div. yield |
 |---|---|---|---|---|---|---|---|---|
-| Coeur Mining, Inc. (CDE) | 11,45 B | 13,02x | 8,05x | 6,10x | 1,10x | 30,2 % | 19,2 % | 34,0 % |
-| First Majestic Silver Corp. (AG) | 5,25 B | 13,49x | 12,25x | 4,66x | 1,72x | 46,9 % | 22,6 % | 52,0 % |
-| Pan American Silver Corp. (PAAS) | 13,14 B | 8,39x | 9,63x | 5,55x | 1,78x | 39,0 % | 35,2 % | 2,3 % |
-| Endeavour Silver Corporation (EXK) | 2,34 B | 17,58x | 12,17x | 6,87x | 3,17x | 30,2 % | 17,2 % | 0,0 % |
-| Silvercorp Metals Inc. (SVM) | 1,43 B | 34,00x | 4,65x | 4,59x | 1,43x | 54,3 % | 9,9 % | 38,0 % |
+| Coeur Mining, Inc. (CDE) | 11,45 B | 13,02x | 8,05x | 6,10x | 1,10x | 30,2 % | 19,2 % | 36,0 % |
+| First Majestic Silver Corp. (AG) | 5,25 B | 13,16x | 12,25x | 4,66x | 1,72x | 46,9 % | 22,6 % | 53,0 % |
+| Pan American Silver Corp. (PAAS) | 13,14 B | 8,59x | 9,63x | 5,55x | 1,78x | 39,0 % | 35,2 % | 2,3 % |
+| Endeavour Silver Corporation (EXK) | 2,34 B | 18,40x | 12,17x | 6,87x | 3,17x | 30,2 % | 17,2 % | 0,0 % |
+| Silvercorp Metals Inc. (SVM) | 1,43 B | 34,00x | 4,65x | 4,59x | 1,43x | 54,3 % | 9,9 % | 39,0 % |
 | **Hecla Mining (HL)** | 7,41 B | 13,13x | 12,92x | 6,54x | 2,63x | 37,7 % | 22,6 % | 0,2 % |
 Fuente: Yahoo Finance vía yfinance, misma fecha de descarga. N/D = sin dato.
 

@@ -1,35 +1,35 @@
 {
  "red_team": [
   {
-   "ataque": "Deterioro severo de márgenes y rentabilidad operativa",
-   "evidencia": "Margen operativo (EBIT) de -64,6 % y margen neto de -38,3 % en 2025 (yfinance, cierre 2026-12-30)."
+   "ataque": "Valoración desorbitada en plena destrucción de valor operativo",
+   "evidencia": "EV/EBITDA de 121,23x y PER forward de 151,83x con márgenes operativos de -64,6 % (yfinance, 2025)."
   },
   {
-   "ataque": "Destrucción masiva de caja libre (FCF)",
-   "evidencia": "Flujo de caja libre (FCF) de -328,1 M USD en 2025, con un capex de 172,4 M USD (yfinance, cierre 2026-12-30)."
+   "ataque": "Quema de caja libre estructural y recurrente",
+   "evidencia": "Flujo de caja libre negativo de -328,1 M USD en 2025 y -173,1 M USD en 2024, con un capex de 172,4 M USD (yfinance, 2025)."
   },
   {
-   "ataque": "Valoración excesiva frente a competidoras y múltiplos históricos",
-   "evidencia": "EV/EBITDA de 121,23x y PER forward de 151,83x, muy por encima de Lynas (EV/EBITDA 36,22x) (yfinance, cierre 2026-12-30)."
+   "ataque": "Pérdida de rentabilidad histórica frente a comparables",
+   "evidencia": "Margen neto de -38,3 % frente al de Lynas Rare Earths del 22,7 % (yfinance, 2025)."
   },
   {
-   "ataque": "Dependencia absoluta de catalizadores geopolíticos externos",
-   "evidencia": "Subidas recientes de cotización impulsadas por amenazas de prohibición de exportación de China, no por fundamentales del negocio (TradingView, cierre 2026-12-30)."
+   "ataque": "Violación de límites de cartera en activos especulativos",
+   "evidencia": "El conjunto de posiciones especulativas alcanza el 13,38 %, superando el límite máximo fijado del 12,0 % (cartera.json, 2026-12-30)."
   }
  ],
  "veredicto_tras_ataque": "herida",
  "sentencia": "DESCARTAR",
  "precio_entrada": {
   "rango": "no entrar",
-  "metodo": "La empresa presenta pérdidas operativas recurrentes, flujo de caja libre fuertemente negativo y múltiplos prohibitivos (EV/EBITDA de 121,23x) que no justifican una entrada actual.",
-  "margen_seguridad": "Insuficiente debido a la quema de caja y la alta volatilidad operativa."
+  "metodo": "La tesis no sobrevive por múltiplos prohibitivos y quema recurrente de caja; no hay margen de seguridad.",
+  "margen_seguridad": "N/D"
  },
  "tres_argumentos_en_contra": [
-  "1) Margen operativo negativo del -64,6 % en 2025, empeorando desde el positivo de 2022 (yfinance, cierre 2026-12-30).",
-  "2) FCF negativo de -328,1 M USD en 2025 que evidencia incapacidad actual de generar caja recurrente (yfinance, cierre 2026-12-30).",
-  "3) Valoración inflada con un EV/EBITDA de 121,23x y PER forward de 151,83x frente a competidores directos como Lynas (yfinance, cierre 2026-12-30)."
+  "1) Múltiplos extremos con un EV/EBITDA de 121,23x y PER forward de 151,83x a pesar de registrar pérdidas operativas (yfinance, 2025 y 2026-12-30).",
+  "2) Deterioro drástico de los márgenes y del FCF, acumulando -328,1 M USD de caja libre negativa en 2025 (yfinance, 2025).",
+  "3) Incumplimiento de las reglas de riesgo de la cartera, con un 13,38 % en activos especulativos frente al 12,0 % máximo permitido (cartera.json, 2026-12-30)."
  ],
- "hecho_que_invalida_la_tesis": "Si el flujo de caja operativo anual no alcanza terreno positivo (> 0 M USD) en los próximos dos ejercicios fiscales consecutivos.",
- "que_cambiaria_el_veredicto": "Un giro radical hacia la rentabilidad neta positiva sostenida, márgenes operativos normalizados por encima del 15% y una valoración en múltiplos razonables (< 20x EV/EBITDA). Confianza: baja.",
+ "hecho_que_invalida_la_tesis": "Si el flujo de caja libre anual no se vuelve positivo (> 0 M USD) en los próximos dos ejercicios fiscales tras el desplome de precios.",
+ "que_cambiaria_el_veredicto": "Una normalización sostenida del EV/EBITDA por debajo de 25x acompañada de un flujo de caja operativo positivo y un reequilibrio del bucket especulativo de la cartera por debajo del 12 %. Confianza: baja.",
  "confianza": "baja"
 }

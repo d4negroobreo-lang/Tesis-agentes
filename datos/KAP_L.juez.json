@@ -1,35 +1,35 @@
 {
  "red_team": [
   {
-   "ataque": "Riesgo geopolítico y regulatorio extremo en Kazajistán bajo el control del Estado",
-   "evidencia": "Reformas en el capitalismo de Estado por parte de Tokayev (EU Reporter, 2026-12-28) y denuncias de corrupción en la empresa (El Chubut, 2026-12-19)"
+   "ataque": "Riesgo geopolítico extremo y cambios regulatorios en Kazajistán bajo el gobierno de Tokayev",
+   "evidencia": "EU Reporter, 2026-12-28"
   },
   {
-   "ataque": "Asimetría en la valoración frente a competidores y posibles distorsiones en métricas de EV/EBITDA negativas",
-   "evidencia": "EV/EBITDA de -0,12x y capitalización de 7,64 B con caja neta de -127,25 B KZT (yfinance, 2026-12-31)"
+   "ataque": "Denuncias recientes de corrupción asociadas a la producción y exportación de uranio",
+   "evidencia": "El Chubut, 2026-12-19"
   },
   {
-   "ataque": "Opacidad en costes de extracción (AISC), reservas probadas y años de vida de las minas",
-   "evidencia": "N/D, no provisto en el paquete de datos gratuito de Yahoo Finance (yfinance, 2026-12-31)"
+   "ataque": "Deterioro interanual del margen operativo (42,6 % en 2025 vs 46,9 % en 2023) y del margen neto (31,6 % en 2025 vs 48,1 % en 2024)",
+   "evidencia": "yfinance, 2026-12-31"
   },
   {
-   "ataque": "Incumplimiento de la regla de posiciones especulativas en el conjunto de la cartera",
-   "evidencia": "El conjunto de posiciones especulativas asciende al 13.38 %, superando el límite conjunto del 12.0 % (cartera.json, 2026-12-31)"
+   "ataque": "Disminución significativa de la cobertura de intereses a 53,99x en 2025 frente a 98,05x en 2024",
+   "evidencia": "yfinance, 2026-12-31"
   }
  ],
  "veredicto_tras_ataque": "herida",
  "sentencia": "ESPERAR",
  "precio_entrada": {
-  "rango": "45,00 - 49,80",
-  "metodo": "Soporte técnico crítico en mínimos de 52 semanas (49,80) con descuento adicional del 10% por riesgo jurisdiccional",
-  "margen_seguridad": "Moderado debido a la incertidumbre regulatoria en Kazajistán y la superación del límite de especulación en cartera"
+  "rango": "49,80 - 52,90",
+  "metodo": "Soportes técnicos de 52 y 252 sesiones",
+  "margen_seguridad": "Alineación con el mínimo de 52 semanas (49,80) y soportes calculados"
  },
  "tres_argumentos_en_contra": [
-  "1) Riesgo geopolítico elevado y opacidad en la gobernanza corporativa en Kazajistán (EU Reporter, 2026-12-28; El Chubut, 2026-12-19).",
-  "2) Incumplimiento actual de la regla de la cartera para activos especulativos (13,38% vs límite del 12,0%) (cartera.json, 2026-12-31).",
-  "3) Ausencia total de datos clave sobre AISC, reservas probadas y años de vida de las minas en el paquete (yfinance, 2026-12-31)."
+  "1) El riesgo geopolítico y regulatorio en Kazajistán (EU Reporter, 2026-12-28) amenaza la estabilidad operativa y la libre repatriación de beneficios.",
+  "2) Las denuncias públicas de corrupción vinculadas a la exportación de uranio (El Chubut, 2026-12-19) introducen un riesgo reputacional y legal severo.",
+  "3) La compresión de márgenes (margen neto cayendo del 48,1 % al 31,6 % en 2025, yfinance 2026-12-31) muestra una pérdida de rentabilidad pese a la fortaleza del sector."
  ],
- "hecho_que_invalida_la_tesis": "Si el gobierno de Kazajistán implementa cambios fiscales confiscatorios o recorta unilateralmente las cuotas de exportación de uranio en más de un 15%.",
- "que_cambiaria_el_veredicto": "Disminuir la exposición total de la cartera en activos especulativos por debajo del 12,0% y contar con una auditoría detallada de costes de extracción (AISC) y reservas.",
+ "hecho_que_invalida_la_tesis": "Si el gobierno de Kazajistán implementa cambios regulatorios o expropiatorios que reduzcan la participación o dividendo efectivo de Kazatomprom en más de un 20 %, o si prosperan sanciones internacionales sobre sus exportaciones.",
+ "que_cambiaria_el_veredicto": "Una clarificación legal sobre los casos de corrupción, estabilización de los márgenes operativos por encima del 44 % y una corrección del precio hacia los soportes de 49,80 para ampliar el margen de seguridad.",
  "confianza": "media"
 }

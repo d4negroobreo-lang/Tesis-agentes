@@ -1,35 +1,35 @@
 {
  "red_team": [
   {
-   "ataque": "Inexistencia total de estados financieros tradicionales, métricas de valoración como PER o EV/EBITDA, y ausencia de comparables asignadas.",
-   "evidencia": "N/D (yfinance, 2026-12-31)"
+   "ataque": "Inexistencia total de métricas financieras fundamentales (PER, EV/EBITDA, ROIC, FCF yield), lo que impide cualquier análisis de valoración tradicional.",
+   "evidencia": "PER trailing, PER forward, EV/EBITDA, P/FCF, P/B son N/D (yfinance, 2026-12-31)."
   },
   {
-   "ataque": "Incumplimiento de las reglas de cartera: el conjunto de posiciones especulativas alcanza el 13.38 %, superando el límite máximo conjunto del 12.0 %.",
-   "evidencia": "13.38 % (reglas, 2026-12-31)"
+   "ataque": "Tendencia técnica bajista estructural muy marcada, con el precio un 19,0 % por debajo de su media de 200 sesiones.",
+   "evidencia": "SMA200 en 2.032,76 USD frente al precio actual de 1.645,60 USD (calculado / yfinance, 2026-12-31)."
   },
   {
-   "ataque": "Tendencia técnica bajista con el precio un -19.4 % por debajo de la media de 200 sesiones y una caída a 52 semanas del -41.6 %.",
-   "evidencia": "-19,4 % y -41,6 % (calculado, 2026-12-31)"
+   "ataque": "Elevado riesgo regulatorio en Estados Unidos y vulnerabilidades operativas graves en protocolos DeFi clave del ecosistema.",
+   "evidencia": "Riesgo regulatorio elevado en EE.UU. (Google News, 2026-12-29) y retirada de 400M$ en ether por Lido tras aviso de seguridad (CoinDesk, 2026-12-28)."
   },
   {
-   "ataque": "Vulnerabilidades operativas y de seguridad en protocolos de staking (como la retirada de 400 millones de USD por Lido tras alerta) y riesgos regulatorios globales.",
-   "evidencia": "CoinDesk, 2026-12-28 y TradingView, 2026-12-30"
+   "ataque": "Incumplimiento normativo interno del fondo: las posiciones especulativas superan el límite máximo conjunto permitido.",
+   "evidencia": "Las posiciones especulativas suman un 13,38 %, superando el límite conjunto del 12,0 % (cartera.json, 2026-12-31)."
   }
  ],
- "veredicto_tras_ataque": "herida",
- "sentencia": "ESPERAR",
+ "veredicto_tras_ataque": "muerta",
+ "sentencia": "DESCARTAR",
  "precio_entrada": {
-  "rango": "1.245,52 - 1.303,34 USD",
-  "metodo": "Soportes clave basados en mínimos de 20/60/120/252 sesiones.",
-  "margen_seguridad": "Rebote sobre el soporte mínimo de 52 semanas (1.245,52 USD, calculado 2026-12-31)"
+  "rango": "no entrar",
+  "metodo": "La tesis queda invalidada por el incumplimiento de los límites de riesgo de la cartera y la ausencia total de fundamentales, sumado a una tendencia bajista de fondo.",
+  "margen_seguridad": "N/D"
  },
  "tres_argumentos_en_contra": [
-  "1) El conjunto de posiciones especulativas en cartera (13.38 %) supera el límite máximo permitido del 12.0% (reglas, 2026-12-31).",
-  "2) La tendencia técnica es claramente bajista, situándose un -19.4 % por debajo de la SMA200 y a -41.6 % de los máximos de 52 semanas (calculado, 2026-12-31).",
-  "3) Ausencia total de estados financieros auditados, múltiplos de valoración tradicionales y comparables en fuentes estándar (yfinance, 2026-12-31)."
+  "1) El bloque de posiciones especulativas de la cartera ya alcanza el 13,38 %, rebasando el límite máximo conjunto del 12,0 % (cartera.json, 2026-12-31).",
+  "2) Ausencia total de estados financieros, múltiplos de valoración y flujos de caja, operando completamente a ciegas desde el punto de vista fundamental (yfinance, 2026-12-31).",
+  "3) Tendencia de fondo bajista con el precio un 19,0 % por debajo de la media móvil de 200 sesiones (SMA200 en 2.032,76 USD vs 1.645,60 USD) (calculado / yfinance, 2026-12-31)."
  ],
- "hecho_que_invalida_la_tesis": "Si el porcentaje conjunto de posiciones especulativas en cartera se mantiene por encima del límite del 12.0 % (reglas, 2026-12-31).",
- "que_cambiaria_el_veredicto": "Una mejora en la estructura técnica superando la SMA200 (2.033,38 USD, calculado 2026-12-31) y una reducción de la exposición especulativa global de la cartera por debajo del 12.0%. Confianza: baja debido a la falta de métricas financieras tradicionales y al incumplimiento de reglas de cartera.",
+ "hecho_que_invalida_la_tesis": "Si el total de posiciones especulativas en cartera supera el 12,0 % (actualmente en 13,38 %) o si se aprueba una prohibición regulatoria total sobre el staking en EE.UU.",
+ "que_cambiaria_el_veredicto": "Disponer de métricas contables auditadas, una clarificación regulatoria definitiva en EE.UU. y que la cartera reduzca su exposición especulativa por debajo del 12,0 % permitiendo incorporar más peso sin infringir las reglas. Confianza: baja.",
  "confianza": "baja"
 }

@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · Cameco (CCJ)
-Generado: 2026-12-31 04:13 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2026-12-31 07:39 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -44,7 +44,7 @@ Generado: 2026-12-31 04:13 UTC · Precio de cierre: 2026-12-30 · Fuente mercado
 |---|---|---|
 | Capitalización (market cap) | 28,52 B | yfinance |
 | Valor empresa (EV) | 28,67 B | yfinance / calculado |
-| PER trailing (últimos 12m) | 100,74x | yfinance |
+| PER trailing (últimos 12m) | 99,21x | yfinance |
 | PER forward (estimado analistas) | 39,06x | yfinance |
 | EV/EBITDA | 36,83x | yfinance / calculado |
 | EV/EBIT | 32,84x | calculado |
@@ -54,12 +54,12 @@ Generado: 2026-12-31 04:13 UTC · Precio de cierre: 2026-12-30 · Fuente mercado
 | Precio / valor contable (P/B) | 5,54x | yfinance |
 | P/NAV (solo mineras) | N/D — requiere NAV por proyecto, no está en Yahoo; revisar informe anual | - |
 | Beta (5 años mensual) | 1,17 | yfinance |
-| Consenso analistas / precio objetivo | buy · 8 analistas · objetivo 114,56 | yfinance |
+| Consenso analistas / precio objetivo | strong_buy · 9 analistas · objetivo 110,74 | yfinance |
 
 **Media de 5 años (aproximada con precio medio de cada ejercicio y estados anuales; N/D en años con pérdidas):**
 | Métrica | Media 5a aprox. | Actual | Actual vs media |
 |---|---|---|---|
-| PER | 81,48x | 100,74x | +24 % |
+| PER | 81,48x | 99,21x | +22 % |
 | EV/EBITDA | 26,76x | 36,83x | +38 % |
 Detalle PER por año: 2022: 111,04x, 2023: 40,83x, 2024: 122,98x, 2025: 51,07x
 Detalle EV/EBITDA por año: 2022: 31,84x, 2023: 21,34x, 2024: 27,53x, 2025: 26,33x
@@ -111,11 +111,11 @@ No aplica o no se detecta: la empresa tiene beneficio positivo o ingresos signif
 | Empresa | Mcap | PER | PER fwd | EV/EBITDA | P/B | Margen op. | Margen neto | Div. yield |
 |---|---|---|---|---|---|---|---|---|
 | Uranium Energy Corp. (UEC) | 2,72 B | N/D | -65,76x | -15,84x | 2,06x | N/D | 0,0 % | 0,0 % |
-| Nexgen Energy Ltd. (NXE) | 4,92 B | N/D | -57,32x | -34,33x | 3,51x | 0,0 % | 0,0 % | 0,0 % |
+| Nexgen Energy Ltd. (NXE) | 4,92 B | N/D | -58,35x | -34,33x | 3,51x | 0,0 % | 0,0 % | 0,0 % |
 | Denison Mines Corp (DNN) | 1,73 B | N/D | -51,91x | -31,45x | 6,49x | N/D | 0,0 % | 0,0 % |
 | Centrus Energy Corp. (LEU) | 1,58 B | 22,04x | 17,34x | -187,19x | 1,42x | -2,8 % | 16,8 % | 0,0 % |
 | Energy Fuels Inc (UUUU) | 1,76 B | N/D | 13,69x | -26,25x | 1,83x | -62,1 % | -100,0 % | 0,0 % |
-| **Cameco (CCJ)** | 28,52 B | 100,74x | 39,06x | 36,83x | 5,54x | 17,8 % | 16,9 % | 0,5 % |
+| **Cameco (CCJ)** | 28,52 B | 99,21x | 39,06x | 36,83x | 5,54x | 17,8 % | 16,9 % | 0,5 % |
 Fuente: Yahoo Finance vía yfinance, misma fecha de descarga. N/D = sin dato.
 
 ## 6b. P/S vs margen neto — método Damodaran (lectura de 3 líneas)
@@ -131,12 +131,12 @@ Fuente: Yahoo Finance vía yfinance (P/S trailing 12m y margen neto TTM), misma 
 **Lectura (3 líneas):** N/D — menos de 2 comparables con margen positivo (P/S 8,20x, margen neto 12m 11,4 %).
 
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
+- [2026-12-31] Cameco Is Down 51% From Its January High. What Will It Take to Get Back to $135? - TIKR.com — TIKR.com
 - [2026-12-30] Freedom Broker inicia cobertura de Cameco con recomendación de compra y objetivo de 81 dólares - Investing.com España — Investing.com España
 - [2026-12-30] Cameco (NYSE:CCJ) Stock Picked Up by Analysts at Freedom Broker - MarketBeat — MarketBeat
 - [2026-12-29] Cameco (CCJ) Registers a Bigger Fall Than the Market: Important Facts to Note - Yahoo Finance — Yahoo Finance
 - [2026-12-25] Cameco (NYSE:CCJ) Stock Forecast & Analyst Predictions - Simply Wall St — Simply Wall St
 - [2026-12-24] Cameco (CCJ) Earnings Dates, Call Summary & Reports - TipRanks — TipRanks
-- [2026-12-23] Kazatomprom y Cameco afrontan limitaciones ante la demanda de uranio - Energynews.pro — Energynews.pro
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)
 N/D (sin transacciones recientes de directivos en Yahoo Finance)
