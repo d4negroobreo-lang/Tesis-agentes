@@ -224,6 +224,14 @@ def dashboard_html(filas, radar, meta, cartera) -> str:
     cambios = "".join(f"<li><b>{esc(f['ticker'])}</b>: {esc(f['antes'])} → {esc(f['decision'])}</li>"
                       for f in filas if f.get("antes")) or "<li>Sin cambios desde el registro anterior.</li>"
 
+    ev_html = "".join(
+        f"<tr><td><b>{esc(f['ticker'])}</b></td><td><a href='{esc(f.get('enlace', ''))}'>{esc(f.get('nombre'))}</a></td>"
+        + "".join(f"<td class='num'>{v}</td>" for v in (
+            fnum(f.get("precio"), 2), fx(f.get("per_trailing")), fx(f.get("ev_ebitda")), fpct(f.get("fcf_yield")),
+            fx(f.get("dn_ebitda")), fpct(f.get("div_yield")), fnum(f.get("rsi_sem"), 0),
+            fpct(f.get("dist_sma200"), 0, True), esc(f.get("macd") or "N/D")))
+        + "</tr>" for f in meta.get("evaluacion", []))
+
     filas_html = []
     for f in sorted(filas, key=lambda x: -(x.get("peso") or 0)):
         enlace = f.get("enlace", "")
@@ -342,6 +350,15 @@ def dashboard_html(filas, radar, meta, cartera) -> str:
     </table>
     </div>
     <div style="color:#64748b;font-size:12px;margin-top:8px">POS 52s: posición en el rango de 52 semanas (0 = mínimo, 1 = máximo). Clic en las cabeceras para ordenar. Veredicto = Juez IA tras el ataque del Red Team.</div>
+  </div>
+
+  <div class="panel">
+    <h2>En evaluación (solo datos, sin peso en cartera)</h2>
+    <div class="scroll"><table>
+      <thead><tr><th>Ticker</th><th>Nombre</th><th>Precio</th><th>PER</th><th>EV/EBITDA</th><th>FCF yield</th>
+      <th>DN/EBITDA</th><th>Div %</th><th>RSI sem</th><th>vs SMA200</th><th>MACD sem</th></tr></thead>
+      <tbody>{ev_html}</tbody>
+    </table></div>
   </div>
 
   <div class="cols">

@@ -11,6 +11,44 @@
     "'Cartera independiente' no tiene desglose, así que el sistema no la analiza.",
     "Para cambiar la cartera: edita este archivo (en GitHub, botón lápiz) y haz commit. Nada más."
   ],
+  "evaluacion": [
+ {
+  "nombre": "Cameco",
+  "simbolo": "CCJ",
+  "ticker": "CCJ",
+  "peso_pct": 0,
+  "bucket": "Evaluación",
+  "especulativa": false,
+  "tipo": "accion",
+  "pais": "CA",
+  "peers": [
+   "UEC",
+   "NXE",
+   "DNN",
+   "LEU",
+   "UUUU"
+  ],
+  "nota": "Uranio"
+ },
+ {
+  "nombre": "Petrobras (ADR)",
+  "simbolo": "PBR",
+  "ticker": "PBR",
+  "peso_pct": 0,
+  "bucket": "Evaluación",
+  "especulativa": false,
+  "tipo": "accion",
+  "pais": "BR",
+  "peers": [
+   "XOM",
+   "CVX",
+   "SHEL",
+   "TTE",
+   "BP"
+  ],
+  "nota": "Petróleo; Estado accionista"
+ }
+],
   "posiciones": [
     {
       "nombre": "MYINVESTOR CARTERA METAL",

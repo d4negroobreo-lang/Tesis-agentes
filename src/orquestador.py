@@ -168,6 +168,10 @@ def main():
         posiciones = [p for p in posiciones
                       if p["ticker"].upper() in queridos or nombre_archivo(p["ticker"].upper()) in {nombre_archivo(q) for q in queridos}]
 
+    evaluacion = cartera.get("evaluacion", [])
+    if args.solo:
+        evaluacion = [p for p in evaluacion if p["ticker"].upper() in queridos]
+
     # rotación opcional (mitad de tickers por ejecución, alternando mañana/tarde)
     if cfg.get("modo_rotacion") and cfg.get("tickers_por_ejecucion", 0) > 0:
         slot = 0 if datetime.now(timezone.utc).hour < 13 else 1
@@ -210,6 +214,20 @@ def main():
             estado[T] = err
         time.sleep(0.2)
 
+    # ---------------- en evaluación: solo datos, sin IA, puntuación ni decisión
+    sin_ia = LLM(cfg)
+    sin_ia.provider = "ninguno"
+    for pos in evaluacion:
+        T = pos["ticker"]
+        try:
+            fila, _ = procesar_posicion(pos, cartera, cfg, sin_ia, peers_cache, repo, fecha_hora, "modo datos")
+            estado[T] = fila
+            if fila.get("fecha_cierre"):
+                fechas_cierre.append(fila["fecha_cierre"])
+        except Exception as e:
+            print(f"   ERROR en {T}: {e!r}", flush=True)
+            estado[T] = dict(estado.get(T) or {"ticker": T}, error=repr(e)[:200])
+
     # ---------------- radar de noticias
     alertas_heur = filtrar_alertas(noticias_por_ticker)
     radar = alertas_heur
@@ -218,7 +236,14 @@ def main():
         r = llm.generar_json(P.SYSTEM, P.prompt_radar(plano), max_tokens=2500)
         if isinstance(r, dict) and isinstance(r.get("alertas"), list):
             radar = r["alertas"]
-    guardar_json(os.path.join(DIR_DATOS, "radar.json"), radar)
+    if posiciones:
+        guardar_json(os.path.join(DIR_DATOS, "radar.json"), radar)
+    else:  # solo evaluación: conservar el radar anterior
+        try:
+            with open(os.path.join(DIR_DATOS, "radar.json"), encoding="utf-8") as f:
+                radar = json.load(f)
+        except FileNotFoundError:
+            pass
     guardar_json(os.path.join(DIR_DATOS, "estado.json"), estado)
 
     # ---------------- resumen + dashboard (con estado acumulado)
@@ -250,6 +275,8 @@ def main():
 
     meta = {"fecha_hora": fecha_hora, "motor": motor,
             "fecha_cierre": max(fechas_cierre) if fechas_cierre else "N/D"}
+    meta["evaluacion"] = [dict(estado.get(p["ticker"]) or {"ticker": p["ticker"]}, nombre=p["nombre"])
+                          for p in cartera.get("evaluacion", [])]
     I.escribir(os.path.join(DIR_INFORMES, "RESUMEN.md"), I.resumen_md(cartera, filas_dash, radar, meta))
     I.escribir(os.path.join(DIR_DOCS, "index.html"), I.dashboard_html(filas_dash, radar, meta, cartera))
 
