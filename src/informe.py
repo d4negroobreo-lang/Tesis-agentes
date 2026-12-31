@@ -202,8 +202,8 @@ def dashboard_html(filas, radar, meta, cartera) -> str:
         ent = (" / ".join(fnum(x, 2) for x in e["niveles"]) + f" (40/30/30) · revisar tesis bajo {fnum(e['revision'], 2)}") if e else "N/D"
         v = f.get("fv") or {}
         if v.get("base"):
-            fvt = (f"Valor razonable (modelo) pesimista / base / optimista: {fnum(v['pesimista'], 2)} / {fnum(v['base'], 2)} / {fnum(v['optimista'], 2)}. "
-                   f"Margen de seguridad {fpct(v['margen'], 0, True)}: {v['zona']}. Valor a 5 años {fnum(v['valor_5a'], 2)} "
+            fvt = (f"Valor razonable EXPERIMENTAL (no influye en la decisión), pesimista / base / optimista: {fnum(v['pesimista'], 2)} / {fnum(v['base'], 2)} / {fnum(v['optimista'], 2)}. "
+                   f"Valor a 5 años {fnum(v['valor_5a'], 2)} "
                    f"({fpct(v['anual'], 1, True)} anual). Hipótesis: {v['hipotesis']}")
         else:
             fvt = "Valor razonable: N/D (" + v.get("motivo", "no aplica o sin calcular") + ")"

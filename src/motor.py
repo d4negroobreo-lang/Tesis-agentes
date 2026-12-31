@@ -124,10 +124,6 @@ def decidir(fila, cartera, juez):
     if lleno:
         motivos.append(f"su tema supera el {LIMITES['tema']:g} %")
     fiable = s is not None and cob >= 70
-    ratio = (fila.get("fv") or {}).get("ratio")
-    cara = ratio is not None and ratio > 1
-    if cara:
-        motivos.append(f"cotiza al {ratio:.0%} del valor razonable base")
     if pos.get("tipo") != "accion":
         d = "NO AUMENTAR" if sobre or lleno or sector_lleno else "MANTENER"
         motivos.append("sin métricas empresariales: solo límites y exposición")
@@ -136,12 +132,12 @@ def decidir(fila, cartera, juez):
         motivos.append("sin Fair Value no se recomienda vender")
     elif peso > tope * 1.5:
         d = "REDUCIR"
-    elif bloqueos or sobre or lleno or sector_lleno or cara:
+    elif bloqueos or sobre or lleno or sector_lleno:
         d = "NO AUMENTAR"
     elif not fiable:
         d = "VIGILAR"
         motivos.append(f"cobertura de datos {cob} %: insuficiente")
-    elif s >= 75 and fila.get("sentencia") == "COMPRAR" and ratio is not None and ratio <= .9:
+    elif s >= 75 and fila.get("sentencia") == "COMPRAR":
         d = "AUMENTAR"
     elif s >= 60:
         d = "MANTENER"
