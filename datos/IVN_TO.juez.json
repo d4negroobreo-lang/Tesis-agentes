@@ -1,35 +1,43 @@
 {
  "red_team": [
   {
-   "ataque": "Destrucción masiva de caja libre operativa a pesar de mayores ingresos.",
-   "evidencia": "El FCF en 2025 fue de -469,3 M USD y el flujo de caja operativo fue negativo en -127,5 M USD (yfinance, cierre 2026-12-30)."
+   "ataque": "Valoración excesiva e injustificada frente a competidoras y modelo Damodaran.",
+   "evidencia": "EV/EBITDA actual de 86,17x frente a la media sectorial de las competidoras (FCX 9,08x, BHP 6,81x) y múltiplo implícito Damodaran de 54,91x (+193% vs mediana sectorial) (yfinance, 2026-12-31)."
   },
   {
-   "ataque": "Valoración excesiva según el análisis de Damodaran frente a sus pares.",
-   "evidencia": "El múltiplo implícito P/S ÷ margen neto es de 54,91x, un +193 % frente a la mediana de los comparables del sector de 18,74x (yfinance, cierre 2026-12-30)."
+   "ataque": "Destrucción sistémica de caja libre y dependencia de capex elevado.",
+   "evidencia": "Flujo de caja libre (FCF) negativo sistemático de -469,3 M en 2025 y capex de 341,8 M (yfinance, 2026-12-31)."
   },
   {
-   "ataque": "Riesgo de concentración de la temática de cobre en cartera.",
-   "evidencia": "La exposición total al tema 'Cobre' alcanza el 15,11 %, superando el límite especulativo conjunto del 12,0 % (cartera.json, cierre 2026-12-30)."
+   "ataque": "Deterioro operativo y márgenes negativos en el negocio principal.",
+   "evidencia": "Margen operativo (EBIT) de -21,2 % en 2025, muy inferior a competidoras como Southern Copper (58,6 %) o BHP (42,1 %) (yfinance, 2026-12-31)."
   },
   {
-   "ataque": "Márgenes operativos profundamente negativos que contradicen la tesis de alta rentabilidad.",
-   "evidencia": "El margen operativo (EBIT) en 2025 fue de -21,2 % (yfinance, cierre 2026-12-30)."
+   "ataque": "Aumento significativo del apalancamiento financiero.",
+   "evidencia": "Deuda neta / EBITDA de 1,69x en 2025 frente a 0,45x en 2022, con deuda total alcanzando 1,27 B (yfinance, 2026-12-31)."
+  },
+  {
+   "ataque": "Tendencia técnica bajista extrema y sobreventa profunda sin suelo claro.",
+   "evidencia": "Precio a 5,97 CAD, un -43,0 % por debajo de la SMA200 (10,47 CAD) y a solo +3,5 % del mínimo de 52 semanas (5,77 CAD) (yfinance, 2026-12-31)."
+  },
+  {
+   "ataque": "Riesgo de dilución para el accionista existente.",
+   "evidencia": "Dilución interanual del 4,2 % en 2025, elevando las acciones a 1.379,8 millones (yfinance, 2026-12-31)."
   }
  ],
- "veredicto_tras_ataque": "herida",
- "sentencia": "ESPERAR",
+ "veredicto_tras_ataque": "muerta",
+ "sentencia": "DESCARTAR",
  "precio_entrada": {
-  "rango": "5,00 - 5,50 CAD",
-  "metodo": "Descuento adicional sobre los soportes técnicos actuales y mínimos de 52 semanas.",
-  "margen_seguridad": "Insuficiente al precio actual de 5,97 CAD debido a la quema de caja y múltiplos exigentes."
+  "rango": "no entrar",
+  "metodo": "Tesis descartada por destrucción crónica de FCF, valoración extrema (EV/EBITDA 86,17x) y margen operativo negativo (-21,2%).",
+  "margen_seguridad": "N/D"
  },
  "tres_argumentos_en_contra": [
-  "1) El flujo de caja libre es consistentemente negativo (-469,3 M USD en 2025), requiriendo constantes salidas de efectivo (yfinance, cierre 2026-12-30).",
-  "2) El múltiplo implícito Damodaran (54,91x) muestra que la acción está muy cara (+193 %) en relación con la mediana del sector (yfinance, cierre 2026-12-30).",
-  "3) La cartera ya infringe el límite conjunto de exposición al cobre (15,11% vs 12% máximo permitido) (cartera.json, cierre 2026-12-30)."
+  "1) EV/EBITDA de 86,17x frente a competidores directos como Freeport-McMoRan (9,08x) y BHP (6,81x) (yfinance, 2026-12-31).",
+  "2) Flujo de caja libre crónicamente negativo (-469,3 M en 2025) a pesar de un capex de 341,8 M (yfinance, 2026-12-31).",
+  "3) Margen operativo negativo (-21,2 % en 2025) que contrasta con la rentabilidad de las grandes mineras del sector (yfinance, 2026-12-31)."
  ],
- "hecho_que_invalida_la_tesis": "Si el FCF anual consolidado no alcanza la neutralidad (>= 0 USD) en el ejercicio posterior o si la deuda neta / EBITDA supera 2,50x.",
- "que_cambiaria_el_veredicto": "Demostrar generación sostenida de FCF positivo y una reducción de la exposición global al cobre en cartera por debajo del límite del 12 %. Confianza: baja.",
+ "hecho_que_invalida_la_tesis": "Si el FCF anual pasa a terreno positivo sostenido (> 100 M) reduciendo la deuda neta/EBITDA por debajo de 1,0x.",
+ "que_cambiaria_el_veredicto": "Demostración de rentabilidad operativa recurrente positiva, contención del capex con generación real de caja libre y un EV/EBITDA alineado con la media sectorial (< 15x). Confianza: baja.",
  "confianza": "baja"
 }

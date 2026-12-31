@@ -1,0 +1,202 @@
+{
+ "FCX": [
+  {
+   "dia": "2026-12-31",
+   "decision": "NO AUMENTAR",
+   "score": 63,
+   "precio": 50.029998779296875
+  }
+ ],
+ "NEM": [
+  {
+   "dia": "2026-12-31",
+   "decision": "NO AUMENTAR",
+   "score": 94,
+   "precio": 104.7699966430664
+  }
+ ],
+ "B02.F": [
+  {
+   "dia": "2026-12-31",
+   "decision": "REVISAR TESIS",
+   "score": 27,
+   "precio": 0.9829999804496765
+  }
+ ],
+ "IGLN.L": [
+  {
+   "dia": "2026-12-31",
+   "decision": "MANTENER",
+   "score": null,
+   "precio": 68.96749877929688
+  }
+ ],
+ "REP.MC": [
+  {
+   "dia": "2026-12-31",
+   "decision": "VIGILAR",
+   "score": 54,
+   "precio": 28.709999084472656
+  }
+ ],
+ "ORCL": [
+  {
+   "dia": "2026-12-31",
+   "decision": "NO AUMENTAR",
+   "score": 60,
+   "precio": 113.41999816894531
+  }
+ ],
+ "VST": [
+  {
+   "dia": "2026-12-31",
+   "decision": "VIGILAR",
+   "score": 58,
+   "precio": 142.47999572753906
+  }
+ ],
+ "OKLO": [
+  {
+   "dia": "2026-12-31",
+   "decision": "REDUCIR",
+   "score": 6,
+   "precio": 19.450000762939453
+  }
+ ],
+ "BWXT": [
+  {
+   "dia": "2026-12-31",
+   "decision": "MANTENER",
+   "score": 60,
+   "precio": 136.9199981689453
+  }
+ ],
+ "RIO": [
+  {
+   "dia": "2026-12-31",
+   "decision": "NO AUMENTAR",
+   "score": 66,
+   "precio": 76.3499984741211
+  }
+ ],
+ "IVN.TO": [
+  {
+   "dia": "2026-12-31",
+   "decision": "REVISAR TESIS",
+   "score": 27,
+   "precio": 5.96999979019165
+  }
+ ],
+ "IREN": [
+  {
+   "dia": "2026-12-31",
+   "decision": "REVISAR TESIS",
+   "score": 16,
+   "precio": 13.039999961853027
+  }
+ ],
+ "IDA.DE": [
+  {
+   "dia": "2026-12-31",
+   "decision": "VIGILAR",
+   "score": 62,
+   "precio": 72.4000015258789
+  }
+ ],
+ "VBTC.DE": [
+  {
+   "dia": "2026-12-31",
+   "decision": "MANTENER",
+   "score": null,
+   "precio": 23.70199966430664
+  }
+ ],
+ "KAP.L": [
+  {
+   "dia": "2026-12-31",
+   "decision": "MANTENER",
+   "score": 88,
+   "precio": 54.900001525878906
+  }
+ ],
+ "REMX": [
+  {
+   "dia": "2026-12-31",
+   "decision": "NO AUMENTAR",
+   "score": null,
+   "precio": 47.2400016784668
+  }
+ ],
+ "NVDA": [
+  {
+   "dia": "2026-12-31",
+   "decision": "MANTENER",
+   "score": 86,
+   "precio": 136.6699981689453
+  }
+ ],
+ "HL": [
+  {
+   "dia": "2026-12-31",
+   "decision": "NO AUMENTAR",
+   "score": 67,
+   "precio": 11.029999732971191
+  }
+ ],
+ "NNE": [
+  {
+   "dia": "2026-12-31",
+   "decision": "VIGILAR",
+   "score": 27,
+   "precio": 7.53000020980835
+  }
+ ],
+ "LINK-USD": [
+  {
+   "dia": "2026-12-31",
+   "decision": "MANTENER",
+   "score": null,
+   "precio": 7.809000015258789
+  }
+ ],
+ "ETH-USD": [
+  {
+   "dia": "2026-12-31",
+   "decision": "MANTENER",
+   "score": null,
+   "precio": 1639.780029296875
+  }
+ ],
+ "MP": [
+  {
+   "dia": "2026-12-31",
+   "decision": "NO AUMENTAR",
+   "score": 22,
+   "precio": 42.04999923706055
+  }
+ ],
+ "VVMX.DE": [
+  {
+   "dia": "2026-12-31",
+   "decision": "NO AUMENTAR",
+   "score": null,
+   "precio": 8.944999694824219
+  }
+ ],
+ "UUUU": [
+  {
+   "dia": "2026-12-31",
+   "decision": "REVISAR TESIS",
+   "score": 14,
+   "precio": 6.639999866485596
+  }
+ ],
+ "USAR": [
+  {
+   "dia": "2026-12-31",
+   "decision": "NO AUMENTAR",
+   "score": 5,
+   "precio": 6.630000114440918
+  }
+ ]
+}

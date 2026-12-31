@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · Nvidia (NVDA)
-Generado: 2026-12-31 02:34 UTC · Precio de cierre: 2026-12-29 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2026-12-31 03:12 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -12,7 +12,7 @@ Generado: 2026-12-31 02:34 UTC · Precio de cierre: 2026-12-29 · Fuente mercado
 | Empleados | 42.000 | yfinance |
 | Peso en tu cartera | 1.91 % | cartera.json |
 | Bucket / especulativa | Energía / no | cartera.json |
-| Límites de tu regla 9 | máx. 8 % por valor · especulativas máx. 12 % en conjunto | reglas |
+| Límites de tu regla 9 | máx. 4.0 % por valor · especulativas máx. 12 % en conjunto | reglas |
 | Tu exposición total a este tema | tema 'Eléctricas + IA (USA)': 14.50 % entre 4 posiciones | cartera.json |
 | Otras posiciones solapadas | Oracle 5.06 %, Vistra 4.59 %, IREN 2.94 % | cartera.json |
 | Tipo de activo | accion | - |
@@ -20,23 +20,23 @@ Generado: 2026-12-31 02:34 UTC · Precio de cierre: 2026-12-29 · Fuente mercado
 ## 1. Precio y técnico (regla 8)
 | Métrica | Valor | Fuente / nota |
 |---|---|---|
-| Precio último cierre | 140,11 | yfinance (2026-12-29) |
-| Media 200 sesiones (SMA200) | 197,16 | calculado sobre cierres diarios 5a |
-| Distancia a SMA200 | -28,9 % | calculado |
-| Media 50 sesiones (SMA50) | 164,04 | calculado |
-| Distancia a SMA50 | -14,6 % | calculado |
+| Precio último cierre | 136,67 | yfinance (2026-12-30) |
+| Media 200 sesiones (SMA200) | 196,93 | calculado sobre cierres diarios 5a |
+| Distancia a SMA200 | -30,6 % | calculado |
+| Media 50 sesiones (SMA50) | 162,44 | calculado |
+| Distancia a SMA50 | -15,9 % | calculado |
 | Tendencia (precio vs SMA200 y pendiente) | bajista | calculado |
 | Máximo 52 semanas | 242,98 | calculado |
-| Distancia al máximo 52s | -42,3 % | calculado |
+| Distancia al máximo 52s | -43,8 % | calculado |
 | Mínimo 52 semanas | 118,25 | calculado |
-| Distancia al mínimo 52s | +18,5 % | calculado |
-| Posición en el rango 52s (0=mín, 1=máx) | 0,18 | calculado |
-| RSI(14) diario | 46,2 | calculado (Wilder) |
-| RSI(14) semanal | 36,4 | calculado (Wilder) |
-| RSI(14) mensual | 43,5 | calculado |
+| Distancia al mínimo 52s | +15,6 % | calculado |
+| Posición en el rango 52s (0=mín, 1=máx) | 0,15 | calculado |
+| RSI(14) diario | 43,8 | calculado (Wilder) |
+| RSI(14) semanal | 35,6 | calculado (Wilder) |
+| RSI(14) mensual | 42,7 | calculado |
 | Soportes (mínimos 20/60/120/252 sesiones) | 118,25 / 118,25 / 118,25 / 118,25 | calculado |
-| Rentabilidad 1 mes / 6 meses / 1 año | -6,7 % / -29,8 % / -26,2 % | calculado |
-| Volatilidad anualizada (1a) | 54,9 % | calculado |
+| Rentabilidad 1 mes / 6 meses / 1 año | -10,3 % / -30,6 % / -27,1 % | calculado |
+| Volatilidad anualizada (1a) | 55,0 % | calculado |
 | Volumen medio 60 sesiones | 239,4 M | yfinance |
 
 ## 2. Valoración (regla 2)
@@ -59,10 +59,10 @@ Generado: 2026-12-31 02:34 UTC · Precio de cierre: 2026-12-29 · Fuente mercado
 **Media de 5 años (aproximada con precio medio de cada ejercicio y estados anuales; N/D en años con pérdidas):**
 | Métrica | Media 5a aprox. | Actual | Actual vs media |
 |---|---|---|---|
-| PER | 101,29x | 14,68x | -86 % |
-| EV/EBITDA | 70,88x | 13,33x | -81 % |
-Detalle PER por año: 2023: 222,04x, 2024: 91,60x, 2025: 52,51x, 2026: 39,02x
-Detalle EV/EBITDA por año: 2023: 130,12x, 2024: 76,50x, 2025: 44,47x, 2026: 32,43x
+| PER | 101,28x | 14,68x | -86 % |
+| EV/EBITDA | 70,87x | 13,33x | -81 % |
+Detalle PER por año: 2023: 222,04x, 2024: 91,60x, 2025: 52,51x, 2026: 38,96x
+Detalle EV/EBITDA por año: 2023: 130,12x, 2024: 76,50x, 2025: 44,47x, 2026: 32,38x
 
 ## 3. Cuenta de resultados y balance — 5 ejercicios (regla 1 y 3)
 | Concepto (moneda de la empresa) | 2022 | 2023 | 2024 | 2025 | 2026 |
@@ -96,7 +96,7 @@ Notas: ROIC estimado = EBIT × (1 − tasa) / (deuda + patrimonio − caja). Tas
 |---|---|---|
 | ¿Paga dividendo? | SÍ | yfinance (histórico de dividendos) |
 | DPS últimos 12 meses | 0,770 | yfinance |
-| Rentabilidad por dividendo actual | 0,5 % | calculado (DPS 12m / precio) |
+| Rentabilidad por dividendo actual | 0,6 % | calculado (DPS 12m / precio) |
 | DPS por año | 2012: 0,002, 2013: 0,008, 2014: 0,009, 2015: 0,010, 2016: 0,012, 2017: 0,014, 2018: 0,015, 2019: 0,016, 2020: 0,016, 2021: 0,016, 2022: 0,016, 2023: 0,016, 2024: 0,034, 2025: 0,040, 2026: 0,760 | yfinance |
 | Recortes detectados (>5 % interanual) | ninguno detectado | calculado sobre histórico |
 | Años pagando / racha sin recortes | 15 / 14 | calculado |
@@ -110,12 +110,12 @@ No aplica o no se detecta: la empresa tiene beneficio positivo o ingresos signif
 ## 6. Comparables (3 competidoras) — regla: comparar con 3 competidoras
 | Empresa | Mcap | PER | PER fwd | EV/EBITDA | P/B | Margen op. | Margen neto | Div. yield |
 |---|---|---|---|---|---|---|---|---|
-| Advanced Micro Devices, Inc. (AMD) | 782,93 B | 101,08x | 26,82x | 69,04x | 11,34x | 17,8 % | 16,8 % | 0,0 % |
+| Advanced Micro Devices, Inc. (AMD) | 782,93 B | 101,08x | 26,80x | 69,04x | 11,34x | 17,8 % | 16,8 % | 0,0 % |
 | Broadcom Inc. (AVGO) | 1,88 T | 42,29x | 12,78x | 29,93x | 16,74x | 51,7 % | 42,7 % | 72,0 % |
 | Taiwan Semiconductor Manufac (TSM) | 1,77 T | 22,12x | 14,57x | 3,13x | 65,57x | 58,0 % | 51,1 % | 1,2 % |
 | Intel Corporation (INTC) | 300,67 B | N/D | 31,53x | 16,38x | 2,61x | 10,3 % | -20,1 % | 0,0 % |
-| QUALCOMM Incorporated (QCOM) | 171,61 B | 12,63x | 13,14x | 16,94x | 5,66x | 20,8 % | 31,6 % | 2,3 % |
-| **Nvidia (NVDA)** | 3,28 T | 14,68x | 8,21x | 13,33x | 12,33x | 60,4 % | 55,6 % | 0,5 % |
+| QUALCOMM Incorporated (QCOM) | 171,61 B | 12,63x | 13,21x | 16,94x | 5,66x | 20,8 % | 31,6 % | 2,3 % |
+| **Nvidia (NVDA)** | 3,28 T | 14,68x | 8,21x | 13,33x | 12,33x | 60,4 % | 55,6 % | 0,6 % |
 Fuente: Yahoo Finance vía yfinance, misma fecha de descarga. N/D = sin dato.
 
 ## 6b. P/S vs margen neto — método Damodaran (lectura de 3 líneas)

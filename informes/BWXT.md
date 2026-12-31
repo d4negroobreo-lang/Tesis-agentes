@@ -1,102 +1,99 @@
 # BWX Technologies (BWXT) — Informe de tesis
-*Generado: 2026-12-31 02:26 UTC · Motor IA: Google Gemini (gemini-3.5-flash-lite) gratis · Datos: Yahoo Finance (cierre 2026-12-29), Google News RSS, SEC EDGAR*
+*Generado: 2026-12-31 03:07 UTC · Motor IA: Google Gemini (gemini-3.5-flash-lite) gratis · Datos: Yahoo Finance (cierre 2026-12-30), Google News RSS, SEC EDGAR*
 
 ## ⚖️ Veredicto
 ### ESPERAR
-- **Precio de entrada razonado:** **108,17 USD - 123,00 USD** — método: Soportes técnicos recientes y mínimos de 52 semanas, buscando una compresión del EV/EBITDA hacia su media histórica de ~20x. · margen de seguridad: Insuficiente al precio actual de 139,17 USD dado el múltiplo elevado y la tendencia bajista (SMA200 en 168,82 USD).
+- **Precio de entrada razonado:** **105,00 - 120,00 USD** — método: Descuento sobre valoración actual para buscar un EV/EBITDA histórico de ~20x y acercarse al mínimo de 52 semanas (108,17 USD). · margen de seguridad: Medio-bajo al precio actual de 136,92 USD, requiere corrección adicional.
 - **Confianza:** media · **Veredicto tras el ataque del Red Team:** herida
 
 ### 🔨 Red Team — intentos de tumbar la tesis
-- **Sobrevaloración extrema frente a su propia historia: cotiza a un EV/EBITDA de 28,16x frente a su media de 5 años de 19,73x, lo que representa una prima del +43%.** — yfinance, 2026-12-31
-- **Deterioro de la rentabilidad operativa: el margen operativo ha caído de forma continua desde el 13,8% en 2022 hasta el 10,1% en 2025.** — yfinance, 2026-12-31
-- **Apalancamiento al alza: la deuda neta/EBITDA ha saltado hasta 2,77x en 2025 desde 2,05x en 2024, empeorando el perfil de riesgo del balance.** — yfinance, 2026-12-31
-- **Señales de alerta de los directivos: el CEO ha realizado ventas masivas de acciones por valor de millones (10.000 acciones en mayo a ~205 USD y otras 10.000 en agosto a ~172 USD).** — SEC EDGAR, 2026-12-31
-- **Método Damodaran desfavorable: el múltiplo implícito (P/S dividido por margen neto) es de 33,47x, un +33% superior a la mediana del sector (25,13x), dictaminando claramente que la acción está CARA.** — yfinance, 2026-12-31
+- **Ataque 1 (Valoración exigente): EV/EBITDA actual de 28,16x frente a la media de 5 años de 19,73x (+43%) y PER de 33,64x frente a 29,62x (+14%) (yfinance, 2026-12-30). Demasiado cara.** — EV/EBITDA 28,16x vs 19,73x media 5a (yfinance, 2026-12-30).
+- **Ataque 2 (Deterioro de márgenes): El margen operativo (EBIT) lleva en descenso continuo desde el 13,8 % en 2022 hasta el 10,1 % en 2025 (yfinance, 2026-12-30). Operativamente es menos rentable.** — Margen EBIT 13,8% (2022) vs 10,1% (2025) (yfinance, 2026-12-30).
+- **Ataque 3 (Aumento de endeudamiento): La deuda neta / EBITDA subió hasta 2,77x en 2025, superando la media de 5 años de 2,56x y empeorando desde el 2,05x de 2024 (yfinance, 2026-12-30).** — Deuda neta / EBITDA de 2,77x en 2025 (yfinance, 2026-12-30).
+- **Ataque 4 (Insiders vendiendo en máximos): El CEO vendió 10.000 acciones por 1,7 M USD en agosto de 2026 y otras 10.000 por 2,0 M USD en mayo de 2026 (SEC EDGAR, 2026-12-30). Falta de alineación con el precio actual.** — Ventas del CEO de 20.000 acciones acumuladas en 2026 (SEC EDGAR, 2026-12-30).
 
 ### 🚫 3 argumentos en contra
-1. 1) El EV/EBITDA actual de 28,16x supera en un +43% a su media histórica de 5 años (19,73x) (yfinance, 2026-12-31).
-2. 2) El margen operativo ha empeorado de manera constante del 13,8% en 2022 al 10,1% en 2025 (yfinance, 2026-12-31).
-3. 3) Ventas de directivos significativas en 2026 por parte del CEO (20.000 acciones vendidas entre mayo y agosto a precios superiores a los actuales) (SEC EDGAR, 2026-12-31).
+1. 1) El EV/EBITDA de 28,16x está un +43 % por encima de su media histórica de 5 años (19,73x) (yfinance, 2026-12-30).
+2. 2) El margen operativo ha empeorado año tras año desde el 13,8 % en 2022 hasta el 10,1 % en 2025 (yfinance, 2026-12-30).
+3. 3) El ratio de deuda neta / EBITDA se ha elevado hasta 2,77x en 2025, incrementando el apalancamiento financiero (yfinance, 2026-12-30).
 
 ### 💥 Hecho que invalida la tesis
-Si la deuda neta/EBITDA supera el umbral de 3,20x o el margen operativo cae por debajo del 9,0% en los próximos resultados trimestrales.
+Si el margen operativo (EBIT) cae por debajo del 9,0 % o la deuda neta / EBITDA supera de forma sostenida las 3,0x en los próximos resultados anuales.
 
 ### 🔄 Qué cambiaría el veredicto
-Una corrección severa del precio hacia la zona de soportes (108-123 USD) que comprima los múltiplos de valoración a niveles históricos, o una recuperación demostrable del margen operativo por encima del 13%.
+Una corrección de precio profunda hacia la zona de 110 USD que comprima los múltiplos EV/EBITDA cerca de su media histórica y una recuperación constatada del margen operativo hacia niveles del 12-13%. Confianza: media.
 
 ## 1. Negocio
-- Ingresos por segmento, materia prima y país: N/D (requiere informe anual desglosado SEC EDGAR, 2026-12-31).
-- Margen bruto actual (2025): 22,9 %; media 5a aprox: N/D en detalle anual completo, pero en 2022-2024 rondó el 24-25% (yfinance, 2026-12-31).
-- Margen operativo actual (2025): 10,1 %; margen neto (2025): 10,3 % (yfinance, 2026-12-31).
-- ROIC estimado (2025): 13,3 %; media de 5a (2022-2025): 13,9 % (calculado, 2026-12-31).
-- Comparación con competidoras (2025): Margen operativo de BWXT (10,1 %) es inferior al de Curtiss-Wright (20,0 %) y Transdigm (46,5 %), pero superior al de Huntington Ingalls (6,8 %) y Centrus Energy (-2,8 %) (yfinance, 2026-12-31).
+- Ingresos por segmento: N/D (requiere informe anual SEC EDGAR, yfinance 2026-12-30). Ingresos totales: 3,20 B USD en 2025 (yfinance, 2026-12-30).
+- Márgenes 2025: bruto 22,9 %, operativo 10,1 %, neto 10,3 % (yfinance, 2026-12-30).
+- Margen operativo histórico a 3-5 años: media 5a en descenso desde 13,8 % en 2022 hasta 10,1 % en 2025 (yfinance, 2026-12-30).
+- ROIC estimado 2025: 13,3 %; media 5a aproximada de 13,9 % (yfinance, 2026-12-30).
+- Comparación competidoras (Margen operativo / Margen neto): CW 20,0 % / 14,9 %, HII 6,8 % / 5,4 %, LHX 13,3 % / 8,8 %, frente a BWXT 10,1 % / 10,3 % (yfinance, 2026-12-30).
 
 ## 2. Valoración
-- EV/EBITDA actual: 28,16x, superior a su media de 5 años (19,73x) en un +43 % (yfinance, 2026-12-31).
-- PER actual (trailing): 33,64x; PER forward: 26,27x; media histórica 5a: 29,62x (+14 %) (yfinance, 2026-12-31).
-- P/FCF: 43,40x; Rentabilidad del FCF (FCF yield): 2,3 %; Precio/Valor contable (P/B): 8,84x (yfinance, 2026-12-31).
-- P/NAV: N/D por no ser minera (yfinance, 2026-12-31).
-- Distancia a máximos de 52 semanas (-42,1 %) y mínimos (+28,7 %); cotiza a 139,17 USD frente a un rango de 108,17 - 240,56 USD (yfinance, 2026-12-29).
-- Comparación con competidoras: BWXT (EV/EBITDA 28,16x) está más cara que HII (12,31x) y LHX (14,46x), pero en línea con Curtiss-Wright (21,99x) y Transdigm (19,27x) (yfinance, 2026-12-31).
+- EV/EBITDA actual: 28,16x frente a media de 5a de 19,73x (+43 %); PER actual: 33,64x frente a media de 5a de 29,62x (+14 %) (yfinance, 2026-12-30).
+- P/FCF actual: 43,40x; FCF yield: 2,3 %; P/B actual: 8,84x (yfinance, 2026-12-30).
+- P/NAV: N/D (requiere NAV por proyecto, no está en Yahoo) (yfinance, 2026-12-30).
+- Distancia a máximos de 52 semanas: -43,1 % (precio 136,92 USD vs máximo 240,56 USD); distancia a mínimos: +26,6 % (mínimo 108,17 USD) (yfinance, 2026-12-30).
+- Competidoras EV/EBITDA: LEU -187,19x, CW 21,99x, HII 12,31x, LHX 14,46x (yfinance, 2026-12-30).
 
 ## 3. Balance y caja
-- Deuda neta / EBITDA: 2,77x en 2025, por debajo del pico de 2022 (2,91x) (yfinance, 2026-12-31).
-- Cobertura de intereses (EBIT/intereses): 10,01x en 2025, mejorando desde 7,83x en 2023 (yfinance, 2026-12-31).
-- Vencimientos de deuda: N/D (requiere notas detalladas del informe anual SEC EDGAR, 2026-12-31).
-- Liquidez (current ratio): 2,32x en 2025, demostrando sólida solvencia a corto plazo (yfinance, 2026-12-31).
-- FCF a 5 años: Creciente desde 46,4 M USD en 2022 hasta 295,3 M USD en 2025; Capex estable en torno a 150-184 M USD (yfinance, 2026-12-31).
-- Dilución: Número de acciones estanco en ~91,9 millones, dilución interanual del -0,0 % (yfinance, 2026-12-31).
+- Deuda neta / EBITDA: 2,77x en 2025, por encima de 2,05x en 2024 y media 5a aproximada de 2,56x (yfinance, 2026-12-30).
+- Cobertura de intereses (EBIT/int.): 10,01x en 2025 (yfinance, 2026-12-30).
+- Vencimientos de deuda: N/D (requiere notas del informe anual SEC EDGAR) (yfinance, 2026-12-30).
+- Liquidez (current ratio): 2,32x en 2025 (yfinance, 2026-12-30).
+- FCF acumulado 5a: creció desde 46,4 M USD en 2022 hasta 295,3 M USD en 2025; capex 2025 de 184,6 M USD (yfinance, 2026-12-30).
+- Acciones y dilución: 91,9 millones de acciones en 2025; dilución interanual plana (-0,0 %) (yfinance, 2026-12-30).
 
 ## 4. Dividendo
-- SÍ paga dividendo; DPS últimos 12 meses: 1,330 USD (yfinance, 2026-12-31).
-- Rentabilidad por dividendo actual: 1,0 % (yfinance, 2026-12-31).
-- Historial: 15 años pagando y 11 años de racha sin recortes; un único recorte histórico detectado en 2015 (0,286 a 0,203 USD) (yfinance, 2026-12-31).
-- Payout sobre beneficio (último año): -28,1 %; Payout sobre FCF: -31,3 % (calculados, 2026-12-31).
-- Retención en origen para residente en España: EE.UU. aplica un 15 % con el formulario W-8BEN (frente al 30 % sin él), según el Convenio España-EE.UU. (IRS/AEAT, 2026-12-31).
+- Paga dividendo: SÍ, con DPS de 1,330 USD últimos 12 meses y rentabilidad por dividendo actual de 1,0 % (yfinance, 2026-12-30).
+- Payouts 2025: -28,1 % sobre beneficio y -31,3 % sobre FCF (yfinance, 2026-12-30).
+- Historial: 15 años pagando, racha de 11 años sin recortes; un recorte detectado en 2015 (0,286 a 0,203 USD) (yfinance, 2026-12-30).
+- Retención en origen: 15 % para residente en España con formulario W-8BEN bajo convenio EE.UU.-España (IRS/AEAT, 2026-12-30).
 
 ## 5. Mineras y petróleo
-No aplica. BWX Technologies es una empresa industrial del sector aeroespacial y de defensa especializada en componentes nucleares avanzados, no una compañía extractiva de minería o petróleo (yfinance, 2026-12-31).
+No aplica. BWX Technologies es una empresa industrial del sector aeroespacial y de defensa especializada en componentes nucleares, no una minera ni petrolera (yfinance, 2026-12-30).
 
 ## 6. Pre-beneficios (Oklo, NNE y similares)
-No aplica. La empresa genera beneficios netos positivos recurrentes y cuenta con ingresos consolidados superiores a los 3.000 millones de dólares anuales (yfinance, 2026-12-31).
+No aplica. La empresa genera beneficios positivos e ingresos significativos consolidados, con 3,20 B USD de ingresos y 328,9 M USD de beneficio neto en 2025 (yfinance, 2026-12-30).
 
 ## 7. Riesgos
-- País sede: Estados Unidos, bajo marco regulatorio estrictamente vigilado por la NRC (yfinance, 2026-12-31).
-- Concentración de clientes: Alta dependencia de contratos gubernamentales y de defensa de EE.UU. (N/D desglose exacto sin informe anual, 2026-12-31).
-- Litigios y divisa: Sin litigios relevantes en el paquete; exposición principal al USD (yfinance, 2026-12-31).
-- Ventas de directivos: Se registran ventas significativas del CEO en 2026 (10.000 acciones por 1,7 M USD en agosto y 2,0 M USD en mayo a precios de ~171-207 USD), además de transacciones menores de otros ejecutivos (SEC EDGAR, 2026-12-31).
+- País y Estado: Sede en EE.UU.; alta dependencia de contratos de defensa y gubernamentales de EE.UU. (yfinance, 2026-12-30).
+- Litigios y regulación: Regulación nuclear estricta en EE.UU.; N/D sobre litigios abiertos específicos sin revisar filings completos (yfinance, 2026-12-30).
+- Ventas de directivos: Se detectaron ventas del CEO (10.000 acciones por 1,7 M USD el 2026-08-12 y 10.000 acciones por 2,0 M USD el 2026-05-12) (SEC EDGAR, 2026-12-30).
 
 ## 8. Técnico (solo momento de entrada)
-- Precio último cierre: 139,17 USD (yfinance, 2026-12-29).
-- Media de 200 sesiones (SMA200): 168,82 USD; distancia del -17,6 %, con tendencia catalogada como bajista (calculado, 2026-12-29).
-- RSI semanal: 46,6; RSI diario: 61,3 (calculado, 2026-12-29).
-- Soportes clave identificados en 123,00 USD y el mínimo de 52 semanas en 108,17 USD (calculado, 2026-12-29).
+- SMA200: 168,49 USD; precio actual a -18,7 %, indicando tendencia bajista (yfinance, 2026-12-30).
+- SMA50: 127,56 USD; precio actual a +7,3 % (yfinance, 2026-12-30).
+- RSI semanal: 45,5; RSI diario: 57,4 (yfinance, 2026-12-30).
+- Soportes clave: 123,00 / 108,17 USD (mínimo de 52 semanas en 108,17 USD) (yfinance, 2026-12-30).
 
 ## 9. Mi cartera
-- Peso actual en cartera: 3,56 %, cumpliendo con el límite máximo individual del 8,0 % (cartera.json, 2026-12-31).
-- Solapamiento temático: El tema 'Nuclear / SMR / uranio' acumula un 10,80 % entre 5 posiciones (Oklo 3.8 %, BWXT 3.56 %, Kazatomprom 2.17 %, Nano Nuclear 1.04 %, Energy Fuels 0.23 %) (cartera.json, 2026-12-31).
-- Límite especulativo: Las posiciones especulativas suman un 13,38 %, superando ligeramente el límite conjunto recomendado del 12,0 % (cartera.json, 2026-12-31).
+- Peso actual en cartera: 3,56 %, por debajo del límite máximo del 6,0 % (cartera.json, 2026-12-30).
+- Solapamiento temático: El tema 'Nuclear / SMR / uranio' acumula un 10,80 % entre 5 posiciones (Oklo 3,8 %, BWX Technologies 3.56 %, Kazatomprom 2.17 %, Nano Nuclear 1.04 %, Energy Fuels 0.23 %) (cartera.json, 2026-12-30).
+- Bucket especulativo: Las posiciones especulativas suman un 13,38 %, superando el límite conjunto del 12,0 % (cartera.json, 2026-12-30).
 
 ## 10. Noticias
-- Anuncio de autorización de recompras de acciones por hasta 375 millones de dólares y casi cuadruplicación de la capacidad de producción de combustible TRISO en Virginia (TradingView / Energynews.pro, 2026-12-28).
-- Cobertura favorable de analistas destacando a BWXT frente a competidores del sector nuclear (The Motley Fool, 2026-12-27).
-- Cambio de tesis: Las noticias refuerzan el crecimiento en el segmento nuclear avanzado y la asignación de capital vía recompras, aunque el elevado múltiplo actual ya absorbe parte del optimismo (Google News RSS, 2026-12-28).
+- [2026-12-28] BWXT autoriza recompras de acciones por hasta 375 millones de USD y casi cuadruplica su capacidad de producción de combustible TRISO en Virginia (TradingView / Energynews.pro, 2026-12-30).
+- [2026-12-27] The Motley Fool destaca a BWXT como valor nuclear más sólido de cara a 2027 frente a competidores como NuScale (The Motley Fool, 2026-12-30).
+- Veredicto de tesis: Las noticias refuerzan el crecimiento operativo en combustible avanzado, aunque no invalidan la valoración exigente actual (Google News RSS, 2026-12-30).
 
 ## 11. Damodaran: P/S vs margen neto (3 líneas)
-1) P/S 12m 3,48x ÷ margen neto 12m 10,4 % = 33,47x de múltiplo implícito (yfinance, 2026-12-31).
-2) Mediana de los 5 comparables del sector: 25,13x (rango 17,37x–33,51x) (yfinance, 2026-12-31).
-3) Veredicto obligatorio: CARA (yfinance, 2026-12-31).
+- (1) P/S 12m 3,48x ÷ margen neto 12m 10,4 % = 33,47x de múltiplo implícito (yfinance, 2026-12-30).
+- (2) Mediana de los 5 comparables del sector: 25,13x (yfinance, 2026-12-30).
+- (3) Veredicto obligatorio: CARA (yfinance, 2026-12-30).
 
 ## 🐂 Tesis alcista del panel (para que el Red Team la tumbe)
-- Autorización de recompras de acciones por hasta 375 millones de dólares y expansión casi cuádruple de la capacidad de combustible TRISO en Virginia (TradingView, 2026-12-28).
-- Sólido crecimiento histórico de ingresos y FCF, pasando de 46,4 M USD en 2022 a 295,3 M USD en 2025 (yfinance, 2026-12-31).
-- Posicionamiento estratégico clave en el sector de defensa nuclear y componentes SMR con un balance solvente (current ratio de 2,32x) (yfinance, 2026-12-31).
+- Crecimiento constante de ingresos y FCF: ingresos de 3,20 B USD y FCF de 295,3 M USD en 2025 (yfinance, 2026-12-30).
+- Posicionamiento estratégico en combustible nuclear avanzado TRISO, cuadruplicando capacidad en Virginia (Energynews.pro, 2026-12-23).
+- Autorización reciente de recompras de acciones por hasta 375 millones de USD (TradingView, 2026-12-28).
+- Sólido balance con liquidez (current ratio) de 2,32x y cobertura de intereses de 10,01x (yfinance, 2026-12-30).
 
 ## ❓ Datos que faltan
-- Desglose exacto de ingresos por segmento de negocio y país de origen.
-- Calendario detallado de vencimientos de la deuda a largo plazo en las notas del informe anual.
-- Porcentaje de concentración de clientes gubernamentales y militares.
-- Detalle completo de costes y márgenes específicos por línea de producto nuclear.
+- Desglose exacto de ingresos por segmento de negocio y por país (requiere informe anual SEC EDGAR).
+- Calendario detallado de vencimientos de la deuda (requiere notas de pasivos en SEC EDGAR).
+- Detalle de litigios abiertos y pasivos contingentes (requiere SEC EDGAR).
+- Valor liquidativo (NAV) por proyecto al tratarse de valoración de activos industriales específicos (N/D en fuentes estándar).
 
 ---
 *Análisis automatizado con datos públicos gratuitos y un modelo de IA. Puede contener errores u omisiones. No es asesoramiento financiero personalizado.*
@@ -105,7 +102,7 @@ No aplica. La empresa genera beneficios netos positivos recurrentes y cuenta con
 <summary><b>Paquete de datos completo (fuentes y fechas)</b></summary>
 
 # PAQUETE DE DATOS · BWX Technologies (BWXT)
-Generado: 2026-12-31 02:29 UTC · Precio de cierre: 2026-12-29 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2026-12-31 03:10 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -118,7 +115,7 @@ Generado: 2026-12-31 02:29 UTC · Precio de cierre: 2026-12-29 · Fuente mercado
 | Empleados | 10.400 | yfinance |
 | Peso en tu cartera | 3.56 % | cartera.json |
 | Bucket / especulativa | Energía / no | cartera.json |
-| Límites de tu regla 9 | máx. 8 % por valor · especulativas máx. 12 % en conjunto | reglas |
+| Límites de tu regla 9 | máx. 6.0 % por valor · especulativas máx. 12 % en conjunto | reglas |
 | Tu exposición total a este tema | tema 'Nuclear / SMR / uranio': 10.80 % entre 5 posiciones | cartera.json |
 | Otras posiciones solapadas | Oklo 3.8 %, Kazatomprom 2.17 %, Nano Nuclear 1.04 %, Energy Fuels 0.23 % | cartera.json |
 | Tipo de activo | accion | - |
@@ -126,22 +123,22 @@ Generado: 2026-12-31 02:29 UTC · Precio de cierre: 2026-12-29 · Fuente mercado
 ## 1. Precio y técnico (regla 8)
 | Métrica | Valor | Fuente / nota |
 |---|---|---|
-| Precio último cierre | 139,17 | yfinance (2026-12-29) |
-| Media 200 sesiones (SMA200) | 168,82 | calculado sobre cierres diarios 5a |
-| Distancia a SMA200 | -17,6 % | calculado |
-| Media 50 sesiones (SMA50) | 127,53 | calculado |
-| Distancia a SMA50 | +9,1 % | calculado |
+| Precio último cierre | 136,92 | yfinance (2026-12-30) |
+| Media 200 sesiones (SMA200) | 168,49 | calculado sobre cierres diarios 5a |
+| Distancia a SMA200 | -18,7 % | calculado |
+| Media 50 sesiones (SMA50) | 127,56 | calculado |
+| Distancia a SMA50 | +7,3 % | calculado |
 | Tendencia (precio vs SMA200 y pendiente) | bajista | calculado |
 | Máximo 52 semanas | 240,56 | calculado |
-| Distancia al máximo 52s | -42,1 % | calculado |
+| Distancia al máximo 52s | -43,1 % | calculado |
 | Mínimo 52 semanas | 108,17 | calculado |
-| Distancia al mínimo 52s | +28,7 % | calculado |
-| Posición en el rango 52s (0=mín, 1=máx) | 0,23 | calculado |
-| RSI(14) diario | 61,3 | calculado (Wilder) |
-| RSI(14) semanal | 46,6 | calculado (Wilder) |
-| RSI(14) mensual | 47,1 | calculado |
+| Distancia al mínimo 52s | +26,6 % | calculado |
+| Posición en el rango 52s (0=mín, 1=máx) | 0,22 | calculado |
+| RSI(14) diario | 57,4 | calculado (Wilder) |
+| RSI(14) semanal | 45,5 | calculado (Wilder) |
+| RSI(14) mensual | 46,4 | calculado |
 | Soportes (mínimos 20/60/120/252 sesiones) | 123,00 / 108,17 / 108,17 / 108,17 | calculado |
-| Rentabilidad 1 mes / 6 meses / 1 año | +19,4 % / -28,2 % / -20,3 % | calculado |
+| Rentabilidad 1 mes / 6 meses / 1 año | +14,2 % / -28,1 % / -21,5 % | calculado |
 | Volatilidad anualizada (1a) | 46,7 % | calculado |
 | Volumen medio 60 sesiones | 1,2 M | yfinance |
 

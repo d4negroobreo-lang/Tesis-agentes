@@ -1,9 +1,23 @@
 [
  {
   "ticker": "NEM",
-  "titular": "Una mina de Newmont dejó de producir en Santa Cruz: qué se sabe sobre Eureka - Diario Nuevo Día",
+  "titular": "Una mina de Newmont dejó de producir en Santa Cruz: qué se sabe sobre Eureka",
   "fecha": "2026-12-29",
   "gravedad": "alta",
-  "por_que": "Interrupción de producción en activo minero (Diario Nuevo Día, 2026-12-29)."
+  "por_que": "Cese de producción en un activo minero con impacto directo en ingresos operativos (Diario Nuevo Día, 2026-12-29)."
+ },
+ {
+  "ticker": "REP.MC",
+  "titular": "Repsol wants to sell a quarter of its fossil fuel projects",
+  "fecha": "2026-12-28",
+  "gravedad": "media",
+  "por_que": "Desinversión masiva del 25% en proyectos de combustibles fósiles que altera el perfil de activos (Energynews.pro, 2026-12-28)."
+ },
+ {
+  "ticker": "BWXT",
+  "titular": "Resumen semanal: BWXT autoriza recompras de acciones por hasta $375 millones y casi cuadruplica su capacidad de producción de TRISO",
+  "fecha": "2026-12-28",
+  "gravedad": "media",
+  "por_que": "Anuncio simultáneo de recompra significativa de acciones y expansión masiva de capacidad (TradingView, 2026-12-28)."
  }
 ]

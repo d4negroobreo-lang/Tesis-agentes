@@ -1,39 +1,39 @@
 {
  "red_team": [
   {
-   "ataque": "Colapso total del Flujo de Caja Libre (FCF) debido a un capex desbocado para la IA.",
-   "evidencia": "El FCF pasó de +11,81 B en 2024 a -23,69 B en 2026 debido a un capex masivo de 55,66 B (yfinance, cierre 2026-12-30)."
+   "ataque": "Destrucción masiva de caja libre (FCF) por capex desbocado",
+   "evidencia": "El FCF pasó de 11,81 B en 2024 a -23,69 B en 2026 debido a un capex disparado hasta 55,66 B (yfinance, 2026-12-31)"
   },
   {
-   "ataque": "Aumento alarmante de la deuda neta y apalancamiento elevado.",
-   "evidencia": "La deuda total se disparó hasta 156,19 B en 2026 (fueron 90,48 B en 2023), situando la deuda neta/EBITDA en 3,83x (yfinance, cierre 2026-12-30)."
+   "ataque": "Explosión de la deuda neta y apalancamiento elevado",
+   "evidencia": "La deuda neta aumentó desde 82,67 B en 2024 hasta 124,90 B en 2026, con una ratio Deuda Neta/EBITDA de 3,83x (yfinance, 2026-12-31)"
   },
   {
-   "ataque": "Insiders vendiendo masivamente en máximos/corrección y advertencias externas severas.",
-   "evidencia": "Ventas de directivos registradas entre octubre y diciembre de 2026, incluyendo al CEO y officers (SEC EDGAR / Yahoo Finance, 2026-12-30). Comentarios de Michael Burry tildando decisiones de 'catastrophically stupid' mientras el stock cae un 39% en el año (Google News RSS / Yahoo Finance, 2026-12-29)."
+   "ataque": "Violación flagrante de reglas de riesgo de cartera",
+   "evidencia": "El peso actual de ORCL en cartera es 5,06 % (superando el límite del 4,0 %), y el tema Eléctricas + IA alcanza el 14,50 % frente al 12,0 % de especulativas (cartera.json, 2026-12-31)"
   },
   {
-   "ataque": "Degradación del margen bruto a pesar del crecimiento de ingresos.",
-   "evidencia": "El margen bruto ha decrecido progresivamente desde el 72,8% en 2023 hasta el 65,8% en 2026 (yfinance, cierre 2026-12-30)."
+   "ataque": "Deterioro severo del margen bruto y ventas de insiders",
+   "evidencia": "El margen bruto cayó del 72,8 % en 2023 al 65,8 % en 2026, y se registran múltiples ventas de acciones por parte de CEO y directivos entre octubre y diciembre de 2026 (yfinance / SEC EDGAR, 2026-12-31)"
   },
   {
-   "ataque": "Incumplimiento de las reglas internas de cartera en activos especulativos y concentración temática.",
-   "evidencia": "El conjunto de posiciones especulativas alcanza el 13.38 %, superando el límite conjunto del 12.0 % fijado por las reglas. Solapamiento elevado en el tema 'Eléctricas + IA (USA)' con 14.50 % (cartera.json, 2026-12-30)."
+   "ataque": "Tendencia técnica bajista profunda y fuerte volatilidad",
+   "evidencia": "La acción cotiza a 113,42 USD, un -22,7 % por debajo de su SMA200 (146,72) y con una volatilidad anualizada del 61,8 % (yfinance, 2026-12-30)"
   }
  ],
- "veredicto_tras_ataque": "herida",
- "sentencia": "DESCARTRAR",
+ "veredicto_tras_ataque": "muerta",
+ "sentencia": "DESCARTAR",
  "precio_entrada": {
   "rango": "no entrar",
-  "metodo": "Se descarta la tesis debido al incumplimiento de reglas de cartera (exceso de límite especulativo/temático), FCF profundamente negativo y explosión de deuda.",
+  "metodo": "La tesis queda completamente invalidada por la quema masiva de caja y el incumplimiento de los límites de riesgo de la cartera.",
   "margen_seguridad": "N/D"
  },
  "tres_argumentos_en_contra": [
-  "1) El flujo de caja libre es catastróficamente negativo (-23,69 B en 2026) a causa de un capex de 55,66 B (yfinance, cierre 2026-12-30).",
-  "2) El endeudamiento se ha disparado hasta 156,19 B de deuda total, manteniendo la ratio de deuda neta sobre EBITDA en un nivel de riesgo de 3,83x (yfinance, cierre 2026-12-30).",
-  "3) El bucket especulativo conjunto de la cartera ya alcanza el 13.38 %, superando el límite máximo permitido del 12.0% (cartera.json, 2026-12-30)."
+  "1) El flujo de caja libre es profundamente negativo (-23,69 B en 2026) impulsado por un capex descontrolado de 55,66 B (yfinance, 2026-12-31).",
+  "2) La deuda neta se ha disparado hasta los 124,90 B, situando la cobertura de intereses en unos ajustados 5,25x (yfinance, 2026-12-31).",
+  "3) La posición actual en cartera (5,06 %) y la exposición al tema IA (14,50 %) infringen directamente las reglas de gestión de riesgo del inversor (cartera.json, 2026-12-31)."
  ],
- "hecho_que_invalida_la_tesis": "Si el FCF anual consolidado no revierte a terreno positivo por encima de los 5 B en el ejercicio posterior o la deuda neta supera las 4,5x EBITDA.",
- "que_cambiaria_el_veredicto": "Una estabilización drástica del capex con demostración de retorno real sobre la infraestructura de IA, la reducción efectiva de la deuda neta por debajo de 3x EBITDA y la adecuación de la cartera a los límites máximos especulativos.",
- "confianza": "alta"
+ "hecho_que_invalida_la_tesis": "Si el FCF anual no recupera terreno positivo (> 0 B) y el capex supera los 40 B en el próximo ejercicio fiscal.",
+ "que_cambiaria_el_veredicto": "Una reestructuración drástica del plan de inversiones (capex) que normalice el flujo de caja libre a terreno positivo y una reducción de la deuda neta por debajo de 3,0x EBITDA. Confianza: baja.",
+ "confianza": "baja"
 }

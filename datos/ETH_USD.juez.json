@@ -1,35 +1,35 @@
 {
  "red_team": [
   {
-   "ataque": "Inexistencia total de estados financieros tradicionales, métricas de valoración (PER, EV/EBITDA, P/FCF) y ausencia de comparables válidos que permitan evaluar el valor fundamental del activo.",
+   "ataque": "Inexistencia total de estados financieros tradicionales, métricas de valoración como PER o EV/EBITDA, y ausencia de comparables asignadas.",
    "evidencia": "N/D (yfinance, 2026-12-31)"
   },
   {
-   "ataque": "Tendencia técnica netamente bajista, con el precio cotizando un -19,3% por debajo de su media móvil de 200 sesiones (SMA200 en 2.033,39 USD frente a un cierre de 1.641,58 USD).",
-   "evidencia": "SMA200: 2.033,39 USD, Cierre: 1.641,58 USD, Distancia: -19,3% (calculado, 2026-12-31)"
+   "ataque": "Incumplimiento de las reglas de cartera: el conjunto de posiciones especulativas alcanza el 13.38 %, superando el límite máximo conjunto del 12.0 %.",
+   "evidencia": "13.38 % (reglas, 2026-12-31)"
   },
   {
-   "ataque": "Riesgos operativos y de seguridad en protocolos del ecosistema DeFi, evidenciados por la retirada masiva de 400 millones de dólares en ether por parte de Lido tras alertas de seguridad.",
-   "evidencia": "Lido retira de Launchnodes 400 millones de dólares en ether tras alerta de seguridad (CoinDesk, 2026-12-28)"
+   "ataque": "Tendencia técnica bajista con el precio un -19.4 % por debajo de la media de 200 sesiones y una caída a 52 semanas del -41.6 %.",
+   "evidencia": "-19,4 % y -41,6 % (calculado, 2026-12-31)"
   },
   {
-   "ataque": "Incertidumbre regulatoria creciente y advertencias institucionales que pesan sobre la adopción a largo plazo del criptoactivo.",
-   "evidencia": "Sujeto a crecientes normativas y advertencias institucionales (BeInCrypto, 2026-12-29)"
+   "ataque": "Vulnerabilidades operativas y de seguridad en protocolos de staking (como la retirada de 400 millones de USD por Lido tras alerta) y riesgos regulatorios globales.",
+   "evidencia": "CoinDesk, 2026-12-28 y TradingView, 2026-12-30"
   }
  ],
  "veredicto_tras_ataque": "herida",
  "sentencia": "ESPERAR",
  "precio_entrada": {
   "rango": "1.245,52 - 1.303,34 USD",
-  "metodo": "Soportes clave identificados en los mínimos de 60/120/252 sesiones y coincidencia con el mínimo de 52 semanas.",
-  "margen_seguridad": "Entrada cercana a los mínimos anuales para mitigar la tendencia bajista actual y la falta de valoración fundamental."
+  "metodo": "Soportes clave basados en mínimos de 20/60/120/252 sesiones.",
+  "margen_seguridad": "Rebote sobre el soporte mínimo de 52 semanas (1.245,52 USD, calculado 2026-12-31)"
  },
  "tres_argumentos_en_contra": [
-  "1) Ausencia total de métricas financieras tradicionales y de valoración (PER, EV/EBITDA, ROIC) que impiden calcular un margen de seguridad fundamental (yfinance, 2026-12-31).",
-  "2) Estructura de precio bajista al encontrarse un -19,3% por debajo de su media móvil de 200 sesiones (SMA200: 2.033,39 USD; Cierre: 1.641,58 USD) (calculado, 2026-12-31).",
-  "3) Vulnerabilidades sistémicas en la infraestructura DeFi, demostradas por la retirada de 400 millones de dólares en ether por Lido tras alertas de seguridad (CoinDesk, 2026-12-28)."
+  "1) El conjunto de posiciones especulativas en cartera (13.38 %) supera el límite máximo permitido del 12.0% (reglas, 2026-12-31).",
+  "2) La tendencia técnica es claramente bajista, situándose un -19.4 % por debajo de la SMA200 y a -41.6 % de los máximos de 52 semanas (calculado, 2026-12-31).",
+  "3) Ausencia total de estados financieros auditados, múltiplos de valoración tradicionales y comparables en fuentes estándar (yfinance, 2026-12-31)."
  ],
- "hecho_que_invalida_la_tesis": "Si el precio de cierre perfora de forma consistente el soporte clave de 1.245,52 USD (mínimo de 52 semanas), invalidando la tesis de rebote técnico.",
- "que_cambiaria_el_veredicto": "Una estabilización de la tendencia alcista por encima de la SMA200 (2.033,39 USD) acompañada de una clarificación regulatoria favorable que reduzca el riesgo operativo sistémico.",
+ "hecho_que_invalida_la_tesis": "Si el porcentaje conjunto de posiciones especulativas en cartera se mantiene por encima del límite del 12.0 % (reglas, 2026-12-31).",
+ "que_cambiaria_el_veredicto": "Una mejora en la estructura técnica superando la SMA200 (2.033,38 USD, calculado 2026-12-31) y una reducción de la exposición especulativa global de la cartera por debajo del 12.0%. Confianza: baja debido a la falta de métricas financieras tradicionales y al incumplimiento de reglas de cartera.",
  "confianza": "baja"
 }

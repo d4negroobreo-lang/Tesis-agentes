@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · Freeport-McMoRan (FCX)
-Generado: 2026-12-31 02:26 UTC · Precio de cierre: 2026-12-29 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2026-12-31 03:07 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -12,7 +12,7 @@ Generado: 2026-12-31 02:26 UTC · Precio de cierre: 2026-12-29 · Fuente mercado
 | Empleados | 29.000 | yfinance |
 | Peso en tu cartera | 8.71 % | cartera.json |
 | Bucket / especulativa | Mineras / no | cartera.json |
-| Límites de tu regla 9 | máx. 8 % por valor · especulativas máx. 12 % en conjunto | reglas |
+| Límites de tu regla 9 | máx. 6.0 % por valor · especulativas máx. 12 % en conjunto | reglas |
 | Tu exposición total a este tema | tema 'Cobre': 15.11 % entre 3 posiciones | cartera.json |
 | Otras posiciones solapadas | Rio Tinto 3.29 %, Ivanhoe Mines 3.11 % | cartera.json |
 | Tipo de activo | accion | - |
@@ -20,23 +20,23 @@ Generado: 2026-12-31 02:26 UTC · Precio de cierre: 2026-12-29 · Fuente mercado
 ## 1. Precio y técnico (regla 8)
 | Métrica | Valor | Fuente / nota |
 |---|---|---|
-| Precio último cierre | 50,77 | yfinance (2026-12-29) |
-| Media 200 sesiones (SMA200) | 63,20 | calculado sobre cierres diarios 5a |
-| Distancia a SMA200 | -19,7 % | calculado |
-| Media 50 sesiones (SMA50) | 56,11 | calculado |
-| Distancia a SMA50 | -9,5 % | calculado |
+| Precio último cierre | 50,03 | yfinance (2026-12-30) |
+| Media 200 sesiones (SMA200) | 63,17 | calculado sobre cierres diarios 5a |
+| Distancia a SMA200 | -20,8 % | calculado |
+| Media 50 sesiones (SMA50) | 55,72 | calculado |
+| Distancia a SMA50 | -10,2 % | calculado |
 | Tendencia (precio vs SMA200 y pendiente) | bajista | calculado |
 | Máximo 52 semanas | 80,07 | calculado |
-| Distancia al máximo 52s | -36,6 % | calculado |
+| Distancia al máximo 52s | -37,5 % | calculado |
 | Mínimo 52 semanas | 45,39 | calculado |
-| Distancia al mínimo 52s | +11,9 % | calculado |
-| Posición en el rango 52s (0=mín, 1=máx) | 0,16 | calculado |
-| RSI(14) diario | 44,0 | calculado (Wilder) |
-| RSI(14) semanal | 38,4 | calculado (Wilder) |
-| RSI(14) mensual | 47,8 | calculado |
+| Distancia al mínimo 52s | +10,2 % | calculado |
+| Posición en el rango 52s (0=mín, 1=máx) | 0,13 | calculado |
+| RSI(14) diario | 41,8 | calculado (Wilder) |
+| RSI(14) semanal | 37,7 | calculado (Wilder) |
+| RSI(14) mensual | 47,3 | calculado |
 | Soportes (mínimos 20/60/120/252 sesiones) | 47,10 / 45,39 / 45,39 / 45,39 | calculado |
-| Rentabilidad 1 mes / 6 meses / 1 año | 0,0 % / -18,9 % / -3,4 % | calculado |
-| Volatilidad anualizada (1a) | 50,9 % | calculado |
+| Rentabilidad 1 mes / 6 meses / 1 año | -1,3 % / -17,0 % / -1,9 % | calculado |
+| Volatilidad anualizada (1a) | 50,8 % | calculado |
 | Volumen medio 60 sesiones | 13,3 M | yfinance |
 
 ## 2. Valoración (regla 2)
@@ -110,9 +110,9 @@ No aplica o no se detecta: la empresa tiene beneficio positivo o ingresos signif
 ## 6. Comparables (3 competidoras) — regla: comparar con 3 competidoras
 | Empresa | Mcap | PER | PER fwd | EV/EBITDA | P/B | Margen op. | Margen neto | Div. yield |
 |---|---|---|---|---|---|---|---|---|
-| Southern Copper Corporation (SCCO) | 119,12 B | 18,59x | 19,02x | 10,91x | 9,08x | 58,6 % | 37,2 % | 3,7 % |
-| BHP Group Limited (BHP) | 188,55 B | 19,22x | 15,41x | 6,81x | 3,70x | 42,1 % | 16,7 % | 5,2 % |
-| VALE S.A. (VALE) | 40,30 B | 59,19x | 5,82x | 1,84x | 1,04x | 24,4 % | 1,0 % | 8,8 % |
+| Southern Copper Corporation (SCCO) | 119,12 B | 18,59x | 18,50x | 10,91x | 9,08x | 58,6 % | 37,2 % | 3,7 % |
+| BHP Group Limited (BHP) | 188,55 B | 19,12x | 15,41x | 6,81x | 3,70x | 42,1 % | 16,7 % | 5,2 % |
+| VALE S.A. (VALE) | 40,30 B | 59,19x | 5,31x | 1,84x | 1,04x | 24,4 % | 1,0 % | 8,8 % |
 | Teck Resources Ltd (TECK) | 23,72 B | 8,66x | 12,56x | 3,65x | 1,14x | 37,1 % | 25,2 % | 72,0 % |
 | ANTOFAGASTA PLC ORD 5P (ANTO.L) | 28,61 B | 23,22x | 20,54x | 6,80x | 3,56x | 42,6 % | 17,8 % | 2,0 % |
 | **Freeport-McMoRan (FCX)** | 71,79 B | 21,02x | 12,31x | 9,08x | 3,42x | 25,1 % | 8,5 % | 1,5 % |
@@ -137,9 +137,9 @@ Fuente: Yahoo Finance vía yfinance (P/S trailing 12m y margen neto TTM), misma 
 - [2026-12-30] Freeport-McMoRan Inc. (FCX) stock price, news, quote and history - Yahoo Finance UK — Yahoo Finance UK
 - [2026-12-29] Freeport-McMoRan Inc. stock outperforms competitors despite losses on the day - MarketWatch — MarketWatch
 - [2026-12-28] Freeport Stock Is 36% Off Its High With a 15% Copper Tariff Hanging Over New Year’s - 24/7 Wall St. — 24/7 Wall St.
-- [2026-12-27] Freeport-McMoRan (NYSE:FCX) - Stock Analysis - Simply Wall St — Simply Wall St
 - [2026-12-26] Las acciones de Freeport McMoRan (FCX) parecen tener un precio razonable tras su subida del 31 % en los últimos cinco años - Simply Wall St — Simply Wall St
 - [2026-12-26] Minera El Abra reconoce a trabajadores por sus 30 años de trayectoria en la compañía - enlalinea.cl — enlalinea.cl
+- [2026-12-25] Freeport McMoRan (FCX) Stock Fair Value Edges Lower As Analysts Trim Multiples - Yahoo Finance — Yahoo Finance
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)
 - 2026-11-27 · Stock Gift at price 0.00 per share. · 2,3 k acc · 0,00 $ · Chairman of the Board

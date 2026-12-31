@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · Indra (IDA.DE)
-Generado: 2026-12-31 02:32 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2026-12-31 03:11 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -12,7 +12,7 @@ Generado: 2026-12-31 02:32 UTC · Precio de cierre: 2026-12-30 · Fuente mercado
 | Empleados | 58.975 | yfinance |
 | Peso en tu cartera | 2.58 % | cartera.json |
 | Bucket / especulativa | Energía / no | cartera.json |
-| Límites de tu regla 9 | máx. 8 % por valor · especulativas máx. 12 % en conjunto | reglas |
+| Límites de tu regla 9 | máx. 6.0 % por valor · especulativas máx. 12 % en conjunto | reglas |
 | Tu exposición total a este tema | tema 'Defensa / España': 2.58 % entre 1 posiciones | cartera.json |
 | Otras posiciones solapadas | ninguno dentro de su tema | cartera.json |
 | Tipo de activo | accion | - |
@@ -90,7 +90,7 @@ No aplica o no se detecta: la empresa tiene beneficio positivo o ingresos signif
 | THALES (HO.PA) | 59,22 B | 39,68x | 23,31x | 19,47x | 7,39x | 10,4 % | 6,6 % | 1,4 % |
 | SAAB AB ser. B (SAAB-B.ST) | 415,23 B | 55,38x | 77,42x | 35,60x | 7,99x | 10,2 % | 8,1 % | 31,0 % |
 | LEONARDO (LDO.MI) | 36,03 B | 28,66x | 21,43x | 14,88x | 3,62x | 10,2 % | 5,9 % | 100,0 % |
-| RHEINMETALL AG               (RHM.DE) | 40,27 B | 30,37x | 18,66x | 17,56x | 7,54x | 16,9 % | 7,0 % | 1,4 % |
+| RHEINMETALL AG               (RHM.DE) | 40,27 B | 30,37x | 18,66x | 17,56x | 7,54x | 16,9 % | 7,0 % | 1,3 % |
 | Lockheed Martin Corporation (LMT) | 146,53 B | 22,53x | 19,04x | 16,34x | 14,50x | 10,8 % | 8,2 % | 2,3 % |
 | **Indra (IDA.DE)** | N/D | N/D | N/D | 14,53x | 6,09x | N/D | N/D | 0,3 % |
 Fuente: Yahoo Finance vía yfinance, misma fecha de descarga. N/D = sin dato.
@@ -110,10 +110,10 @@ Fuente: Yahoo Finance vía yfinance (P/S trailing 12m y margen neto TTM), misma 
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
 - [2026-12-30] Indra y los Escribano invocan el secreto empresarial ante el Supremo para proteger sus correos con el Gobierno de Sánchez - Vozpopuli — Vozpopuli
 - [2026-12-30] Indra stock: Indra and CSIC deepen research partnership - AD HOC NEWS — AD HOC NEWS
-- [2026-12-29] Indra Sistemas, S.A. Class A (GEM) Financial Statements – EURONEXT:1IDR - TradingView — TradingView
 - [2026-12-29] Indra stock: IndraMind acquires Graphext technology assets - AD HOC NEWS — AD HOC NEWS
 - [2026-12-28] Indra, through IndraMind, agrees to acquire Graphext's technology assets - www.marketscreener.com — www.marketscreener.com
 - [2026-12-28] Indra stock: ENAIRE publishes EUR 2.06 million radar award - AD HOC NEWS — AD HOC NEWS
+- [2026-12-24] Análisis de las últimas noticias de Indra - Bankinter — Bankinter
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)
 N/D (sin transacciones recientes de directivos en Yahoo Finance)

@@ -1,43 +1,39 @@
 {
  "red_team": [
   {
-   "ataque": "Valoración exigente frente al sector según Damodaran",
-   "evidencia": "El múltiplo implícito P/S dividido por margen neto es de 11,78x, un +67% por encima de la mediana de las 5 comparables del sector (7,04x) (yfinance, 2026-12-29)."
+   "ataque": "Sobrevaloración sectorial por método Damodaran (P/S dividido por margen neto)",
+   "evidencia": "El múltiplo implícito de Newmont es 11,78x frente a la mediana de 5 comparables de 7,04x (+67%), lo que indica que cotiza cara frente al sector (yfinance, 2026-12-30)."
   },
   {
-   "ataque": "Historial crónico de recortes de dividendo",
-   "evidencia": "Múltiples recortes detectados en el histórico, incluyendo reducciones de 2,20 a 1,60 en 2023 y de 1,60 a 1,00 en 2024 (yfinance, 2026-12-29)."
+   "ataque": "Incumplimiento directo de los límites de riesgo de la cartera",
+   "evidencia": "El peso actual en cartera es 6,17%, superando el límite máximo establecido de la regla 9 (máx. 6,0%), y la exposición acumulada al tema 'Oro y plata' alcanza el 13,07% (cartera.json, 2026-12-30)."
   },
   {
-   "ataque": "Dilución masiva previa de acciones",
-   "evidencia": "Incremento de acciones del 36,5% en el ejercicio 2024, pasando a 1.148 millones de títulos (yfinance, 2026-12-29)."
+   "ataque": "Problemas operativos y cese de producción en activos mineros",
+   "evidencia": "Cese temporal de producción en la mina Eureka en Santa Cruz, Argentina (Diario Nuevo Día, 2026-12-29)."
   },
   {
-   "ataque": "Ventas recientes de acciones por parte de la directiva",
-   "evidencia": "Transacciones de venta ejecutadas por el CEO y oficiales en diciembre y noviembre de 2026 a precios entre 106,74$ y 108,04$ (SEC EDGAR, 2026-12-01)."
+   "ataque": "Ventas intensivas de acciones por parte de la cúpula directiva",
+   "evidencia": "Múltiples ventas recientes del CEO y otros oficiales entre septiembre y diciembre de 2026 a precios entre 106,74 $ y 123,00 $ (filings SEC EDGAR, 2026-12-08)."
   },
   {
-   "ataque": "Incidencias operativas locales y cierre de minas",
-   "evidencia": "Noticias recientes de cese temporal de producción en la mina Eureka en Santa Cruz (Google News RSS, 2026-12-30)."
-  },
-  {
-   "ataque": "Concentración de riesgo temático en cartera",
-   "evidencia": "La exposición total al tema 'Oro y plata' alcanza el 13,07% repartida en 3 posiciones, superando la directriz conjunta de buckets especulativos o correlacionados (cartera.json, 2026-12-29)."
+   "ataque": "Historial errático de dividendos con recortes severos pasados",
+   "evidencia": "Múltiples recortes históricos del dividendo detectados (últimos en 2023 y 2024), rompiendo la estabilidad para rentistas (yfinance, 2026-12-30)."
   }
  ],
  "veredicto_tras_ataque": "herida",
- "sentencia": "ESPERAR",
+ "sentencia": "DESCARTAR",
  "precio_entrada": {
-  "rango": "88,33 - 93,66",
-  "metodo": "Soportes técnicos clave y mínimos de 52 semanas",
-  "margen_seguridad": "Descuento superior al 12% sobre el precio actual de cierre (106,37)"
+  "rango": "no entrar",
+  "metodo": "La empresa incumple el límite máximo de peso en cartera (6,17% vs 6,0% máx) y está sobrevalorada un +67% en su múltiplo implícito frente a la mediana sectorial.",
+  "margen_seguridad": "Insuficiente bajo las restricciones actuales de cartera."
  },
  "tres_argumentos_en_contra": [
-  "1) La empresa cotiza cara según el método Damodaran, con un múltiplo implícito de 11,78x frente a la mediana sectorial de 7,04x (yfinance, 2026-12-29).",
-  "2) El historial de dividendos muestra una falta absoluta de fiabilidad con recortes frecuentes en 2020, 2023 y 2024 (yfinance, 2026-12-29).",
-  "3) La directiva ha realizado ventas de títulos en los máximos locales recientes de finales de 2026 (SEC EDGAR, 2026-12-01)."
+  "1) El peso en cartera (6,17%) infringe abiertamente la regla 9 que limita cada valor al 6,0% máximo (cartera.json, 2026-12-30).",
+  "2) Según el análisis Damodaran de P/S ajustado por margen neto, Newmont cotiza un +67% más cara que la mediana de sus comparables (yfinance, 2026-12-30).",
+  "3) Insiders (CEO y oficiales) han realizado ventas netas continuas de acciones entre 106,74 $ y 123,00 $ en los últimos meses (filings SEC EDGAR, 2026-12-08)."
  ],
- "hecho_que_invalida_la_tesis": "Si el flujo de caja libre anual (FCF) cae por debajo de 3.000 millones de dólares en el ejercicio posterior debido a la inflación de costes AISC.",
- "que_cambiaria_el_veredicto": "Una corrección mayor del precio hacia la zona de soportes fuertes por debajo de 94$ combinada con una estabilización de los costes operativos y el cese de ventas de los directivos.",
- "confianza": "media"
+ "hecho_que_invalida_la_tesis": "Si la ratio de deuda neta sobre EBITDA vuelve a superar 1,5x o si se confirman nuevos cierres indefinidos en activos principales que reduzcan el FCF anual por debajo de 3.000 millones de USD.",
+ "que_cambiaria_el_veredicto": "Una corrección severa del precio de la acción que reduzca el EV/EBITDA por debajo de 5,0x, junto con una reducción voluntaria previa de la posición en cartera para cumplir estrictamente con el límite del 6,0%.",
+ "confianza": "alta"
 }

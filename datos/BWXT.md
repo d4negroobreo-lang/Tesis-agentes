@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · BWX Technologies (BWXT)
-Generado: 2026-12-31 02:29 UTC · Precio de cierre: 2026-12-29 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2026-12-31 03:10 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -12,7 +12,7 @@ Generado: 2026-12-31 02:29 UTC · Precio de cierre: 2026-12-29 · Fuente mercado
 | Empleados | 10.400 | yfinance |
 | Peso en tu cartera | 3.56 % | cartera.json |
 | Bucket / especulativa | Energía / no | cartera.json |
-| Límites de tu regla 9 | máx. 8 % por valor · especulativas máx. 12 % en conjunto | reglas |
+| Límites de tu regla 9 | máx. 6.0 % por valor · especulativas máx. 12 % en conjunto | reglas |
 | Tu exposición total a este tema | tema 'Nuclear / SMR / uranio': 10.80 % entre 5 posiciones | cartera.json |
 | Otras posiciones solapadas | Oklo 3.8 %, Kazatomprom 2.17 %, Nano Nuclear 1.04 %, Energy Fuels 0.23 % | cartera.json |
 | Tipo de activo | accion | - |
@@ -20,22 +20,22 @@ Generado: 2026-12-31 02:29 UTC · Precio de cierre: 2026-12-29 · Fuente mercado
 ## 1. Precio y técnico (regla 8)
 | Métrica | Valor | Fuente / nota |
 |---|---|---|
-| Precio último cierre | 139,17 | yfinance (2026-12-29) |
-| Media 200 sesiones (SMA200) | 168,82 | calculado sobre cierres diarios 5a |
-| Distancia a SMA200 | -17,6 % | calculado |
-| Media 50 sesiones (SMA50) | 127,53 | calculado |
-| Distancia a SMA50 | +9,1 % | calculado |
+| Precio último cierre | 136,92 | yfinance (2026-12-30) |
+| Media 200 sesiones (SMA200) | 168,49 | calculado sobre cierres diarios 5a |
+| Distancia a SMA200 | -18,7 % | calculado |
+| Media 50 sesiones (SMA50) | 127,56 | calculado |
+| Distancia a SMA50 | +7,3 % | calculado |
 | Tendencia (precio vs SMA200 y pendiente) | bajista | calculado |
 | Máximo 52 semanas | 240,56 | calculado |
-| Distancia al máximo 52s | -42,1 % | calculado |
+| Distancia al máximo 52s | -43,1 % | calculado |
 | Mínimo 52 semanas | 108,17 | calculado |
-| Distancia al mínimo 52s | +28,7 % | calculado |
-| Posición en el rango 52s (0=mín, 1=máx) | 0,23 | calculado |
-| RSI(14) diario | 61,3 | calculado (Wilder) |
-| RSI(14) semanal | 46,6 | calculado (Wilder) |
-| RSI(14) mensual | 47,1 | calculado |
+| Distancia al mínimo 52s | +26,6 % | calculado |
+| Posición en el rango 52s (0=mín, 1=máx) | 0,22 | calculado |
+| RSI(14) diario | 57,4 | calculado (Wilder) |
+| RSI(14) semanal | 45,5 | calculado (Wilder) |
+| RSI(14) mensual | 46,4 | calculado |
 | Soportes (mínimos 20/60/120/252 sesiones) | 123,00 / 108,17 / 108,17 / 108,17 | calculado |
-| Rentabilidad 1 mes / 6 meses / 1 año | +19,4 % / -28,2 % / -20,3 % | calculado |
+| Rentabilidad 1 mes / 6 meses / 1 año | +14,2 % / -28,1 % / -21,5 % | calculado |
 | Volatilidad anualizada (1a) | 46,7 % | calculado |
 | Volumen medio 60 sesiones | 1,2 M | yfinance |
 

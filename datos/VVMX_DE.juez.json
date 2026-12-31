@@ -1,35 +1,35 @@
 {
  "red_team": [
   {
-   "ataque": "Sobreexposición sectorial encubierta",
-   "evidencia": "El tema 'Tierras raras' ya acumula un 2,94 % en la cartera a través de 4 posiciones, incluyendo REMX con un 2,0 % (cartera.json, 2026-12-31)."
+   "ataque": "Solapamiento y concentración excesiva en la misma temática dentro de la cartera actual.",
+   "evidencia": "El tema 'Tierras raras' ya acumula un 2,94 % a través de 4 posiciones, incluyendo otro ETF mayor (REMX 2,0 %) y acciones individuales (cartera.json, 2026-12-31)."
   },
   {
-   "ataque": "Tendencia bajista estructural de fondo",
-   "evidencia": "El precio actual de 8,94 EUR se encuentra un -30,1 % por debajo de su media de 200 sesiones (SMA200 en 12,81 EUR) (calculado, 2026-12-29)."
+   "ataque": "Incertidumbre total sobre los costes internos (TER) y composición exacta de la cesta sin acceso directo al folleto oficial.",
+   "evidencia": "No se dispone del desglose exacto de participaciones ni de ratios fundamentales de valoración en el paquete de datos (yfinance, 2026-12-31)."
   },
   {
-   "ataque": "Falta absoluta de visibilidad fundamental",
-   "evidencia": "Métricas clave como PER, EV/EBITDA, ROIC y desglose de subyacentes están en N/D al tratarse de un ETF sectorial opaco en datos corporativos directos (yfinance, 2026-12-31)."
+   "ataque": "Tendencia técnica bajista prolongada con el precio un -30,1 % por debajo de la media móvil de 200 sesiones.",
+   "evidencia": "Precio de cierre 8,94 EUR frente a una SMA200 de 12,81 EUR (calculado sobre cierres diarios 5a, 2026-12-31)."
   },
   {
-   "ataque": "Alta volatilidad sin compensación en rentabilidad a corto",
-   "evidencia": "La volatilidad anualizada a 1 año es del 44,1 % con una caída del -28,1 % en el último año (calculado, 2026-12-29)."
+   "ataque": "Falta completa de historial de beneficios, PER, EV/EBITDA o métricas tradicionales al tratarse de un fondo cotizado.",
+   "evidencia": "Capitalización, EV, PER trailing y forward figuran como N/D (yfinance, 2026-12-31)."
   }
  ],
  "veredicto_tras_ataque": "herida",
  "sentencia": "ESPERAR",
  "precio_entrada": {
   "rango": "7,44 - 7,99 EUR",
-  "metodo": "Soportes clave identificados en mínimos de 52 semanas y sesiones recientes",
-  "margen_seguridad": "Probar rebote técnico sobre soporte histórico con un descuento adicional del 10-15% frente al precio actual"
+  "metodo": "Soporte técnico basado en los mínimos recientes de 52 semanas y soportes calculados.",
+  "margen_seguridad": "Compra en la zona de mínimos anuales para compensar la falta de visibilidad fundamental."
  },
  "tres_argumentos_en_contra": [
-  "1) Solapamiento y concentración excesiva en la temática de tierras raras (2,94 % total en cartera con REMX y otras) (cartera.json, 2026-12-31).",
-  "2) Tendencia de medio/largo plazo claramente bajista, cotizando un -30,1 % por debajo de su SMA200 (calculado, 2026-12-29).",
-  "3) Imposibilidad de auditar fundamentales o valoración por falta de datos financieros desagregados del ETF (yfinance, 2026-12-31)."
+  "1) Solapamiento innecesario del 2,94 % en la misma temática de tierras raras con el ETF REMX (cartera.json, 2026-12-31).",
+  "2) Tendencia bajista estructural con el precio un -30,1 % por debajo de la SMA200 de 12,81 EUR (calculado, 2026-12-31).",
+  "3) Ausencia total de datos fundamentales, valoración y desglose de costes (TER) en el paquete (yfinance, 2026-12-31)."
  ],
- "hecho_que_invalida_la_tesis": "Si el precio rompe a la baja el soporte crítico de 7,44 EUR marcados en las últimas 52 semanas (calculado, 2026-12-29).",
- "que_cambiaria_el_veredicto": "Una ruptura consistente de la SMA200 (12,81 EUR) acompañada de una reducción de la exposición previa en el tema de tierras raras en cartera.",
+ "hecho_que_invalida_la_tesis": "Si el fondo rompe a la baja el soporte crítico de 7,44 EUR marcados en el mínimo de 52 semanas (calculado, 2026-12-31).",
+ "que_cambiaria_el_veredicto": "Disponer del folleto completo con el TER bajo, un desglose de participaciones de alta calidad y una ruptura alcista confirmada de la SMA200.",
  "confianza": "baja"
 }

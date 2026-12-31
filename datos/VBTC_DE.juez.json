@@ -1,35 +1,35 @@
 {
  "red_team": [
   {
-   "ataque": "Falta absoluta de transparencia fundamental en los estados contables del emisor del ETC.",
-   "evidencia": "Ingresos, márgenes, ROIC y estados financieros completos: N/D (yfinance, 2026-12-31)."
+   "ataque": "El ETP se encuentra en clara tendencia bajista y bajo su media de 200 sesiones.",
+   "evidencia": "Precio de cierre a 23,70 EUR frente a la media de 200 sesiones de 32,32 EUR (-26,7 %) (yfinance / calculado, 2026-12-29)."
   },
   {
-   "ataque": "Tendencia técnica netamente bajista con el precio perforando las medias móviles principales.",
-   "evidencia": "Precio de cierre a 23,70 EUR, situado un -26,7 % por debajo de la SMA200 (32,32) y un -22,1 % de la SMA50 (30,44) (calculado, 2026-12-29)."
+   "ataque": "Falta total de estados financieros e información fundamental al tratarse de un vehículo cotizado sin PER, EV/EBITDA ni flujos de caja.",
+   "evidencia": "Capitalización y valor de empresa N/D; ratios de valoración N/D (yfinance, 2026-12-31)."
   },
   {
-   "ataque": "Incumplimiento claro de los límites de riesgo de la cartera en el agregado de activos especulativos.",
-   "evidencia": "Las posiciones especulativas suman un 13,38 %, superando el límite conjunto máximo del 12,0 % (cartera.json, 2026-12-31)."
+   "ataque": "Volatilidad anualizada extremadamente alta que castiga la cartera sin ofrecer ninguna protección de flujo de caja o dividendo.",
+   "evidencia": "Volatilidad anualizada a 1 año del 44,8 % y rentabilidad a 1 año del -39,9 % (calculado, 2026-12-29); no paga dividendo (yfinance, 2026-12-31)."
   },
   {
-   "ataque": "Desplome de precio a 1 año sin soporte fundamental interno que justifique la valoración.",
-   "evidencia": "Rentabilidad a 1 año de -39,9 %, cotizando a un -46,5 % de sus máximos de 52 semanas (calculado, 2026-12-29)."
+   "ataque": "El grupo de activos especulativos ya supera el límite conjunto permitido en cartera.",
+   "evidencia": "Las posiciones especulativas suman un 13,38 %, superando el límite conjunto establecido del 12,0 % (cartera.json, 2026-12-31)."
   }
  ],
  "veredicto_tras_ataque": "muerta",
  "sentencia": "DESCARTAR",
  "precio_entrada": {
   "rango": "no entrar",
-  "metodo": "La tesis queda invalidada por el rebase del límite de activos especulativos en cartera y la falta de fundamentales auditables.",
+  "metodo": "La tesis muere por incumplimiento de los límites de riesgo de la cartera en activos especulativos (13,38% vs 12.0% máx) y la tendencia bajista estructural.",
   "margen_seguridad": "N/D"
  },
  "tres_argumentos_en_contra": [
-  "1) El bloque de activos especulativos de la cartera ya se encuentra en el 13,38 %, rebasando el límite máximo permitido del 12,0 % (cartera.json, 2026-12-31).",
-  "2) Ausencia total de datos financieros corporativos, márgenes y múltiplos de valoración tradicionales (yfinance, 2026-12-31).",
-  "3) Estructura técnica bajista muy marcada, con el activo a -26,7 % de su media de 200 sesiones y una caída anual del -39,9 % (calculado, 2026-12-29)."
+  "1) El bloque de activos especulativos ya alcanza el 13,38 %, rebasando el límite máximo conjunto del 12,0 % establecido en las reglas de la cartera (cartera.json, 2026-12-31).",
+  "2) El activo cotiza en tendencia bajista clara, un -26,7 % por debajo de su SMA200 y con una rentabilidad anual del -39,9 % (calculado, 2026-12-29).",
+  "3) Ausencia total de métricas fundamentales de valoración y flujos de caja, operando como un instrumento puramente especulativo (yfinance, 2026-12-31)."
  ],
- "hecho_que_invalida_la_tesis": "Si el total de posiciones especulativas en cartera se mantiene por encima del límite del 12.0 %, cualquier nueva adición o mantenimiento que agrave este desvío invalida la asignación (cartera.json, 2026-12-31).",
- "que_cambiaria_el_veredicto": "Que el porcentaje conjunto de activos especulativos en cartera baje del límite del 12.0 % y se aporte documentación detallada sobre comisiones (TER) y garantías de custodia del ETC.",
+ "hecho_que_invalida_la_tesis": "Si el porcentaje conjunto de activos especulativos en la cartera se mantiene por encima del 12,0% (actualmente en 13,38%), cualquier nueva compra queda invalidada por incumplimiento de reglas (cartera.json, 2026-12-31).",
+ "que_cambiaria_el_veredicto": "Una reestructuración de la cartera que reduzca los activos especulativos por debajo del 12,0% y un cambio de tendencia técnica con recuperación de la media de 200 sesiones.",
  "confianza": "alta"
 }

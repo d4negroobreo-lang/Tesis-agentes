@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · USA Rare Earth (USAR)
-Generado: 2026-12-31 02:36 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2026-12-31 03:15 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -12,7 +12,7 @@ Generado: 2026-12-31 02:36 UTC · Precio de cierre: 2026-12-30 · Fuente mercado
 | Empleados | 132 | yfinance |
 | Peso en tu cartera | 0.12 % | cartera.json |
 | Bucket / especulativa | Plan / no | cartera.json |
-| Límites de tu regla 9 | máx. 8 % por valor · especulativas máx. 12 % en conjunto | reglas |
+| Límites de tu regla 9 | máx. 6.0 % por valor · especulativas máx. 12 % en conjunto | reglas |
 | Tu exposición total a este tema | tema 'Tierras raras': 2.94 % entre 4 posiciones | cartera.json |
 | Otras posiciones solapadas | REMX (ETF tierras raras) 2.0 %, MP Materials 0.44 %, VVMX (ETF VanEck Rare Earth) 0.38 % | cartera.json |
 | Tipo de activo | accion | - |
@@ -45,7 +45,7 @@ Generado: 2026-12-31 02:36 UTC · Precio de cierre: 2026-12-30 · Fuente mercado
 | Capitalización (market cap) | 2,49 B | yfinance |
 | Valor empresa (EV) | 2,07 B | yfinance / calculado |
 | PER trailing (últimos 12m) | N/D | yfinance |
-| PER forward (estimado analistas) | -31,57x | yfinance |
+| PER forward (estimado analistas) | -10,65x | yfinance |
 | EV/EBITDA | -13,77x | yfinance / calculado |
 | EV/EBIT | N/D | calculado |
 | EV/Ventas | 127,99x | yfinance |
@@ -59,7 +59,7 @@ Generado: 2026-12-31 02:36 UTC · Precio de cierre: 2026-12-30 · Fuente mercado
 **Media de 5 años (aproximada con precio medio de cada ejercicio y estados anuales; N/D en años con pérdidas):**
 | Métrica | Media 5a aprox. | Actual | Actual vs media |
 |---|---|---|---|
-| PER | N/D | -31,57x | N/D |
+| PER | N/D | -10,65x | N/D |
 | EV/EBITDA | N/D | -13,77x | N/D |
 Detalle PER por año: N/D
 Detalle EV/EBITDA por año: N/D
@@ -117,7 +117,7 @@ Notas: ROIC estimado = EBIT × (1 − tasa) / (deuda + patrimonio − caja). Tas
 | NEO PERFORMANCE MATERIALS IN (NEO.TO) | 1,37 B | 118,44x | 12,98x | 12,19x | 2,02x | 15,5 % | 1,4 % | 1,4 % |
 | Energy Fuels Inc (UUUU) | 1,76 B | N/D | 13,69x | -26,25x | 1,83x | -62,1 % | -100,0 % | 0,0 % |
 | American Resources Corporati (AREC) | 192,6 M | N/D | 2,14x | -8,59x | 2,70x | N/D | N/D | 0,0 % |
-| **USA Rare Earth (USAR)** | 2,49 B | N/D | -31,57x | -13,77x | 0,52x | -3.621,6 % | -19.751,2 % | 0 % |
+| **USA Rare Earth (USAR)** | 2,49 B | N/D | -10,65x | -13,77x | 0,52x | -3.621,6 % | -19.751,2 % | 0 % |
 Fuente: Yahoo Finance vía yfinance, misma fecha de descarga. N/D = sin dato.
 
 ## 6b. P/S vs margen neto — método Damodaran (lectura de 3 líneas)

@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · Newmont (NEM)
-Generado: 2026-12-31 02:26 UTC · Precio de cierre: 2026-12-29 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2026-12-31 03:07 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -12,7 +12,7 @@ Generado: 2026-12-31 02:26 UTC · Precio de cierre: 2026-12-29 · Fuente mercado
 | Empleados | 17.500 | yfinance |
 | Peso en tu cartera | 6.17 % | cartera.json |
 | Bucket / especulativa | Mineras + Plan / no | cartera.json |
-| Límites de tu regla 9 | máx. 8 % por valor · especulativas máx. 12 % en conjunto | reglas |
+| Límites de tu regla 9 | máx. 6.0 % por valor · especulativas máx. 12 % en conjunto | reglas |
 | Tu exposición total a este tema | tema 'Oro y plata': 13.07 % entre 3 posiciones | cartera.json |
 | Otras posiciones solapadas | Oro físico (ETC iShares) 5.14 %, Hecla Mining 1.76 % | cartera.json |
 | Tipo de activo | accion | - |
@@ -20,23 +20,23 @@ Generado: 2026-12-31 02:26 UTC · Precio de cierre: 2026-12-29 · Fuente mercado
 ## 1. Precio y técnico (regla 8)
 | Métrica | Valor | Fuente / nota |
 |---|---|---|
-| Precio último cierre | 106,37 | yfinance (2026-12-29) |
-| Media 200 sesiones (SMA200) | 109,69 | calculado sobre cierres diarios 5a |
-| Distancia a SMA200 | -3,0 % | calculado |
-| Media 50 sesiones (SMA50) | 109,60 | calculado |
-| Distancia a SMA50 | -3,0 % | calculado |
+| Precio último cierre | 104,77 | yfinance (2026-12-30) |
+| Media 200 sesiones (SMA200) | 109,67 | calculado sobre cierres diarios 5a |
+| Distancia a SMA200 | -4,5 % | calculado |
+| Media 50 sesiones (SMA50) | 109,35 | calculado |
+| Distancia a SMA50 | -4,2 % | calculado |
 | Tendencia (precio vs SMA200 y pendiente) | bajista | calculado |
 | Máximo 52 semanas | 134,66 | calculado |
-| Distancia al máximo 52s | -21,0 % | calculado |
+| Distancia al máximo 52s | -22,2 % | calculado |
 | Mínimo 52 semanas | 88,33 | calculado |
-| Distancia al mínimo 52s | +20,4 % | calculado |
-| Posición en el rango 52s (0=mín, 1=máx) | 0,39 | calculado |
-| RSI(14) diario | 47,2 | calculado (Wilder) |
-| RSI(14) semanal | 47,7 | calculado (Wilder) |
-| RSI(14) mensual | 59,0 | calculado |
+| Distancia al mínimo 52s | +18,6 % | calculado |
+| Posición en el rango 52s (0=mín, 1=máx) | 0,35 | calculado |
+| RSI(14) diario | 44,4 | calculado (Wilder) |
+| RSI(14) semanal | 46,8 | calculado (Wilder) |
+| RSI(14) mensual | 58,3 | calculado |
 | Soportes (mínimos 20/60/120/252 sesiones) | 100,42 / 93,66 / 88,33 / 88,33 | calculado |
-| Rentabilidad 1 mes / 6 meses / 1 año | -0,5 % / +14,4 % / +1,5 % | calculado |
-| Volatilidad anualizada (1a) | 49,4 % | calculado |
+| Rentabilidad 1 mes / 6 meses / 1 año | -0,7 % / +12,8 % / +5,9 % | calculado |
+| Volatilidad anualizada (1a) | 49,1 % | calculado |
 | Volumen medio 60 sesiones | 6,6 M | yfinance |
 
 ## 2. Valoración (regla 2)
@@ -112,9 +112,9 @@ No aplica o no se detecta: la empresa tiene beneficio positivo o ingresos signif
 |---|---|---|---|---|---|---|---|---|
 | Agnico Eagle Mines Limited (AEM) | 82,83 B | 13,35x | 15,01x | 7,54x | 2,80x | 60,3 % | 41,0 % | 1,1 % |
 | Kinross Gold Corporation (KGC) | 20,91 B | 6,75x | 7,46x | 3,60x | 2,11x | 51,0 % | 37,6 % | 88,0 % |
-| AngloGold Ashanti PLC (AU) | 36,84 B | 9,47x | 8,45x | 5,11x | 3,93x | 50,4 % | 32,6 % | 5,8 % |
+| AngloGold Ashanti PLC (AU) | 36,84 B | 9,47x | 8,06x | 5,11x | 3,93x | 50,4 % | 32,6 % | 5,8 % |
 | Gold Fields Limited (GFI) | 30,94 B | 7,28x | 7,59x | 8,98x | 7,06x | 53,1 % | 38,7 % | 6,0 % |
-| B2Gold Corp (BTG) | 6,16 B | 5,71x | 5,78x | 2,94x | 1,41x | 43,3 % | 31,2 % | 1,7 % |
+| B2Gold Corp (BTG) | 6,16 B | 5,71x | 5,56x | 2,94x | 1,41x | 43,3 % | 31,2 % | 1,7 % |
 | **Newmont (NEM)** | 108,88 B | 12,15x | 10,53x | 6,01x | 3,06x | 48,6 % | 31,3 % | 1,2 % |
 Fuente: Yahoo Finance vía yfinance, misma fecha de descarga. N/D = sin dato.
 
@@ -136,10 +136,10 @@ Fuente: Yahoo Finance vía yfinance (P/S trailing 12m y margen neto TTM), misma 
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
 - [2026-12-30] NEWMONT FONCREAGRO DONA BIENES DE AYUDA HUMANITARIA Y MOTOBOMBAS A INDECI CAJAMARCA PARA REFORZAR LA RESPUESTA ANTE EL FENÓMENO DE EL NIÑO - RCR Peru — RCR Peru
 - [2026-12-30] Newmont Corp. stock outperforms competitors despite losses on the day - MarketWatch — MarketWatch
-- [2026-12-30] Newmont Corporation (NEM) stock price, news, quote and history - Yahoo Finance Singapore — Yahoo Finance Singapore
-- [2026-12-30] Newmont Corporation (NEWM.VI) Stock Price, News, Quote & History - Yahoo! Finance Canada — Yahoo! Finance Canada
+- [2026-12-30] Newmont Corporation (NEM) stock price, news, quote and history - Yahoo Finance Australia — Yahoo Finance Australia
 - [2026-12-29] Newmont Corporation (GEM) Cuenta de resultados – EURONEXT:1NEM - TradingView — TradingView
 - [2026-12-29] Una mina de Newmont dejó de producir en Santa Cruz: qué se sabe sobre Eureka - Diario Nuevo Día — Diario Nuevo Día
+- [2026-12-29] Newmont Corp. stock underperforms Tuesday when compared to competitors - MarketWatch — MarketWatch
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)
 - 2026-12-01 · Sale at price 106.74 per share. · 3,9 k acc · 414,4 k $ · Chief Executive Officer

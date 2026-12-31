@@ -1,35 +1,39 @@
 {
  "red_team": [
   {
-   "ataque": "Valoración absurda basada en P/S de 1.236,86x (yfinance, 2026-12-31) y EV/EBITDA negativo de -4,96x (yfinance, 2026-12-29), muy por encima de competidoras especulativas como NuScale (P/S 428,77x) y Nano Nuclear (P/S 338,37x).",
-   "evidencia": "P/S 1.236,86x y EV/EBITDA -4,96x (yfinance, 2026-12-31)."
+   "ataque": "Valoración desorbitada e injustificada frente a competidores",
+   "evidencia": "P/S de 1.236,86x (yfinance, 2026-12-30) con un margen neto del 0,0% y sin ingresos operativos estables, superando ampliamente a competidores como NuScale (428,77x) y BWXT (3,48x)."
   },
   {
-   "ataque": "Dilución masiva de acciones en circulación, con un incremento interanual del 48,0% en 2025 (yfinance, 2026-12-31), destruyendo el valor por acción para los inversores actuales.",
-   "evidencia": "Dilución 48,0% en 2025, pasando de 98,9 M a 146,4 M de acciones (yfinance, 2026-12-31)."
+   "ataque": "Dilución masiva de accionistas ya ejecutada y esperada",
+   "evidencia": "El número de acciones pasó de 70,3 millones en 2022 a 146,4 millones en 2025, con una dilución interanual del 48,0% en 2025 (yfinance, 2026-12-30)."
   },
   {
-   "ataque": "Ausencia total de ingresos recurrentes y margen operativo N/D durante los últimos 4 ejercicios (yfinance, 2026-12-31), dependiendo por completo de aprobaciones regulatorias hipotéticas de la NRC.",
-   "evidencia": "Ingresos de 0,00 en 2022, 2023, 2024 y 2025 (yfinance, 2026-12-31)."
+   "ataque": "Ausencia absoluta de ingresos comerciales y dependencia de expectativas",
+   "evidencia": "Ingresos de 0,00 USD en 2025, 2024, 2023 y 2022, con un EBIT negativo de -139,3 M USD en 2025 (yfinance, 2026-12-30)."
   },
   {
-   "ataque": "Insider selling constante por parte del General Counsel y officers en diciembre de 2026 (SEC EDGAR / paquete de datos, 2026-12-31), lo que demuestra falta de confianza interna a estos niveles de precio.",
-   "evidencia": "Múltiples ventas de acciones registradas entre el 2026-12-11 y el 2026-12-21 (SEC EDGAR, 2026-12-31)."
+   "ataque": "Violación flagrante de las normas de gestión de riesgo de la cartera",
+   "evidencia": "El peso actual de Oklo en cartera es del 3,8%, superando el límite máximo individual del 2,0%, y el bucket especulativo conjunto alcanza el 13,38%, rebasando el límite del 12,0% (cartera.json, 2026-12-30)."
+  },
+  {
+   "ataque": "Insiders vendiendo acciones en plena caída técnica",
+   "evidencia": "Transacciones de venta por parte del General Counsel y oficiales entre el 11 y el 21 de diciembre de 2026 a precios entre 18,92 y 22,75 USD (SEC EDGAR, 2026-12-30)."
   }
  ],
  "veredicto_tras_ataque": "muerta",
  "sentencia": "DESCARTAR",
  "precio_entrada": {
   "rango": "no entrar",
-  "metodo": "La tesis ha muerto por valoración extrema (P/S de 1.236x), ausencia total de ingresos y dilución masiva del 48%. Ningún soporte técnico justifica la compra de un activo sin negocio validado.",
+  "metodo": "La tesis queda totalmente invalidada por el riesgo regulatorio, la inexistencia de ingresos y el incumplimiento grave de los límites de riesgo de la cartera (regla 9).",
   "margen_seguridad": "N/D"
  },
  "tres_argumentos_en_contra": [
-  "1) Valoración extrema con un P/S de 1.236,86x y un EV/EBITDA de -4,96x (yfinance, 2026-12-31), superando con creces a cualquier comparable del sector.",
-  "2) Dilución masiva del 48,0% interanual en 2025 (yfinance, 2026-12-31), lo que pulveriza la participación accionarial a futuro.",
-  "3) Cero ingresos recurrentes registrados durante 4 años consecutivos (2022-2025) y dependencia absoluta de hitos regulatorios no garantizados con la NRC (yfinance, 2026-12-31)."
+  "1) Valoración extrema con un P/S de 1.236,86x sin un solo dólar de ingresos recurrentes consolidados (yfinance, 2026-12-30).",
+  "2) Incumplimiento directo de los límites de riesgo de cartera: la posición actual (3,8%) dobla el máximo permitido (2,0%) y el bucket especulativo (13,38%) supera el tope del 12,0% (cartera.json, 2026-12-30).",
+  "3) Historial de dilución galopante del 48,0% interanual en 2025 que destruye el valor por acción para el inversor minorista (yfinance, 2026-12-30)."
  ],
- "hecho_que_invalida_la_tesis": "Si la quema de caja anual supera los 200 M USD sin haber obtenido ningún contrato comercial firme aprobado por la NRC en el próximo ejercicio.",
- "que_cambiaria_el_veredicto": "Demostración de ingresos recurrentes reales superiores a 50 M USD anuales y contención drástica de la dilución accionarial por debajo del 5% anual.",
+ "hecho_que_invalida_la_tesis": "Si la Comisión Reguladora Nuclear (NRC) deniega formalmente las solicitudes de licencia o retrasa la primera puesta en marcha comercial operativa más allá de los supuestos implícitos en caja, la empresa se quedará sin catalizadores fundamentales.",
+ "que_cambiaria_el_veredicto": "Una reducción forzosa del peso en cartera por debajo del 2,0%, una estabilización de la dilución accionarial, y la demostración de ingresos comerciales recurrentes positivos.",
  "confianza": "alta"
 }

@@ -1,35 +1,35 @@
 {
  "red_team": [
   {
-   "ataque": "Colapso técnico severo frente a la media móvil de 200 sesiones",
-   "evidencia": "Precio de cierre a 140,11 USD frente a una SMA200 de 197,16 USD (-28,9 %, tendencia bajista) (yfinance, 2026-12-29)."
+   "ataque": "Desplome técnico profundo y pérdida de la media móvil de 200 sesiones que invalida el impulso alcista a corto plazo.",
+   "evidencia": "Precio de cierre 136,67 USD frente a la SMA200 en 196,93 USD (-30,6 % de distancia) con tendencia bajista (yfinance, 2026-12-30)."
   },
   {
-   "ataque": "Riesgo geopolítico y pérdida de mercado crítico en China",
-   "evidencia": "Noticias recientes recogen restricciones y prohibiciones de venta de chips avanzados de IA en China (Google News RSS, 2026-12-30)."
+   "ataque": "Concentración de riesgo temático en cartera y saturación del sector eléctrico e IA que supera los límites permitidos.",
+   "evidencia": "El tema 'Eléctricas + IA (USA)' acumula un 14,50 % frente al límite conjunto del 12,0 % para activos especulativos o temáticos según las reglas de cartera (cartera.json, 2026-12-31)."
   },
   {
-   "ataque": "Exposición sectorial concentrada y saturada en cartera",
-   "evidencia": "La cartera ya acumula un 14,50 % en el tema 'Eléctricas + IA (USA)' entre Oracle, Vistra, IREN y Nvidia (cartera.json, 2026-12-31)."
+   "ataque": "Riesgo regulatorio severo y restricciones geopolíticas persistentes que limitan el acceso al mercado chino.",
+   "evidencia": "Noticias recientes de diciembre de 2026 destacan restricciones de chips en China y amenazas comerciales (Google News RSS, 2026-12-30)."
   },
   {
-   "ataque": "Presión en los márgenes de los clientes (hiperescaladores)",
-   "evidencia": "Amazon sube el precio de los chips de Nvidia, evidenciando tensiones en la cadena de valor y posible compresión futura de la demanda (Investing.com España, 2026-12-30)."
+   "ataque": "Compresión histórica de múltiplos frente a los promedios de 5 años que sugiere un cambio de régimen en la valoración del sector.",
+   "evidencia": "PER actual de 14,68x frente a la media de 5 años de 101,28x (-86 %) (yfinance, 2026-12-30)."
   }
  ],
  "veredicto_tras_ataque": "herida",
  "sentencia": "ESPERAR",
  "precio_entrada": {
-  "rango": "118,25 USD - 125,00 USD",
-  "metodo": "Soporte técnico de mínimos de 52 semanas y búsqueda de mayor margen de seguridad ante la tendencia bajista de -28,9 % frente a la SMA200.",
-  "margen_seguridad": "Insuficiente en el precio actual (140,11 USD) debido a la fuerte presión bajista técnica y los riesgos regulatorios vigentes."
+  "rango": "118,25 - 125,00 USD",
+  "metodo": "Soporte técnico de mínimos de 52 semanas y margen de seguridad adicional ante la tendencia bajista de la SMA200.",
+  "margen_seguridad": "Alto respecto a fundamentales, pero condicionado por el soporte técnico de 118,25 USD (yfinance, 2026-12-30)."
  },
  "tres_argumentos_en_contra": [
-  "1) Tendencia técnica claramente bajista, cotizando un 28,9 % por debajo de su SMA200 de 197,16 USD (yfinance, 2026-12-29).",
-  "2) Fuerte riesgo geopolítico y regulatorio en China que amenaza sus flujos de ingresos futuros (Google News RSS, 2026-12-30).",
-  "3) Solapamiento elevado en cartera dentro de la temática de IA, alcanzando el 14,50 % en la exposición sectorial conjunta (cartera.json, 2026-12-31)."
+  "1) La tendencia técnica es claramente bajista, con el precio cotizando un -30,6 % por debajo de su SMA200 de 196,93 USD (yfinance, 2026-12-30).",
+  "2) El riesgo regulatorio y geopolítico en China sigue vigente y limita de forma directa las perspectivas de crecimiento en un mercado clave (Google News RSS, 2026-12-30).",
+  "3) Existe un incumplimiento o tensión en los límites de cartera por concentración temática en el bloque de 'Eléctricas + IA (USA)' con un 14,50 % acumulado (cartera.json, 2026-12-31)."
  ],
- "hecho_que_invalida_la_tesis": "Si las restricciones regulatorias a la exportación en China provocan una caída interanual superior al 15 % en los ingresos consolidados del ejercicio siguiente.",
- "que_cambiaria_el_veredicto": "Una ruptura al alza con volumen de la media móvil de 200 sesiones (197,16 USD) y una clarificación favorable del entorno regulatorio en China. Confianza: media.",
+ "hecho_que_invalida_la_tesis": "Si los ingresos trimestrales interanuales caen por debajo de los 40 B USD o el margen neto se contrae por debajo del 40 % debido a la competencia o aranceles.",
+ "que_cambiaria_el_veredicto": "Un reanche de cartera que reduzca la exposición temática conjunta por debajo del 12 % y una ruptura al alza de la SMA50 con volumen institucional.",
  "confianza": "media"
 }

@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · Vistra (VST)
-Generado: 2026-12-31 02:29 UTC · Precio de cierre: 2026-12-29 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2026-12-31 03:09 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -12,7 +12,7 @@ Generado: 2026-12-31 02:29 UTC · Precio de cierre: 2026-12-29 · Fuente mercado
 | Empleados | 6.390 | yfinance |
 | Peso en tu cartera | 4.59 % | cartera.json |
 | Bucket / especulativa | Energía + Plan / no | cartera.json |
-| Límites de tu regla 9 | máx. 8 % por valor · especulativas máx. 12 % en conjunto | reglas |
+| Límites de tu regla 9 | máx. 6.0 % por valor · especulativas máx. 12 % en conjunto | reglas |
 | Tu exposición total a este tema | tema 'Eléctricas + IA (USA)': 14.50 % entre 4 posiciones | cartera.json |
 | Otras posiciones solapadas | Oracle 5.06 %, IREN 2.94 %, Nvidia 1.91 % | cartera.json |
 | Tipo de activo | accion | - |
@@ -20,23 +20,23 @@ Generado: 2026-12-31 02:29 UTC · Precio de cierre: 2026-12-29 · Fuente mercado
 ## 1. Precio y técnico (regla 8)
 | Métrica | Valor | Fuente / nota |
 |---|---|---|
-| Precio último cierre | 146,81 | yfinance (2026-12-29) |
-| Media 200 sesiones (SMA200) | 146,89 | calculado sobre cierres diarios 5a |
-| Distancia a SMA200 | -0,1 % | calculado |
-| Media 50 sesiones (SMA50) | 134,16 | calculado |
-| Distancia a SMA50 | +9,4 % | calculado |
+| Precio último cierre | 142,48 | yfinance (2026-12-30) |
+| Media 200 sesiones (SMA200) | 146,80 | calculado sobre cierres diarios 5a |
+| Distancia a SMA200 | -2,9 % | calculado |
+| Media 50 sesiones (SMA50) | 134,02 | calculado |
+| Distancia a SMA50 | +6,3 % | calculado |
 | Tendencia (precio vs SMA200 y pendiente) | bajista | calculado |
 | Máximo 52 semanas | 181,48 | calculado |
-| Distancia al máximo 52s | -19,1 % | calculado |
+| Distancia al máximo 52s | -21,5 % | calculado |
 | Mínimo 52 semanas | 110,72 | calculado |
-| Distancia al mínimo 52s | +32,6 % | calculado |
-| Posición en el rango 52s (0=mín, 1=máx) | 0,51 | calculado |
-| RSI(14) diario | 62,1 | calculado (Wilder) |
-| RSI(14) semanal | 52,5 | calculado (Wilder) |
-| RSI(14) mensual | 52,4 | calculado |
+| Distancia al mínimo 52s | +28,7 % | calculado |
+| Posición en el rango 52s (0=mín, 1=máx) | 0,45 | calculado |
+| RSI(14) diario | 56,0 | calculado (Wilder) |
+| RSI(14) semanal | 50,6 | calculado (Wilder) |
+| RSI(14) mensual | 51,1 | calculado |
 | Soportes (mínimos 20/60/120/252 sesiones) | 123,05 / 110,72 / 110,72 / 110,72 | calculado |
-| Rentabilidad 1 mes / 6 meses / 1 año | +19,9 % / -7,2 % / -8,6 % | calculado |
-| Volatilidad anualizada (1a) | 53,7 % | calculado |
+| Rentabilidad 1 mes / 6 meses / 1 año | +12,5 % / -6,7 % / -11,4 % | calculado |
+| Volatilidad anualizada (1a) | 53,8 % | calculado |
 | Volumen medio 60 sesiones | 6,0 M | yfinance |
 
 ## 2. Valoración (regla 2)
@@ -113,7 +113,7 @@ No aplica o no se detecta: la empresa tiene beneficio positivo o ingresos signif
 | Constellation Energy Corpora (CEG) | 95,28 B | 21,78x | 20,25x | 12,49x | 2,91x | 17,9 % | 12,8 % | 61,0 % |
 | NRG Energy, Inc. (NRG) | 22,42 B | 18,66x | 11,37x | 11,21x | 4,85x | 7,9 % | 3,6 % | 1,8 % |
 | Talen Energy Corporation (TLN) | 19,01 B | N/D | 13,58x | 41,94x | 13,09x | 3,3 % | -5,7 % | 0,0 % |
-| American Electric Power Comp (AEP) | 67,99 B | 20,40x | 18,07x | 13,08x | 2,07x | 24,3 % | 14,2 % | 3,1 % |
+| American Electric Power Comp (AEP) | 67,99 B | 20,40x | 18,06x | 13,08x | 2,07x | 24,3 % | 14,2 % | 3,1 % |
 | Entergy Corporation (ETR) | 50,44 B | 24,16x | 20,65x | 13,75x | 2,55x | 25,0 % | 14,6 % | 2,5 % |
 | **Vistra (VST)** | 48,36 B | 19,25x | 14,49x | 8,90x | 12,45x | 12,0 % | 4,2 % | 0,8 % |
 Fuente: Yahoo Finance vía yfinance, misma fecha de descarga. N/D = sin dato.

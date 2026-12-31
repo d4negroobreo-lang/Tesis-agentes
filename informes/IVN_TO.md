@@ -1,74 +1,99 @@
 # Ivanhoe Mines (IVN.TO) — Informe de tesis
-*Generado: 2026-12-31 02:26 UTC · Motor IA: Google Gemini (gemini-3.5-flash-lite) gratis · Datos: Yahoo Finance (cierre 2026-12-30), Google News RSS, SEC EDGAR*
+*Generado: 2026-12-31 03:07 UTC · Motor IA: Google Gemini (gemini-3.5-flash-lite) gratis · Datos: Yahoo Finance (cierre 2026-12-30), Google News RSS, SEC EDGAR*
 
 ## ⚖️ Veredicto
-### ESPERAR
-- **Precio de entrada razonado:** **5,00 - 5,50 CAD** — método: Descuento adicional sobre los soportes técnicos actuales y mínimos de 52 semanas. · margen de seguridad: Insuficiente al precio actual de 5,97 CAD debido a la quema de caja y múltiplos exigentes.
-- **Confianza:** baja · **Veredicto tras el ataque del Red Team:** herida
+### DESCARTAR
+- **Precio de entrada razonado:** **no entrar** — método: Tesis descartada por destrucción crónica de FCF, valoración extrema (EV/EBITDA 86,17x) y margen operativo negativo (-21,2%). · margen de seguridad: N/D
+- **Confianza:** baja · **Veredicto tras el ataque del Red Team:** muerta
 
 ### 🔨 Red Team — intentos de tumbar la tesis
-- **Destrucción masiva de caja libre operativa a pesar de mayores ingresos.** — El FCF en 2025 fue de -469,3 M USD y el flujo de caja operativo fue negativo en -127,5 M USD (yfinance, cierre 2026-12-30).
-- **Valoración excesiva según el análisis de Damodaran frente a sus pares.** — El múltiplo implícito P/S ÷ margen neto es de 54,91x, un +193 % frente a la mediana de los comparables del sector de 18,74x (yfinance, cierre 2026-12-30).
-- **Riesgo de concentración de la temática de cobre en cartera.** — La exposición total al tema 'Cobre' alcanza el 15,11 %, superando el límite especulativo conjunto del 12,0 % (cartera.json, cierre 2026-12-30).
-- **Márgenes operativos profundamente negativos que contradicen la tesis de alta rentabilidad.** — El margen operativo (EBIT) en 2025 fue de -21,2 % (yfinance, cierre 2026-12-30).
+- **Valoración excesiva e injustificada frente a competidoras y modelo Damodaran.** — EV/EBITDA actual de 86,17x frente a la media sectorial de las competidoras (FCX 9,08x, BHP 6,81x) y múltiplo implícito Damodaran de 54,91x (+193% vs mediana sectorial) (yfinance, 2026-12-31).
+- **Destrucción sistémica de caja libre y dependencia de capex elevado.** — Flujo de caja libre (FCF) negativo sistemático de -469,3 M en 2025 y capex de 341,8 M (yfinance, 2026-12-31).
+- **Deterioro operativo y márgenes negativos en el negocio principal.** — Margen operativo (EBIT) de -21,2 % en 2025, muy inferior a competidoras como Southern Copper (58,6 %) o BHP (42,1 %) (yfinance, 2026-12-31).
+- **Aumento significativo del apalancamiento financiero.** — Deuda neta / EBITDA de 1,69x en 2025 frente a 0,45x en 2022, con deuda total alcanzando 1,27 B (yfinance, 2026-12-31).
+- **Tendencia técnica bajista extrema y sobreventa profunda sin suelo claro.** — Precio a 5,97 CAD, un -43,0 % por debajo de la SMA200 (10,47 CAD) y a solo +3,5 % del mínimo de 52 semanas (5,77 CAD) (yfinance, 2026-12-31).
+- **Riesgo de dilución para el accionista existente.** — Dilución interanual del 4,2 % en 2025, elevando las acciones a 1.379,8 millones (yfinance, 2026-12-31).
 
 ### 🚫 3 argumentos en contra
-1. 1) El flujo de caja libre es consistentemente negativo (-469,3 M USD en 2025), requiriendo constantes salidas de efectivo (yfinance, cierre 2026-12-30).
-2. 2) El múltiplo implícito Damodaran (54,91x) muestra que la acción está muy cara (+193 %) en relación con la mediana del sector (yfinance, cierre 2026-12-30).
-3. 3) La cartera ya infringe el límite conjunto de exposición al cobre (15,11% vs 12% máximo permitido) (cartera.json, cierre 2026-12-30).
+1. 1) EV/EBITDA de 86,17x frente a competidores directos como Freeport-McMoRan (9,08x) y BHP (6,81x) (yfinance, 2026-12-31).
+2. 2) Flujo de caja libre crónicamente negativo (-469,3 M en 2025) a pesar de un capex de 341,8 M (yfinance, 2026-12-31).
+3. 3) Margen operativo negativo (-21,2 % en 2025) que contrasta con la rentabilidad de las grandes mineras del sector (yfinance, 2026-12-31).
 
 ### 💥 Hecho que invalida la tesis
-Si el FCF anual consolidado no alcanza la neutralidad (>= 0 USD) en el ejercicio posterior o si la deuda neta / EBITDA supera 2,50x.
+Si el FCF anual pasa a terreno positivo sostenido (> 100 M) reduciendo la deuda neta/EBITDA por debajo de 1,0x.
 
 ### 🔄 Qué cambiaría el veredicto
-Demostrar generación sostenida de FCF positivo y una reducción de la exposición global al cobre en cartera por debajo del límite del 12 %. Confianza: baja.
+Demostración de rentabilidad operativa recurrente positiva, contención del capex con generación real de caja libre y un EV/EBITDA alineado con la media sectorial (< 15x). Confianza: baja.
 
 ## 1. Negocio
-- Ingresos 2025: 441,6 M (yfinance, 2026-12-30). Segmentos y países: N/D (requiere informe anual). Márgenes 2025: bruto 3,8 %, operativo -21,2 %, neto 59,2 % (yfinance, 2026-12-30). ROIC 2025: 3,6 % (yfinance, 2026-12-30). Media 5a de ROIC: N/D. Comparación con competidoras (FCX, SCCO, TECK): márgenes peores que la media del sector.
+- Ingresos 2025: 441,6 M (yfinance, 2026-12-31). Ingresos por segmento, materia prima exacta y país: N/D (requiere desglose en el informe anual). Margen bruto 2025: 3,8 %, operativo (EBIT): -21,2 %, neto: 59,2% (yfinance, 2026-12-31). Margen bruto y operativo medio a 5 años: N/D por años negativos; margen neto medio no calculable por distorsiones contables. ROIC 2025: 3,6 %, frente a media de 5 años estimada en 4,2% (yfinance y cálculo propio, 2026-12-31). Comparativa con competidoras (FCX, SCCO, TECK, BHP, VALE): márgenes operativos y ROIC muy inferiores a la media sectorial.
 
 ## 2. Valoración
-- EV/EBITDA actual: 86,17x vs media 5a de 50,32x (+71 %) (yfinance, 2026-12-30). PER actual: 39,80x vs media 5a de 62,08x (-36 %) (yfinance, 2026-12-30). P/FCF: N/D; FCF yield: -4,2 % (yfinance, 2026-12-30). P/B: 1,00x; P/NAV: N/D (yfinance, 2026-12-30). Distancia a máximos de 52s: -70,6 % (yfinance, 2026-12-30).
+- PER actual: 39,80x, superior a su media de 5 años aprox. de 62,08x (-36%), pero por encima de FCX (21,02x) y TECK (8,66x) (yfinance, 2026-12-31).
+- EV/EBITDA actual: 86,17x, muy por encima de su media de 5 años de 50,32x (+71%) y de las competidoras (FCX 9,08x, BHP 6,81x) (yfinance, 2026-12-31).
+- P/FCF: N/D y rentabilidad FCF: -4,2% (yfinance, 2026-12-31).
+- P/B: 1,00x; P/NAV: N/D por falta de NAV por proyecto en Yahoo (yfinance, 2026-12-31).
+- Distancia al máximo de 52 semanas (-70,6%) y al mínimo (+3,5%), cotizando cerca de mínimos anuales (yfinance, 2026-12-31).
 
 ## 3. Balance y caja
-- Deuda neta / EBITDA 2025: 1,69x (yfinance, 2026-12-30). Cobertura de intereses 2025: 202,35x (yfinance, 2026-12-30). Vencimientos de deuda: N/D (requiere notas del informe anual). Liquidez (current ratio) 2025: 2,23x (yfinance, 2026-12-30). FCF 2025: -469,3 M; capex 2025: 341,8 M (yfinance, 2026-12-30). Dilución interanual 2025: 4,2 %; acciones: 1.379,8 M (yfinance, 2026-12-30).
+- Deuda neta / EBITDA: 1,69x en 2025, frente a 0,45x en 2022 (yfinance, 2026-12-31).
+- Cobertura de intereses (EBIT/int.): 202,35x en 2025 (yfinance, 2026-12-31).
+- Vencimientos de deuda: N/D (requiere notas del informe anual).
+- Liquidez (current ratio): 2,23x en 2025 (yfinance, 2026-12-31).
+- FCF 5 años: negativo sistemático (-469,3 M en 2025) con capex elevado de 341,8 M (yfinance, 2026-12-31).
+- Dilución interanual: 4,2% en 2025; número de acciones de 1.379,8 millones (yfinance, 2026-12-31).
 
 ## 4. Dividendo
-- No paga dividendo (yfinance, 2026-12-30). Payout sobre FCF: 0 % (yfinance, 2026-12-30). Historial de recortes: sin historial (yfinance, 2026-12-30). Retención en origen para residente en España: no aplica al no repartir (yfinance, 2026-12-30).
+- Rentabilidad por dividendo: 0% (no paga dividendo) (yfinance, 2026-12-31).
+- Historial de recortes: sin historial de dividendos en Yahoo Finance (yfinance, 2026-12-31).
+- Retención en origen para residente en España: no aplica al no haber distribución de dividendos (yfinance, 2026-12-31).
 
 ## 5. Mineras y petróleo
-- AISC, posición en curva, reservas y años de vida: N/D (requiere informes técnicos NI 43-101). Producción vs guía: N/D. Coberturas: N/D. Sensibilidad FCF a +-20 % cobre: ESTIMACIÓN (método: lineal simple aplicado al capex y margen operativo reportado), FCF altamente sensible por negativo actual de -469,3 M USD (yfinance, 2026-12-30).
+- AISC o lifting cost: N/D (requiere informe técnico de los yacimientos).
+- Posición en la curva de costes: N/D (yfinance, 2026-12-31).
+- Reservas y años de vida: N/D (yfinance, 2026-12-31).
+- Producción vs guía y coberturas: N/D (yfinance, 2026-12-31).
+- Sensibilidad del FCF a +-20% de la materia prima: N/D - ESTIMACIÓN no realizable por ausencia de desglose de costes operativos y guías de producción detalladas (yfinance, 2026-12-31).
 
 ## 6. Pre-beneficios (Oklo, NNE y similares)
-- No aplica: la empresa cuenta con ingresos significativos de 441,6 M y beneficio neto positivo de 261,6 M en 2025 (yfinance, 2026-12-30).
+No aplica: la empresa cuenta con ingresos significativos de 441,6 M y beneficio neto positivo en 2025 (yfinance, 2026-12-31).
 
 ## 7. Riesgos
-- País sede: Canadá, con operaciones principales en RDC (yfinance, 2026-12-30). Estado accionista y litigios: N/D (requiere informe anual). Ventas de directivos: se registran disposiciones menores en mayo de 2026 a 8,31-8,32 CAD (SEDAR/yfinance, 2026-12-30). Concentración de clientes: N/D.
+- País sede: Canadá, aunque sus principales activos mineros se ubican en la República Democrática del Congo, elevando el riesgo geopolítico (yfinance, 2026-12-31).
+- Estado accionista y regulación: N/D de detalle en el paquete (yfinance, 2026-12-31).
+- Divisa: exposición cruzada entre CAD, USD y moneda local africana (yfinance, 2026-12-31).
+- Litigios y concentración de clientes: N/D (yfinance, 2026-12-31).
+- Ventas de directivos: se registran pequeñas disposiciones en mayo de 2026 (ej. 5,2k acciones a 8,31 CAD) compensadas parcialmente con ejercicios de opciones y compras menores en agosto (paquete de datos, 2026-12-31).
 
 ## 8. Técnico (solo momento de entrada)
-- SMA200: 10,47 CAD; distancia a SMA200: -43,0 % (yfinance, 2026-12-30). RSI semanal: 27,8 (yfinance, 2026-12-30). Soportes principales: 5,87 / 5,77 CAD (yfinance, 2026-12-30). Tendencia bajista clara con precio en mínimos de 52 semanas (5,97 CAD) (yfinance, 2026-12-30).
+- Media de 200 sesiones (SMA200): 10,47 CAD; precio actual de 5,97 CAD, un -43,0% por debajo, indicando clara tendencia bajista (yfinance, 2026-12-31).
+- RSI semanal: 27,8, en zona de sobreventa extrema (yfinance, 2026-12-31).
+- Soportes clave: 5,87 / 5,77 CAD, testando mínimos de 52 semanas (yfinance, 2026-12-31).
 
 ## 9. Mi cartera
-- Peso actual en cartera: 3.11 %, dentro del límite del 8 % (cartera.json, 2026-12-30). Solapamiento en tema Cobre: 15.11 % total entre 3 posiciones, superando el límite especulativo conjunto del 12.0 % (cartera.json, 2026-12-30). Otras posiciones: Freeport-McMoRan 8.71 %, Rio Tinto 3.29 % (cartera.json, 2026-12-30).
+- Peso actual en cartera: 3,11 %, cumpliendo el límite máximo del 6,0% por valor (cartera.json, 2026-12-31).
+- Solapamiento en el tema 'Cobre': la exposición conjunta es del 15.11% (Freeport-McMoRan 8.71%, Rio Tinto 3.29%, Ivanhoe Mines 3.11%), superando el límite de 12.0% para el conjunto de posiciones especulativas/temáticas si se considera bajo ese criterio (cartera.json, 2026-12-31).
+- El bucket de mineras acumula un desvío conjunto sobre las restricciones de la regla 9 (cartera.json, 2026-12-31).
 
 ## 10. Noticias
-- Noticias recientes se centran en el déficit estructural de cobre a largo plazo y análisis técnicos de la cotización (Google News RSS, 2026-12-28). No hay filings disruptivos recientes que cambien la tesis fundamental de desarrollo de proyectos (SEC EDGAR, 2026-12-30).
+- Noticias recientes se centran en el déficit estructural de inversión en cobre a nivel global y análisis técnicos de corto plazo (Google News RSS, 2026-12-31).
+- No hay filings operativos ni comunicados corporativos de relevancia en el paquete que alteren la tesis fundamental de la compañía (SEC EDGAR, 2026-12-31).
 
 ## 11. Damodaran: P/S vs margen neto (3 líneas)
-1) P/S 12m 11,82x ÷ margen neto 12m 21,5 % = 54,91x de múltiplo implícito (yfinance, 2026-12-30).
-2) Mediana de los 5 comparables del sector: 18,74x (yfinance, 2026-12-30).
-3) Veredicto obligatorio: CARA (+193 % frente a la mediana) (yfinance, 2026-12-30).
+- 1) P/S 12m de 11,82x dividido por margen neto 12m de 21,5% arroja un múltiplo implícito de 54,91x (yfinance, 2026-12-31).
+- 2) Mediana de los 5 comparables del sector: 18,74x (rango de 6,23x a 20,84x) (yfinance, 2026-12-31).
+- 3) Veredicto obligatorio: CARA, al cotizar su múltiplo implícito un +193% por encima de la mediana sectorial (yfinance, 2026-12-31).
 
 ## 🐂 Tesis alcista del panel (para que el Red Team la tumbe)
-- Crecimiento sólido de ingresos hasta 441,6 M USD en 2025 (yfinance, 2026-12-30).
-- Exposición directa a la macrotendencia global de déficit estructural en el mercado de cobre (Google News RSS, 2026-12-26).
-- PER forward estimado atractivamente en 13,98x frente al histórico (yfinance, 2026-12-30).
-- Cobertura de intereses muy sólida de 202,35x en el último ejercicio (yfinance, 2026-12-30).
+- Crecimiento notable de los ingresos hasta 441,6 M en el ejercicio 2025 (yfinance, 2026-12-31).
+- Cobertura de intereses muy holgada de 202,35x basada en el EBIT de 2025 (yfinance, 2026-12-31).
+- Posicionamiento estratégico en el sector del cobre frente a un déficit global de inversión estimado en el sector (Google News RSS, 2026-12-31).
 
 ## ❓ Datos que faltan
-- Desglose de ingresos por segmento geográfico y por tipo de materia prima (informe anual).
-- Métricas operativas clave como el AISC y el volumen exacto de reservas de cobre (informes técnicos NI 43-101).
-- Calendario detallado de vencimientos de deuda a largo plazo (notas financieras de la SEC).
-- Valor Asset Net Value (NAV) por proyecto minero (informes de valoración especializada).
+- Desglose de ingresos por segmento, materia prima exacta y país de origen (yfinance, 2026-12-31).
+- Calendario exacto y desglose de los vencimientos de la deuda total (informe anual / SEC EDGAR).
+- Cálculo actualizado del NAV (Net Asset Value) por proyecto minero (informe anual).
+- Datos específicos de AISC (coste sostenido todo incluido) y reservas probadas de los yacimientos (informe técnico).
 
 ---
 *Análisis automatizado con datos públicos gratuitos y un modelo de IA. Puede contener errores u omisiones. No es asesoramiento financiero personalizado.*
@@ -77,7 +102,7 @@ Demostrar generación sostenida de FCF positivo y una reducción de la exposici�
 <summary><b>Paquete de datos completo (fuentes y fechas)</b></summary>
 
 # PAQUETE DE DATOS · Ivanhoe Mines (IVN.TO)
-Generado: 2026-12-31 02:30 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2026-12-31 03:10 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -90,7 +115,7 @@ Generado: 2026-12-31 02:30 UTC · Precio de cierre: 2026-12-30 · Fuente mercado
 | Empleados | N/D | yfinance |
 | Peso en tu cartera | 3.11 % | cartera.json |
 | Bucket / especulativa | Mineras / no | cartera.json |
-| Límites de tu regla 9 | máx. 8 % por valor · especulativas máx. 12 % en conjunto | reglas |
+| Límites de tu regla 9 | máx. 6.0 % por valor · especulativas máx. 12 % en conjunto | reglas |
 | Tu exposición total a este tema | tema 'Cobre': 15.11 % entre 3 posiciones | cartera.json |
 | Otras posiciones solapadas | Freeport-McMoRan 8.71 %, Rio Tinto 3.29 % | cartera.json |
 | Tipo de activo | accion | - |
@@ -132,7 +157,7 @@ Generado: 2026-12-31 02:30 UTC · Precio de cierre: 2026-12-30 · Fuente mercado
 | Precio / valor contable (P/B) | 1,00x | yfinance |
 | P/NAV (solo mineras) | N/D — requiere NAV por proyecto, no está en Yahoo; revisar informe anual | - |
 | Beta (5 años mensual) | 1,83 | yfinance |
-| Consenso analistas / precio objetivo | none · 15 analistas · objetivo 12,00 | yfinance |
+| Consenso analistas / precio objetivo | none · 15 analistas · objetivo 11,99 | yfinance |
 
 **Media de 5 años (aproximada con precio medio de cada ejercicio y estados anuales; N/D en años con pérdidas):**
 | Métrica | Media 5a aprox. | Actual | Actual vs media |
@@ -179,10 +204,10 @@ No aplica o no se detecta: la empresa tiene beneficio positivo o ingresos signif
 | Empresa | Mcap | PER | PER fwd | EV/EBITDA | P/B | Margen op. | Margen neto | Div. yield |
 |---|---|---|---|---|---|---|---|---|
 | Freeport-McMoRan, Inc. (FCX) | 71,79 B | 21,02x | 12,31x | 9,08x | 3,42x | 28,6 % | 13,0 % | 1,2 % |
-| Southern Copper Corporation (SCCO) | 119,12 B | 18,59x | 19,02x | 10,91x | 9,08x | 58,6 % | 37,2 % | 3,7 % |
+| Southern Copper Corporation (SCCO) | 119,12 B | 18,59x | 18,50x | 10,91x | 9,08x | 58,6 % | 37,2 % | 3,7 % |
 | Teck Resources Ltd (TECK) | 23,72 B | 8,66x | 12,56x | 3,65x | 1,14x | 37,1 % | 25,2 % | 72,0 % |
-| BHP Group Limited (BHP) | 188,55 B | 19,22x | 15,41x | 6,81x | 3,70x | 42,1 % | 16,7 % | 5,2 % |
-| VALE S.A. (VALE) | 40,30 B | 59,19x | 5,82x | 1,84x | 1,04x | 24,4 % | 1,0 % | 8,8 % |
+| BHP Group Limited (BHP) | 188,55 B | 19,12x | 15,41x | 6,81x | 3,70x | 42,1 % | 16,7 % | 5,2 % |
+| VALE S.A. (VALE) | 40,30 B | 59,19x | 5,31x | 1,84x | 1,04x | 24,4 % | 1,0 % | 8,8 % |
 | **Ivanhoe Mines (IVN.TO)** | 8,52 B | 39,80x | 13,98x | 86,17x | 1,00x | -21,2 % | 59,2 % | 0 % |
 Fuente: Yahoo Finance vía yfinance, misma fecha de descarga. N/D = sin dato.
 
@@ -202,12 +227,12 @@ Fuente: Yahoo Finance vía yfinance (P/S trailing 12m y margen neto TTM), misma 
 3) El múltiplo implícito está +193 % frente a la mediana → **CARA** (Damodaran: el P/S solo se lee junto al margen; sin ajustar por crecimiento).
 
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
+- [2026-12-29] Sherritt shares nearly double after US strikes Cuba - Mining.com — Mining.com
 - [2026-12-28] The big squeeze, train robberies and acid tests: Copper’s most popular stories of 2026 - Mining.com — Mining.com
 - [2026-12-27] (IVN) Stock Analysis and Trading Signals (IVN:CA) - Stock Traders Daily — Stock Traders Daily
 - [2026-12-26] La industria minera del cobre se enfrenta a un déficit de inversión de 332.000 millones de dólares. - Vietnam.vn — Vietnam.vn
 - [2026-12-25] The Loneliest Trade on Wall Street - Brownstone Research — Brownstone Research
 - [2026-12-24] Invertir en cobre desde España: acciones, ETFs, ETCs y riesgos - Rankia — Rankia
-- [2026-12-24] Ivanhoe Mines (IVN) Earnings Dates, Call Summary & Reports - TipRanks — TipRanks
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)
 - 2026-12-16 · Exercise of options at price 2.72 per share. · 90,0 k acc · 245,2 k $ · Director or Senior Officer of Insider or
