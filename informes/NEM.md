@@ -1,11 +1,57 @@
 # Newmont (NEM) — Informe de tesis
-*Generado: 2026-12-31 00:20 UTC · Motor IA: Google Gemini (gemini-2.5-flash-lite) gratis · Datos: Yahoo Finance (cierre 2026-12-30), Google News RSS, SEC EDGAR*
+*Generado: 2026-12-31 00:32 UTC · Motor IA: Google Gemini (gemini-3.5-flash-lite) gratis · Datos: Yahoo Finance (cierre 2026-12-30), Google News RSS, SEC EDGAR*
 
 ## ⚖️ Veredicto
-**Pendiente de análisis IA** (modo datos). Añade una clave gratuita de Gemini o Groq (GUIA, paso 4) y relanza el workflow. Mientras tanto, el paquete de datos completo está al final de este informe.
+### ESPERAR
+- **Precio de entrada razonado:** **88,33 - 93,66 USD** — método: Soportes técnicos clave y mínimos de 52 semanas · margen de seguridad: Descuento superior al 10% frente al precio actual de 104,77 USD para compensar la volatilidad y el riesgo regulatorio.
+- **Confianza:** media · **Veredicto tras el ataque del Red Team:** herida
 
-## 1-10. Secciones de análisis
-*Sin análisis IA en esta ejecución (modo datos).*
+### 🔨 Red Team — intentos de tumbar la tesis
+- **Historial errático de dividendos con recortes recurrentes.** — Recortes registrados en 1995, 1997, 1998, 2013, 2014, 2015, 2020, 2023 y 2024 (yfinance, 2026-12-31).
+- **Ventas continuadas de acciones por parte de la cúpula directiva.** — El CEO vendió 3,9k acciones el 2026-12-01 a 106,74 USD, el 2026-11-02 a 108,04 USD y el 2026-09-01 a 123,00 USD (SEC EDGAR / filings, 2026-12-01).
+- **Riesgo jurisdiccional e interrupciones operativas activas en activos mineros.** — Cese temporal de producción en la mina Eureka en Santa Cruz (Diario Nuevo Día, 2026-12-29).
+- **Sobreexposición sectorial acumulada en cartera superando los límites permitidos para activos especulativos.** — Solapamiento del tema 'Oro y plata' en 13,07 % frente al límite del 12,0 % para especulativas (cartera.json, 2026-12-31).
+
+### 🚫 3 argumentos en contra
+1. 1) Historial de dividendos poco fiable con múltiples recortes (9 eventos documentados entre 1995 y 2024, yfinance 2026-12-31).
+2. 2) Insiders vendiendo en los últimos meses (CEO vendiendo a 106,74 USD, 108,04 USD y 123,00 USD, SEC EDGAR 2026-12-01).
+3. 3) Incumplimiento de los límites de concentración temática de la cartera (13,07 % en oro y plata frente al máximo de 12 %, cartera.json 2026-12-31).
+
+### 💥 Hecho que invalida la tesis
+Si el FCF anual cae por debajo de 3,00 B USD o se suspenden permanentemente las operaciones en más de un proyecto clave.
+
+### 🔄 Qué cambiaría el veredicto
+Una corrección de precio hacia la zona de soportes (<94 USD), cese de ventas de directivos y una reestructuración de la cartera para cumplir el límite del 12% en el bucket.
+
+## 1. Negocio
+Ingresos 2025: 22,67 B USD (yfinance, 2026-12-31). Segmento principal: Oro (yfinance, 2026-12-31). Ingresos por país y materia prima específica: N/D (requiere informe anual SEC EDGAR). Margen bruto 2025: 53,2 %, operativo: 48,6 %, neto: 31,3 % (yfinance, 2026-12-31). Media de márgenes 5a: N/D en el paquete. ROIC 2025: 21,5 %, frente a 9,7 % en 2024 y media 5a aprox N/D (yfinance, 2026-12-31). Competidoras 2025 - Margen operativo: AEM 60,3 %, KGC 51,0 %, AU 50,4 % (yfinance, 2026-12-31). Margen neto: AEM 41,0 %, KGC 37,6 %, AU 32,6 % (yfinance, 2026-12-31).
+
+## 2. Valoración
+PER actual: 12,15x, forward: 10,53x (yfinance, 2026-12-31). EV/EBITDA: 6,10x (yfinance, 2026-12-31). P/FCF: 11,89x, FCF yield: 8,4 % (calculado, 2026-12-31). P/B: 3,06x (yfinance, 2026-12-31). P/NAV: N/D (yfinance, 2026-12-31). Distancia a máximos 52s (-22,2 %) y mínimos (+18,6 %) con precio de cierre 104,77 USD (yfinance, 2026-12-30). Media 5a PER: 12,04x (actual +1 %); EV/EBITDA media 5a: 8,86x (actual -31 %) (calculado, 2026-12-31). Competidoras PER: AEM 13,35x, KGC 6,75x, AU 9,47x (yfinance, 2026-12-31). EV/EBITDA comp: AEM 7,54x, KGC 3,60x, AU 5,11x (yfinance, 2026-12-31).
+
+## 3. Balance y caja
+Deuda neta / EBITDA 2025: -0,15x, mejorando desde 0,62x en 2024 y media 5a aprox N/D (yfinance, 2026-12-31). Cobertura de intereses (EBIT/int.) 2025: 50,53x (yfinance, 2026-12-31). Vencimientos de deuda: N/D (requiere notas del informe anual SEC EDGAR). Liquidez (current ratio) 2025: 2,29x (yfinance, 2026-12-31). FCF 2025: 7,30 B USD (yfinance, 2026-12-31). Capex 2025: 3,04 B USD (yfinance, 2026-12-31). Dilución de acciones: -3,5 % en 2025 tras un pico de 36,5 % en 2024 (yfinance, 2026-12-31).
+
+## 4. Dividendo
+Rentabilidad por dividendo actual: 1,2 % con DPS de 1,040 USD para 2026 (yfinance, 2026-12-31). Payout sobre FCF 2025: -15,2 % y payout sobre beneficio: -15,6 % (calculado, 2026-12-31). Historial con múltiples recortes (registrados en 1995, 1997, 1998, 2013, 2014, 2015, 2020, 2023 y 2024) y 2 años sin recortes consecutivos (yfinance, 2026-12-31). Retención en origen estimada para residente en España: 15 % con formulario W-8BEN (Convenio España-EE.UU.; verificar con AEAT/IRS).
+
+## 5. Mineras y petróleo
+AISC, posición en curva de costes, reservas, años de vida, producción vs guía y coberturas: N/D (requiere informe anual/operativo SEC EDGAR). Sensibilidad del FCF a ±20 % de la materia prima: N/D - ESTIMACIÓN no realizable por falta de desglose de costes unitarios y AISC en el paquete (yfinance, 2026-12-31).
+
+## 6. Pre-beneficios (Oklo, NNE y similares)
+No aplica: la empresa tiene ingresos significativos y beneficio neto positivo de 7,08 B USD en 2025 (yfinance, 2026-12-31).
+
+## 7. Riesgos
+Sede en Estados Unidos (yfinance, 2026-12-31). Regulación minera internacional y riesgo jurisdiccional en países de operaciones (ej. suspensión temporal en mina Eureka, Santa Cruz, según Diario Nuevo Día, 2026-12-29). Ventas de directivos registradas: CEO vendió 3,9k acciones a 106,74 USD el 2026-12-01, 3,9k a 108,04 USD el 2026-11-02 y 3,9k a 123,00 USD el 2026-09-01 (SEC EDGAR / filings, 2026-12-01).
+
+## 8. Técnico (solo momento de entrada)
+Precio de cierre 104,77 USD (yfinance, 2026-12-30). Media de 200 sesiones (SMA200): 109,67 USD; distancia -4,5 % con tendencia bajista (calculado, 2026-12-30). RSI(14) semanal: 46,8 (calculado, 2026-12-30). Soportes clave en 100,42 / 93,66 / 88,33 USD (calculado, 2026-12-30).
+
+## 9. Mi cartera
+Peso actual en cartera: 6,17 %, cumpliendo el límite máximo del 8,0 % (cartera.json, 2026-12-31). Solapamiento temático 'Oro y plata': 13,07 % acumulado entre Newmont (6,17 %), Oro físico ETC iShares (5,14 %) y Hecla Mining (1,76 %), superando el límite conjunto para especulativas del 12,0 % si todo el bucket se considera especulativo (cartera.json, 2026-12-31).
+
+## 10. Noticias
+Donación humanitaria de Foncreagro a IndecI Cajamarca por Fenómeno de El Niño (RCR Peru, 2026-12-30). Comportamiento bursátil superior a competidores pese a pérdidas puntuales en la sesión (MarketWatch, 2026-12-30). Cese temporal de producción en la mina Eureka en Santa Cruz (Diario Nuevo Día, 2026-12-29). Ninguna noticia cambia fundamentalmente la tesis financiera actual.
 
 ---
 *Análisis automatizado con datos públicos gratuitos y un modelo de IA. Puede contener errores u omisiones. No es asesoramiento financiero personalizado.*
@@ -14,7 +60,7 @@
 <summary><b>Paquete de datos completo (fuentes y fechas)</b></summary>
 
 # PAQUETE DE DATOS · Newmont (NEM)
-Generado: 2026-12-31 00:21 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2026-12-31 00:32 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -125,8 +171,8 @@ No aplica o no se detecta: la empresa tiene beneficio positivo o ingresos signif
 ## 6. Comparables (3 competidoras) — regla: comparar con 3 competidoras
 | Empresa | Mcap | PER | PER fwd | EV/EBITDA | P/B | Margen op. | Margen neto | Div. yield |
 |---|---|---|---|---|---|---|---|---|
-| Agnico Eagle Mines Limited (AEM) | 82,83 B | 13,35x | 15,01x | 7,68x | 2,80x | 60,3 % | 41,0 % | 1,1 % |
-| Kinross Gold Corporation (KGC) | 20,91 B | 6,75x | 7,46x | 3,68x | 2,11x | 51,0 % | 37,6 % | 88,0 % |
+| Agnico Eagle Mines Limited (AEM) | 82,83 B | 13,35x | 15,01x | 7,54x | 2,80x | 60,3 % | 41,0 % | 1,1 % |
+| Kinross Gold Corporation (KGC) | 20,91 B | 6,75x | 7,46x | 3,60x | 2,11x | 51,0 % | 37,6 % | 88,0 % |
 | AngloGold Ashanti PLC (AU) | 36,84 B | 9,47x | 8,06x | 5,11x | 3,93x | 50,4 % | 32,6 % | 5,8 % |
 | **Newmont (NEM)** | 108,88 B | 12,15x | 10,53x | 6,10x | 3,06x | 48,6 % | 31,3 % | 1,2 % |
 Fuente: Yahoo Finance vía yfinance, misma fecha de descarga. N/D = sin dato.
@@ -135,9 +181,9 @@ Fuente: Yahoo Finance vía yfinance, misma fecha de descarga. N/D = sin dato.
 - [2026-12-30] NEWMONT FONCREAGRO DONA BIENES DE AYUDA HUMANITARIA Y MOTOBOMBAS A INDECI CAJAMARCA PARA REFORZAR LA RESPUESTA ANTE EL FENÓMENO DE EL NIÑO - RCR Peru — RCR Peru
 - [2026-12-30] Newmont Corp. stock outperforms competitors despite losses on the day - MarketWatch — MarketWatch
 - [2026-12-30] Newmont Corporation (NEM) stock price, news, quote and history - Yahoo Finance Australia — Yahoo Finance Australia
+- [2026-12-30] Newmont Corporation (NEWM.VI) Stock Price, News, Quote & History - Yahoo! Finance Canada — Yahoo! Finance Canada
 - [2026-12-29] Newmont Corporation (GEM) Cuenta de resultados – EURONEXT:1NEM - TradingView — TradingView
 - [2026-12-29] Una mina de Newmont dejó de producir en Santa Cruz: qué se sabe sobre Eureka - Diario Nuevo Día — Diario Nuevo Día
-- [2026-12-29] Newmont Corp. stock underperforms Tuesday when compared to competitors - MarketWatch — MarketWatch
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)
 - 2026-12-01 · Sale at price 106.74 per share. · 3,9 k acc · 414,4 k $ · Chief Executive Officer

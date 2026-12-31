@@ -1,0 +1,39 @@
+{
+ "red_team": [
+  {
+   "ataque": "Valoración desorbitada e injustificada por fundamentales.",
+   "evidencia": "PER actual de 98,50x frente a la media de 5 años de 50,58x (+95 %); EV/EBITDA de 43,76x (yfinance, 2025)."
+  },
+  {
+   "ataque": "Destrucción continua de caja mediante FCF negativo persistente y alto capex.",
+   "evidencia": "FCF acumulado a 5 años negativo de -41,6 M y FCF de -13,3 M en 2025 con un capex de 9,9 M (yfinance, 2025)."
+  },
+  {
+   "ataque": "Dilución masiva de los accionistas actuales.",
+   "evidencia": "Las acciones pasan de 344,5 M a 439,0 M, con diluciones interanuales del 14,6 % en 2024 y del 11,2 % en 2025 (yfinance, 2025)."
+  },
+  {
+   "ataque": "Frágil solvencia a corto plazo a pesar de las mejoras.",
+   "evidencia": "Current ratio de 0,75x en 2025, por debajo de 1x (yfinance, 2025)."
+  },
+  {
+   "ataque": "Incumplimiento de las reglas de riesgo de la cartera para activos especulativos.",
+   "evidencia": "El conjunto especulativo actual es 13,38 %, superando el límite máximo permitido del 12,0 % (cartera.json, 2026-12-31)."
+  }
+ ],
+ "veredicto_tras_ataque": "muerta",
+ "sentencia": "DESCARTAR",
+ "precio_entrada": {
+  "rango": "no entrar",
+  "metodo": "La tesis muere por sobrevaloración extrema, dilución recurrente y vulneración de límites de cartera especulativa.",
+  "margen_seguridad": "N/D"
+ },
+ "tres_argumentos_en_contra": [
+  "1) PER de 98,50x y P/B de 41,04x, reflejando expectativas inalcanzables (yfinance, 2025).",
+  "2) Dilución brutal del 14,6 % en 2024 y 11,2 % en 2025 que confisca el valor al accionista (yfinance, 2025).",
+  "3) El peso conjunto de activos especulativos (13,38 %) supera el límite máximo de cartera del 12,0 % (cartera.json, 2026-12-31)."
+ ],
+ "hecho_que_invalida_la_tesis": "Si el FCF anual no se vuelve positivo de manera sostenida por encima de 5 M EUR en el próximo ejercicio.",
+ "que_cambiaria_el_veredicto": "Una corrección masiva del precio de cotización superior al 70 %, cese total de la dilución accionarial y demostración de generación real de caja libre positiva.",
+ "confianza": "alta"
+}

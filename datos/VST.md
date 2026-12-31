@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · Vistra (VST)
-Generado: 2026-12-31 00:22 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2026-12-31 00:35 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -111,18 +111,18 @@ No aplica o no se detecta: la empresa tiene beneficio positivo o ingresos signif
 | Empresa | Mcap | PER | PER fwd | EV/EBITDA | P/B | Margen op. | Margen neto | Div. yield |
 |---|---|---|---|---|---|---|---|---|
 | Constellation Energy Corpora (CEG) | 95,28 B | 21,78x | 20,25x | 12,49x | 2,91x | 17,9 % | 12,8 % | 61,0 % |
-| NRG Energy, Inc. (NRG) | 22,42 B | 18,66x | 11,37x | 11,26x | 4,85x | 7,9 % | 3,6 % | 1,8 % |
+| NRG Energy, Inc. (NRG) | 22,42 B | 18,66x | 11,37x | 11,21x | 4,85x | 7,9 % | 3,6 % | 1,8 % |
 | Talen Energy Corporation (TLN) | 19,01 B | N/D | 13,58x | 42,45x | 13,09x | 3,3 % | -5,7 % | 0,0 % |
 | **Vistra (VST)** | 48,36 B | 19,25x | 14,49x | 8,90x | 12,45x | 12,0 % | 4,2 % | 0,8 % |
 Fuente: Yahoo Finance vía yfinance, misma fecha de descarga. N/D = sin dato.
 
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
 - [2026-12-30] Vistra (VST) Stock Looks Reasonable After Fresh Nuclear Power Deals - Yahoo Finance — Yahoo Finance
-- [2026-12-30] GE Vernova vs. Vistra: Which Power Stock Should You Buy for 2027? - Yahoo Finance — Yahoo Finance
+- [2026-12-30] GE Vernova vs. Vistra: Which Power Stock Should You Buy for 2027? - The Motley Fool — The Motley Fool
 - [2026-12-28] Resumen semanal: Vistra firma un acuerdo de suministro eléctrico a 20 años con Amazon y se suma al estudio de reactores de X-energy - TradingView — TradingView
+- [2026-12-28] Resumen semanal: X-Energy firma un acuerdo con Vistra para un proyecto de reactores y sus ingresos e ingresos por subvenciones aumentan un 118% - TradingView — TradingView
 - [2026-12-28] Bloom Energy vs. Vistra: Which Energy Stock Is a Better Buy for 2027? - The Motley Fool — The Motley Fool
 - [2026-12-27] Vistra Corp. (VST) Stock Forecast & Price Prediction 2026–2030 - CoinCodex — CoinCodex
-- [2026-12-25] Vistra Just Gained 14% in a Week on Amazon’s Nuclear Deal. Take Profits, or Buy More? - TIKR.com — TIKR.com
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)
 - 2026-12-21 · Sale at price 150.00 per share. · 200,00 acc · 30,0 k $ · General Counsel

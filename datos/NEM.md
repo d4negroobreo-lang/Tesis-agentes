@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · Newmont (NEM)
-Generado: 2026-12-31 00:21 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2026-12-31 00:32 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -110,8 +110,8 @@ No aplica o no se detecta: la empresa tiene beneficio positivo o ingresos signif
 ## 6. Comparables (3 competidoras) — regla: comparar con 3 competidoras
 | Empresa | Mcap | PER | PER fwd | EV/EBITDA | P/B | Margen op. | Margen neto | Div. yield |
 |---|---|---|---|---|---|---|---|---|
-| Agnico Eagle Mines Limited (AEM) | 82,83 B | 13,35x | 15,01x | 7,68x | 2,80x | 60,3 % | 41,0 % | 1,1 % |
-| Kinross Gold Corporation (KGC) | 20,91 B | 6,75x | 7,46x | 3,68x | 2,11x | 51,0 % | 37,6 % | 88,0 % |
+| Agnico Eagle Mines Limited (AEM) | 82,83 B | 13,35x | 15,01x | 7,54x | 2,80x | 60,3 % | 41,0 % | 1,1 % |
+| Kinross Gold Corporation (KGC) | 20,91 B | 6,75x | 7,46x | 3,60x | 2,11x | 51,0 % | 37,6 % | 88,0 % |
 | AngloGold Ashanti PLC (AU) | 36,84 B | 9,47x | 8,06x | 5,11x | 3,93x | 50,4 % | 32,6 % | 5,8 % |
 | **Newmont (NEM)** | 108,88 B | 12,15x | 10,53x | 6,10x | 3,06x | 48,6 % | 31,3 % | 1,2 % |
 Fuente: Yahoo Finance vía yfinance, misma fecha de descarga. N/D = sin dato.
@@ -120,9 +120,9 @@ Fuente: Yahoo Finance vía yfinance, misma fecha de descarga. N/D = sin dato.
 - [2026-12-30] NEWMONT FONCREAGRO DONA BIENES DE AYUDA HUMANITARIA Y MOTOBOMBAS A INDECI CAJAMARCA PARA REFORZAR LA RESPUESTA ANTE EL FENÓMENO DE EL NIÑO - RCR Peru — RCR Peru
 - [2026-12-30] Newmont Corp. stock outperforms competitors despite losses on the day - MarketWatch — MarketWatch
 - [2026-12-30] Newmont Corporation (NEM) stock price, news, quote and history - Yahoo Finance Australia — Yahoo Finance Australia
+- [2026-12-30] Newmont Corporation (NEWM.VI) Stock Price, News, Quote & History - Yahoo! Finance Canada — Yahoo! Finance Canada
 - [2026-12-29] Newmont Corporation (GEM) Cuenta de resultados – EURONEXT:1NEM - TradingView — TradingView
 - [2026-12-29] Una mina de Newmont dejó de producir en Santa Cruz: qué se sabe sobre Eureka - Diario Nuevo Día — Diario Nuevo Día
-- [2026-12-29] Newmont Corp. stock underperforms Tuesday when compared to competitors - MarketWatch — MarketWatch
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)
 - 2026-12-01 · Sale at price 106.74 per share. · 3,9 k acc · 414,4 k $ · Chief Executive Officer

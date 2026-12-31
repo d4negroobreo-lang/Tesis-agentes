@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · Nvidia (NVDA)
-Generado: 2026-12-31 00:24 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2026-12-31 00:38 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -110,15 +110,15 @@ No aplica o no se detecta: la empresa tiene beneficio positivo o ingresos signif
 ## 6. Comparables (3 competidoras) — regla: comparar con 3 competidoras
 | Empresa | Mcap | PER | PER fwd | EV/EBITDA | P/B | Margen op. | Margen neto | Div. yield |
 |---|---|---|---|---|---|---|---|---|
-| Advanced Micro Devices, Inc. (AMD) | 782,93 B | 101,08x | 26,80x | 69,61x | 11,34x | 17,8 % | 16,8 % | 0,0 % |
+| Advanced Micro Devices, Inc. (AMD) | 782,93 B | 101,08x | 26,80x | 69,04x | 11,34x | 17,8 % | 16,8 % | 0,0 % |
 | Broadcom Inc. (AVGO) | 1,88 T | 42,29x | 12,78x | 29,93x | 16,74x | 51,7 % | 42,7 % | 72,0 % |
 | Taiwan Semiconductor Manufac (TSM) | 1,77 T | 22,12x | 14,57x | 3,13x | 65,57x | 58,0 % | 51,1 % | 1,2 % |
 | **Nvidia (NVDA)** | 3,28 T | 14,68x | 8,21x | 13,33x | 12,33x | 60,4 % | 55,6 % | 0,6 % |
 Fuente: Yahoo Finance vía yfinance, misma fecha de descarga. N/D = sin dato.
 
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
-- [2026-12-30] Los problemas de Nvidia en China no son la única preocupación: surge otra amenaza - TradingView — TradingView
 - [2026-12-30] Consiguen desbloquear 896 núcleos CUDA en una NVIDIA RTX 2060 y superar a la RTX 2070 SUPER en número de núcleos - Geeknetic — Geeknetic
+- [2026-12-30] Los problemas de Nvidia en China no son la única preocupación: surge otra amenaza - Invezz — Invezz
 - [2026-12-30] Amazon sube el precio de los chips de Nvidia, pero no el de los suyos - Investing.com España — Investing.com España
 - [2026-12-30] Nvidia Stock Could Double Next Year. Here's Why I Still Wouldn't Buy It. - Nasdaq — Nasdaq
 - [2026-12-30] Prediction: Here's Where Nvidia Stock Will Be at the End of 2028 If Its Best AI Chips Stay Off-Limits to China - Nasdaq — Nasdaq

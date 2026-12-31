@@ -1,0 +1,35 @@
+{
+ "red_team": [
+  {
+   "ataque": "Ausencia total de estados financieros auditados, ingresos, márgenes y ROIC en las fuentes disponibles, impidiendo cualquier análisis fundamental riguroso.",
+   "evidencia": "N/D (yfinance 2026-12-31)"
+  },
+  {
+   "ataque": "Tendencia técnica claramente bajista, cotizando un -21,5 % por debajo de la media de 200 sesiones y un -50,8 % desde sus máximos de 52 semanas.",
+   "evidencia": "SMA200 en 9,86 con precio a 7,74 y máximo de 52s en 15,74 (yfinance / calculado 2026-12-31)"
+  },
+  {
+   "ataque": "Inexistencia de comparables directos y métricas de valoración tradicionales (PER, EV/EBITDA, P/FCF), lo que deja la inversión a merced de la especulación de mercado.",
+   "evidencia": "N/D (yfinance 2026-12-31)"
+  },
+  {
+   "ataque": "Alta volatilidad anualizada del activo, situándose en el 52,5 %.",
+   "evidencia": "Volatilidad anualizada (1a) 52,5 % (calculado 2026-12-31)"
+  }
+ ],
+ "veredicto_tras_ataque": "muerta",
+ "sentencia": "DESCARTAR",
+ "precio_entrada": {
+  "rango": "no entrar",
+  "metodo": "La tesis carece de fundamentos financieros contrastables y muestra una clara tendencia técnica bajista sin soporte fundamental que justifique el riesgo.",
+  "margen_seguridad": "N/D"
+ },
+ "tres_argumentos_en_contra": [
+  "1) Falta total de datos fundamentales (ingresos, beneficios, deuda y flujos de caja) en los registros disponibles (yfinance 2026-12-31).",
+  "2) Estructura técnica muy deteriorada con el precio un -21,5 % por debajo de la media de 200 sesiones y un -50,8 % desde máximos anuales (calculado 2026-12-31).",
+  "3) Volatilidad anualizada elevada del 52,5 % que desaconseja incrementar exposición sin visibilidad de balance (calculado 2026-12-31)."
+ ],
+ "hecho_que_invalida_la_tesis": "Que la falta de datos financieros auditados persista y el precio rompa permanentemente el soporte de 6,71 (mínimo de 52 semanas) sin recuperación del volumen de negocio.",
+ "que_cambiaria_el_veredicto": "La publicación oficial y auditoría de estados financieros recurrentes que demuestren generación de flujo de caja libre positivo y crecimiento sostenible de ingresos.",
+ "confianza": "baja"
+}

@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · Oklo (OKLO)
-Generado: 2026-12-31 00:22 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2026-12-31 00:35 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -119,12 +119,12 @@ Notas: ROIC estimado = EBIT × (1 − tasa) / (deuda + patrimonio − caja). Tas
 Fuente: Yahoo Finance vía yfinance, misma fecha de descarga. N/D = sin dato.
 
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
+- [2026-12-30] Oklo Stock Just Gave Back Two Years of Gains - 24/7 Wall St. — 24/7 Wall St.
 - [2026-12-30] Oklo Stock Has 3 Catalysts That Could Drive Its Next Major Move - 24/7 Wall St. — 24/7 Wall St.
 - [2026-12-29] OKLO vs. NNE: Which Nuclear Stock Offers Better Prospects? - TradingView — TradingView
 - [2026-12-29] Oklo, la startup nuclear, lleva sus SMR de 1,5 a 75 MW - El Ecosistema Startup — El Ecosistema Startup
 - [2026-12-29] OKLO vs. NNE: Which Nuclear Stock Offers Better Prospects? - Yahoo Finance — Yahoo Finance
 - [2026-12-25] Oklo Is Up 10% in a Week While Vistra Is Up 14%: Which Is the Better Buy? - TIKR.com — TIKR.com
-- [2026-12-25] Is Oklo Stock Your Ticket to Becoming a Millionaire? - The Motley Fool — The Motley Fool
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)
 - 2026-12-21 · Sale at price 22.75 per share. · 88,00 acc · 2,0 k $ · General Counsel

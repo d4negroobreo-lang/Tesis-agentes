@@ -1,0 +1,39 @@
+{
+ "red_team": [
+  {
+   "ataque": "Dilución masiva y constante de accionistas",
+   "evidencia": "El número de acciones pasó de 37,9 M en 2025 a 51,9 M en 2026, lo que representa una dilución interanual del 36,8 % (yfinance, cierre 2026-12-30)."
+  },
+  {
+   "ataque": "Consumo operativo acelerado y falta de ingresos significativos",
+   "evidencia": "Flujo de caja operativo de -19,6 M y FCF de -37,1 M en 2025 frente a ingresos de 0,00 en 2024-2025 y 1,2 M en 2026 (yfinance, cierre 2026-12-30)."
+  },
+  {
+   "ataque": "Insiders vendiendo acciones en plena caída bursátil",
+   "evidencia": "Múltiples transacciones recientes de venta por parte de directores y CEO, destacando ventas de 11,8 k$ el 24-12-2026 y 63,2 k$ el 03-12-2026 (sec edgar, 2026-12-30)."
+  },
+  {
+   "ataque": "Incumplimiento de las reglas de riesgo de la cartera por exceso de exposición especulativa",
+   "evidencia": "El conjunto de posiciones especulativas (bucket Churrascos) asciende al 13,38 %, incumpliendo el límite máximo del 12,0 % establecido en las reglas (cartera.json, 2026-12-30)."
+  },
+  {
+   "ataque": "Deterioro técnico severo con tendencia bajista estructural",
+   "evidencia": "Precio actual a -57,8 % de la media de 200 sesiones y distancia del -80,4 % respecto a los máximos de 52 semanas (yfinance, cierre 2026-12-30)."
+  }
+ ],
+ "veredicto_tras_ataque": "muerta",
+ "sentencia": "DESCARTAR",
+ "precio_entrada": {
+  "rango": "no entrar",
+  "metodo": "La tesis muere por la dilución desbocada, el incumplimiento de los límites de riesgo del bucket especulativo y las ventas de los directivos.",
+  "margen_seguridad": "N/D"
+ },
+ "tres_argumentos_en_contra": [
+  "1) Dilución interanual del 36,8 % en 2026 que destruye el valor por acción (yfinance, cierre 2026-12-30).",
+  "2) Incumplimiento crítico de la regla de cartera: las especulativas suman un 13,38 % superando el límite del 12,0 % (cartera.json, 2026-12-30).",
+  "3) Ventas continuadas de acciones por parte de directivos y CEO en pleno desplome bursátil (sec edgar, 2026-12-30)."
+ ],
+ "hecho_que_invalida_la_tesis": "Si el bucket de posiciones especulativas (Churrascos) supera el 13,38 % actual sin reducir el peso de NNE por debajo del límite permitido, o si la dilución interanual de acciones supera el 40 % anual.",
+ "que_cambiaria_el_veredicto": "Cese total de ventas de los directivos, demostración de ingresos recurrentes estables que reduzcan la quema de caja, y que la cartera cumpla estrictamente el límite global del 12% en activos especulativos. Confianza: baja.",
+ "confianza": "baja"
+}

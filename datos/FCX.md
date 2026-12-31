@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · Freeport-McMoRan (FCX)
-Generado: 2026-12-31 00:20 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2026-12-31 00:32 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -43,12 +43,12 @@ Generado: 2026-12-31 00:20 UTC · Precio de cierre: 2026-12-30 · Fuente mercado
 | Métrica | Actual | Fuente |
 |---|---|---|
 | Capitalización (market cap) | 71,79 B | yfinance |
-| Valor empresa (EV) | 91,50 B | yfinance / calculado |
+| Valor empresa (EV) | 90,44 B | yfinance / calculado |
 | PER trailing (últimos 12m) | 21,02x | yfinance |
 | PER forward (estimado analistas) | 12,31x | yfinance |
-| EV/EBITDA | 9,19x | yfinance / calculado |
-| EV/EBIT | 13,57x | calculado |
-| EV/Ventas | 3,46x | yfinance |
+| EV/EBITDA | 9,08x | yfinance / calculado |
+| EV/EBIT | 13,42x | calculado |
+| EV/Ventas | 3,42x | yfinance |
 | P/FCF (market cap / flujo de caja libre) | 38,45x | calculado |
 | Rentabilidad del FCF (FCF yield) | 2,6 % | calculado |
 | Precio / valor contable (P/B) | 3,42x | yfinance |
@@ -60,7 +60,7 @@ Generado: 2026-12-31 00:20 UTC · Precio de cierre: 2026-12-30 · Fuente mercado
 | Métrica | Media 5a aprox. | Actual | Actual vs media |
 |---|---|---|---|
 | PER | 26,05x | 21,02x | -19 % |
-| EV/EBITDA | 6,80x | 9,19x | +35 % |
+| EV/EBITDA | 6,80x | 9,08x | +34 % |
 Detalle PER por año: 2022: 14,48x, 2023: 29,58x, 2024: 33,80x, 2025: 26,36x
 Detalle EV/EBITDA por año: 2022: 5,72x, 2023: 6,96x, 2024: 7,32x, 2025: 7,19x
 
@@ -111,9 +111,9 @@ No aplica o no se detecta: la empresa tiene beneficio positivo o ingresos signif
 | Empresa | Mcap | PER | PER fwd | EV/EBITDA | P/B | Margen op. | Margen neto | Div. yield |
 |---|---|---|---|---|---|---|---|---|
 | Southern Copper Corporation (SCCO) | 119,12 B | 18,59x | 18,50x | 11,01x | 9,08x | 58,6 % | 37,2 % | 3,7 % |
-| BHP Group Limited (BHP) | 188,55 B | 19,12x | 15,41x | 6,92x | 3,70x | 42,1 % | 16,7 % | 5,2 % |
-| VALE S.A. (VALE) | 40,30 B | 59,19x | 5,31x | 1,85x | 1,04x | 24,4 % | 1,0 % | 8,8 % |
-| **Freeport-McMoRan (FCX)** | 71,79 B | 21,02x | 12,31x | 9,19x | 3,42x | 25,1 % | 8,5 % | 1,5 % |
+| BHP Group Limited (BHP) | 188,55 B | 19,12x | 15,41x | 6,81x | 3,70x | 42,1 % | 16,7 % | 5,2 % |
+| VALE S.A. (VALE) | 40,30 B | 59,19x | 5,31x | 1,84x | 1,04x | 24,4 % | 1,0 % | 8,8 % |
+| **Freeport-McMoRan (FCX)** | 71,79 B | 21,02x | 12,31x | 9,08x | 3,42x | 25,1 % | 8,5 % | 1,5 % |
 Fuente: Yahoo Finance vía yfinance, misma fecha de descarga. N/D = sin dato.
 
 ## 7. Noticias recientes (agente de noticias — Google News RSS)

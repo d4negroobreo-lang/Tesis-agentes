@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · Ethereum (ETH-USD)
-Generado: 2026-12-31 00:25 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2026-12-31 00:39 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -20,30 +20,30 @@ Generado: 2026-12-31 00:25 UTC · Precio de cierre: 2026-12-31 · Fuente mercado
 ## 1. Precio y técnico (regla 8)
 | Métrica | Valor | Fuente / nota |
 |---|---|---|
-| Precio último cierre | 1.608,48 | yfinance (2026-12-31) |
-| Media 200 sesiones (SMA200) | 2.033,22 | calculado sobre cierres diarios 5a |
-| Distancia a SMA200 | -20,9 % | calculado |
-| Media 50 sesiones (SMA50) | 1.604,69 | calculado |
-| Distancia a SMA50 | +0,2 % | calculado |
+| Precio último cierre | 1.623,24 | yfinance (2026-12-31) |
+| Media 200 sesiones (SMA200) | 2.033,30 | calculado sobre cierres diarios 5a |
+| Distancia a SMA200 | -20,2 % | calculado |
+| Media 50 sesiones (SMA50) | 1.604,99 | calculado |
+| Distancia a SMA50 | +1,1 % | calculado |
 | Tendencia (precio vs SMA200 y pendiente) | bajista | calculado |
 | Máximo 52 semanas | 2.805,50 | calculado |
-| Distancia al máximo 52s | -42,7 % | calculado |
+| Distancia al máximo 52s | -42,1 % | calculado |
 | Mínimo 52 semanas | 1.245,52 | calculado |
-| Distancia al mínimo 52s | +29,1 % | calculado |
-| Posición en el rango 52s (0=mín, 1=máx) | 0,23 | calculado |
-| RSI(14) diario | 55,1 | calculado (Wilder) |
-| RSI(14) semanal | 37,2 | calculado (Wilder) |
-| RSI(14) mensual | 40,4 | calculado |
+| Distancia al mínimo 52s | +30,3 % | calculado |
+| Posición en el rango 52s (0=mín, 1=máx) | 0,24 | calculado |
+| RSI(14) diario | 56,3 | calculado (Wilder) |
+| RSI(14) semanal | 37,8 | calculado (Wilder) |
+| RSI(14) mensual | 40,5 | calculado |
 | Soportes (mínimos 20/60/120/252 sesiones) | 1.303,34 / 1.245,52 / 1.245,52 / 1.245,52 | calculado |
-| Rentabilidad 1 mes / 6 meses / 1 año | +6,5 % / -35,8 % / -32,3 % | calculado |
-| Volatilidad anualizada (1a) | 46,6 % | calculado |
-| Volumen medio 60 sesiones | 11,93 B | yfinance |
+| Rentabilidad 1 mes / 6 meses / 1 año | +7,5 % / -35,2 % / -31,7 % | calculado |
+| Volatilidad anualizada (1a) | 46,7 % | calculado |
+| Volumen medio 60 sesiones | 11,94 B | yfinance |
 
 ## 2. Valoración (regla 2)
 | Métrica | Actual | Fuente |
 |---|---|---|
-| Capitalización (market cap) | 196,31 B | yfinance |
-| Valor empresa (EV) | 196,31 B | yfinance / calculado |
+| Capitalización (market cap) | 198,16 B | yfinance |
+| Valor empresa (EV) | 198,16 B | yfinance / calculado |
 | PER trailing (últimos 12m) | N/D | yfinance |
 | PER forward (estimado analistas) | N/D | yfinance |
 | EV/EBITDA | N/D | yfinance / calculado |
@@ -80,10 +80,10 @@ Sin comparables asignados (ETF, cripto o empresa sin pares claros). N/D.
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
 - [2026-12-30] ¿Hacia dónde se dirigen los precios de BTC, ETH y XRP a partir de ahora? - FXStreet — FXStreet
 - [2026-12-30] Cripto Hoy: El rebote de Bitcoin, Ethereum y Ripple alimenta la esperanza alcista - FXStreet — FXStreet
+- [2026-12-30] Tokenized Stocks Surge Nearly 8-Fold as Bitcoin, Ethereum Enter New Era - Benzinga — Benzinga
+- [2026-12-29] Zcash y Ethereum eligen defensas cuánticas muy diferentes tras advertencia de Estados Unidos - BeInCrypto — BeInCrypto
 - [2026-12-29] Zcash jumps 5% as bitcoin, ether and SOL climb with Asian chip stocks - CoinDesk — CoinDesk
 - [2026-12-28] Noticias de Ethereum: Lido retira de Launchnodes 400 millones de dólares en ether (ETH) tras una alerta de seguridad - CoinDesk — CoinDesk
-- [2026-12-28] Crypto Market Today, Dec. 28: Bitcoin and Ethereum Slide as U.S. Strikes on Cuba Heighten Geopolitical Tensions Further - The Motley Fool — The Motley Fool
-- [2026-12-28] ETH news: Lido pulls $400 million in ether (ETH) from Launchnodes after security scare - CoinDesk — CoinDesk
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)
 N/D (sin transacciones recientes de directivos en Yahoo Finance)

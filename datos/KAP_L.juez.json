@@ -1,0 +1,35 @@
+{
+ "red_team": [
+  {
+   "ataque": "Riesgo geopolítico y jurisdiccional severo en Kazajistán con control estatal dominante y recientes noticias de corrupción en el sector.",
+   "evidencia": "País sede Kazajistán y noticias de denuncias de corrupción en la principal productora de uranio (yfinance y Google News RSS, 2026-12-19)"
+  },
+  {
+   "ataque": "Falta absoluta de transparencia en costes unitarios (AISC / lifting cost) y reservas probadas, imposibilitando calcular el NAV por proyecto.",
+   "evidencia": "AISC o lifting cost N/D, reservas N/D (yfinance, 2026-12-31)"
+  },
+  {
+   "ataque": "Exposición cruzada elevada y concentración temática: el sector nuclear ya consume el 10,80% de la cartera y el bucket especulativo excede el límite del 12%.",
+   "evidencia": "Tema nuclear 10,80%, bucket especulativo 13,38% superando el 12,0% recomendado (cartera.json, 2026-12-31)"
+  },
+  {
+   "ataque": "Estructura de cotización en Londres mediante GDRs que añade riesgo de fricción regulatoria, fiscal y de retención en origen para inversores en España.",
+   "evidencia": "Retención en origen N/D específico, con capas adicionales por GDR en Londres (tabla de tratados y yfinance, 2026-12-31)"
+  }
+ ],
+ "veredicto_tras_ataque": "herida",
+ "sentencia": "ESPERAR",
+ "precio_entrada": {
+  "rango": "49,80 - 52,90",
+  "metodo": "Soportes técnicos clave de 52 semanas y mínimos recientes en un contexto de RSI semanal en zona de sobreventa (37,4)",
+  "margen_seguridad": "Rebaja adicional sobre el precio actual de 54,90 para compensar el riesgo jurisdiccional y la falta de datos de costes"
+ },
+ "tres_argumentos_en_contra": [
+  "1) Riesgo país elevado en Kazajistán y recientes noticias de corrupción en el sector que añaden una prima de riesgo ineludible (Google News RSS, 2026-12-19)",
+  "2) El bucket especulativo y la temática nuclear de la cartera ya superan o rozan los límites máximos permitidos por las reglas del inversor (cartera.json, 2026-12-31)",
+  "3) Ausencia total de datos críticos como AISC, reservas auditadas y calendario de vencimientos de deuda (yfinance, 2026-12-31)"
+ ],
+ "hecho_que_invalida_la_tesis": "Si el gobierno de Kazajistán implementa cambios regulatorios o fiscales que reduzcan el margen operativo por debajo del 30 % o limiten la libre repatriación de dividendos.",
+ "que_cambiaria_el_veredicto": "La publicación de un informe técnico auditado con desglose de AISC, reservas probadas y clarificación de los riesgos de gobernanza; además de liberar espacio en el bucket especulativo de la cartera.",
+ "confianza": "baja"
+}

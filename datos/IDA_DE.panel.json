@@ -1,0 +1,27 @@
+{
+ "ticker": "IDA.DE",
+ "secciones": {
+  "1_negocio": "Ingresos por segmento y país: N/D (yfinance, 2026-12-30), habría que buscar en el informe anual de Indra. Márgenes bruto, operativo y neto a 3-5 años: N/D (yfinance, 2026-12-30). ROIC: N/D (yfinance, 2026-12-30). Comparación con media de 5 años: N/D por falta de datos históricos en el paquete. Comparación con competidoras (Thales, Saab AB, Leonardo): el margen operativo de Thales es 10,4 %, Saab 10,2 % y Leonardo 10,2% (yfinance, 2026-12-30), mientras que Indra no aporta este dato en el paquete.",
+  "2_valoracion": "EV/EBITDA actual de 14,53x (yfinance, 2026-12-30), frente a Thales (19,39x), Saab (35,60x) y Leonardo (14,95x) (yfinance, 2026-12-30). PER trailing, forward, P/FCF y FCF yield: N/D (yfinance, 2026-12-30). Precio/valor contable (P/B): 6,09x (yfinance, 2026-12-30), frente a Thales (7,39x), Saab (7,99x) y Leonardo (3,62x). Distancia al máximo de 52 semanas (-0,8 %) y al mínimo (+66,8 %) con precio de 72,40 (yfinance, 2026-12-30). Media de 5 años: N/D.",
+  "3_balance_caja": "Deuda neta/EBITDA: N/D (yfinance, 2026-12-30), requiere buscar en balances anuales. Cobertura de intereses: N/D. Vencimientos de deuda: N/D. Liquidez y FCF a 5 años: N/D. Capex y dilución (número de acciones): N/D (yfinance, 2026-12-30). Se requiere el estado de flujos de caja completo para verificar la salud financiera real.",
+  "4_dividendo": "Paga dividendo: SÍ (yfinance, 2026-12-30). DPS últimos 12 meses: 0,243 EUR (yfinance, 2026-12-30). Rentabilidad por dividendo actual: 0,3 % (calculado, 2026-12-30). Recortes detectados: ninguno (yfinance, 2026-12-30). Payout sobre beneficio y sobre FCF: N/D (yfinance, 2026-12-30). Retención en origen para residente en España: 19 % retención española (AEAT, 2026-12-30).",
+  "5_sector_minerias_petroleo": "No aplica: la empresa no pertenece al sector de minería ni petróleo, sino al sector de defensa y tecnología (yfinance, 2026-12-30).",
+  "6_prebeneficios": "No aplica: la empresa tiene beneficios positivos o ingresos significativos según la cuenta de resultados y actividad de mercado (yfinance, 2026-12-30).",
+  "7_riesgos": "País sede: España (yfinance, 2026-12-30). Estado accionista: presencia estatal indirecta/riesgo político relevante reflejado en noticias sobre secreto empresarial con el Gobierno (Vozpópuli, 2026-12-30). Regulación de defensa y divisa EUR. Concentración de clientes y litigios: N/D en el paquete. Ventas de directivos: N/D (yfinance, 2026-12-30).",
+  "8_tecnico": "Precio último cierre: 72,40 EUR (yfinance, 2026-12-30). Media de 200 sesiones: 56,69 EUR con una distancia del +27,7 % (calculado, 2026-12-30). Tendencia alcista. RSI diario en 75,9 y RSI semanal en 62,7 (calculado, 2026-12-30). Soportes en 58,80 / 49,44 / 47,82 / 43,40 EUR (calculado, 2026-12-30). Volatilidad anualizada del 53,2 %.",
+  "9_cartera": "Peso actual en cartera: 2,58 % (cartera.json, 2026-12-30), por debajo del límite máximo del 8,0 %. Exposición al tema 'Defensa / España': 2,58 % repartido en 1 posición (cartera.json, 2026-12-30). Solapamiento con otras posiciones: ninguno dentro de su tema. El conjunto de especulativas está en 13,38 %, superando el límite del 12,0 % (cartera.json, 2026-12-30).",
+  "10_noticias": "Noticias recientes destacan el secreto empresarial invocado por Indra y los Escribano ante el Supremo sobre correos con el Gobierno (Vozpópuli, 2026-12-30), la profundización de la investigación con el CSIC (AD HOC NEWS, 2026-12-30), la adquisición de tecnología Graphext por IndraMind (AD HOC NEWS, 2026-12-29) y un contrato de radar de ENAIRE por 2,06 millones de euros (AD HOC NEWS, 2026-12-28). Las noticias muestran dinamismo comercial pero añaden ruido regulatorio y político."
+ },
+ "tesis_alcista": [
+  "EV/EBITDA de 14,53x competitivo frente a comparables como Thales (19,39x) y Saab (35,60x) (yfinance, 2026-12-30).",
+  "Tendencia técnica alcista sólida con un precio de 72,40 EUR cotizando un +27,7 % por encima de su SMA200 (yfinance, 2026-12-30).",
+  "Adjudicaciones de contratos recientes como el radar de ENAIRE por 2,06 millones de euros (AD HOC NEWS, 2026-12-28).",
+  "Alianzas estratégicas activas como la profundización de la investigación con el CSIC (AD HOC NEWS, 2026-12-30)."
+ ],
+ "datos_que_faltan": [
+  "Ingresos desglosados por segmento y país (yfinance, 2026-12-30).",
+  "Márgenes históricos, ROIC y estados financieros completos a 5 años (yfinance, 2026-12-30).",
+  "Deuda neta, cobertura de intereses y desglose del flujo de caja libre (yfinance, 2026-12-30).",
+  "Consenso de analistas y precio objetivo formal (yfinance, 2026-12-30)."
+ ]
+}

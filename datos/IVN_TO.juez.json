@@ -1,0 +1,39 @@
+{
+ "red_team": [
+  {
+   "ataque": "Valoración desorbitada por EV/EBITDA y flujo de caja libre perpetuamente negativo.",
+   "evidencia": "EV/EBITDA de 86,17x actual frente a media de 5a de 50,32x (yfinance, 2026-12-30) y FCF negativo de -469,3 M en 2025 (yfinance, 2025)."
+  },
+  {
+   "ataque": "Destrucción de valor operativo y margen operativo profundamente negativo comparado con sus pares.",
+   "evidencia": "Margen operativo de -21,2 % en 2025, muy inferior a Freeport (28,6 %) o Southern Copper (58,6 %) (yfinance, 2026-12-30)."
+  },
+  {
+   "ataque": "Dilución constante del accionista mediante emisión de nuevas acciones.",
+   "evidencia": "El número de acciones pasó de 1.228,1 M en 2022 a 1.379,8 M en 2025, con una dilución interanual de 4,2 % en 2025 (yfinance, 2025)."
+  },
+  {
+   "ataque": "Fuerte incremento del endeudamiento neto y presión sobre el balance.",
+   "evidencia": "Deuda neta / EBITDA subió a 1,69x en 2025 desde 0,45x en 2022, con deuda total alcanzando 1,27 B (yfinance, 2025)."
+  },
+  {
+   "ataque": "Riesgo extremo de concentración de exposición al cobre y sobreexposición en cartera.",
+   "evidencia": "El solapamiento por el tema 'Cobre' ya acumula un 15,11 % en cartera con otras posiciones (cartera.json, 2026-12-31)."
+  }
+ ],
+ "veredicto_tras_ataque": "herida",
+ "sentencia": "ESPERAR",
+ "precio_entrada": {
+  "rango": "4,50 - 5,00 CAD",
+  "metodo": "Descuento adicional sobre mínimos actuales (5,77 CAD) para compensar el FCF negativo y el EV/EBITDA elevado.",
+  "margen_seguridad": "Insuficiente al precio actual dado el FCF negativo y la elevada volatilidad (58,2 %)."
+ },
+ "tres_argumentos_en_contra": [
+  "1) Flujo de caja libre sistemáticamente negativo (-469,3 M en 2025; yfinance, 2025).",
+  "2) EV/EBITDA excesivo de 86,17x frente a la media de sus competidoras (yfinance, 2026-12-30).",
+  "3) Dilución anual recurrente del número de acciones (4,2 % en 2025; yfinance, 2025)."
+ ],
+ "hecho_que_invalida_la_tesis": "Si el FCF anual no se vuelve positivo (> 0) al cierre del siguiente ejercicio fiscal completo.",
+ "que_cambiaria_el_veredicto": "Un FCF positivo sostenido, reducción de la deuda neta/EBITDA por debajo de 1,0x y mayor visibilidad en los costes de extracción (AISC). Confianza: baja.",
+ "confianza": "baja"
+}

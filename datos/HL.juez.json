@@ -1,0 +1,39 @@
+{
+ "red_team": [
+  {
+   "ataque": "Dilución constante del accionista",
+   "evidencia": "Número de acciones pasó de 557,3 M en 2022 a 655,8 M en 2025, con una dilución interanual del 5,3 % en 2025 (yfinance, 2025)."
+  },
+  {
+   "ataque": "Valoración exigente frente a competidoras en P/B",
+   "evidencia": "P/B actual de 2,63x, superior a Coeur Mining (1,10x), First Majestic (1,72x) y Pan American Silver (1,78x) (yfinance, 2026-12-30)."
+  },
+  {
+   "ataque": "Historial paupérrimo de retribución al accionista con recortes recurrentes",
+   "evidencia": "Recortes de dividendo detectados en 1986, 1988, 2011, 2013, 2014, 2022 y 2025; rentabilidad actual de solo el 0,2 % (yfinance, 2026-12-30)."
+  },
+  {
+   "ataque": "Tendencia técnica bajista profunda y volatilidad extrema",
+   "evidencia": "Distancia a la SMA200 del -32,4 % y volatilidad anualizada del 70,1 % (yfinance, 2026-12-30)."
+  },
+  {
+   "ataque": "Solapamiento de cartera y exceso de riesgo en el sector",
+   "evidencia": "El tema 'Oro y plata' acumula un 13,07 % en cartera superando el límite conjunto de especulativas o concentrando demasiado riesgo sectorial (cartera.json, 2026-12-30)."
+  }
+ ],
+ "veredicto_tras_ataque": "herida",
+ "sentencia": "ESPERAR",
+ "precio_entrada": {
+  "rango": "8,50 - 9,50 USD",
+  "metodo": "Descuento adicional sobre mínimos de 52 semanas (10,24 USD) para exigir mayor margen de seguridad ante la tendencia bajista y dilución.",
+  "margen_seguridad": "Insuficiente al precio actual de 11,03 USD debido al soporte técnico frágil y la volatilidad del 70,1 %."
+ },
+ "tres_argumentos_en_contra": [
+  "1) La dilución interanual del 5,3 % en 2025 erosiona la propiedad del accionista minoritario (yfinance, 2025).",
+  "2) El P/B de 2,63x encarece la acción frente a sus competidoras directas como Coeur Mining (1,10x) o Pan American Silver (1,78x) (yfinance, 2026-12-30).",
+  "3) La tendencia técnica es claramente bajista con una distancia del -32,4 % respecto a la SMA200 y una volatilidad anualizada del 70,1 % (yfinance, 2026-12-30)."
+ ],
+ "hecho_que_invalida_la_tesis": "Si la dilución interanual supera el 5,0 % anual de forma sostenida o el FCF anual cae por debajo de 0 M USD en 2026.",
+ "que_cambiaria_el_veredicto": "Una estabilización técnica por encima de la SMA200 (16,31 USD) acompañada de un cese en la emisión de nuevas acciones y un múltiplo P/B alineado con la media del sector.",
+ "confianza": "media"
+}

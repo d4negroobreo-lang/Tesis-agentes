@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · Oracle (ORCL)
-Generado: 2026-12-31 00:22 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2026-12-31 00:35 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -111,7 +111,7 @@ No aplica o no se detecta: la empresa tiene beneficio positivo o ingresos signif
 | Empresa | Mcap | PER | PER fwd | EV/EBITDA | P/B | Margen op. | Margen neto | Div. yield |
 |---|---|---|---|---|---|---|---|---|
 | Microsoft Corporation (MSFT) | 3,43 T | 24,12x | 19,08x | 17,02x | 7,30x | 47,1 % | 41,2 % | 85,0 % |
-| SAP  SE (SAP) | 238,55 B | 25,74x | 21,81x | 272,94x | 64,85x | 29,1 % | 20,4 % | 1,4 % |
+| SAP  SE (SAP) | 238,55 B | 25,74x | 21,81x | 273,20x | 64,85x | 29,1 % | 20,4 % | 1,4 % |
 | Salesforce, Inc. (CRM) | 121,75 B | 13,63x | 9,50x | 11,97x | 2,97x | 21,5 % | 21,2 % | 1,1 % |
 | **Oracle (ORCL)** | 356,08 B | 19,35x | 10,44x | 12,98x | 4,67x | 33,3 % | 25,2 % | 2,2 % |
 Fuente: Yahoo Finance vía yfinance, misma fecha de descarga. N/D = sin dato.

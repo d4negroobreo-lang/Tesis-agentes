@@ -1,0 +1,43 @@
+{
+ "red_team": [
+  {
+   "ataque": "Colapso de rentabilidad y margen operativo desastroso",
+   "evidencia": "El margen operativo (EBIT) se desplomó hasta el -53,6 % y el margen neto hasta el -99,4 % en 2026, con pérdidas netas de -702,6 M USD frente al beneficio del año anterior (yfinance, 2026-12-31)."
+  },
+  {
+   "ataque": "Dilución masiva y destrucción de valor por acción",
+   "evidencia": "El número de acciones pasó de 54,8 millones en 2023 a 316,1 millones en 2026, registrando una dilución interanual del 41,6 % en 2026 y del 124,1 % en 2025 (yfinance, 2026-12-31)."
+  },
+  {
+   "ataque": "Quema insostenible de caja libre y explosión del Capex",
+   "evidencia": "El FCF en 2026 fue de -2,35 B USD impulsado por un Capex masivo de 4,45 B USD, elevando la deuda total hasta 7,84 B USD (yfinance, 2026-12-31)."
+  },
+  {
+   "ataque": "Apalancamiento extremo y cobertura de intereses negativa",
+   "evidencia": "La ratio de Deuda Neta / EBITDA escaló a 16,24x en 2026 (frente a -13,84x en 2024) y la cobertura de intereses (EBIT/int.) cayó a -10,96x (yfinance, 2026-12-31)."
+  },
+  {
+   "ataque": "Colapso técnico severo y tendencia bajista estructural",
+   "evidencia": "La acción cotiza a 13,04 USD, un -65,7 % por debajo de su SMA200 (38,07 USD) y un -81,6 % abajo de sus máximos de 52 semanas (yfinance, 2026-12-30)."
+  },
+  {
+   "ataque": "Riesgo de concentración temática en cartera",
+   "evidencia": "El tema 'Eléctricas + IA (USA)' ya acumula un 14,50 % superando el límite especulativo conjunto del 12,0 % (cartera.json, 2026-12-31)."
+  }
+ ],
+ "veredicto_tras_ataque": "muerta",
+ "sentencia": "DESCARTAR",
+ "precio_entrada": {
+  "rango": "no entrar",
+  "metodo": "Tesis invalidada por quema extrema de caja, endeudamiento desbocado y dilución confiscatoria.",
+  "margen_seguridad": "N/D"
+ },
+ "tres_argumentos_en_contra": [
+  "1) El flujo de caja libre (FCF) es profundamente negativo (-2,35 B USD en 2026) debido a un Capex desbocado de 4,45 B USD (yfinance, 2026-12-31).",
+  "2) La dilución accionarial es inaceptable, elevando el recuento de acciones de 54,8 M en 2023 a 316,1 M en 2026 (yfinance, 2026-12-31).",
+  "3) El endeudamiento total explotó hasta 7,84 B USD con una cobertura de intereses negativa de -10,96x (yfinance, 2026-12-31)."
+ ],
+ "hecho_que_invalida_la_tesis": "Si la deuda neta supera los 2,5 B USD o el FCF anual empeora por encima de -2,5 B USD sin una inyección de capital no dilutiva.",
+ "que_cambiaria_el_veredicto": "Un giro radical hacia la rentabilidad positiva demostrada, frenando la dilución de acciones y estabilizando el ratio Deuda Neta / EBITDA por debajo de 3,0x.",
+ "confianza": "alta"
+}

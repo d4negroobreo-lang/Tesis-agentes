@@ -1,0 +1,27 @@
+{
+ "ticker": "KAP.L",
+ "secciones": {
+  "1_negocio": "- Ingresos por segmentos y países: N/D, requiere informe anual detallado (yfinance, 2026-12-31).\n- Margen bruto: 47,8 % en 2025 frente al 52,5 % de 2022 (yfinance, 2026-12-31).\n- Margen operativo (EBIT): 42,6 % en 2025, con media quinquenal en niveles similares (yfinance, 2026-12-31).\n- Margen neto: 31,6 % en 2025, superior a Cameco (11,4 %), UEC (0,0 %) y NexGen (0,0 %) (yfinance, 2026-12-31).\n- ROIC estimado: 26,4 % en 2025 frente al 28,4 % de 2022 (yfinance, 2026-12-31).",
+  "2_valoracion": "- PER actual: 7,99x, muy inferior a Cameco (99,21x) y sin dato en UEC/NexGen (yfinance, 2026-12-31).\n- EV/EBITDA: -0,12x por caja neta positiva, frente a Cameco (36,83x) (yfinance, 2026-12-31).\n- P/FCF y P/NAV: N/D, requiere cálculo de NAV por proyecto (yfinance, 2026-12-31).\n- Distancia a máximos de 52 semanas: -28,8% (precio 54,90 vs máximo 77,10) (yfinance, 2026-12-29).\n- Distancia a mínimos de 52 semanas: +10,2% (mínimo 49,80) (yfinance, 2026-12-29).",
+  "3_balance_caja": "- Deuda neta / EBITDA: -0,13x en 2025, con sólida posición de caja neta (yfinance, 2026-12-31).\n- Cobertura de intereses (EBIT/int.): 53,99x en 2025 (yfinance, 2026-12-31).\n- Vencimientos de deuda: N/D, requiere notas del informe anual (yfinance, 2026-12-31).\n- Liquidez (current ratio): 3,48x en 2025 (yfinance, 2026-12-31).\n- Acciones y dilución: 259,4 millones de acciones estables, 0,0 % de dilución interanual (yfinance, 2026-12-31).",
+  "4_dividendo": "- Rentabilidad por dividendo: 5,0 % con un DPS de 2,730 (yfinance, 2026-12-31).\n- Payout sobre FCF: -56,5 % en el último ejercicio (yfinance, 2026-12-31).\n- Historial: sin recortes detectados en el periodo analizado (yfinance, 2026-12-31).\n- Retención en origen: N/D específico, con un tipo doméstico estimado en ~15 % y convenio bilateral del 10 % (tabla de tratados, 2026-12-31).",
+  "5_sector_minerias_petroleo": "- AISC o lifting cost: N/D, no facilitado en el paquete de datos (yfinance, 2026-12-31).\n- Reservas y años de vida: N/D, requiere informe técnico de reservas (yfinance, 2026-12-31).\n- Producción vs guía: N/D en el paquete actual (yfinance, 2026-12-31).\n- Sensibilidad del FCF a +/-20% de la materia prima: ESTIMACIÓN método N/D por falta de desglose de costes unitarios y elasticidad de volumen (yfinance, 2026-12-31).",
+  "6_prebeneficios": "No aplica: la empresa registra ingresos recurrentes elevados y beneficios netos positivos de 570,46 B en 2025 (yfinance, 2026-12-31).",
+  "7_riesgos": "- País y Estado accionista: Kazajistán, con riesgo geopolítico y control estatal relevante (yfinance, 2026-12-31).\n- Litigios y noticias: denuncias recientes de corrupción en torno al sector y operaciones vinculadas (Google News RSS, 2026-12-19).\n- Ventas de directivos: 0,00 acc reportadas en el periodo (yfinance, 2026-12-31).\n- Concentración de clientes: N/D en el paquete de datos (yfinance, 2026-12-31).",
+  "8_tecnico": "- Media de 200 sesiones (SMA200): N/D (yfinance, 2026-12-29).\n- RSI semanal: 37,4, indicando proximidad a zona de sobreventa (yfinance, 2026-12-29).\n- Soportes clave: 52,90 y 49,80 (mínimo de 52 semanas) (yfinance, 2026-12-29).\n- Momento de entrada: tendencia lateral con el precio a -5,6 % de la SMA50 (yfinance, 2026-12-29).",
+  "9_cartera": "- Peso actual: 2,17 %, por debajo del límite máximo del 8,0 % (cartera.json, 2026-12-31).\n- Exposición temática: el tema 'Nuclear / SMR / uranio' acumula un 10,80 % en 5 posiciones (cartera.json, 2026-12-31).\n- Solapamiento: Oklo (3,8 %), BWX Technologies (3,56 %), Kazatomprom (2,17 %), Nano Nuclear (1,04 %), Energy Fuels (0,23 %) (cartera.json, 2026-12-31).\n- Bucket especulativo: conjunto en 13,38 %, superando el límite recomendado del 12,0 % (cartera.json, 2026-12-31).",
+  "10_noticias": "- Acuerdo comercial: Kairos asegura suministro de uranio de Kazajistán para 500 MW hasta 2037 (Google News RSS, 2026-12-21).\n- Restricciones de oferta: Kazatomprom y Cameco afrontan limitaciones ante la creciente demanda global (Google News RSS, 2026-12-23).\n- Gobernanza: noticias sobre denuncias de corrupción en la industria y contratos relacionados (Google News RSS, 2026-12-19).\n- Impacto en tesis: los contratos a largo plazo validan la demanda, pero el ruido de gobernanza añade prima de riesgo jurisdiccional (Google News RSS, 2026-12-23)."
+ },
+ "tesis_alcista": [
+  "Bajos costes de producción y posición neta de caja con deuda neta negativa de -127,25 B en 2025 (yfinance, 2026-12-31)",
+  "Valuación atractiva con un PER de 7,99x frente a competidores occidentales como Cameco a 99,21x (yfinance, 2026-12-31)",
+  "Rentabilidad por dividendo del 5,0 % respaldada por un sólido flujo de caja libre de 579,93 B (yfinance, 2026-12-31)",
+  "Demanda estructural asegurada con contratos a largo plazo como el acuerdo con Kairos hasta 2037 (Google News RSS, 2026-12-21)"
+ ],
+ "datos_que_faltan": [
+  "Desglose de AISC y costes cash unitarios de extracción por mina",
+  "Calendario exacto de vencimientos de deuda a largo plazo",
+  "Reservas probadas y probables auditadas (NI 43-101 o equivalente)",
+  "Retención fiscal exacta aplicable a residentes en España para GDRs cotizados en Londres"
+ ]
+}

@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · Energy Fuels (UUUU)
-Generado: 2026-12-31 00:26 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2026-12-31 00:40 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -119,12 +119,12 @@ Notas: ROIC estimado = EBIT × (1 − tasa) / (deuda + patrimonio − caja). Tas
 Fuente: Yahoo Finance vía yfinance, misma fecha de descarga. N/D = sin dato.
 
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
+- [2026-12-30] Precio de acciones, noticias, cotización e historial de Clean Energy Fuels Corp. (WIQ.F) - Yahoo — Yahoo
 - [2026-12-29] Is Trending Stock Energy Fuels Inc (UUUU) a Buy Now? - Yahoo Finance — Yahoo Finance
 - [2026-12-28] Energy Fuels Stock Gains as Investors Weigh Risks of Chinese Export Restrictions - TradingView — TradingView
 - [2026-12-28] Las acciones de tierras raras suben hasta 8% en Wall Street ante la escalada comercial entre Trump y China - Perfil — Perfil
 - [2026-12-28] President Trump's Latest China Move Just Sent This Energy Stock Soaring - TradingView — TradingView
 - [2026-12-28] USAR, MP, UUUU Stocks Jump Overnight After Trump’s China Chip Move: Retail Traders Speculate Nvidia, Micron, Sandisk, Broadcom Could Back US Suppliers - Tradin… — TradingView
-- [2026-12-28] Energy Fuels Stock Price Forecast. Should You Buy UUUU? - StockInvest.us — StockInvest.us
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)
 - 2026-11-03 · Stock Award(Grant) at price 0.00 per share. · 2,1 k acc · 0,00 $ · Director

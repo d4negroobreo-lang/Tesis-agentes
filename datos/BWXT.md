@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · BWX Technologies (BWXT)
-Generado: 2026-12-31 00:22 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2026-12-31 00:36 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -111,7 +111,7 @@ No aplica o no se detecta: la empresa tiene beneficio positivo o ingresos signif
 | Empresa | Mcap | PER | PER fwd | EV/EBITDA | P/B | Margen op. | Margen neto | Div. yield |
 |---|---|---|---|---|---|---|---|---|
 | Centrus Energy Corp. (LEU) | 1,58 B | 22,04x | 17,34x | -187,19x | 1,42x | -2,8 % | 16,8 % | 0,0 % |
-| Curtiss-Wright Corporation (CW) | 18,10 B | 33,29x | 28,46x | 22,27x | 7,10x | 20,0 % | 14,9 % | 21,0 % |
+| Curtiss-Wright Corporation (CW) | 18,10 B | 33,29x | 28,46x | 21,99x | 7,10x | 20,0 % | 14,9 % | 21,0 % |
 | NuScale Power Corporation (SMR) | 1,17 B | N/D | -3,98x | 0,78x | 0,58x | N/D | 0,0 % | 0,0 % |
 | **BWX Technologies (BWXT)** | 12,55 B | 33,64x | 26,27x | 28,16x | 8,84x | 10,1 % | 10,3 % | 1,0 % |
 Fuente: Yahoo Finance vía yfinance, misma fecha de descarga. N/D = sin dato.

@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · Kazatomprom (KAP.L)
-Generado: 2026-12-31 00:24 UTC · Precio de cierre: 2026-12-29 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2026-12-31 00:37 UTC · Precio de cierre: 2026-12-29 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -117,12 +117,12 @@ No aplica o no se detecta: la empresa tiene beneficio positivo o ingresos signif
 Fuente: Yahoo Finance vía yfinance, misma fecha de descarga. N/D = sin dato.
 
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
-- [2026-12-28] Power without immunity - how is Tokayev changing the rules of state capitalism in Kazakhstan? - EU Reporter — EU Reporter
 - [2026-12-23] Kazatomprom y Cameco afrontan limitaciones ante la demanda de uranio - Energynews.pro — Energynews.pro
-- [2026-12-22] Kazatomprom (LSE:KAP) Stock May Still Look Reasonable On Fresh Uranium Supply Deal - Simply Wall St — Simply Wall St
 - [2026-12-21] Kairos asegura uranio de Kazajistán para 500 MW hasta 2037 - El Ecosistema Startup — El Ecosistema Startup
 - [2026-12-21] Kairos asegura uranio de Kazajistán para sus primeros 500 MW hasta 2037 - DiarioBitcoin — DiarioBitcoin
 - [2026-12-19] Denuncias de corrupción en la más importante empresa productora y exportadora de uranio del mundo - El Chubut — El Chubut
+- [2026-12-18] Denuncian a gerente General de Nucleoeléctrica por compra de uranio con presunto direccionamiento, por 257 millones dólares - Últimas Noticias: El Chubut - www… — www.examedia.com.ar
+- [2026-12-13] Denuncian al gerente general de Nucleoeléctrica por presunto direccionamiento en una compra de uranio - https://periferia.com.ar/ — https://periferia.com.ar/
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)
 - 2025-12-31 ·  · 0,00 acc · N/D $ · 

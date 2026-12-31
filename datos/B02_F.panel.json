@@ -1,0 +1,27 @@
+{
+ "ticker": "B02.F",
+ "secciones": {
+  "1_negocio": "Ingresos por segmentos, materias primas y países: N/D (yfinance, 2026-12-31), requiere informe anual. Margen bruto actual 63,6 %, operativo 20,5 %, neto 12,1 % (yfinance, 2025). Margen bruto medio 5a aprox: N/D; EBIT medio 5a: N/D. ROIC actual 13,6 %, media 5a: N/D (yfinance, 2025). Comparación con 3 competidoras: N/D por ausencia de pares asignados en el paquete (yfinance, 2026-12-31).",
+  "2_valoracion": "EV/EBITDA 43,76x, media 5a aprox 41,43x (+6 %). PER 98,50x, media 5a aprox 50,58x (+95 %). P/FCF: N/D. FCF yield -4,6 %. P/B 41,04x. Distancia a máximos de 52s (-13,5 %) y mínimos (+33,9 %). Comparación con 3 competidoras: N/D por falta de competidoras en el paquete (yfinance, 2026-12-29).",
+  "3_balance_caja": "Deuda neta/EBITDA 3,38x (yfinance, 2025), mejorando desde 19,61x en 2022. Cobertura de intereses 2,95x (yfinance, 2025). Vencimientos de deuda: N/D, requiere notas del informe anual. Liquidez (current ratio) 0,48 media 5a aprox / 0,75 actual (yfinance, 2025). FCF a 5 años acumulado negativo (-41,6 M). Capex elevado (9,9 M en 2025). Dilución: acciones pasan de 344,5 M a 439,0 M, con diluciones interanuales de 14,6 % (2024) y 11,2 % (2025) (yfinance, 2025).",
+  "4_dividendo": "No paga dividendo y carece de historial en yfinance (yfinance, 2026-12-31). Retención en origen: no aplica al no haber distribución.",
+  "5_sector_minerias_petroleo": "No aplica. La empresa opera en el sector Consumer Cyclical / Apparel Manufacturing y no en minería o petróleo (yfinance, 2026-12-31).",
+  "6_prebeneficios": "No aplica. La empresa registra beneficios netos positivos de 3,7 M y 30,4 M de ingresos (yfinance, 2025).",
+  "7_riesgos": "País sede: España (yfinance, 2026-12-31). Estado accionista: N/D (requiere registro de participaciones significativas). Concentración de clientes y litigios: N/D (requiere informe anual). Transacciones de directivos: N/D (yfinance, 2026-12-31). Divisa: EUR (yfinance, 2026-12-31).",
+  "8_tecnico": "Precio de cierre 0,98 EUR (yfinance, 2026-12-29). Distancia a SMA200 (+6,1 %) y SMA50 (+9,9 %). Tendencia alcista (calculado, 2026-12-29). RSI(14) semanal en 57,2 (calculado, 2026-12-29). Soportes clave en 0,85 / 0,82 / 0,73 EUR (calculado, 2026-12-29).",
+  "9_cartera": "Peso actual 5,6 %, dentro del límite del 8,0 % (cartera.json, 2026-12-31). Exposición al tema 'Textil / value España': 5,60 % en 1 posición (cartera.json, 2026-12-31). Clasificada como especulativa (bucket Churrascos); el conjunto especulativo actual es 13,38 %, superando el límite máximo del 12,0 % (cartera.json, 2026-12-31).",
+  "10_noticias": "Noticias recientes recogen acuerdos de Junta General Extraordinaria el 23-12-2026 (Bolsamania, 2026-12-23); el resto son menciones de ruido de mercado sin impacto directo en la tesis. Ninguna noticia modifica sustancialmente la tesis fundamental actual (Google News RSS, 2026-12-28).",
+  "tesis_alcista": [
+   "Recuperación operativa con margen EBIT del 20,5 % y margen bruto del 63,6 % en 2025 (yfinance, 2025).",
+   "Reducción de la deuda neta hasta 28,7 M y ratio Deuda Neta/EBITDA de 3,38x frente a 19,61x en 2022 (yfinance, 2025).",
+   "Precio actual cotizando por encima de su SMA200 con una distancia del +6,1 % (yfinance, 2026-12-29).",
+   "Mejora de la liquidez a corto plazo con un current ratio de 0,75x en 2025 frente a 0,34x en 2024 (yfinance, 2025)."
+  ],
+  "datos_que_faltan": [
+   "Desglose de ingresos por segmento geográfico y por tipo de materia prima (yfinance, 2026-12-31).",
+   "Calendario exacto y detalle de los vencimientos de la deuda (informe anual, 2026-12-31).",
+   "Datos de 3 competidores directos para comparar múltiplos y márgenes (yfinance, 2026-12-31).",
+   "Historial de transacciones de directivos e insiders (yfinance, 2026-12-31)."
+  ]
+ }
+}

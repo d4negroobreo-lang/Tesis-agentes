@@ -1,0 +1,35 @@
+{
+ "red_team": [
+  {
+   "ataque": "Destrucción masiva de valor operativo y márgenes en negativo constante.",
+   "evidencia": "Margen operativo de -64,6 % y margen neto de -38,3 % en 2025 (yfinance, 2026-12-31), frente a competidores rentables como Lynas (24,5 % operativo) y Neo Performance Materials (15,5 % operativo)."
+  },
+  {
+   "ataque": "Flujo de caja libre crónicamente negativo y quema acelerada de efectivo en capex.",
+   "evidencia": "FCF de -328,1 M USD en 2025 y capex de 172,4 M USD, acumulando años de FCF negativo (-199,2 M USD en 2023, -173,1 M USD en 2024) (yfinance, 2025). Rentabilidad del FCF de -5,5 % (yfinance, 2026-12-31)."
+  },
+  {
+   "ataque": "Valoración completamente desconectada de los fundamentos y cobertura de intereses negativa.",
+   "evidencia": "PER forward de 151,83x y EV/EBITDA de 121,23x (yfinance, 2026-12-31), superando ampliamente la media histórica de EV/EBITDA de 354,43x en años operativos y con una cobertura de intereses (EBIT/int.) de -2,74x en 2025 (yfinance, 2026-12-31)."
+  },
+  {
+   "ataque": "Incumplimiento de las reglas estrictas de asignación de capital y riesgo de bucket en cartera.",
+   "evidencia": "El conjunto de activos especulativos y de plan asciende al 13,38 %, superando el límite conjunto máximo del 12,0 % fijado para este subgrupo (cartera.json, 2026-12-31)."
+  }
+ ],
+ "veredicto_tras_ataque": "muerta",
+ "sentencia": "DESCARTAR",
+ "precio_entrada": {
+  "rango": "no entrar",
+  "metodo": "La tesis fundamental está quebrada por márgenes operativos negativos y quema recurrente de caja, por lo que ningún múltiplo actual compensa el riesgo.",
+  "margen_seguridad": "N/D"
+ },
+ "tres_argumentos_en_contra": [
+  "1) Margen operativo de -64,6 % en 2025, muy inferior a competidoras del sector como Lynas (24,5 %) y Neo Performance Materials (15,5 %) (yfinance, 2026-12-31).",
+  "2) Flujo de caja libre fuertemente negativo de -328,1 M USD en 2025, lastrado por un capex persistente de 172,4 M USD (yfinance, 2025).",
+  "3) Incumplimiento de las reglas de cartera al situar el subgrupo de activos de plan y especulativos en un 13,38 %, por encima del límite máximo del 12,0 % (cartera.json, 2026-12-31)."
+ ],
+ "hecho_que_invalida_la_tesis": "Si el margen operativo anual no se torna positivo (>0 %) y el flujo de caja libre anual no supera los 0 USD en el siguiente ejercicio fiscal completo, la tesis de viabilidad económica queda invalidada.",
+ "que_cambiaria_el_veredicto": "Un giro radical hacia la rentabilidad operativa positiva sostenida, una valoración razonable con EV/EBITDA inferior a 15x y la normalización del FCF positivo, además de encajar la posición dentro de los límites de riesgo de la cartera.",
+ "confianza": "alta"
+}

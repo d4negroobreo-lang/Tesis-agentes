@@ -1,0 +1,39 @@
+{
+ "red_team": [
+  {
+   "ataque": "El dividendo actual del 8,0 % es un señuelo peligroso ya que el payout sobre el flujo de caja libre (FCF) alcanzó el -136,6 % en 2025, evidenciando que no está cubierto por la caja generada (yfinance, 2026-12-30).",
+   "evidencia": "Payout sobre FCF de -136,6 % con un FCF reducido a 4,50 B USD frente a dividendos pagados de 6,14 B USD (yfinance, 2026-12-30)."
+  },
+  {
+   "ataque": "El EV/EBITDA actual de 6,27x supera en un +46 % su media histórica de 5 años de 4,30x, demostrando que la acción no está barata pese a la caída en bolsa (yfinance, 2026-12-30).",
+   "evidencia": "EV/EBITDA de 6,27x vs media 5a de 4,30x (yfinance, 2026-12-30)."
+  },
+  {
+   "ataque": "Deterioro severo de la conversión de caja: el FCF se ha desplomado un 52 % desde los 9,38 B USD de 2022 hasta los 4,50 B USD de 2025 debido a una explosión del capex hasta 12,34 B USD (yfinance, 2026-12-30).",
+   "evidencia": "FCF de 4,50 B USD y capex de 12,34 B USD en 2025 vs FCF de 9,38 B USD y capex de 6,75 B USD en 2022 (yfinance, 2026-12-30)."
+  },
+  {
+   "ataque": "Multiplicación de la deuda neta: la ratio Deuda Neta / EBITDA escaló desde 0,25x en 2022 hasta 0,71x en 2025 tras dispararse la deuda total hasta los 23,52 B USD (yfinance, 2026-12-30).",
+   "evidencia": "Deuda neta / EBITDA de 0,71x y deuda total de 23,52 B USD en 2025 (yfinance, 2026-12-30)."
+  },
+  {
+   "ataque": "Sobreexposición sectorial en cartera: la temática de cobre ya absorbe un 15,11 %, reventando el límite conjunto del 12,38 % permitido para valores especulativos o acumulados de riesgo idéntico (cartera.json, 2026-12-30).",
+   "evidencia": "Exposición al cobre del 15,11 % sumando Freeport, Rio Tinto e Ivanhoe (cartera.json, 2026-12-30)."
+  }
+ ],
+ "veredicto_tras_ataque": "herida",
+ "sentencia": "ESPERAR",
+ "precio_entrada": {
+  "rango": "65,00 - 70,00 USD",
+  "metodo": "Descuento adicional sobre el soporte actual de 72,13 USD para comprimir el EV/EBITDA hacia su media histórica de 4,30x.",
+  "margen_seguridad": "Insuficiente al precio actual debido al payout negativo del FCF y la expansión del múltiplo EV/EBITDA del +46 % frente a su media de 5 años."
+ },
+ "tres_argumentos_en_contra": [
+  "1) El dividendo del 8,0 % no es sostenible a corto plazo al registrar un payout sobre FCF del -136,6 % en 2025 (yfinance, 2026-12-30).",
+  "2) La valoración actual excede su promedio histórico, con un EV/EBITDA de 6,27x que supera en un +46 % la media de 5 años de 4,30x (yfinance, 2026-12-30).",
+  "3) La cartera infringe el límite de concentración temática en cobre al acumular un 15,11 %, superando el tope conjunto del 12,38 % (cartera.json, 2026-12-30)."
+ ],
+ "hecho_que_invalida_la_tesis": "Si el FCF anual de 2026 repunta por encima de 8 B USD y reduce el capex por debajo de 9 B USD, cubriendo holgadamente el dividendo.",
+ "que_cambiaria_el_veredicto": "Una corrección de precio mayor que sitúe el EV/EBITDA por debajo de 5,0x y la resolución del exceso de concentración en cobre en la cartera.",
+ "confianza": "media"
+}

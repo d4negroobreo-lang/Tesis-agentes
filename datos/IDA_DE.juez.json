@@ -1,0 +1,35 @@
+{
+ "red_team": [
+  {
+   "ataque": "Riesgo de sobrecompra técnica extrema",
+   "evidencia": "RSI diario en 75,9 y distancia al máximo de 52 semanas de -0,8 % (calculado, 2026-12-30)"
+  },
+  {
+   "ataque": "Opacidad regulatoria y judicial",
+   "evidencia": "Indra y los Escribano invocan el secreto empresarial ante el Supremo sobre correos con el Gobierno (Vozpópuli, 2026-12-30)"
+  },
+  {
+   "ataque": "Incumplimiento de reglas de cartera por exceso de especulativas",
+   "evidencia": "El conjunto de especulativas está en 13,38 %, superando el límite del 12,0 % (cartera.json, 2026-12-30)"
+  },
+  {
+   "ataque": "Falta absoluta de visibilidad fundamental histórica",
+   "evidencia": "Márgenes, ROIC, FCF, deuda neta y estados financieros a 5 años marcados como N/D (yfinance, 2026-12-30)"
+  }
+ ],
+ "veredicto_tras_ataque": "herida",
+ "sentencia": "ESPERAR",
+ "precio_entrada": {
+  "rango": "43,40 - 49,44 EUR",
+  "metodo": "Soportes técnicos relevantes (mínimos de 252 y 60 sesiones)",
+  "margen_seguridad": "Descuento significativo sobre el precio actual de 72,40 EUR para compensar la falta de datos fundamentales y el RSI en sobrecompra"
+ },
+ "tres_argumentos_en_contra": [
+  "1) El RSI diario de 75,9 indica una sobrecompra clara a corto plazo, situándose a solo un -0,8 % de sus máximos de 52 semanas (calculado, 2026-12-30).",
+  "2) Existe un riesgo político y reputacional latente tras la invocación del secreto empresarial ante el Tribunal Supremo sobre correos con el Gobierno (Vozpópuli, 2026-12-30).",
+  "3) El conjunto de activos especulativos de la cartera ya alcanza el 13,38 %, incumpliendo el límite máximo permitido del 12,0 % (cartera.json, 2026-12-30)."
+ ],
+ "hecho_que_invalida_la_tesis": "Si el Tribunal Supremo emite una sentencia condenatoria o sanción firme vinculada al caso de los correos con el Gobierno que afecte a la contratación pública de Indra.",
+ "que_cambiaria_el_veredicto": "Disponer de los estados financieros auditados completos (deuda neta, FCF y márgenes) y una corrección técnica del precio hacia la zona de soportes.",
+ "confianza": "baja"
+}

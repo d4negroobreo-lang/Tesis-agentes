@@ -1,0 +1,39 @@
+{
+ "red_team": [
+  {
+   "ataque": "Deterioro drástico de la cobertura de intereses y aumento de la deuda neta.",
+   "evidencia": "Deuda neta / EBITDA subió a 3,69x en 2025 desde 2,31x en 2024; la cobertura de intereses (EBIT/intereses) se hundió a 2,14x en 2025 frente a 5,04x en 2024 (yfinance, 2026-12-31)."
+  },
+  {
+   "ataque": "Colapso del flujo de caja libre (FCF) y alta intensidad de capital (Capex creciente).",
+   "evidencia": "El FCF cayó a 1,32 B USD en 2025 desde 3,78 B USD en 2023, mientras que el Capex aumentó hasta 2,75 B USD en 2025 (yfinance, 2026-12-31)."
+  },
+  {
+   "ataque": "Insiders vendiendo masivamente en máximos recientes frente a compras mínimas del CEO.",
+   "evidencia": "Ventas netas de directivos (CFO, General Counsel y otros officers) entre 20k y 44k acciones a precios de 150-165 USD entre septiembre y diciembre de 2026, frente a una única compra del CEO de 6,7k acciones a ~135,62 USD el 2026-09-01 (SEC EDGAR / paquete de datos)."
+  },
+  {
+   "ataque": "Liquidez a corto plazo peligrosa (Current Ratio inferior a 1x).",
+   "evidencia": "Liquidez (current ratio) de 0,78x en 2025, deteriorándose desde el 1,18x de 2023 (yfinance, 2026-12-31)."
+  },
+  {
+   "ataque": "Exposición temática sobredimensionada en cartera y vulnerabilidad regulatoria.",
+   "evidencia": "El tema 'Eléctricas + IA (USA)' ya acumula un 14,50 % de la cartera y la empresa opera expuesta a cambios regulatorios en ERCOT/PJM (cartera.json y yfinance, 2026-12-31)."
+  }
+ ],
+ "veredicto_tras_ataque": "herida",
+ "sentencia": "ESPERAR",
+ "precio_entrada": {
+  "rango": "110,72 - 123,05 USD",
+  "metodo": "Soportes técnicos clave identificados en 123,05 y mínimo de 52 semanas en 110,72 USD",
+  "margen_seguridad": "Descuento del 13,6% al 22,3% sobre el precio actual de 142,48 USD"
+ },
+ "tres_argumentos_en_contra": [
+  "1) El ratio de cobertura de intereses cayó a 2,14x en 2025 (yfinance, 2026-12-31), evidenciando fragilidad financiera ante tipos altos.",
+  "2) Las ventas netas recurrentes de directivos y el CFO entre 150 y 165 USD en el tramo final de 2026 (SEC EDGAR, 2026-12-31) muestran falta de convicción interna con la valoración actual.",
+  "3) La liquidez a corto plazo (current ratio de 0,78x en 2025; yfinance, 2026-12-31) está comprometida al situarse por debajo de la unidad."
+ ],
+ "hecho_que_invalida_la_tesis": "Si la cobertura de intereses (EBIT/intereses) desciende por debajo de 1,5x en los próximos resultados trimestrales o si el FCF vuelve a terreno negativo.",
+ "que_cambiaria_el_veredicto": "Una mejora en la ratio de cobertura de intereses por encima de 4x, estabilización del Capex con recuperación del FCF por encima de 2,5 B USD, y compras netas significativas de directivos en el mercado abierto.",
+ "confianza": "media"
+}

@@ -1,0 +1,35 @@
+{
+ "red_team": [
+  {
+   "ataque": "Violación grave de límites de cartera en activos especulativos y correlacionados",
+   "evidencia": "El tema 'Oro y plata' acumula un 13,07% frente al límite máximo conjunto de 12,0% para especulativas, con un solapamiento directo con Newmont (6,17%) y Hecla Mining (1,76%) (cartera.json, 2026-12-31)."
+  },
+  {
+   "ataque": "Cae en tendencia bajista clara sin soporte fundamental operativo que justifique el rebote",
+   "evidencia": "Precio en 68,97 USD frente a SMA200 en 82,39 USD (-16,3%) y tendencia bajista confirmada (yfinance y calculado, 2026-12-29)."
+  },
+  {
+   "ataque": "Riesgo de divisa desatendido para inversor en euros",
+   "evidencia": "El ETC cotiza en USD, generando riesgo de tipo de cambio para un inversor residente en España sin cobertura explícita en el paquete (yfinance, 2026-12-31)."
+  },
+  {
+   "ataque": "Ausencia total de datos críticos de costes y custodia en el paquete",
+   "evidencia": "Costes totales de gestión (TER), entidad depositaria y marco regulatorio exacto marcados como N/D en el paquete de datos (yfinance, 2026-12-31)."
+  }
+ ],
+ "veredicto_tras_ataque": "herida",
+ "sentencia": "ESPERAR",
+ "precio_entrada": {
+  "rango": "66,47 - 68,00 USD",
+  "metodo": "Soporte estricto de mínimos de 52 semanas (66,47 USD) con margen técnico",
+  "margen_seguridad": "Proximidad máxima al suelo anual con RSI semanal en sobreventa (33,6)"
+ },
+ "tres_argumentos_en_contra": [
+  "1) Incumplimiento directo de los límites de la cartera: el tema 'Oro y plata' pesa 13,07%, rebasando el tope conjunto del 12,0% (cartera.json, 2026-12-31).",
+  "2) Tendencia bajista pronunciada con el precio un -16,3% por debajo de la media de 200 sesiones (82,39 USD) (yfinance y calculado, 2026-12-29).",
+  "3) Desconocimiento de costes de gestión (TER) y condiciones de custodia al figurar como N/D en el paquete (yfinance, 2026-12-31)."
+ ],
+ "hecho_que_invalida_la_tesis": "Si el clúster global de metales preciosos en cartera supera el 15% o el soporte de 66,47 USD es roto a la baja con volumen superior a la media de 60 sesiones (441,7 k)",
+ "que_cambiaria_el_veredicto": "Reducir previamente la exposición a otras mineras del mismo tema para cumplir el límite conjunto del 12% y confirmar un TER competitivo inferior al 0,25%. Confianza actual: baja por falta de datos clave y exceso de concentración sectorial.",
+ "confianza": "baja"
+}

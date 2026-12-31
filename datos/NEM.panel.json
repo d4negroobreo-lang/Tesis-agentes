@@ -1,0 +1,25 @@
+{
+ "ticker": "NEM",
+ "secciones": {
+  "1_negocio": "Ingresos 2025: 22,67 B USD (yfinance, 2026-12-31). Segmento principal: Oro (yfinance, 2026-12-31). Ingresos por país y materia prima específica: N/D (requiere informe anual SEC EDGAR). Margen bruto 2025: 53,2 %, operativo: 48,6 %, neto: 31,3 % (yfinance, 2026-12-31). Media de márgenes 5a: N/D en el paquete. ROIC 2025: 21,5 %, frente a 9,7 % en 2024 y media 5a aprox N/D (yfinance, 2026-12-31). Competidoras 2025 - Margen operativo: AEM 60,3 %, KGC 51,0 %, AU 50,4 % (yfinance, 2026-12-31). Margen neto: AEM 41,0 %, KGC 37,6 %, AU 32,6 % (yfinance, 2026-12-31).",
+  "2_valoracion": "PER actual: 12,15x, forward: 10,53x (yfinance, 2026-12-31). EV/EBITDA: 6,10x (yfinance, 2026-12-31). P/FCF: 11,89x, FCF yield: 8,4 % (calculado, 2026-12-31). P/B: 3,06x (yfinance, 2026-12-31). P/NAV: N/D (yfinance, 2026-12-31). Distancia a máximos 52s (-22,2 %) y mínimos (+18,6 %) con precio de cierre 104,77 USD (yfinance, 2026-12-30). Media 5a PER: 12,04x (actual +1 %); EV/EBITDA media 5a: 8,86x (actual -31 %) (calculado, 2026-12-31). Competidoras PER: AEM 13,35x, KGC 6,75x, AU 9,47x (yfinance, 2026-12-31). EV/EBITDA comp: AEM 7,54x, KGC 3,60x, AU 5,11x (yfinance, 2026-12-31).",
+  "3_balance_caja": "Deuda neta / EBITDA 2025: -0,15x, mejorando desde 0,62x en 2024 y media 5a aprox N/D (yfinance, 2026-12-31). Cobertura de intereses (EBIT/int.) 2025: 50,53x (yfinance, 2026-12-31). Vencimientos de deuda: N/D (requiere notas del informe anual SEC EDGAR). Liquidez (current ratio) 2025: 2,29x (yfinance, 2026-12-31). FCF 2025: 7,30 B USD (yfinance, 2026-12-31). Capex 2025: 3,04 B USD (yfinance, 2026-12-31). Dilución de acciones: -3,5 % en 2025 tras un pico de 36,5 % en 2024 (yfinance, 2026-12-31).",
+  "4_dividendo": "Rentabilidad por dividendo actual: 1,2 % con DPS de 1,040 USD para 2026 (yfinance, 2026-12-31). Payout sobre FCF 2025: -15,2 % y payout sobre beneficio: -15,6 % (calculado, 2026-12-31). Historial con múltiples recortes (registrados en 1995, 1997, 1998, 2013, 2014, 2015, 2020, 2023 y 2024) y 2 años sin recortes consecutivos (yfinance, 2026-12-31). Retención en origen estimada para residente en España: 15 % con formulario W-8BEN (Convenio España-EE.UU.; verificar con AEAT/IRS).",
+  "5_sector_minerias_petroleo": "AISC, posición en curva de costes, reservas, años de vida, producción vs guía y coberturas: N/D (requiere informe anual/operativo SEC EDGAR). Sensibilidad del FCF a ±20 % de la materia prima: N/D - ESTIMACIÓN no realizable por falta de desglose de costes unitarios y AISC en el paquete (yfinance, 2026-12-31).",
+  "6_prebeneficios": "No aplica: la empresa tiene ingresos significativos y beneficio neto positivo de 7,08 B USD en 2025 (yfinance, 2026-12-31).",
+  "7_riesgos": "Sede en Estados Unidos (yfinance, 2026-12-31). Regulación minera internacional y riesgo jurisdiccional en países de operaciones (ej. suspensión temporal en mina Eureka, Santa Cruz, según Diario Nuevo Día, 2026-12-29). Ventas de directivos registradas: CEO vendió 3,9k acciones a 106,74 USD el 2026-12-01, 3,9k a 108,04 USD el 2026-11-02 y 3,9k a 123,00 USD el 2026-09-01 (SEC EDGAR / filings, 2026-12-01).",
+  "8_tecnico": "Precio de cierre 104,77 USD (yfinance, 2026-12-30). Media de 200 sesiones (SMA200): 109,67 USD; distancia -4,5 % con tendencia bajista (calculado, 2026-12-30). RSI(14) semanal: 46,8 (calculado, 2026-12-30). Soportes clave en 100,42 / 93,66 / 88,33 USD (calculado, 2026-12-30).",
+  "9_cartera": "Peso actual en cartera: 6,17 %, cumpliendo el límite máximo del 8,0 % (cartera.json, 2026-12-31). Solapamiento temático 'Oro y plata': 13,07 % acumulado entre Newmont (6,17 %), Oro físico ETC iShares (5,14 %) y Hecla Mining (1,76 %), superando el límite conjunto para especulativas del 12,0 % si todo el bucket se considera especulativo (cartera.json, 2026-12-31).",
+  "10_noticias": "Donación humanitaria de Foncreagro a IndecI Cajamarca por Fenómeno de El Niño (RCR Peru, 2026-12-30). Comportamiento bursátil superior a competidores pese a pérdidas puntuales en la sesión (MarketWatch, 2026-12-30). Cese temporal de producción en la mina Eureka en Santa Cruz (Diario Nuevo Día, 2026-12-29). Ninguna noticia cambia fundamentalmente la tesis financiera actual.",
+  "tesis_alcista": [
+   "Sólida generación de flujo de caja libre con 7,30 B USD en 2025 y rentabilidad FCF del 8,4 % (yfinance, 2026-12-31).",
+   "Desapalancamiento exitoso con caja neta negativa (-2,06 B USD de deuda neta) y ratio Deuda Neta/EBITDA de -0,15x en 2025 (yfinance, 2026-12-31).",
+   "Valoración atractiva frente a su propia media histórica de EV/EBITDA (6,10x actual vs 8,86x media 5a) (yfinance, 2026-12-31)."
+  ],
+  "datos_que_faltan": [
+   "Desglose de AISC (All-In Sustaining Costs) y reservas de mineral para calcular el NAV (requiere informe anual SEC EDGAR).",
+   "Vencimientos detallados de la deuda corporativa restante (requiere notas de los estados financieros SEC EDGAR).",
+   "Ingresos desglosados por país y por proyectos individuales (requiere filings completos de la compañía)."
+  ]
+ }
+}

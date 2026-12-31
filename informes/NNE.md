@@ -1,11 +1,68 @@
 # Nano Nuclear (NNE) — Informe de tesis
-*Generado: 2026-12-31 00:20 UTC · Motor IA: Google Gemini (gemini-2.5-flash-lite) gratis · Datos: Yahoo Finance (cierre 2026-12-30), Google News RSS, SEC EDGAR*
+*Generado: 2026-12-31 00:32 UTC · Motor IA: Google Gemini (gemini-3.5-flash-lite) gratis · Datos: Yahoo Finance (cierre 2026-12-30), Google News RSS, SEC EDGAR*
 
 ## ⚖️ Veredicto
-**Pendiente de análisis IA** (modo datos). Añade una clave gratuita de Gemini o Groq (GUIA, paso 4) y relanza el workflow. Mientras tanto, el paquete de datos completo está al final de este informe.
+### DESCARTAR
+- **Precio de entrada razonado:** **no entrar** — método: La tesis muere por la dilución desbocada, el incumplimiento de los límites de riesgo del bucket especulativo y las ventas de los directivos. · margen de seguridad: N/D
+- **Confianza:** baja · **Veredicto tras el ataque del Red Team:** muerta
 
-## 1-10. Secciones de análisis
-*Sin análisis IA en esta ejecución (modo datos).*
+### 🔨 Red Team — intentos de tumbar la tesis
+- **Dilución masiva y constante de accionistas** — El número de acciones pasó de 37,9 M en 2025 a 51,9 M en 2026, lo que representa una dilución interanual del 36,8 % (yfinance, cierre 2026-12-30).
+- **Consumo operativo acelerado y falta de ingresos significativos** — Flujo de caja operativo de -19,6 M y FCF de -37,1 M en 2025 frente a ingresos de 0,00 en 2024-2025 y 1,2 M en 2026 (yfinance, cierre 2026-12-30).
+- **Insiders vendiendo acciones en plena caída bursátil** — Múltiples transacciones recientes de venta por parte de directores y CEO, destacando ventas de 11,8 k$ el 24-12-2026 y 63,2 k$ el 03-12-2026 (sec edgar, 2026-12-30).
+- **Incumplimiento de las reglas de riesgo de la cartera por exceso de exposición especulativa** — El conjunto de posiciones especulativas (bucket Churrascos) asciende al 13,38 %, incumpliendo el límite máximo del 12,0 % establecido en las reglas (cartera.json, 2026-12-30).
+- **Deterioro técnico severo con tendencia bajista estructural** — Precio actual a -57,8 % de la media de 200 sesiones y distancia del -80,4 % respecto a los máximos de 52 semanas (yfinance, cierre 2026-12-30).
+
+### 🚫 3 argumentos en contra
+1. 1) Dilución interanual del 36,8 % en 2026 que destruye el valor por acción (yfinance, cierre 2026-12-30).
+2. 2) Incumplimiento crítico de la regla de cartera: las especulativas suman un 13,38 % superando el límite del 12,0 % (cartera.json, 2026-12-30).
+3. 3) Ventas continuadas de acciones por parte de directivos y CEO en pleno desplome bursátil (sec edgar, 2026-12-30).
+
+### 💥 Hecho que invalida la tesis
+Si el bucket de posiciones especulativas (Churrascos) supera el 13,38 % actual sin reducir el peso de NNE por debajo del límite permitido, o si la dilución interanual de acciones supera el 40 % anual.
+
+### 🔄 Qué cambiaría el veredicto
+Cese total de ventas de los directivos, demostración de ingresos recurrentes estables que reduzcan la quema de caja, y que la cartera cumpla estrictamente el límite global del 12% en activos especulativos. Confianza: baja.
+
+## 1. Negocio
+- Ingresos de 1,2 M en 2026 y 0,00 en 2024-2025 (yfinance, cierre 2026-12-30). Ingresos por segmento, materia prima y país: N/D (requiere nota de desglose geográfico en el informe anual). Márgenes bruto, operativo y neto: N/D (yfinance, cierre 2026-12-30). ROIC estimado de -70,3 % en 2023, -22,8 % en 2024 y -14,5 % en 2025 (yfinance, cierre 2026-12-30). Media de 5 años: N/D para márgenes y ROIC completo (yfinance, cierre 2026-12-30). Competidoras: NuScale Power, Oklo y Centrus Energy presentan márgenes operativos N/D o negativos, y márgenes netos del 0 % salvo Centrus (16,8 %) (yfinance, cierre 2026-12-30).
+
+## 2. Valoración
+- EV/EBITDA de 2,58x y PER forward de -6,07x (yfinance, cierre 2026-12-30). P/FCF y FCF yield: N/D y -9,9 % respectivamente (yfinance, cierre 2026-12-30). Precio/valor contable (P/B) de 0,67x (yfinance, cierre 2026-12-30). Distancia a máximos de 52 semanas (-80,4 %) y a mínimos (+19,3 %) con un precio de 7,53 (yfinance, cierre 2026-12-30). Media de 5 años: N/D por falta de historial homogéneo (yfinance, cierre 2026-12-30). Competidoras (NuScale, Oklo, Centrus): PER forward -3,98x, -16,72x y 17,34x; EV/EBITDA 0,78x, -4,96x y -187,19x; P/B 0,58x, 1,04x y 1,42x (yfinance, cierre 2026-12-30).
+
+## 3. Balance y caja
+- Deuda neta / EBITDA: N/D (yfinance, cierre 2026-12-30). Cobertura de intereses: N/D (yfinance, cierre 2026-12-30). Vencimientos de deuda: N/D (requiere revisar las notas de deuda en el informe anual SEC EDGAR). Liquidez (current ratio): 53,48x en 2025 (yfinance, cierre 2026-12-30). Flujo de caja libre (FCF): -37,1 M en 2025 (yfinance, cierre 2026-12-30). Capex: 17,5 M en 2025 (yfinance, cierre 2026-12-30). Dilución: número de acciones pasó de 37,9 M en 2025 a 51,9 M en 2026, lo que representa una dilución interanual del 36,8 % (yfinance, cierre 2026-12-30).
+
+## 4. Dividendo
+- Rentabilidad por dividendo: 0 % (yfinance, cierre 2026-12-30). Payout sobre FCF: no aplica por ausencia de dividendo (yfinance, cierre 2026-12-30). Historial de recortes: sin historial de pagos en los últimos 5 años (yfinance, cierre 2026-12-30). Retención en origen para residente en España: no aplica al no repartir dividendos (yfinance, cierre 2026-12-30).
+
+## 5. Mineras y petróleo
+- No aplica: la empresa opera en el sector industrial de maquinaria especializada para energía nuclear (SMR), no es una minera ni una petrolera (yfinance, cierre 2026-12-30).
+
+## 6. Pre-beneficios (Oklo, NNE y similares)
+- Caja e inversiones: 203,3 M en 2025 (yfinance, cierre 2026-12-30). Gasto trimestral / flujo operativo negativo: flujo de caja operativo de -19,6 M en 2025, lo que implica un consumo medio de unos 4,9 M por trimestre (yfinance, cierre 2026-12-30). Años de autonomía: ESTIMACIÓN de más de 10 años calculada dividiendo la caja de 2025 (203,3 M) entre el gasto operativo anualizado de 2025 (19,6 M) (yfinance, cierre 2026-12-30). Hitos, licencias y contratos: N/D (requiere consultar filings de SEC EDGAR). Dilución: aumento interanual del 36,8 % en número de acciones en 2026 (yfinance, cierre 2026-12-30).
+
+## 7. Riesgos
+- País: Estados Unidos, sin riesgo soberano directo (yfinance, cierre 2026-12-30). Estado accionista y regulación: sector nuclear altamente regulado por la NRC (yfinance, cierre 2026-12-30). Divisa: exposición única a USD (yfinance, cierre 2026-12-30). Concentración de clientes y litigios: N/D en las fuentes estándar gratuitas (yfinance, cierre 2026-12-30). Ventas de directivos: múltiples transacciones recientes de venta de acciones por parte de directores y CEO, destacando ventas de 11,8 k$ el 24-12-2026 y 63,2 k$ el 03-12-2026 (sec edgar, 2026-12-30).
+
+## 8. Técnico (solo momento de entrada)
+- Media de 200 sesiones (SMA200): 17,85, con el precio actual a -57,8 % (yfinance, cierre 2026-12-30). RSI semanal: 30,0, indicando un nivel cercano a sobreventa extrema (yfinance, cierre 2026-12-30). Soportes: mínimo en 52 semanas situado en 6,31 (yfinance, cierre 2026-12-30).
+
+## 9. Mi cartera
+- Peso actual en cartera: 1,04 %, cumpliendo el límite máximo del 8,0 % (cartera.json, 2026-12-30). Solapamiento temático: el tema 'Nuclear / SMR / uranio' acumula un 10,80 % con 5 posiciones (Oklo 3,8 %, BWX Technologies 3,56 %, Kazatomprom 2,17 %, Nano Nuclear 1,04 %, Energy Fuels 0,23 %), lo que cumple el límite de exposición temática global (cartera.json, 2026-12-30). El conjunto de posiciones especulativas (bucket Churrascos) asciende al 13,38 %, incumpliendo el límite máximo del 12,0 % establecido en las reglas (cartera.json, 2026-12-30).
+
+## 10. Noticias
+- Noticias recientes recogen caídas bursátiles del 26,1 % tras los últimos resultados y descensos generalizados en valores nucleares (Nasdaq, 2026-12-30). Se reportan ventas de acciones por parte de directores de la compañía, incluyendo una transacción de 11.829 dólares el 24-12-2026 (Investing.com, 2026-12-28). Estas noticias confirman la debilidad técnica y la presión vendedora interna, lo que incrementa el escepticismo sobre la tesis de corto plazo (Investing.com / Nasdaq, 2026-12-30).
+
+## 🐂 Tesis alcista del panel (para que el Red Team la tumbe)
+- Sólida posición de caja con 203,3 M en 2025 que otorga una gran autonomía financiera frente al consumo operativo actual (yfinance, 2026-12-30).
+- Consenso de analistas alcista con un precio objetivo medio de 34,38 frente al cierre actual de 7,53 (yfinance, 2026-12-30).
+- Exposición a la temática de reactores modulares pequeños (SMR) dentro de un sector con respaldo regulatorio y energético a largo plazo (yfinance, 2026-12-30).
+
+## ❓ Datos que faltan
+- Desglose geográfico y por segmento de los escasos ingresos reportados (SEC EDGAR, 2026-12-30).
+- Detalle de contratos firmes frente a meras cartas de intención para el despliegue de sus SMR (SEC EDGAR, 2026-12-30).
+- Calendario exacto de vencimientos y condiciones de la deuda contraída (SEC EDGAR, 2026-12-30).
 
 ---
 *Análisis automatizado con datos públicos gratuitos y un modelo de IA. Puede contener errores u omisiones. No es asesoramiento financiero personalizado.*
@@ -14,7 +71,7 @@
 <summary><b>Paquete de datos completo (fuentes y fechas)</b></summary>
 
 # PAQUETE DE DATOS · Nano Nuclear (NNE)
-Generado: 2026-12-31 00:25 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2026-12-31 00:38 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |

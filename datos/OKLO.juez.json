@@ -1,0 +1,39 @@
+{
+ "red_team": [
+  {
+   "ataque": "Inexistencia absoluta de ingresos comerciales estables con un EV/Ventas disparado en 423,63x.",
+   "evidencia": "Ingresos de 0,00 (yfinance, 2025) y EV/Ventas de 423,63x (yfinance, 2026-12-30)."
+  },
+  {
+   "ataque": "Destrucción masiva de valor mediante dilución accionarial descontrolada superior al 40% anual.",
+   "evidencia": "Dilución interanual del 48,0 % con 146,4 millones de acciones en 2025 frente a 98,9 millones en 2024 (yfinance, 2025)."
+  },
+  {
+   "ataque": "Consumo de caja acelerado y márgenes operativos profundamente negativos sin comparadores rentables en el sector.",
+   "evidencia": "Flujo de caja operativo de -144,4 M (yfinance, 2026-12-31) y EBIT de -139,3 M (yfinance, 2025)."
+  },
+  {
+   "ataque": "Violación flagrante de las reglas internas de riesgo por concentración temática y exceso de activos especulativos.",
+   "evidencia": "Solapamiento en tema nuclear del 10,80 % y conjunto de activos especulativos en 13,38 %, superando el límite del 12,0 % (cartera.json, 2026-12-31)."
+  },
+  {
+   "ataque": "Tendencia técnica bajista extrema, cotizando un 55,3 % por debajo de su media de 200 sesiones.",
+   "evidencia": "Precio de cierre en 19,45 USD frente a una SMA200 de 43,52 USD (yfinance, 2026-12-30)."
+  }
+ ],
+ "veredicto_tras_ataque": "muerta",
+ "sentencia": "DESCARTAR",
+ "precio_entrada": {
+  "rango": "no entrar",
+  "metodo": "La tesis queda invalidada por el incumplimiento de las reglas de riesgo de cartera (especulativas al 13,38% vs 12% máximo) y la total ausencia de ingresos comerciales.",
+  "margen_seguridad": "N/D"
+ },
+ "tres_argumentos_en_contra": [
+  "1) El bucket de activos especulatives de la cartera ya se encuentra saturado con un 13,38 % frente al límite máximo conjunto del 12,0 % (cartera.json, 2026-12-31).",
+  "2) La empresa carece por completo de ingresos recurrentes, registrando 0,00 en su facturación anual y un EBIT negativo de -139,3 M (yfinance, 2025).",
+  "3) La dilución interanual del 48,0 % pulveriza de manera sistémica la participación accionarial de los inversores minoristas (yfinance, 2025)."
+ ],
+ "hecho_que_invalida_la_tesis": "Si el regulador NRC deniega formalmente la solicitud de licencia principal para el diseño del reactor SMR de Oklo.",
+ "que_cambiaria_el_veredicto": "Una reducción previa de la exposición en activos especulativos por debajo del límite del 12 % junto con la demostración de ingresos comerciales recurrentes auditados en el informe 10-K; confianza actual baja debido al incumplimiento de reglas de cartera.",
+ "confianza": "baja"
+}

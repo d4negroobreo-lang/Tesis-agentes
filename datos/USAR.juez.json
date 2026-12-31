@@ -1,0 +1,39 @@
+{
+ "red_team": [
+  {
+   "ataque": "Dilución masiva que destruye el valor por acción",
+   "evidencia": "Las acciones en circulación pasaron de 59,4 millones en 2024 a 98,0 millones en 2025, con una dilución interanual del 64,9% (yfinance, 2026-12-30)."
+  },
+  {
+   "ataque": "Quemadura de caja insostenible sin ingresos operativos reales",
+   "evidencia": "Flujo de caja operativo de -256,1 M USD y quema anual de 256,1 M USD frente a unos ingresos de apenas 16,2 M USD (yfinance, 2026-12-30)."
+  },
+  {
+   "ataque": "Márgenes operativos catastróficos y destrucción total de capital",
+   "evidencia": "Margen operativo de -3.621,6% y ROIC de -217,2% en 2025 (yfinance, 2026-12-30)."
+  },
+  {
+   "ataque": "Exceso del límite de riesgo especulativo en cartera",
+   "evidencia": "El conjunto de posiciones especulativas asciende al 13,38%, superando el límite conjunto establecido del 12,0% (cartera.json, 2026-12-31)."
+  },
+  {
+   "ataque": "Dependencia extrema de la especulación geopolítica a corto plazo",
+   "evidencia": "Subidas recientes del 30-33% impulsadas por rumores sobre restricciones de exportación en China, desconectadas de los fundamentales (Google News RSS, 2026-12-30)."
+  }
+ ],
+ "veredicto_tras_ataque": "muerta",
+ "sentencia": "DESCARTAR",
+ "precio_entrada": {
+  "rango": "no entrar",
+  "metodo": "Tesis rechazada por destrucción de valor, dilución extrema e incumplimiento de límites de cartera especulativa.",
+  "margen_seguridad": "N/D"
+ },
+ "tres_argumentos_en_contra": [
+  "1) Dilución interanual del 64,9% en el número de acciones en 2025 (yfinance, 2026-12-30).",
+  "2) Quema de caja anual de 256,1 M USD frente a ingresos pírricos de 16,2 M USD (yfinance, 2026-12-30).",
+  "3) Incumplimiento de la regla de riesgo: las posiciones especulativas de la cartera ya alcanzan el 13,38% frente al límite máximo del 12,0% (cartera.json, 2026-12-31)."
+ ],
+ "hecho_que_invalida_la_tesis": "Si la quema de caja trimestral supera los 80 M USD o la dilución supera el 30% adicional sin asegurar contratos comerciales firmes y rentables.",
+ "que_cambiaria_el_veredicto": "Demostrar rentabilidad operativa recurrente, cese de la dilución accionarial y que el peso global de la cartera especulativa baje por debajo del límite del 12,0%. Confianza actual: baja.",
+ "confianza": "baja"
+}

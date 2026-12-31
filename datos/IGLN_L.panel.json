@@ -1,0 +1,25 @@
+{
+ "ticker": "IGLN.L",
+ "secciones": {
+  "1_negocio": "Al tratarse de un ETC de oro físico, no reporta ingresos por segmento, materia prima ni país (yfinance, 2026-12-31). Los márgenes bruto, operativo y neto no aplican al no ser una empresa operativa, sino un fondo respaldado por metal (yfinance, 2026-12-31). ROIC: N/D. Comparación con media de 5 años: N/D por falta de estados contables históricos. Comparación con 3 competidoras: N/D, al carecer de un grupo de comparables homogéneo asignado en el paquete (cartera.json, 2026-12-31).",
+  "2_valoracion": "Métricas tradicionales como EV/EBITDA, PER, P/FCF, rentabilidad del FCF y valor contable no aplican por ser un ETF de oro (yfinance, 2026-12-31). P/NAV en mineras: N/D (requiere NAV por proyecto). Distancia a máximos de 52 semanas: -36,0% (máximo en 107,70, yfinance, 2026-12-29). Distancia a mínimos de 52 semanas: +3,7% (mínimo en 66,47, yfinance, 2026-12-29). No hay datos para calcular medias de 5 años de múltiplos de valoración (yfinance, 2026-12-31). Sin competidoras asignadas para contraste (cartera.json, 2026-12-31).",
+  "3_balance_caja": "Deuda neta/EBITDA: N/D, al tratarse de un ETC respaldado por oro físico carece de estructura de deuda corporativa típica (yfinance, 2026-12-31). Cobertura de intereses: N/D. Vencimientos: N/D. Liquidez garantizada por el subyacente de oro físico. FCF a 5 años y capex: N/D, ya que no presenta cuenta de resultados corporativa (yfinance, 2026-12-31). Dilución de acciones: N/D, el número de títulos fluctúa según la demanda de creación/reembolso del fondo.",
+  "4_dividendo": "El instrumento no paga dividendo (yfinance, 2026-12-31). Payout sobre FCF: no aplica al no generar flujo de caja operativo ni repartir cupones. Historial de recortes: inexistente por ausencia de pagos previos (yfinance, 2026-12-31). Retención en origen para residente en España: no aplica al carecer de rentribución vía dividendos.",
+  "5_sector_minerias_petroleo": "No aplica. El activo es un fondo cotizado (ETC) de oro físico y no una empresa minera o petrolera dedicada a la extracción (yfinance, 2026-12-31).",
+  "6_prebeneficios": "No aplica. El instrumento no es una compañía en fase pre-beneficios, sino un ETC de oro respaldado por activos físicos (yfinance, 2026-12-31).",
+  "7_riesgos": "País sede y Estado accionista: N/D en el paquete de datos (yfinance, 2026-12-31). Regulación sujeta a normativas de ETPs y custodia de metales preciosos. Divisa: cotiza en USD, generando riesgo divisa para inversor en EUR (yfinance, 2026-12-31). Concentración de clientes y litigios: N/D. Ventas de directivos: N/D, sin transacciones registradas de insiders (Yahoo Finance, 2026-12-31).",
+  "8_tecnico": "Precio de cierre: 68,97 USD (yfinance, 2026-12-29). Media de 200 sesiones (SMA200): 82,39 USD, situando al precio a una distancia de -16,3% (calculado, 2026-12-29). Tendencia: bajista (calculado, 2026-12-29). RSI(14) semanal en 33,6, cerca de zona de sobreventa (calculado, 2026-12-29). Soportes clave identificados en 68,97 y 66,47 USD (calculado, 2026-12-29).",
+  "9_cartera": "Peso actual en cartera: 5,14 %, cumpliendo el límite máximo de la regla de 8,0 % (cartera.json, 2026-12-31). El tema 'Oro y plata' acumula un 13,07 % entre tres posiciones, superando el límite conjunto para especulativas fijado en 12,0 % (cartera.json, 2026-12-31). Solapamiento directo con Newmont (6,17 %) y Hecla Mining (1,76 %) dentro del mismo clúster de metales preciosos (cartera.json, 2026-12-31).",
+  "10_noticias": "Menciones en medios especializados como Yahoo Finance UK destacando el atractivo de ETFs de oro para carteras ISA en 2027 (Yahoo Finance UK, 2026-12-28) e inclusión en listados de negociación general (Interactive Investor, 2026-12-30). Ninguna de las noticias recientes altera la tesis estructural de refugio del activo (Google News RSS, 2026-12-30)."
+ },
+ "tesis_alcista": [
+  "Activo cotizando cerca de mínimos de 52 semanas a 68,97 USD frente a un máximo de 107,70 USD (yfinance, 2026-12-29).",
+  "RSI semanal en 33,6 indicando condiciones de mercado próximas a la sobreventa para buscar puntos de entrada (calculado, 2026-12-29).",
+  "Respaldo directo en oro físico que actúa como cobertura tradicional frente a la incertidumbre macroeconómica (yfinance, 2026-12-31)."
+ ],
+ "datos_que_faltan": [
+  "Costes totales de gestión (TER) del ETC iShares Physical Gold (N/D en el paquete).",
+  "Detalles precisos sobre la entidad depositaria y los procedimientos de auditoría del oro físico (N/D en el paquete).",
+  "País sede de emisión del fondo y marco regulatorio exacto aplicable al inversor español (N/D en el paquete)."
+ ]
+}

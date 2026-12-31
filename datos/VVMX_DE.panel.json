@@ -1,0 +1,27 @@
+{
+ "ticker": "VVMX.DE",
+ "secciones": {
+  "1_negocio": "- Ingresos por segmento, materia prima y país: N/D (yfinance, 2026-12-31). Se debe consultar el folleto oficial del ETF de VanEck.\n- Márgenes bruto, operativo y neto a 3-5 años: N/D (yfinance, 2026-12-31).\n- ROIC: N/D (yfinance, 2026-12-31).\n- Comparación con media de 5 años y 3 competidoras: N/D, al tratarse de un ETF carece de métricas corporativas tradicionales y no hay competidoras asignadas en el paquete (yfinance, 2026-12-31).",
+  "2_valoracion": "- EV/EBITDA, PER, P/FCF, rentabilidad del FCF y P/B: N/D (yfinance, 2026-12-31).\n- P/NAV en mineras: N/D, requiere NAV por proyecto no disponible en Yahoo (yfinance, 2026-12-31).\n- Distancia a máximos de 52 semanas (-51,8 %) y mínimos (+20,3 %) calculada con precio de cierre 8,94 EUR frente a rango 7,44 - 18,54 EUR (yfinance, 2026-12-29).\n- Comparación con media de 5 años y 3 competidoras: N/D (yfinance, 2026-12-31).",
+  "3_balance_caja": "- Deuda neta/EBITDA: N/D (yfinance, 2026-12-31).\n- Cobertura de intereses y vencimientos: N/D (yfinance, 2026-12-31).\n- Liquidez, FCF a 5 años, capex y dilución (nº de acciones): N/D (yfinance, 2026-12-31). Al ser un ETF de gestión pasiva, estos datos a nivel de fondo no aplican igual que en una corporación.",
+  "4_dividendo": "- Rentabilidad por dividendo: No paga dividendo (yfinance, 2026-12-31).\n- Payout sobre FCF: N/D (yfinance, 2026-12-31).\n- Historial de recortes: sin historial de dividendos (yfinance, 2026-12-31).\n- Retención en origen para residente en España: no aplica al no haber distribución de dividendos (yfinance, 2026-12-31).",
+  "5_sector_minerias_petroleo": "No aplica. VVMX es un fondo cotizado (ETF) que agrupa a múltiples empresas del sector de tierras raras y metales estratégicos, no una empresa minera individual (yfinance, 2026-12-31).",
+  "6_prebeneficios": "No aplica. Al tratarse de un ETF diversificado, los conceptos de caja operativa individual, gasto trimestral y años de autonomía corporativa no corresponden a este vehículo de inversión (yfinance, 2026-12-31).",
+  "7_riesgos": "- País y Estado accionista: N/D (yfinance, 2026-12-31).\n- Regulación, divisa y concentración: exposición global al sector de tierras raras bajo divisa EUR/USD (yfinance, 2026-12-31).\n- Litigios: N/D (yfinance, 2026-12-31).\n- Ventas de directivos: N/D, sin transacciones recientes registradas (Yahoo Finance, 2026-12-31).",
+  "8_tecnico": "- Media de 200 sesiones (SMA200): 12,81 con el precio actual de 8,94 EUR, situado un -30,1 % por debajo (calculado, 2026-12-29).\n- RSI semanal: 38,2, reflejando debilidad en el medio plazo (calculado, 2026-12-29).\n- Soportes clave: 7,99 / 7,44 EUR según los mínimos recientes de 20 y 60 sesiones (calculado, 2026-12-29).",
+  "9_cartera": "- Peso actual: 0,38 %, cumpliendo el límite máximo de 8,0 % (cartera.json, 2026-12-31).\n- Solapamiento temático: el tema de tierras raras acumula un 2,94 % a través de 4 posiciones (REMX 2,0 %, MP Materials 0.44 %, VVMX 0.38 %, USA Rare Earth 0.12 %) (cartera.json, 2026-12-31).\n- Especulativas: el conjunto asciende al 13,38 %, superando el límite máximo recomendado del 12,0 % (cartera.json, 2026-12-31).",
+  "10_noticias": "- Noticias recientes recogen publicaciones de VanEck sobre su ETF de tierras raras y análisis sectoriales de Zacks (Google News RSS, 2026-12-29).\n- Ninguna de las noticias aporta cambios estructurales o fundamentales inmediatos que alteren la tesis de inversión (Google News RSS, 2026-12-29)."
+ },
+ "tesis_alcista": [
+  "Vehículo de inversión diversificado para capturar la demanda estructural de tierras raras y metales estratégicos (VanEck, 2026-12-29).",
+  "Cotiza cerca de su mínimo de 52 semanas (7,44 EUR), situándose un +20,3 % por encima de este nivel (calculado, 2026-12-29).",
+  "Ligero rebote mensual reciente del +19,4 % que muestra actividad compradora a corto plazo (calculado, 2026-12-29).",
+  "Peso testimonial en cartera de apenas el 0,38 %, limitando el riesgo de capital ante caídas adicionales (cartera.json, 2026-12-31)."
+ ],
+ "datos_que_faltan": [
+  "Desglose completo de las empresas subyacentes y ponderaciones exactas dentro del ETF (yfinance, 2026-12-31).",
+  "Costes totales de gestión (TER) y comisiones asociadas al fondo (yfinance, 2026-12-31).",
+  "Datos financieros consolidados de beneficios y flujos de caja a nivel de las compañías que componen el fondo (yfinance, 2026-12-31).",
+  "Valor liquidativo (NAV) oficial actualizado del fondo cotizado (yfinance, 2026-12-31)."
+ ]
+}

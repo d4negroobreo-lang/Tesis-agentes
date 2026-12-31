@@ -1,0 +1,27 @@
+{
+ "ticker": "UUUU",
+ "secciones": {
+  "1_negocio": "Ingresos por segmento y materia prima: N/D (requiere buscar en el informe anual SEC 10-K). Ingresos totales: 65,9 M USD (yfinance, 2025). Márgenes 2025: bruto 20,9 %, operativo (EBIT) -153,4 %, neto -129,9 % (yfinance, 2025). Media de 5 años: N/D en márgenes históricos homogéneos en el paquete. ROIC 2025: -7,7 % (yfinance, 2025); media 5 años: N/D. Comparativa de margen operativo con competidoras (2025): Cameco Corp 12,9 %, Centrus Energy -2,8 %, Uranium Energy Corp N/D, Energy Fuels -153,4 % (yfinance, 2025).",
+  "2_valoracion": "PER forward: 13,69x; EV/EBITDA: -26,25x; P/B: 1,83x; rentabilidad FCF: -5,2 % (yfinance, 2026-12-30). P/NAV: N/D (requiere NAV por proyecto). Distancia a máximos de 52s (-76,2 %) y mínimos (+40,4 % sobre 4,73 USD) (yfinance, 2026-12-30). Media 5 años de PER aprox: 11,07x (actual +24 % vs media 5a); media 5a de EV/EBITDA: N/D. Comparativa con competidoras (Cameco PER fwd 39,06x, Centrus 17,34x, UEC -65,76x; EV/EBITDA Cameco 36,83x, Centrus -187,19x, UEC -15,84x) (yfinance, 2026-12-30).",
+  "3_balance_caja": "Deuda neta / EBITDA: N/D por EBITDA negativo (yfinance, 2025). Cobertura de intereses: N/D (yfinance, 2025). Vencimientos de deuda: N/D (requiere notas del informe anual SEC 10-K). Liquidez (current ratio): 30,69x (yfinance, 2025). FCF 2025: -141,3 M USD; Capex 2025: 51,8 M USD (yfinance, 2025). Dilución: incremento de acciones de 172,0 M en 2024 a 224,7 M en 2025 (+30,7 %) (yfinance, 2025).",
+  "4_dividendo": "Energy Fuels no paga dividendo y carece de historial de pagos en Yahoo Finance (yfinance, 2026-12-30). La rentabilidad por dividendo es del 0 % (yfinance, 2026-12-30). La retención en origen para residentes en España no aplica al no existir retribución al accionista.",
+  "5_sector_minerias_petroleo": "AISC o lifting cost: N/D (requiere informes técnicos S-K 1300). Posición en la curva de costes: N/D. Reservas y años de vida: N/D. Producción vs guía: N/D. Coberturas: N/D. Sensibilidad del FCF a ±20 % de la materia prima: N/D (falta desglose de costes operativos por libra y sensibilidad oficial; ESTIMACIÓN no válida sin método detallado).",
+  "6_prebeneficios": "Caja e inversiones a corto plazo: 855,9 M USD; deuda total: 683,2 M USD (yfinance, 2026-12-30). Flujo de caja operativo 12m: -54,7 M USD; quema de caja trimestral: 13,7 M USD (yfinance, 2026-12-30). Gasto operativo trimestral medio: 32,2 M USD (yfinance, 2026-12-30). Años de autonomía de caja: 15,7 años (calculado, 2026-12-30). Hitos, licencias y contratos firmes vs cartas de intención: N/D en Yahoo (requiere filings SEC 10-K). Dilución interanual reciente: 30,7 % (yfinance, 2025).",
+  "7_riesgos": "País sede: Estados Unidos (yfinance, 2026-12-30). Estado accionista: N/D (requiere SEC Schedule 13D). Regulación: exposición a políticas mineras, medioambientales y aranceles de tierras raras en EE.UU. Divisa: USD/USD. Concentración de clientes: N/D (requiere informe anual). Litigios: N/D. Transacciones de directivos recientes (julio a noviembre 2026): compras netas en julio de 2026 (CEO compró 74k acciones a 13,08 USD y Director compró 4k a 12,70 USD) y asignaciones de acciones gratuitas (Stock Awards) sin ventas directas reportadas en el periodo (SEC filings vía paquete, 2026).",
+  "8_tecnico": "Precio de cierre: 6,64 USD (yfinance, 2026-12-30). Media de 200 sesiones (SMA200): 13,12 USD; distancia a SMA200: -49,4 % (calculado, 2026-12-30). Tendencia: bajista (calculado, 2026-12-30). RSI(14) semanal: 35,4 (calculado, 2026-12-30). Soportes clave: 4,99 / 4,73 USD (mínimos de 60/252 sesiones) (calculado, 2026-12-30).",
+  "9_cartera": "Peso actual en cartera: 0,23 %, cumpliendo el límite máximo del 8,0 % por valor (cartera.json, 2026-12-30). Exposición total al tema 'Nuclear / SMR / uranio': 10,80 % repartida en 5 posiciones (Oklo 3,8 %, BWX Technologies 3.56 %, Kazatomprom 2.17 %, Nano Nuclear 1.04 %, Energy Fuels 0.23 %) (cartera.json, 2026-12-30). El conjunto de posiciones especulativas alcanza el 13,38 %, superando el límite máximo establecido del 12,0 % (cartera.json, 2026-12-30).",
+  "10_noticias": "Noticias recientes recogen repuntes bursátiles en acciones de uranio y tierras raras impulsados por restricciones a las exportaciones de China y medidas comerciales de la administración Trump (TradingView / Perfil, 2026-12-28). La tesis alcista coyuntural se apoya en el respaldo geopolítico a los suministros críticos en EE.UU., aunque no altera los fundamentales de pérdidas operativas recurrentes (Google News RSS, 2026-12-30)."
+ },
+ "tesis_alcista": [
+  "Sólida posición de caja con 855,9 M USD y 15,7 años de autonomía financiera estimada (yfinance, 2026-12-30).",
+  "Impulso geopolítico favorable en EE.UU. por restricciones chinas a tierras raras y uranio que benefician a productores domésticos (TradingView, 2026-12-28).",
+  "Consenso de analistas en recomendación de 'strong_buy' con precio objetivo medio de 17,38 USD (yfinance, 2026-12-30).",
+  "Compras internas relevantes de directivos en julio de 2026, incluyendo 74k acciones adquiridas por el CEO a 13,08 USD (SEC filings, 2026-07-07)."
+ ],
+ "datos_que_faltan": [
+  "Desglose de ingresos por segmento de negocio y materia prima (Uranio vs Tierras Raras).",
+  "Costes en mina (AISC) y reservas probadas bajo estándar S-K 1300.",
+  "Calendario exacto de vencimientos de la deuda y obligaciones financieras.",
+  "Detalle de contratos de suministro firmes frente a cartas de intención con utilities."
+ ]
+}

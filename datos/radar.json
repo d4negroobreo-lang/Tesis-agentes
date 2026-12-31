@@ -1,23 +1,30 @@
 [
  {
-  "ticker": "IVN.TO",
-  "titular": "Sherritt shares nearly double after US strikes Cuba - Mining.com",
+  "ticker": "NEM",
+  "titular": "Una mina de Newmont dejó de producir en Santa Cruz: qué se sabe sobre Eureka - Diario Nuevo Día",
   "fecha": "2026-12-29",
-  "gravedad": "media",
-  "por_que": "titular con palabra de riesgo (filtro automático)"
+  "gravedad": "alta",
+  "por_que": "Cese de producción en mina Eureka (Diario Nuevo Día, 2026-12-29), afecta ingresos operativos."
  },
  {
-  "ticker": "KAP.L",
-  "titular": "Kazatomprom y Cameco afrontan limitaciones ante la demanda de uranio - Energynews.pro",
-  "fecha": "2026-12-23",
-  "gravedad": "media",
-  "por_que": "titular con palabra de riesgo (filtro automático)"
- },
- {
-  "ticker": "ETH-USD",
-  "titular": "Crypto Market Today, Dec. 28: Bitcoin and Ethereum Slide as U.S. Strikes on Cuba Heighten Geopolitical Tensions Further - The Motley Fool",
+  "ticker": "REP.MC",
+  "titular": "Repsol wants to sell a quarter of its fossil fuel projects - Energynews.pro",
   "fecha": "2026-12-28",
   "gravedad": "media",
-  "por_que": "titular con palabra de riesgo (filtro automático)"
+  "por_que": "Intención de desinvertir un 25% de activos fósiles (Energynews.pro, 2026-12-28), cambio estratégico relevante."
+ },
+ {
+  "ticker": "ORCL",
+  "titular": "‘Oracle Could Fail, Yes,’ Says Michael Burry. Oracle Stock Is Down 39% This Year, and He Says It Did Something ‘Catastrophically Stupid’ - Yahoo Finance",
+  "fecha": "2026-12-23",
+  "gravedad": "alta",
+  "por_que": "Crítica severa de inversor destacado y caída bursátil del 39% (Yahoo Finance, 2026-12-23)."
+ },
+ {
+  "ticker": "BWXT",
+  "titular": "Resumen semanal: BWXT autoriza recompras de acciones por hasta $375 millones y casi cuadruplica su capacidad de producción de TRISO - TradingView",
+  "fecha": "2026-12-28",
+  "gravedad": "media",
+  "por_que": "Autorización de recompra por 375 millones y expansión de capacidad TRISO (TradingView, 2026-12-28)."
  }
 ]

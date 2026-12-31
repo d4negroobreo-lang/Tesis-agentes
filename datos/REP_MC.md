@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · Repsol (REP.MC)
-Generado: 2026-12-31 00:21 UTC · Precio de cierre: 2026-12-29 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2026-12-31 00:33 UTC · Precio de cierre: 2026-12-29 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -118,9 +118,9 @@ Fuente: Yahoo Finance vía yfinance, misma fecha de descarga. N/D = sin dato.
 
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
 - [2026-12-30] Can Repsol's Completed Buyback Sustain Its Shareholder Returns? - TradingView — TradingView
-- [2026-12-30] Is Repsol a Buy as Its Low Valuation Meets Earnings Risks? - Zacks Investment Research — Zacks Investment Research
+- [2026-12-30] Can Repsol's Completed Buyback Sustain Its Shareholder Returns? - Zacks Investment Research — Zacks Investment Research
 - [2026-12-30] Is Repsol a Buy as Its Low Valuation Meets Earnings Risks? - Yahoo Finance — Yahoo Finance
-- [2026-12-28] Price Shock Is Boon for Oil Stocks, Curse for Renewables - EnergyNow.com — EnergyNow.com
+- [2026-12-28] Repsol wants to sell a quarter of its fossil fuel projects - Energynews.pro — Energynews.pro
 - [2026-12-28] Weekly Recap: Repsol completes €950 million buyback and sets €0.56 dividend - TradingView — TradingView
 - [2026-12-28] 3 Top-Ranked Energy Stocks to Buy for Potential Gains in 2027 - Yahoo Finance — Yahoo Finance
 

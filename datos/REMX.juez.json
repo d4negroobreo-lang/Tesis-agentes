@@ -1,0 +1,35 @@
+{
+ "red_team": [
+  {
+   "ataque": "Historial de dividendos altamente errático e inconsistente",
+   "evidencia": "Recortes de dividendo detectados en 2012, 2013, 2016, 2019, 2020, 2022, 2024 y 2026; racha sin recortes de 0 años (calculado, 2026-12-30)."
+  },
+  {
+   "ataque": "Tendencia técnica profundamente bajista y destrucción de valor a 1 año",
+   "evidencia": "Cotiza a 47,24 USD, un -35,1 % por debajo de su SMA200 (72,75 USD) y una caída del -34,7 % a 1 año (yfinance / calculado, 2026-12-30)."
+  },
+  {
+   "ataque": "Incumplimiento de las reglas de riesgo de la cartera en el bucket especulativo",
+   "evidencia": "El conjunto de posiciones especulativas alcanza un 13.38 %, superando el límite conjunto máximo permitido del 12.0 % (cartera.json / reglas, 2026-12-30)."
+  },
+  {
+   "ataque": "Opacidad fundamental derivada de la estructura de ETF",
+   "evidencia": "Margen bruto, operativo, neto, ROIC, EV/EBITDA y FCF yield son N/D al carecer de estados financieros corporativos tradicionales (yfinance, 2026-12-30)."
+  }
+ ],
+ "veredicto_tras_ataque": "muerta",
+ "sentencia": "DESCARTAR",
+ "precio_entrada": {
+  "rango": "no entrar",
+  "metodo": "La tesis muere por incumplimiento de reglas de riesgo de cartera (exceso de especulación conjunta) y la extrema volatilidad y destrucción técnica del ETF.",
+  "margen_seguridad": "N/D"
+ },
+ "tres_argumentos_en_contra": [
+  "1) El conjunto de posiciones especulativas en cartera alcanza el 13.38 %, violando el límite máximo establecido de 12.0 % (cartera.json / reglas, 2026-12-30).",
+  "2) El dividendo carece de fiabilidad, acumulando recortes masivos en 8 ejercicios distintos y situando la racha sin recortes en 0 años (calculado, 2026-12-30).",
+  "3) El ETF se encuentra en clara tendencia bajista estructural, cotizando un -35,1 % por debajo de su media de 200 sesiones (calculado, 2026-12-30)."
+ ],
+ "hecho_que_invalida_la_tesis": "Si el porcentaje total de posiciones especulativas en cartera se mantiene por encima del límite del 12.0 % establecido en las reglas.",
+ "que_cambiaria_el_veredicto": "Una reestructuración drástica de la cartera que reduzca el peso conjunto de los activos especulativos por debajo del 12 % y una reversión confirmada de la tendencia bajista de largo plazo; confianza baja por falta de fundamentales directos y violación de reglas.",
+ "confianza": "baja"
+}

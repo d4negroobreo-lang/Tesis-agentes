@@ -1,0 +1,35 @@
+{
+ "red_team": [
+  {
+   "ataque": "Desaceleración de la demanda y cancelaciones en distribuidores",
+   "evidencia": "Yahoo Finance (2026-12-30) reporta que las acciones caen un 25% en 2026 y los distribuidores están registrando cancelaciones de pedidos."
+  },
+  {
+   "ataque": "Riesgo geopolítico y restricciones en China",
+   "evidencia": "Invezz y Nasdaq (2026-12-30) señalan los problemas de Nvidia en China y las restricciones a la venta de sus mejores chips de IA."
+  },
+  {
+   "ataque": "Concentración de riesgo en el sector tecnológico y de energía",
+   "evidencia": "cartera.json (2026-12-30) muestra que el tema 'Eléctricas + IA (USA)' ya acumula un 14,50 % en la cartera, superando los límites conjuntos prudenciales."
+  },
+  {
+   "ataque": "Tendencia técnica bajista pronunciada y distancia a medias móviles",
+   "evidencia": "yfinance (2026-12-30) sitúa el precio de cierre en 136,67 USD, un -30,6 % por debajo de la SMA200 (196,93 USD) con tendencia bajista."
+  }
+ ],
+ "veredicto_tras_ataque": "herida",
+ "sentencia": "ESPERAR",
+ "precio_entrada": {
+  "rango": "110,00 - 120,00 USD",
+  "metodo": "Descuento sobre el mínimo de 52 semanas (118,25 USD) y búsqueda de soporte técnico sólido.",
+  "margen_seguridad": "Bajo las condiciones actuales de tendencia bajista y cancelaciones en distribuidores, se exige un precio más cercano al suelo técnico para absorber el riesgo regulatorio."
+ },
+ "tres_argumentos_en_contra": [
+  "1) Cancelaciones reportadas en la cadena de distribución que amenazan la sostenibilidad de los márgenes récord actuales (Yahoo Finance, 2026-12-30).",
+  "2) Restricciones geopolíticas severas para exportar chips avanzados a China, limitando su mercado direccionable (Nasdaq, 2026-12-30).",
+  "3) Alta sobreexposición temática en la cartera actual dentro del clúster de IA y energía, que alcanza el 14,50 % (cartera.json, 2026-12-30)."
+ ],
+ "hecho_que_invalida_la_tesis": "Si los ingresos trimestrales interanuales muestran una contracción superior al 10 % o el margen bruto desciende por debajo del 65 % en un informe oficial 10-K.",
+ "que_cambiaria_el_veredicto": "Una estabilización de la tendencia técnica por encima de la SMA50 (162,44 USD) junto a la resolución de las restricciones comerciales en China.",
+ "confianza": "media"
+}

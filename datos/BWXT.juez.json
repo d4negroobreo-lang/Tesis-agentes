@@ -1,0 +1,39 @@
+{
+ "red_team": [
+  {
+   "ataque": "Comprensión de márgenes a la baja",
+   "evidencia": "El margen operativo (EBIT) ha bajado desde el 13,8% en 2022 hasta el 10,1% en 2025, y el margen bruto ha descendido del 24,7% al 22,9% en el mismo periodo (yfinance, 2025-12-31)."
+  },
+  {
+   "ataque": "Valoración exigente frente a su propia historia",
+   "evidencia": "El EV/EBITDA actual es de 28,16x, muy por encima de su media de 5 años situada en 19,73x, lo que representa una prima del 43% (yfinance / calculado, 2026-12-30)."
+  },
+  {
+   "ataque": "Aumento significativo de la deuda neta",
+   "evidencia": "La deuda neta ha saltado desde 981,4 M USD en 2024 hasta 1.520 M USD en 2025, elevando la ratio de deuda neta sobre EBITDA hasta 2,77x frente a la media de 5 años de 2,56x (yfinance, 2025-12-31)."
+  },
+  {
+   "ataque": "Ventas de acciones por parte del CEO",
+   "evidencia": "El CEO realizó ventas importantes en mayo de 2026 (10k acciones por ~2,0 M USD a 203-207$) y en agosto de 2026 (10k acciones por ~1,7 M USD a 171-174$) (SEC EDGAR, 2026-12-31)."
+  },
+  {
+   "ataque": "Baja rentabilidad de flujo de caja libre (FCF Yield)",
+   "evidencia": "El FCF actual es de 2,3% sobre la capitalización bursátil, un retorno escaso para un entorno de tipos e inflación elevados (calculado, 2026-12-30)."
+  }
+ ],
+ "veredicto_tras_ataque": "herida",
+ "sentencia": "ESPERAR",
+ "precio_entrada": {
+  "rango": "108,17 - 123,00 USD",
+  "metodo": "Soportes técnicos clave y búsqueda de reversión a la media histórica de EV/EBITDA",
+  "margen_seguridad": "Descuento superior al 20% sobre el precio de cierre actual (136,92 USD), alineándose con los mínimos de 52 semanas."
+ },
+ "tres_argumentos_en_contra": [
+  "1) Deterioro continuado de los márgenes: El margen operativo cayó del 13,8% en 2022 al 10,1% en 2025 (yfinance, 2025-12-31).",
+  "2) Expansión excesiva de múltiplos: El EV/EBITDA de 28,16x supera en un 43% su media quinquenal de 19,73x (yfinance / calculado, 2026-12-30).",
+  "3) Insiders vendiendo en máximos: El CEO desinvirtió 20 mil acciones en 2026 a precios notablemente superiores a los actuales (SEC EDGAR, 2026-12-31)."
+ ],
+ "hecho_que_invalida_la_tesis": "Si la ratio de deuda neta sobre EBITDA supera 3,5x en el próximo informe anual o el margen operativo desciende por debajo del 9,0%.",
+ "que_cambiaria_el_veredicto": "Una corrección de precio profunda hacia el rango de soportes (108-123 USD) que comprima el EV/EBITDA hacia su media histórica de ~20x, junto con la estabilización de los márgenes operativos.",
+ "confianza": "media"
+}

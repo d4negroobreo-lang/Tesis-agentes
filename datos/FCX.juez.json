@@ -1,0 +1,39 @@
+{
+ "red_team": [
+  {
+   "ataque": "Violación flagrante de los límites de peso en cartera (Regla 9)",
+   "evidencia": "El peso actual de FCX es 8,71 %, superando el límite máximo estricto de la regla 9 (máx. 8,0 %) (cartera.json, 2026-12-30). Además, las especulativas conjunto en 13,38 % superan el 12,0 % (cartera.json, 2026-12-30)."
+  },
+  {
+   "ataque": "Deterioro continuo y severo de los márgenes operativos frente a la media de 5 años",
+   "evidencia": "Margen bruto en 2025 al 28,2 %, por debajo del 33,8 % de 2022. Margen operativo en 25,1 % en 2025, inferior a su media de 5 años (27-30%), y muy lejos del 58,6 % de su comparable Southern Copper (yfinance, 2026-12-30)."
+  },
+  {
+   "ataque": "Colapso del flujo de caja libre (FCF) y cobertura de dividendo negativa sobre FCF",
+   "evidencia": "El FCF cayó a 1,12 B USD en 2025 (desde 2,35 B USD en 2024) con un capex masivo de 4,49 B USD. El payout sobre FCF fue de -77,5 % en el último año (yfinance, 2026-12-30)."
+  },
+  {
+   "ataque": "Ventas masivas de insiders y riesgo geopolítico / regulatorio inminente",
+   "evidencia": "El General Counsel vendió 80.000 acciones a 78,56 USD por valor de 6,3 M USD el 2026-08-25 (SEC EDGAR, 2026-12-30). Amenaza real de un arancel del 15 % al cobre que hunde la acción un -37,5 % desde máximos (24/7 Wall St., 2026-12-28)."
+  },
+  {
+   "ataque": "Endeudamiento neto creciente en plena fase de caída de beneficios",
+   "evidencia": "La deuda neta / EBITDA subió desde 0,30x en 2022 hasta 0,74x en 2025, mientras la deuda neta aumentó de 2,81 B a 6,67 B USD (yfinance, 2026-12-30)."
+  }
+ ],
+ "veredicto_tras_ataque": "muerta",
+ "sentencia": "DESCARTAR",
+ "precio_entrada": {
+  "rango": "no entrar",
+  "metodo": "La posición ya incumple el límite máximo de cartera (8,71% vs 8% máx) y la tesis ha sido totalmente invalidada por deterioro fundamental y riesgo regulatorio.",
+  "margen_seguridad": "N/D"
+ },
+ "tres_argumentos_en_contra": [
+  "1) La posición actual (8,71 %) viola directamente el límite máximo de la regla 9 (máx 8,0 %) (cartera.json, 2026-12-30).",
+  "2) Margen operativo decreciente (25,1 % en 2025 frente al 30,9 % de 2022) y muy inferior al de competidoras como Southern Copper (58,6 %) (yfinance, 2026-12-30).",
+  "3) Fuerte presión bajista y riesgo regulatorio inminente por la amenaza de un arancel del 15 % al cobre (24/7 Wall St., 2026-12-28)."
+ ],
+ "hecho_que_invalida_la_tesis": "Si se aprueba formalmente el arancel del 15 % al cobre en Estados Unidos o si la deuda neta/EBITDA supera la cota de 1,00x en los próximos trimestres.",
+ "que_cambiaria_el_veredicto": "Una reducción forzosa del peso en cartera por debajo del 8 %, estabilización de los costes (AISC) y una clarificación regulatoria positiva sobre los aranceles al cobre. Confianza: baja.",
+ "confianza": "baja"
+}
