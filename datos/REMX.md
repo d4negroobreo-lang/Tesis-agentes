@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · REMX (ETF tierras raras) (REMX)
-Generado: 2026-12-31 18:02 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2027-01-01 07:36 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -20,31 +20,31 @@ Generado: 2026-12-31 18:02 UTC · Precio de cierre: 2026-12-31 · Fuente mercado
 ## 1. Precio y técnico (regla 8)
 | Métrica | Valor | Fuente / nota |
 |---|---|---|
-| Precio último cierre | 48,08 | yfinance (2026-12-31) |
+| Precio último cierre | 48,38 | yfinance (2026-12-31) |
 | Media 200 sesiones (SMA200) | 72,55 | calculado sobre cierres diarios 5a |
-| Distancia a SMA200 | -33,7 % | calculado |
-| Media 50 sesiones (SMA50) | 47,14 | calculado |
-| Distancia a SMA50 | +2,0 % | calculado |
+| Distancia a SMA200 | -33,3 % | calculado |
+| Media 50 sesiones (SMA50) | 47,15 | calculado |
+| Distancia a SMA50 | +2,6 % | calculado |
 | Tendencia (precio vs SMA200 y pendiente) | bajista | calculado |
 | Máximo 52 semanas | 109,09 | calculado |
-| Distancia al máximo 52s | -55,9 % | calculado |
+| Distancia al máximo 52s | -55,7 % | calculado |
 | Mínimo 52 semanas | 40,52 | calculado |
-| Distancia al mínimo 52s | +18,7 % | calculado |
+| Distancia al mínimo 52s | +19,4 % | calculado |
 | Posición en el rango 52s (0=mín, 1=máx) | 0,11 | calculado |
-| RSI(14) diario | 57,6 | calculado (Wilder) |
-| RSI(14) semanal | 37,0 | calculado (Wilder) |
-| RSI(14) mensual | 41,7 | calculado |
+| RSI(14) diario | 58,7 | calculado (Wilder) |
+| RSI(14) semanal | 37,4 | calculado (Wilder) |
+| RSI(14) mensual | 43,2 | calculado |
 | Soportes (mínimos 20/60/120/252 sesiones) | 42,92 / 40,52 / 40,52 / 40,52 | calculado |
-| Rentabilidad 1 mes / 6 meses / 1 año | +2,5 % / -43,3 % / -33,6 % | calculado |
+| Rentabilidad 1 mes / 6 meses / 1 año | +3,1 % / -43,0 % / -33,1 % | calculado |
 | Volatilidad anualizada (1a) | 47,4 % | calculado |
-| Volumen medio 60 sesiones | 985,0 k | yfinance |
+| Volumen medio 60 sesiones | 997,2 k | yfinance |
 
 ## 2. Valoración (regla 2)
 | Métrica | Actual | Fuente |
 |---|---|---|
 | Capitalización (market cap) | N/D | yfinance |
 | Valor empresa (EV) | N/D | yfinance / calculado |
-| PER trailing (últimos 12m) | 21,18x | yfinance |
+| PER trailing (últimos 12m) | 21,31x | yfinance |
 | PER forward (estimado analistas) | N/D | yfinance |
 | EV/EBITDA | N/D | yfinance / calculado |
 | EV/EBIT | N/D | calculado |
@@ -59,7 +59,7 @@ Generado: 2026-12-31 18:02 UTC · Precio de cierre: 2026-12-31 · Fuente mercado
 **Media de 5 años (aproximada con precio medio de cada ejercicio y estados anuales; N/D en años con pérdidas):**
 | Métrica | Media 5a aprox. | Actual | Actual vs media |
 |---|---|---|---|
-| PER | N/D | 21,18x | N/D |
+| PER | N/D | 21,31x | N/D |
 | EV/EBITDA | N/D | N/D | N/D |
 Detalle PER por año: N/D
 Detalle EV/EBITDA por año: N/D

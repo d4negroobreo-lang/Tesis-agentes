@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · Kazatomprom (KAP.L)
-Generado: 2026-12-31 18:01 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2027-01-01 07:36 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -54,7 +54,7 @@ Generado: 2026-12-31 18:01 UTC · Precio de cierre: 2026-12-30 · Fuente mercado
 | Precio / valor contable (P/B) | 0,00x | yfinance |
 | P/NAV (solo mineras) | N/D — requiere NAV por proyecto, no está en Yahoo; revisar informe anual | - |
 | Beta (5 años mensual) | 0,49 | yfinance |
-| Consenso analistas / precio objetivo | strong_buy · 14 analistas · objetivo 86,14 | yfinance |
+| Consenso analistas / precio objetivo | strong_buy · 14 analistas · objetivo 90,29 | yfinance |
 
 **Media de 5 años (aproximada con precio medio de cada ejercicio y estados anuales; N/D en años con pérdidas):**
 | Métrica | Media 5a aprox. | Actual | Actual vs media |
@@ -110,33 +110,33 @@ No aplica o no se detecta: la empresa tiene beneficio positivo o ingresos signif
 ## 6. Comparables (3 competidoras) — regla: comparar con 3 competidoras
 | Empresa | Mcap | PER | PER fwd | EV/EBITDA | P/B | Margen op. | Margen neto | Div. yield |
 |---|---|---|---|---|---|---|---|---|
-| Cameco Corporation (CCJ) | 28,56 B | 99,36x | 39,12x | 36,83x | 5,54x | 12,9 % | 11,4 % | 25,0 % |
-| Uranium Energy Corp. (UEC) | 2,72 B | N/D | -65,76x | -15,84x | 2,06x | N/D | 0,0 % | 0,0 % |
-| Nexgen Energy Ltd. (NXE) | 4,98 B | N/D | -58,08x | -34,33x | 3,56x | 0,0 % | 0,0 % | 0,0 % |
-| Denison Mines Corp (DNN) | 1,77 B | N/D | -53,27x | -31,45x | 6,66x | N/D | 0,0 % | 0,0 % |
-| Energy Fuels Inc (UUUU) | 1,72 B | N/D | 13,36x | -26,25x | 1,78x | -62,1 % | -100,0 % | 0,0 % |
+| Cameco Corporation (CCJ) | 28,71 B | 99,86x | 39,32x | 37,07x | 5,57x | 12,9 % | 11,4 % | 25,0 % |
+| Uranium Energy Corp. (UEC) | 2,75 B | N/D | -66,60x | -16,08x | 2,08x | N/D | 0,0 % | 0,0 % |
+| Nexgen Energy Ltd. (NXE) | 5,02 B | N/D | -58,52x | -35,10x | 3,59x | 0,0 % | 0,0 % | 0,0 % |
+| Denison Mines Corp (DNN) | 1,79 B | N/D | -53,81x | -32,52x | 6,73x | N/D | 0,0 % | 0,0 % |
+| Energy Fuels Inc (UUUU) | 1,74 B | N/D | 13,53x | -25,90x | 1,81x | -62,1 % | -100,0 % | 0,0 % |
 | **Kazatomprom (KAP.L)** | 7,64 B | 7,99x | 0,01x | -0,12x | 0,00x | 42,6 % | 31,6 % | 4,8 % |
 Fuente: Yahoo Finance vía yfinance, misma fecha de descarga. N/D = sin dato.
 
 ## 6b. P/S vs margen neto — método Damodaran (lectura de 3 líneas)
 | Empresa | P/S 12m | Margen neto 12m | P/S ÷ margen («PER implícito») |
 |---|---|---|---|
-| Cameco Corporation (CCJ) | 8,21x | 11,4 % | 71,80x |
-| Uranium Energy Corp. (UEC) | 72,92x | 0,0 % | N/D |
+| Cameco Corporation (CCJ) | 8,25x | 11,4 % | 72,17x |
+| Uranium Energy Corp. (UEC) | 73,85x | 0,0 % | N/D |
 | Nexgen Energy Ltd. (NXE) | N/D | 0,0 % | N/D |
-| Denison Mines Corp (DNN) | 433,50x | 0,0 % | N/D |
-| Energy Fuels Inc (UUUU) | 14,64x | -100,0 % | N/D |
+| Denison Mines Corp (DNN) | 437,90x | 0,0 % | N/D |
+| Energy Fuels Inc (UUUU) | 14,82x | -100,0 % | N/D |
 | **Kazatomprom (KAP.L)** | N/D | 23,7 % | N/D |
 Fuente: Yahoo Finance vía yfinance (P/S trailing 12m y margen neto TTM), misma fecha de descarga.
 **Lectura (3 líneas):** N/D — sin beneficio neto positivo en 12 meses: el P/S no se puede leer con el margen (P/S N/D, margen neto 12m 23,7 %).
 
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
-- [2026-12-30] Nucleoeléctrica al rojo vivo: la ambición del Grupo Neuss por apropiarsela - Diario Huarpe — Diario Huarpe
+- [2027-01-01] Kazatomprom (LSE:KAP) Stock May Still Be A Bargain On Earnings - Simply Wall St — Simply Wall St
+- [2026-12-28] Power without immunity - how is Tokayev changing the rules of state capitalism in Kazakhstan? - EU Reporter — EU Reporter
 - [2026-12-23] Kazatomprom y Cameco afrontan limitaciones ante la demanda de uranio - Energynews.pro — Energynews.pro
 - [2026-12-21] Kairos asegura uranio de Kazajistán para 500 MW hasta 2037 - El Ecosistema Startup — El Ecosistema Startup
 - [2026-12-21] Kairos asegura uranio de Kazajistán para sus primeros 500 MW hasta 2037 - DiarioBitcoin — DiarioBitcoin
 - [2026-12-19] Denuncias de corrupción en la más importante empresa productora y exportadora de uranio del mundo - El Chubut — El Chubut
-- [2026-12-18] Denuncian a gerente General de Nucleoeléctrica por compra de uranio con presunto direccionamiento, por 257 millones dólares - Últimas Noticias: El Chubut - www… — www.examedia.com.ar
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)
 - 2025-12-31 ·  · 0,00 acc · N/D $ · 

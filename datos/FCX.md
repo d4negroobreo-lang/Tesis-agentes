@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · Freeport-McMoRan (FCX)
-Generado: 2026-12-31 17:57 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2027-01-01 07:33 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -20,36 +20,36 @@ Generado: 2026-12-31 17:57 UTC · Precio de cierre: 2026-12-31 · Fuente mercado
 ## 1. Precio y técnico (regla 8)
 | Métrica | Valor | Fuente / nota |
 |---|---|---|
-| Precio último cierre | 56,32 | yfinance (2026-12-31) |
+| Precio último cierre | 56,30 | yfinance (2026-12-31) |
 | Media 200 sesiones (SMA200) | 63,16 | calculado sobre cierres diarios 5a |
-| Distancia a SMA200 | -10,8 % | calculado |
+| Distancia a SMA200 | -10,9 % | calculado |
 | Media 50 sesiones (SMA50) | 55,47 | calculado |
 | Distancia a SMA50 | +1,5 % | calculado |
 | Tendencia (precio vs SMA200 y pendiente) | bajista | calculado |
 | Máximo 52 semanas | 80,07 | calculado |
 | Distancia al máximo 52s | -29,7 % | calculado |
 | Mínimo 52 semanas | 45,39 | calculado |
-| Distancia al mínimo 52s | +24,1 % | calculado |
-| Posición en el rango 52s (0=mín, 1=máx) | 0,32 | calculado |
-| RSI(14) diario | 60,1 | calculado (Wilder) |
+| Distancia al mínimo 52s | +24,0 % | calculado |
+| Posición en el rango 52s (0=mín, 1=máx) | 0,31 | calculado |
+| RSI(14) diario | 60,0 | calculado (Wilder) |
 | RSI(14) semanal | 45,8 | calculado (Wilder) |
-| RSI(14) mensual | 51,6 | calculado |
+| RSI(14) mensual | 53,0 | calculado |
 | Soportes (mínimos 20/60/120/252 sesiones) | 47,10 / 45,39 / 45,39 / 45,39 | calculado |
-| Rentabilidad 1 mes / 6 meses / 1 año | +7,4 % / -7,2 % / +10,6 % | calculado |
-| Volatilidad anualizada (1a) | 52,4 % | calculado |
-| Volumen medio 60 sesiones | 13,6 M | yfinance |
+| Rentabilidad 1 mes / 6 meses / 1 año | +7,4 % / -7,2 % / +10,5 % | calculado |
+| Volatilidad anualizada (1a) | 52,3 % | calculado |
+| Volumen medio 60 sesiones | 13,9 M | yfinance |
 
 ## 2. Valoración (regla 2)
 | Métrica | Actual | Fuente |
 |---|---|---|
-| Capitalización (market cap) | 80,82 B | yfinance |
-| Valor empresa (EV) | 90,44 B | yfinance / calculado |
+| Capitalización (market cap) | 80,79 B | yfinance |
+| Valor empresa (EV) | 99,44 B | yfinance / calculado |
 | PER trailing (últimos 12m) | 23,66x | yfinance |
 | PER forward (estimado analistas) | 13,85x | yfinance |
-| EV/EBITDA | 9,08x | yfinance / calculado |
-| EV/EBIT | 13,42x | calculado |
-| EV/Ventas | 3,42x | yfinance |
-| P/FCF (market cap / flujo de caja libre) | 43,29x | calculado |
+| EV/EBITDA | 9,98x | yfinance / calculado |
+| EV/EBIT | 14,75x | calculado |
+| EV/Ventas | 3,76x | yfinance |
+| P/FCF (market cap / flujo de caja libre) | 43,27x | calculado |
 | Rentabilidad del FCF (FCF yield) | 2,3 % | calculado |
 | Precio / valor contable (P/B) | 3,85x | yfinance |
 | P/NAV (solo mineras) | N/D — requiere NAV por proyecto, no está en Yahoo; revisar informe anual | - |
@@ -60,7 +60,7 @@ Generado: 2026-12-31 17:57 UTC · Precio de cierre: 2026-12-31 · Fuente mercado
 | Métrica | Media 5a aprox. | Actual | Actual vs media |
 |---|---|---|---|
 | PER | 26,05x | 23,66x | -9 % |
-| EV/EBITDA | 6,80x | 9,08x | +34 % |
+| EV/EBITDA | 6,80x | 9,98x | +47 % |
 Detalle PER por año: 2022: 14,48x, 2023: 29,58x, 2024: 33,80x, 2025: 26,36x
 Detalle EV/EBITDA por año: 2022: 5,72x, 2023: 6,96x, 2024: 7,32x, 2025: 7,19x
 
@@ -110,36 +110,36 @@ No aplica o no se detecta: la empresa tiene beneficio positivo o ingresos signif
 ## 6. Comparables (3 competidoras) — regla: comparar con 3 competidoras
 | Empresa | Mcap | PER | PER fwd | EV/EBITDA | P/B | Margen op. | Margen neto | Div. yield |
 |---|---|---|---|---|---|---|---|---|
-| Southern Copper Corporation (SCCO) | 125,17 B | 19,53x | 19,44x | 10,91x | 9,55x | 58,6 % | 37,2 % | 3,7 % |
-| BHP Group Limited (BHP) | 191,79 B | 19,45x | 15,67x | 6,81x | 3,76x | 42,1 % | 16,7 % | 5,3 % |
-| VALE S.A. (VALE) | 40,56 B | 59,56x | 5,34x | 1,84x | 1,05x | 24,4 % | 1,0 % | 8,9 % |
-| Teck Resources Ltd (TECK) | 24,78 B | 9,05x | 13,12x | 3,65x | 1,19x | 37,1 % | 25,2 % | 72,0 % |
-| ANTOFAGASTA PLC ORD 5P (ANTO.L) | 30,39 B | 24,66x | 21,82x | 7,13x | 3,79x | 42,6 % | 17,8 % | 2,0 % |
-| **Freeport-McMoRan (FCX)** | 80,82 B | 23,66x | 13,85x | 9,08x | 3,85x | 25,1 % | 8,5 % | 1,3 % |
+| Southern Copper Corporation (SCCO) | 124,51 B | 19,43x | 19,34x | 11,40x | 9,50x | 58,6 % | 37,2 % | 3,6 % |
+| BHP Group Limited (BHP) | 192,29 B | 19,60x | 15,71x | 6,94x | 3,77x | 42,1 % | 16,7 % | 5,2 % |
+| VALE S.A. (VALE) | 40,64 B | 59,69x | 5,35x | 1,85x | 1,05x | 24,4 % | 1,0 % | 8,8 % |
+| Teck Resources Ltd (TECK) | 24,76 B | 9,04x | 13,11x | 3,79x | 1,19x | 37,1 % | 25,2 % | 69,0 % |
+| ANTOFAGASTA PLC ORD 5P (ANTO.L) | 30,39 B | 26,13x | 21,82x | 7,13x | 3,79x | 42,6 % | 17,8 % | 1,9 % |
+| **Freeport-McMoRan (FCX)** | 80,79 B | 23,66x | 13,85x | 9,98x | 3,85x | 25,1 % | 8,5 % | 1,3 % |
 Fuente: Yahoo Finance vía yfinance, misma fecha de descarga. N/D = sin dato.
 
 ## 6b. P/S vs margen neto — método Damodaran (lectura de 3 líneas)
 | Empresa | P/S 12m | Margen neto 12m | P/S ÷ margen («PER implícito») |
 |---|---|---|---|
-| Southern Copper Corporatio (SCCO) | 7,32x | 37,2 % | 19,69x |
-| BHP Group Limited (BHP) | 3,26x | 16,7 % | 19,51x |
-| VALE S.A. (VALE) | 0,19x | 1,0 % | 18,53x |
-| Teck Resources Ltd (TECK) | 1,64x | 25,2 % | 6,51x |
+| Southern Copper Corporatio (SCCO) | 7,28x | 37,2 % | 19,59x |
+| BHP Group Limited (BHP) | 3,27x | 16,7 % | 19,56x |
+| VALE S.A. (VALE) | 0,19x | 1,0 % | 18,57x |
+| Teck Resources Ltd (TECK) | 1,64x | 25,2 % | 6,50x |
 | ANTOFAGASTA PLC ORD 5P (ANTO.L) | 3,27x | 17,8 % | 18,37x |
-| **Freeport-McMoRan (FCX)** | 3,06x | 13,0 % | 23,46x |
+| **Freeport-McMoRan (FCX)** | 3,06x | 13,0 % | 23,45x |
 Fuente: Yahoo Finance vía yfinance (P/S trailing 12m y margen neto TTM), misma fecha de descarga.
 **Lectura Damodaran (3 líneas):**
-1) P/S 12m 3,06x ÷ margen neto 12m 13,0 % = 23,46x de múltiplo implícito (P/S ÷ margen).
-2) Mediana de 5 comparables del sector: 18,53x (rango 6,51x–19,69x de P/S ÷ margen).
-3) El múltiplo implícito está +27 % frente a la mediana → **CARA** (Damodaran: el P/S solo se lee junto al margen; sin ajustar por crecimiento).
+1) P/S 12m 3,06x ÷ margen neto 12m 13,0 % = 23,45x de múltiplo implícito (P/S ÷ margen).
+2) Mediana de 5 comparables del sector: 18,57x (rango 6,50x–19,59x de P/S ÷ margen).
+3) El múltiplo implícito está +26 % frente a la mediana → **CARA** (Damodaran: el P/S solo se lee junto al margen; sin ajustar por crecimiento).
 
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
 - [2026-12-31] Trump acaba de impulsar un 10% las acciones de Freeport-McMoRan - TradingView — TradingView
-- [2026-12-31] ¿Por qué las acciones de Freeport-McMoRan se disparan hoy? - Investing.com España — Investing.com España
+- [2026-12-31] Freeport-McMoRan respaldada por Goldman Sachs ante los aranceles al cobre - Investing.com España — Investing.com España
 - [2026-12-31] Acciones a seguir: Freeport-McMoRan y Micron mueven a Wall Street - BitFinanzas — BitFinanzas
-- [2026-12-31] Trump impone un arancel de 15% al cobre refinado desde el 1 de enero; Freeport se dispara en preapertura - Yahoo Finanzas — Yahoo Finanzas
-- [2026-12-31] Wall Street abre en baja el último día de 2026; Freeport sube 13% y las aerolíneas caen hasta 4% - Comercio TV — Comercio TV
-- [2026-12-31] Los aranceles sorpresa de Trump al cobre disparan las acciones mineras - Invezz — Invezz
+- [2026-12-31] ¿Por qué las acciones de Freeport-McMoRan se disparan hoy? - Investing.com España — Investing.com España
+- [2026-12-31] Las acciones mineras de EE. UU. suben al inicio de las operaciones fuera de hora tras nuevos aranceles al cobre -- Market Talk - MarketScreener España — MarketScreener España
+- [2026-12-31] Acciones de mineras de cobre suben tras anuncio de Trump sobre aranceles - Yahoo — Yahoo
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)
 - 2026-11-27 · Stock Gift at price 0.00 per share. · 2,3 k acc · 0,00 $ · Chairman of the Board

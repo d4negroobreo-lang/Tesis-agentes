@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · BWX Technologies (BWXT)
-Generado: 2026-12-31 18:00 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2027-01-01 07:34 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -20,38 +20,38 @@ Generado: 2026-12-31 18:00 UTC · Precio de cierre: 2026-12-31 · Fuente mercado
 ## 1. Precio y técnico (regla 8)
 | Métrica | Valor | Fuente / nota |
 |---|---|---|
-| Precio último cierre | 134,65 | yfinance (2026-12-31) |
-| Media 200 sesiones (SMA200) | 168,13 | calculado sobre cierres diarios 5a |
-| Distancia a SMA200 | -19,9 % | calculado |
-| Media 50 sesiones (SMA50) | 127,57 | calculado |
-| Distancia a SMA50 | +5,5 % | calculado |
+| Precio último cierre | 137,60 | yfinance (2026-12-31) |
+| Media 200 sesiones (SMA200) | 168,14 | calculado sobre cierres diarios 5a |
+| Distancia a SMA200 | -18,2 % | calculado |
+| Media 50 sesiones (SMA50) | 127,63 | calculado |
+| Distancia a SMA50 | +7,8 % | calculado |
 | Tendencia (precio vs SMA200 y pendiente) | bajista | calculado |
 | Máximo 52 semanas | 240,56 | calculado |
-| Distancia al máximo 52s | -44,0 % | calculado |
+| Distancia al máximo 52s | -42,8 % | calculado |
 | Mínimo 52 semanas | 108,17 | calculado |
-| Distancia al mínimo 52s | +24,5 % | calculado |
-| Posición en el rango 52s (0=mín, 1=máx) | 0,20 | calculado |
-| RSI(14) diario | 53,6 | calculado (Wilder) |
-| RSI(14) semanal | 44,6 | calculado (Wilder) |
-| RSI(14) mensual | 45,7 | calculado |
+| Distancia al mínimo 52s | +27,2 % | calculado |
+| Posición en el rango 52s (0=mín, 1=máx) | 0,22 | calculado |
+| RSI(14) diario | 58,3 | calculado (Wilder) |
+| RSI(14) semanal | 45,8 | calculado (Wilder) |
+| RSI(14) mensual | 47,2 | calculado |
 | Soportes (mínimos 20/60/120/252 sesiones) | 125,15 / 108,17 / 108,17 / 108,17 | calculado |
-| Rentabilidad 1 mes / 6 meses / 1 año | +9,4 % / -29,3 % / -22,3 % | calculado |
+| Rentabilidad 1 mes / 6 meses / 1 año | +11,8 % / -27,7 % / -20,6 % | calculado |
 | Volatilidad anualizada (1a) | 46,7 % | calculado |
 | Volumen medio 60 sesiones | 1,2 M | yfinance |
 
 ## 2. Valoración (regla 2)
 | Métrica | Actual | Fuente |
 |---|---|---|
-| Capitalización (market cap) | 12,34 B | yfinance |
-| Valor empresa (EV) | 14,00 B | yfinance / calculado |
-| PER trailing (últimos 12m) | 33,08x | yfinance |
-| PER forward (estimado analistas) | 25,83x | yfinance |
-| EV/EBITDA | 28,16x | yfinance / calculado |
-| EV/EBIT | 31,65x | calculado |
-| EV/Ventas | 3,89x | yfinance |
-| P/FCF (market cap / flujo de caja libre) | 42,68x | calculado |
+| Capitalización (market cap) | 12,61 B | yfinance |
+| Valor empresa (EV) | 14,06 B | yfinance / calculado |
+| PER trailing (últimos 12m) | 33,98x | yfinance |
+| PER forward (estimado analistas) | 26,38x | yfinance |
+| EV/EBITDA | 28,29x | yfinance / calculado |
+| EV/EBIT | 31,79x | calculado |
+| EV/Ventas | 3,90x | yfinance |
+| P/FCF (market cap / flujo de caja libre) | 43,61x | calculado |
 | Rentabilidad del FCF (FCF yield) | 2,3 % | calculado |
-| Precio / valor contable (P/B) | 8,70x | yfinance |
+| Precio / valor contable (P/B) | 8,89x | yfinance |
 | P/NAV (solo mineras) | N/D — requiere NAV por proyecto, no está en Yahoo; revisar informe anual | - |
 | Beta (5 años mensual) | 0,75 | yfinance |
 | Consenso analistas / precio objetivo | buy · 15 analistas · objetivo 194,51 | yfinance |
@@ -59,8 +59,8 @@ Generado: 2026-12-31 18:00 UTC · Precio de cierre: 2026-12-31 · Fuente mercado
 **Media de 5 años (aproximada con precio medio de cada ejercicio y estados anuales; N/D en años con pérdidas):**
 | Métrica | Media 5a aprox. | Actual | Actual vs media |
 |---|---|---|---|
-| PER | 29,62x | 33,08x | +12 % |
-| EV/EBITDA | 19,73x | 28,16x | +43 % |
+| PER | 29,62x | 33,98x | +15 % |
+| EV/EBITDA | 19,73x | 28,29x | +43 % |
 Detalle PER por año: 2022: 19,78x, 2023: 25,01x, 2024: 33,13x, 2025: 40,54x
 Detalle EV/EBITDA por año: 2022: 13,88x, 2023: 16,28x, 2024: 21,58x, 2025: 27,17x
 
@@ -110,36 +110,36 @@ No aplica o no se detecta: la empresa tiene beneficio positivo o ingresos signif
 ## 6. Comparables (3 competidoras) — regla: comparar con 3 competidoras
 | Empresa | Mcap | PER | PER fwd | EV/EBITDA | P/B | Margen op. | Margen neto | Div. yield |
 |---|---|---|---|---|---|---|---|---|
-| Centrus Energy Corp. (LEU) | 1,53 B | 21,32x | 16,77x | -187,19x | 1,37x | -2,8 % | 16,8 % | 0,0 % |
-| Curtiss-Wright Corporation (CW) | 17,82 B | 32,78x | 28,02x | 21,99x | 6,99x | 20,0 % | 14,9 % | 21,0 % |
-| Huntington Ingalls Industrie (HII) | 12,49 B | 17,07x | 15,43x | 12,31x | 2,27x | 6,8 % | 5,4 % | 1,8 % |
-| Transdigm Group Incorporated (TDG) | 68,65 B | 35,41x | 22,34x | 19,27x | -6,86x | 46,5 % | 20,0 % | 0,0 % |
-| L3Harris Technologies, Inc. (LHX) | 50,59 B | 25,30x | 19,95x | 14,46x | 2,50x | 13,3 % | 8,8 % | 1,8 % |
-| **BWX Technologies (BWXT)** | 12,34 B | 33,08x | 25,83x | 28,16x | 8,70x | 10,1 % | 10,3 % | 1,0 % |
+| Centrus Energy Corp. (LEU) | 1,56 B | 21,78x | 17,14x | -180,56x | 1,40x | -2,8 % | 16,8 % | 0,0 % |
+| Curtiss-Wright Corporation (CW) | 17,91 B | 32,93x | 28,15x | 21,76x | 7,02x | 20,0 % | 14,9 % | 21,0 % |
+| Huntington Ingalls Industrie (HII) | 12,60 B | 17,21x | 15,55x | 12,20x | 2,29x | 6,8 % | 5,4 % | 1,8 % |
+| Transdigm Group Incorporated (TDG) | 68,97 B | 35,58x | 22,44x | 18,97x | -6,90x | 46,5 % | 20,0 % | 0,0 % |
+| L3Harris Technologies, Inc. (LHX) | 50,93 B | 25,47x | 20,08x | 14,36x | 2,52x | 13,3 % | 8,8 % | 1,8 % |
+| **BWX Technologies (BWXT)** | 12,61 B | 33,98x | 26,38x | 28,29x | 8,89x | 10,1 % | 10,3 % | 1,0 % |
 Fuente: Yahoo Finance vía yfinance, misma fecha de descarga. N/D = sin dato.
 
 ## 6b. P/S vs margen neto — método Damodaran (lectura de 3 líneas)
 | Empresa | P/S 12m | Margen neto 12m | P/S ÷ margen («PER implícito») |
 |---|---|---|---|
-| Centrus Energy Corp. (LEU) | 3,37x | 16,8 % | 20,08x |
-| Curtiss-Wright Corporation (CW) | 4,77x | 14,9 % | 32,10x |
-| Huntington Ingalls Industr (HII) | 0,92x | 5,4 % | 17,04x |
-| Transdigm Group Incorporat (TDG) | 6,50x | 20,0 % | 32,58x |
-| L3Harris Technologies, Inc (LHX) | 2,17x | 8,8 % | 24,75x |
-| **BWX Technologies (BWXT)** | 3,43x | 10,4 % | 32,92x |
+| Centrus Energy Corp. (LEU) | 3,44x | 16,8 % | 20,51x |
+| Curtiss-Wright Corporation (CW) | 4,79x | 14,9 % | 32,25x |
+| Huntington Ingalls Industr (HII) | 0,93x | 5,4 % | 17,18x |
+| Transdigm Group Incorporat (TDG) | 6,53x | 20,0 % | 32,73x |
+| L3Harris Technologies, Inc (LHX) | 2,18x | 8,8 % | 24,92x |
+| **BWX Technologies (BWXT)** | 3,50x | 10,4 % | 33,64x |
 Fuente: Yahoo Finance vía yfinance (P/S trailing 12m y margen neto TTM), misma fecha de descarga.
 **Lectura Damodaran (3 líneas):**
-1) P/S 12m 3,43x ÷ margen neto 12m 10,4 % = 32,92x de múltiplo implícito (P/S ÷ margen).
-2) Mediana de 5 comparables del sector: 24,75x (rango 17,04x–32,58x de P/S ÷ margen).
-3) El múltiplo implícito está +33 % frente a la mediana → **CARA** (Damodaran: el P/S solo se lee junto al margen; sin ajustar por crecimiento).
+1) P/S 12m 3,50x ÷ margen neto 12m 10,4 % = 33,64x de múltiplo implícito (P/S ÷ margen).
+2) Mediana de 5 comparables del sector: 24,92x (rango 17,18x–32,73x de P/S ÷ margen).
+3) El múltiplo implícito está +35 % frente a la mediana → **CARA** (Damodaran: el P/S solo se lee junto al margen; sin ajustar por crecimiento).
 
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
 - [2026-12-31] Cathie Wood and 4 Other Big Funds Bought BWX Last Quarter, While 8 Sold. Who’s Right? - TIKR.com — TIKR.com
 - [2026-12-31] Is BWX Technologies (BWXT) Stock Reasonable Or Getting Stretched? - Yahoo Finance — Yahoo Finance
+- [2026-12-31] BWX Technologies (BWXT) Expands Buybacks, Is The Stock Fully Priced? - Yahoo Finance — Yahoo Finance
 - [2026-12-30] Can XE's Project Drive Growth in the Advanced Nuclear Energy Market? - TradingView — TradingView
+- [2026-12-29] Bwx Technologies Stock Price Forecast. Should You Buy BWXT? - StockInvest.us — StockInvest.us
 - [2026-12-28] Resumen semanal: BWXT autoriza recompras de acciones por hasta $375 millones y casi cuadruplica su capacidad de producción de TRISO - TradingView — TradingView
-- [2026-12-28] BWX Technologies, Inc. (BWXT) stock price, news, quote and history - Yahoo Finance - Yahoo Finance Singapore — Yahoo Finance Singapore
-- [2026-12-27] Forget NuScale: BWX Technologies Is the Smarter Nuclear Stock to Buy for 2027 - The Motley Fool — The Motley Fool
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)
 - 2026-12-01 ·  · 1,1 k acc · N/D $ · General Counsel

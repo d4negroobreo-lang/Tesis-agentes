@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · Energy Fuels (UUUU)
-Generado: 2026-12-31 18:04 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2027-01-01 07:38 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -20,38 +20,38 @@ Generado: 2026-12-31 18:04 UTC · Precio de cierre: 2026-12-31 · Fuente mercado
 ## 1. Precio y técnico (regla 8)
 | Métrica | Valor | Fuente / nota |
 |---|---|---|
-| Precio último cierre | 6,47 | yfinance (2026-12-31) |
+| Precio último cierre | 6,56 | yfinance (2026-12-31) |
 | Media 200 sesiones (SMA200) | 13,06 | calculado sobre cierres diarios 5a |
-| Distancia a SMA200 | -50,5 % | calculado |
+| Distancia a SMA200 | -49,8 % | calculado |
 | Media 50 sesiones (SMA50) | 6,40 | calculado |
-| Distancia a SMA50 | +1,1 % | calculado |
+| Distancia a SMA50 | +2,5 % | calculado |
 | Tendencia (precio vs SMA200 y pendiente) | bajista | calculado |
 | Máximo 52 semanas | 27,90 | calculado |
-| Distancia al máximo 52s | -76,8 % | calculado |
+| Distancia al máximo 52s | -76,5 % | calculado |
 | Mínimo 52 semanas | 4,73 | calculado |
-| Distancia al mínimo 52s | +36,8 % | calculado |
+| Distancia al mínimo 52s | +38,7 % | calculado |
 | Posición en el rango 52s (0=mín, 1=máx) | 0,08 | calculado |
-| RSI(14) diario | 53,3 | calculado (Wilder) |
-| RSI(14) semanal | 34,8 | calculado (Wilder) |
-| RSI(14) mensual | 42,1 | calculado |
+| RSI(14) diario | 54,7 | calculado (Wilder) |
+| RSI(14) semanal | 35,1 | calculado (Wilder) |
+| RSI(14) mensual | 43,1 | calculado |
 | Soportes (mínimos 20/60/120/252 sesiones) | 4,99 / 4,73 / 4,73 / 4,73 | calculado |
-| Rentabilidad 1 mes / 6 meses / 1 año | +1,7 % / -53,2 % / -54,5 % | calculado |
-| Volatilidad anualizada (1a) | 84,0 % | calculado |
-| Volumen medio 60 sesiones | 11,6 M | yfinance |
+| Rentabilidad 1 mes / 6 meses / 1 año | +3,1 % / -52,5 % / -53,8 % | calculado |
+| Volatilidad anualizada (1a) | 83,9 % | calculado |
+| Volumen medio 60 sesiones | 11,7 M | yfinance |
 
 ## 2. Valoración (regla 2)
 | Métrica | Actual | Fuente |
 |---|---|---|
-| Capitalización (market cap) | 1,71 B | yfinance |
-| Valor empresa (EV) | 1,59 B | yfinance / calculado |
+| Capitalización (market cap) | 1,74 B | yfinance |
+| Valor empresa (EV) | 1,57 B | yfinance / calculado |
 | PER trailing (últimos 12m) | N/D | yfinance |
-| PER forward (estimado analistas) | 13,34x | yfinance |
-| EV/EBITDA | -26,25x | yfinance / calculado |
+| PER forward (estimado analistas) | 13,53x | yfinance |
+| EV/EBITDA | -25,90x | yfinance / calculado |
 | EV/EBIT | N/D | calculado |
-| EV/Ventas | 13,57x | yfinance |
+| EV/Ventas | 13,39x | yfinance |
 | P/FCF (market cap / flujo de caja libre) | N/D | calculado |
 | Rentabilidad del FCF (FCF yield) | -5,3 % | calculado |
-| Precio / valor contable (P/B) | 1,78x | yfinance |
+| Precio / valor contable (P/B) | 1,81x | yfinance |
 | P/NAV (solo mineras) | N/D — requiere NAV por proyecto, no está en Yahoo; revisar informe anual | - |
 | Beta (5 años mensual) | 1,99 | yfinance |
 | Consenso analistas / precio objetivo | strong_buy · 4 analistas · objetivo 17,38 | yfinance |
@@ -59,8 +59,8 @@ Generado: 2026-12-31 18:04 UTC · Precio de cierre: 2026-12-31 · Fuente mercado
 **Media de 5 años (aproximada con precio medio de cada ejercicio y estados anuales; N/D en años con pérdidas):**
 | Métrica | Media 5a aprox. | Actual | Actual vs media |
 |---|---|---|---|
-| PER | 11,07x | 13,34x | +20 % |
-| EV/EBITDA | N/D | -26,25x | N/D |
+| PER | 11,07x | 13,53x | +22 % |
+| EV/EBITDA | N/D | -25,90x | N/D |
 Detalle PER por año: 2023: 11,07x
 Detalle EV/EBITDA por año: N/D
 
@@ -112,33 +112,33 @@ Notas: ROIC estimado = EBIT × (1 − tasa) / (deuda + patrimonio − caja). Tas
 ## 6. Comparables (3 competidoras) — regla: comparar con 3 competidoras
 | Empresa | Mcap | PER | PER fwd | EV/EBITDA | P/B | Margen op. | Margen neto | Div. yield |
 |---|---|---|---|---|---|---|---|---|
-| Cameco Corporation (CCJ) | 28,56 B | 99,36x | 39,12x | 36,83x | 5,54x | 12,9 % | 11,4 % | 25,0 % |
-| Centrus Energy Corp. (LEU) | 1,53 B | 21,32x | 16,77x | -187,19x | 1,37x | -2,8 % | 16,8 % | 0,0 % |
-| Uranium Energy Corp. (UEC) | 2,72 B | N/D | -65,76x | -15,84x | 2,06x | N/D | 0,0 % | 0,0 % |
-| Nexgen Energy Ltd. (NXE) | 4,98 B | N/D | -58,08x | -34,33x | 3,56x | 0,0 % | 0,0 % | 0,0 % |
-| Denison Mines Corp (DNN) | 1,77 B | N/D | -53,27x | -31,45x | 6,66x | N/D | 0,0 % | 0,0 % |
-| **Energy Fuels (UUUU)** | 1,71 B | N/D | 13,34x | -26,25x | 1,78x | -153,4 % | -129,9 % | 0 % |
+| Cameco Corporation (CCJ) | 28,71 B | 99,86x | 39,32x | 37,07x | 5,57x | 12,9 % | 11,4 % | 25,0 % |
+| Centrus Energy Corp. (LEU) | 1,56 B | 21,78x | 17,14x | -180,56x | 1,40x | -2,8 % | 16,8 % | 0,0 % |
+| Uranium Energy Corp. (UEC) | 2,75 B | N/D | -66,60x | -16,08x | 2,08x | N/D | 0,0 % | 0,0 % |
+| Nexgen Energy Ltd. (NXE) | 5,02 B | N/D | -58,52x | -35,10x | 3,59x | 0,0 % | 0,0 % | 0,0 % |
+| Denison Mines Corp (DNN) | 1,79 B | N/D | -53,81x | -32,52x | 6,73x | N/D | 0,0 % | 0,0 % |
+| **Energy Fuels (UUUU)** | 1,74 B | N/D | 13,53x | -25,90x | 1,81x | -153,4 % | -129,9 % | 0 % |
 Fuente: Yahoo Finance vía yfinance, misma fecha de descarga. N/D = sin dato.
 
 ## 6b. P/S vs margen neto — método Damodaran (lectura de 3 líneas)
 | Empresa | P/S 12m | Margen neto 12m | P/S ÷ margen («PER implícito») |
 |---|---|---|---|
-| Cameco Corporation (CCJ) | 8,21x | 11,4 % | 71,80x |
-| Centrus Energy Corp. (LEU) | 3,37x | 16,8 % | 20,08x |
-| Uranium Energy Corp. (UEC) | 72,92x | 0,0 % | N/D |
+| Cameco Corporation (CCJ) | 8,25x | 11,4 % | 72,17x |
+| Centrus Energy Corp. (LEU) | 3,44x | 16,8 % | 20,51x |
+| Uranium Energy Corp. (UEC) | 73,85x | 0,0 % | N/D |
 | Nexgen Energy Ltd. (NXE) | N/D | 0,0 % | N/D |
-| Denison Mines Corp (DNN) | 433,50x | 0,0 % | N/D |
-| **Energy Fuels (UUUU)** | 14,62x | -100,0 % | N/D |
+| Denison Mines Corp (DNN) | 437,90x | 0,0 % | N/D |
+| **Energy Fuels (UUUU)** | 14,82x | -100,0 % | N/D |
 Fuente: Yahoo Finance vía yfinance (P/S trailing 12m y margen neto TTM), misma fecha de descarga.
-**Lectura (3 líneas):** N/D — sin beneficio neto positivo en 12 meses: el P/S no se puede leer con el margen (P/S 14,62x, margen neto 12m -100,0 %).
+**Lectura (3 líneas):** N/D — sin beneficio neto positivo en 12 meses: el P/S no se puede leer con el margen (P/S 14,82x, margen neto 12m -100,0 %).
 
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
+- [2026-12-31] These 10 energy stocks posted the biggest gains in December 2026 - TradingView — TradingView
+- [2026-12-31] AI-Driven Power Demand Fuels Nuclear Expansion: 4 Stocks in Focus - TradingView — TradingView
 - [2026-12-30] Precio de acciones, noticias, cotización e historial de Clean Energy Fuels Corp. (WIQ.F) - Yahoo — Yahoo
 - [2026-12-30] USAR, MP, CRML, UUUU Head For 2026 Losses — Thailand Seeks Myanmar Mine Suspensions As China Weighs Export Curbs - TradingView — TradingView
-- [2026-12-29] UUUU Stock Quote Price and Forecast - CNN — CNN
 - [2026-12-29] Clean Energy Fuels Stock Price Forecast. Should You Buy CLNE? - StockInvest.us — StockInvest.us
 - [2026-12-28] Energy Fuels Stock Gains as Investors Weigh Risks of Chinese Export Restrictions - TradingView — TradingView
-- [2026-12-28] President Trump's Latest China Move Just Sent This Energy Stock Soaring - TradingView — TradingView
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)
 - 2026-11-03 · Stock Award(Grant) at price 0.00 per share. · 2,1 k acc · 0,00 $ · Director

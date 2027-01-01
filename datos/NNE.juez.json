@@ -1,35 +1,35 @@
 {
  "red_team": [
   {
-   "ataque": "Dilución masiva de accionistas para financiar la operativa pre-ingresos.",
-   "evidencia": "El número de acciones pasó de 26,2 M en 2024 a 51,9 M en 2026, con una dilución interanual del 44,6 % en 2025 y del 36,8 % en 2026 (yfinance, cierre 2026-12-31)."
+   "ataque": "Dilución masiva destructora de valor por acción.",
+   "evidencia": "El número de acciones pasa de 26,2 M en 2024 a 37,9 M en 2025 y 51,9 M en 2026, con una dilución interanual del 36,8 % en 2026 (yfinance, 2026-12-31)."
+  },
+  {
+   "ataque": "Insolvencia operativa a medio plazo por quema de caja acelerada.",
+   "evidencia": "Flujo de caja libre (FCF) negativo de -37,1 M en 2025 frente a -10,2 M en 2024, con un capex que escala a 17,5 M (yfinance, 2026-12-31)."
   },
   {
    "ataque": "Insiders vendiendo acciones en plena caída bursátil.",
-   "evidencia": "Se registran ventas de directivos y CEO en noviembre y diciembre de 2026, incluyendo una venta de 1,5k acciones a 7,97 USD el 2024-12-24 (Investing.com, cierre 2026-12-31)."
+   "evidencia": "Ventas de directores registradas en diciembre de 2026 (ej. 11,8 k USD el 24-12-2026 y 63,2 k USD el 03-12-2026) y caída del 26,1 % post-resultados (Investing.com España, 2026-12-28; Google News RSS, 2026-12-30)."
   },
   {
-   "ataque": "Consumo de caja acelerado y ausencia de ingresos significativos consolidados.",
-   "evidencia": "FCF negativo de -37,1 M USD en 2025 con ingresos mínimos de 1,2 M USD proyectados para 2026 frente a un EBIT negativo de -45,0 M USD en 2025 (yfinance, cierre 2026-12-31)."
-  },
-  {
-   "ataque": "Incumplimiento de los límites de riesgo de la cartera para activos especulativos.",
-   "evidencia": "El conjunto de posiciones especulativas alcanza el 13,38 %, superando el límite máximo recomendado del 12,0 % (cartera.json, 2026-12-31)."
+   "ataque": "Violación flagrante de los límites de riesgo de la cartera en activos especulativos.",
+   "evidencia": "El conjunto de posiciones especulativas (Churrascos) alcanza el 13,38 %, superando el límite máximo establecido del 12,0 % (cartera.json, 2027-01-01)."
   }
  ],
  "veredicto_tras_ataque": "muerta",
  "sentencia": "DESCARTAR",
  "precio_entrada": {
   "rango": "no entrar",
-  "metodo": "La tesis ha muerto por dilución extrema, ventas de insiders y superación de límites de riesgo en cartera.",
+  "metodo": "Tesis invalidada por incumplimiento de normas de cartera (exceso de especulativas) y destrucción por dilución.",
   "margen_seguridad": "N/D"
  },
  "tres_argumentos_en_contra": [
-  "1) Dilución accionarial severa del 44,6 % en 2025 y 36,8 % en 2026, duplicando el recuento de acciones de 26,2 M a 51,9 M (yfinance, cierre 2026-12-31).",
-  "2) Incumplimiento de la regla de cartera: las posiciones especulativas suman un 13,38 %, rebasando el límite máximo conjunto del 12,0 % (cartera.json, 2026-12-31).",
-  "3) Ventas netas por parte de directivos y el CEO en noviembre y diciembre de 2026 coincidiendo con una caída de la cotización del -69,8 % a 1 año (Investing.com y yfinance, cierre 2026-12-31)."
+  "1) Dilución masiva del 36,8 % en 2026, elevando las acciones de 37,9 M a 51,9 M (yfinance, 2026-12-31).",
+  "2) Incumplimiento crítico de la regla de cartera: el bucket especulativo (Churrascos) está en 13,38 %, superando el límite del 12,0 % (cartera.json, 2027-01-01).",
+  "3) Quemadura acelerada de caja con un FCF negativo de -37,1 M en 2025 y ausencia casi total de ingresos consolidados estables (yfinance, 2026-12-31)."
  ],
- "hecho_que_invalida_la_tesis": "Si la dilución anual supera el 20 % adicional o la tasa de consumo de caja (FCF negativo) rebasa los -50 M USD anuales sin nuevos contratos comerciales firmes.",
- "que_cambiaria_el_veredicto": "Cese total de ventas de directivos, estabilización de la cantidad de acciones sin nuevas emisiones dilutivas y que el peso global de especulativas en cartera baje del 12 %; confianza baja.",
- "confianza": "baja"
+ "hecho_que_invalida_la_tesis": "Superar el límite conjunto de 12 % en activos especulativos (actualmente en 13,38 %) sin reducir otra posición previamente (cartera.json, 2027-01-01).",
+ "que_cambiaria_el_veredicto": "Reducir drásticamente el peso de otras posiciones especulativas para bajar el bucket por debajo del 12 % y demostrar generación de ingresos comerciales recurrentes firmes.",
+ "confianza": "alta"
 }

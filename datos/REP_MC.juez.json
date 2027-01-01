@@ -1,35 +1,35 @@
 {
  "red_team": [
   {
-   "ataque": "Deterioro severo de márgenes y rentabilidad operativa frente a sus pares.",
-   "evidencia": "Margen operativo (4,7 %) muy inferior al de ExxonMobil (12,9 %), Chevron (15,0 %) y TotalEnergies (17,0 %) (yfinance, cierre 2026-12-30)."
+   "ataque": "Deterioro drástico y continuo del margen operativo comparado con la competencia.",
+   "evidencia": "Margen operativo de Repsol en 2025 al 4,7%, muy por debajo de TotalEnergies (17,0%) y Chevron (15,0%) (yfinance, 2026-12-30)."
   },
   {
-   "ataque": "Aumento significativo del apalancamiento financiero y contracción de la cobertura de intereses.",
-   "evidencia": "Deuda neta / EBITDA subió a 1,65x en 2025 desde 0,54x en 2022, y la cobertura de intereses cayó de 18,30x a 6,97x (yfinance, cierre 2026-12-30)."
+   "ataque": "Explosión de la deuda neta y empeoramiento de la cobertura de intereses.",
+   "evidencia": "Deuda neta / EBITDA pasó de 0,54x en 2022 a 1,65x en 2025; la cobertura de intereses cayó de 18,30x a 6,97x (yfinance / estados financieros, 2026-12-30)."
   },
   {
-   "ataque": "Historial crónico de recortes de dividendo al accionista (>5 %).",
-   "evidencia": "Se detectaron recortes en 2002, 2010, 2013, 2015, 2016, 2020 y 2021 (yfinance, cierre 2026-12-30)."
+   "ataque": "Historial crónico de recortes de dividendo en la última década.",
+   "evidencia": "Recortes de dividendo detectados en 2002, 2010, 2013, 2015, 2016, 2020 y 2021 (yfinance, 2026-12-30)."
   },
   {
-   "ataque": "EV/EBITDA actual superior a su propia media histórica a pesar del bajo PER.",
-   "evidencia": "EV/EBITDA actual de 3,53x frente a la media de 5 años de 2,97x (yfinance, cierre 2026-12-30)."
+   "ataque": "Incumplimiento de los límites de riesgo conjunto en la cartera.",
+   "evidencia": "Las posiciones especulativas suman un 13,38%, superando el límite conjunto del 12,0% de la regla 9 (cartera.json, 2026-12-30)."
   }
  ],
  "veredicto_tras_ataque": "herida",
  "sentencia": "ESPERAR",
  "precio_entrada": {
-  "rango": "23,00 - 25,00 EUR",
-  "metodo": "Descuento sobre soportes clave (23,68 EUR) y alineación con la media de 200 sesiones (25,67 EUR)",
-  "margen_seguridad": "Margen insuficiente con el precio actual en 29,45 EUR y EV/EBITDA por encima de la media histórica (yfinance, cierre 2026-12-30)"
+  "rango": "23,68 - 25,55 EUR",
+  "metodo": "Soportes técnicos clave (mínimos de 120 y 20/60 sesiones)",
+  "margen_seguridad": "Descuento del 11% al 18% frente al cierre actual de 28,95 EUR para compensar el deterioro de márgenes y deuda."
  },
  "tres_argumentos_en_contra": [
-  "1) Margen operativo de 4,7 % en 2025 muy rezagado frente a TotalEnergies (17,0 %) o Chevron (15,0 %) (yfinance, cierre 2026-12-30).",
-  "2) Incremento de la deuda neta / EBITDA hasta 1,65x en 2025 desde 0,54x en 2022 (yfinance, cierre 2026-12-30).",
-  "3) Historial recurrente de 7 recortes de dividendo significativos en las últimas dos décadas (yfinance, cierre 2026-12-30)."
+  "1) El margen operativo (4,7% en 2025) es paupérrimo frente a la media de 5 años y competidores directos como TotalEnergies (17,0%) y Chevron (15,0%) (yfinance, 2026-12-30).",
+  "2) La deuda neta/EBITDA se ha triplicado desde 2022 (0,54x) hasta 1,65x en 2025, evidenciando un apalancamiento creciente (yfinance / estados financieros, 2026-12-30).",
+  "3) El historial de dividendos muestra una inestabilidad crómica con múltiples recortes severos superiores al 5% en los últimos 20 años (yfinance, 2026-12-30)."
  ],
- "hecho_que_invalida_la_tesis": "Si la ratio Deuda Neta / EBITDA supera 2,0x en los resultados trimestrales o si el FCF vuelve a terreno negativo de forma sostenida.",
- "que_cambiaria_el_veredicto": "Una corrección del precio hacia la zona de soportes (23-25 EUR) que comprima el EV/EBITDA hacia su media histórica de 2,97x, junto con una estabilización de la deuda neta / EBITDA por debajo de 1,5x. Confianza: media.",
- "confianza": "media"
+ "hecho_que_invalida_la_tesis": "Si la ratio Deuda Neta / EBITDA supera 2,0x en los próximos resultados trimestrales o si el margen operativo cae por debajo del 4,0%.",
+ "que_cambiaria_el_veredicto": "Una estabilización demostrable de la ratio de deuda neta por debajo de 1,2x y una recuperación del margen operativo por encima del 10%. Confianza: baja por la falta de visibilidad en datos clave como reservas y vencimientos de deuda.",
+ "confianza": "baja"
 }

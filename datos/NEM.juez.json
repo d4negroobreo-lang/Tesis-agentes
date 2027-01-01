@@ -1,39 +1,39 @@
 {
  "red_team": [
   {
-   "ataque": "Violación grave de límites de cartera en peso y exposición temática",
-   "evidencia": "El peso actual en cartera es 6.17 %, superando el límite máximo estricto de 6.0 %. Además, la exposición total al tema 'Oro y plata' alcanza el 13.07 %, y el conjunto de especulativas llega al 13.38 % frente al límite del 12.0 % (cartera.json, 2026-12-31)."
+   "ataque": "Sobrevaloración evidente según el modelo de Damodaran (P/S dividido por margen neto)",
+   "evidencia": "El múltiplo implícito de Newmont es 11,92x, lo que representa una prima del +69 % frente a la mediana del sector situada en 7,07x (yfinance, 2026-12-31)."
   },
   {
-   "ataque": "Sobrevaloración evidente frente a la mediana del sector según Damodaran",
-   "evidencia": "El múltiplo implícito (P/S 12m de 4,14x dividido por margen neto de 34,7 %) es de 11,93x, lo que representa una prima del +69 % frente a la mediana sectorial de 7,06x (yfinance, 2026-12-31)."
+   "ataque": "Incumplimiento directo de los límites de riesgo y diversificación de la cartera",
+   "evidencia": "El peso actual de Newmont en cartera es del 6,17 %, superando el límite máximo permitido del 6,0 % (cartera.json, 2027-01-01); además, el bucket especulativo conjunto alcanza el 13,38 % frente al límite del 12,0 %."
   },
   {
-   "ataque": "Fuerte dilución histórica de accionistas",
-   "evidencia": "El número de acciones en circulación pasó de 795,0 millones en 2022 a 1.108,0 millones en 2025, destacando una ampliación masiva del 36,5 % en el ejercicio 2024 (yfinance, 2026-12-31)."
+   "ataque": "Historial crónico de recortes en la retribución al accionista",
+   "evidencia": "Se detectan múltiples recortes de dividendo en el histórico, incluyendo reducciones en 2013, 2014, 2015, 2020, 2023 y 2024 (yfinance, 2026-12-31)."
   },
   {
-   "ataque": "Insiders vendiendo acciones en zona de altos",
-   "evidencia": "Se registran múltiples ventas de acciones por parte del CEO y otros oficiales entre septiembre y diciembre de 2026 a precios de 106,74 USD, 108,04 USD y 123,00 USD (SEC EDGAR, 2026-12-31)."
+   "ataque": "Ventas consistentes por parte de la alta dirección en los últimos meses",
+   "evidencia": "Transacciones de venta de acciones registradas por el CEO y oficiales de la compañía a precios entre 106,74 $ y 123,00 $ (SEC EDGAR, 2026-12-31)."
   },
   {
-   "ataque": "Historial errático de dividendos con múltiples recortes",
-   "evidencia": "Se han detectado recortes de dividendo superiores al 5 % en 1995, 1997, 1998, 2013, 2014, 2015, 2020, 2023 y 2024 (yfinance, 2026-12-31)."
+   "ataque": "Tendencia técnica bajista y presión sobre los niveles clave de soporte",
+   "evidencia": "La cotización actual de 105,95 se sitúa un -3,4 % por debajo de la media de 200 sesiones (109,64) con una tendencia clasificada como bajista (yfinance, 2026-12-31)."
   }
  ],
  "veredicto_tras_ataque": "herida",
  "sentencia": "DESCARTAR",
  "precio_entrada": {
   "rango": "no entrar",
-  "metodo": "La posición ya incumple los límites máximos permitidos en cartera (6.17 % vs 6.0 % máx) y el valor está calificado como caro por Damodaran.",
+  "metodo": "La tesis queda invalidada por exceso de peso actual en cartera (6,17% vs 6,0% máx) y sobrevaloración sectorial (+69% Damodaran), obligando a reducir exposición en lugar de ampliar.",
   "margen_seguridad": "N/D"
  },
  "tres_argumentos_en_contra": [
-  "1) Incumplimiento explícito de las reglas de gestión de cartera: peso actual de 6.17 % supera el límite estricto del 6.0 % y el bucket de especulativas/temáticas está desbordado (cartera.json, 2026-12-31).",
-  "2) Valoración exigente bajo el método Damodaran: múltiplo implícito de 11,93x frente a la mediana de comparables de 7,06x, situando a la acción un +69 % más cara que sus pares (yfinance, 2026-12-31).",
-  "3) Destrucción de valor por dilución accionarial: el recuento de acciones creció desde 795,0 M en 2022 hasta 1.108,0 M en 2025, incluyendo un salto del 36,5 % en 2024 (yfinance, 2026-12-31)."
+  "1) El múltiplo implícito de Damodaran (P/S / margen neto) de 11,92x supera en un +69 % la mediana de las comparables del sector (7,07x) (yfinance, 2026-12-31).",
+  "2) La posición actual infringe la regla de cartera al registrar un 6,17 % frente al límite reglamentario del 6,0 % (cartera.json, 2027-01-01).",
+  "3) El historial de recortes de dividendo a lo largo de las últimas décadas demuestra una falta absoluta de predictibilidad en la retribución al accionista (yfinance, 2026-12-31)."
  ],
- "hecho_que_invalida_la_tesis": "Si el peso en cartera se mantiene por encima del 6.0 % tras el rebalanceo o si el EV/EBITDA supera los 8,86x (su media de 5 años) sin una mejora proporcional en el FCF (yfinance, 2026-12-31).",
- "que_cambiaria_el_veredicto": "Una corrección severa de precio que reduzca el EV/EBITDA por debajo de 5,0x, combinada con una reducción forzosa previa de la posición en cartera para cumplir estrictamente con el límite del 6.0 %.",
+ "hecho_que_invalida_la_tesis": "Si el precio de mercado cae por debajo del soporte crítico de 88,33 $ (mínimo de 52 semanas) o si la empresa ejecuta una nueva emisión masiva de acciones diluyendo al accionista por encima del 5 % interanual.",
+ "que_cambiaria_el_veredicto": "Una corrección severa del precio que sitúe el EV/EBITDA por debajo de la media histórica de 5,09x y una regularización del peso en cartera por debajo del límite del 6,0 %.",
  "confianza": "alta"
 }

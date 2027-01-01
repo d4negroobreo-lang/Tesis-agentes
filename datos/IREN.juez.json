@@ -1,39 +1,39 @@
 {
  "red_team": [
   {
-   "ataque": "Destrucción masiva de caja operativa y quema de liquidez mediante capex desbocado sin retornos operativos inmediatos.",
-   "evidencia": "Flujo de caja libre (FCF) de -2,35 B USD y capex de 4,45 B USD en 2026 (yfinance, 2026-12-31)."
+   "ataque": "Quema de caja masiva e insostenible",
+   "evidencia": "Flujo de caja libre (FCF) de -2,35 B USD en 2026, con un capex de 4,45 B USD (yfinance, cierre 2026-12-31)."
   },
   {
-   "ataque": "Dilución brutal y confiscatoria del accionista existente para financiar el crecimiento y las operaciones.",
-   "evidencia": "Número de acciones pasó de 223,2 M a 316,1 M en 2026, una dilución interanual del 41,6% (yfinance, 2026-12-31)."
+   "ataque": "Explosión de la deuda y riesgo de solvencia",
+   "evidencia": "Deuda neta disparada a 1,94 B USD en 2026 frente a -399,7 M USD en 2025; ratio deuda neta/EBITDA de 16,24x (yfinance, cierre 2026-12-31)."
   },
   {
-   "ataque": "Explosión del apalancamiento financiero hasta niveles críticos incompatibles con un entorno de caídas en el sector cripto/IA.",
-   "evidencia": "Deuda neta / EBITDA de 16,24x y cobertura de intereses negativa de -10,96x en 2026 (yfinance, 2026-12-31)."
+   "ataque": "Dilución masiva del accionista",
+   "evidencia": "Acciones en circulación de 316,1 M en 2026, con una dilución interanual del 41,6% y del 124,1% en 2025 (yfinance, cierre 2026-12-31)."
   },
   {
-   "ataque": "Colapso del margen neto y operativo que demuestra la inviabilidad del modelo actual a pesar del crecimiento de ingresos.",
-   "evidencia": "Margen neto de -99,4% y margen operativo de -53,6% en 2026 (yfinance, 2026-12-31)."
+   "ataque": "Colapso operativo y destrucción de márgenes",
+   "evidencia": "Margen operativo (EBIT) de -53,6% y margen neto de -99,4% en 2026 (yfinance, cierre 2026-12-31)."
   },
   {
-   "ataque": "Incumplimiento grave de los límites de riesgo y concentración de cartera definidos en las reglas del inversor.",
-   "evidencia": "Peso en cartera de 2,94% vs máx 2.0% permitido, y exposición conjunta al tema 'Eléctricas + IA' del 14,50% vs máx 12,0% (cartera.json, 2026-12-31)."
+   "ataque": "Incumplimiento grave de límites de cartera",
+   "evidencia": "Peso actual en cartera del 2,94% (supera el límite del 2,0%) y bucket de especulativas en el 13,38% (supera el límite del 12,0%) (cartera.json, 2027-01-01)."
   }
  ],
  "veredicto_tras_ataque": "muerta",
  "sentencia": "DESCARTAR",
  "precio_entrada": {
   "rango": "no entrar",
-  "metodo": "Tesis invalidada por riesgo de insolvencia, dilución extrema y vulneración de reglas de cartera.",
+  "metodo": "La tesis queda completamente invalidada por destrucción de caja, endeudamiento extremo y violación flagrante de los límites de riesgo de la cartera.",
   "margen_seguridad": "N/D"
  },
  "tres_argumentos_en_contra": [
-  "1) El flujo de caja libre es profundamente negativo (-2,35 B USD en 2026) impulsado por un capex masivo de 4,45 B USD (yfinance, 2026-12-31).",
-  "2) Dilución interanual descontrolada del 41,6% en 2026, elevando las acciones de 223,2 M a 316,1 M (yfinance, 2026-12-31).",
-  "3) Apalancamiento insostenible con una ratio de deuda neta sobre EBITDA de 16,24x y cobertura de intereses negativa de -10,96x (yfinance, 2026-12-31)."
+  "1) El flujo de caja libre negativo de -2,35 B USD en 2026 hace que el modelo de negocio dependa totalmente de financiación externa en un entorno de tipos restrictivos (yfinance, cierre 2026-12-31).",
+  "2) La deuda neta se ha multiplicado explosivamente hasta 1,94 B USD con un ratio de cobertura de intereses negativo de -10,96x en 2026 (yfinance, cierre 2026-12-31).",
+  "3) La dilución interanual del 41,6% en 2026 y del 124,1% en 2025 destruye sistemáticamente el valor por acción para el inversor minorista (yfinance, cierre 2026-12-31)."
  ],
- "hecho_que_invalida_la_tesis": "Si la deuda neta/EBITDA supera las 20,0x o la empresa ejecuta una nueva ampliación de capital con dilución superior al 25% en un solo trimestre (yfinance, 2026-12-31).",
- "que_cambiaria_el_veredicto": "Un giro radical hacia la rentabilidad neta positiva sostenida, la contención del capex con generación real de FCF positivo y la reducción de la posición en cartera por debajo del límite reglamentario del 2,0%. Confianza: baja.",
- "confianza": "baja"
+ "hecho_que_invalida_la_tesis": "Si el FCF anual empeora por debajo de -2,5 B USD o si la empresa realiza una ampliación de capital con un descuento superior al 30% sobre el precio de mercado.",
+ "que_cambiaria_el_veredicto": "Un giro radical hacia la rentabilidad positiva sostenida, reducción drástica del capex no financiado, estabilización de la deuda neta por debajo de 3x EBITDA y cumplimiento estricto de los límites de peso en cartera (máximo 2,0%). Confianza: alta en el rechazo.",
+ "confianza": "alta"
 }

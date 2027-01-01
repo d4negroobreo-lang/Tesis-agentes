@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · Indra (IDA.DE)
-Generado: 2026-12-31 18:01 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2027-01-01 07:35 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -87,11 +87,11 @@ No aplica o no se detecta: la empresa tiene beneficio positivo o ingresos signif
 ## 6. Comparables (3 competidoras) — regla: comparar con 3 competidoras
 | Empresa | Mcap | PER | PER fwd | EV/EBITDA | P/B | Margen op. | Margen neto | Div. yield |
 |---|---|---|---|---|---|---|---|---|
-| THALES (HO.PA) | 59,34 B | 39,77x | 23,36x | 19,47x | 7,41x | 10,4 % | 6,6 % | 1,4 % |
+| THALES (HO.PA) | 59,34 B | 39,88x | 23,36x | 19,51x | 7,41x | 10,4 % | 6,6 % | 1,4 % |
 | SAAB AB ser. B (SAAB-B.ST) | 415,23 B | 55,38x | 77,42x | 35,60x | 7,99x | 10,2 % | 8,1 % | 31,0 % |
 | LEONARDO (LDO.MI) | 36,03 B | 28,66x | 21,43x | 14,88x | 3,62x | 10,2 % | 5,9 % | 1,0 % |
-| RHEINMETALL AG               (RHM.DE) | 40,27 B | 30,32x | 18,66x | 17,56x | 7,54x | 16,9 % | 7,0 % | 1,3 % |
-| Lockheed Martin Corporation (LMT) | 144,85 B | 22,27x | 18,82x | 16,34x | 14,33x | 10,8 % | 8,2 % | 2,3 % |
+| RHEINMETALL AG               (RHM.DE) | 40,27 B | 30,37x | 18,66x | 17,56x | 7,54x | 16,9 % | 7,0 % | 1,3 % |
+| Lockheed Martin Corporation (LMT) | 145,27 B | 22,33x | 18,88x | 16,21x | 14,37x | 10,8 % | 8,2 % | 2,3 % |
 | **Indra (IDA.DE)** | N/D | N/D | N/D | 14,53x | 6,09x | N/D | N/D | 0,3 % |
 Fuente: Yahoo Finance vía yfinance, misma fecha de descarga. N/D = sin dato.
 
@@ -102,18 +102,18 @@ Fuente: Yahoo Finance vía yfinance, misma fecha de descarga. N/D = sin dato.
 | SAAB AB ser. B (SAAB-B.ST) | 4,47x | 8,1 % | 55,16x |
 | LEONARDO (LDO.MI) | 1,68x | 5,9 % | 28,67x |
 | RHEINMETALL AG             (RHM.DE) | 3,29x | 7,0 % | 46,83x |
-| Lockheed Martin Corporatio (LMT) | 1,83x | 8,2 % | 22,24x |
+| Lockheed Martin Corporatio (LMT) | 1,84x | 8,2 % | 22,31x |
 | **Indra (IDA.DE)** | N/D | 7,7 % | N/D |
 Fuente: Yahoo Finance vía yfinance (P/S trailing 12m y margen neto TTM), misma fecha de descarga.
 **Lectura (3 líneas):** N/D — sin beneficio neto positivo en 12 meses: el P/S no se puede leer con el margen (P/S N/D, margen neto 12m 7,7 %).
 
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
 - [2026-12-30] Indra y los Escribano invocan el secreto empresarial ante el Supremo para proteger sus correos con el Gobierno de Sánchez - Vozpopuli — Vozpopuli
+- [2026-12-30] Indra stock: Indra and CSIC deepen research partnership - AD HOC NEWS — AD HOC NEWS
+- [2026-12-29] Indra Sistemas, S.A. Class A (GEM) Financial Statements – EURONEXT:1IDR - TradingView — TradingView
+- [2026-12-29] Indra stock: IndraMind acquires Graphext technology assets - AD HOC NEWS — AD HOC NEWS
 - [2026-12-28] Resumen semanal: Indra obtiene un contrato de €2.3 mil millones para Galileo y se alía para un sistema antidrones - TradingView — TradingView
-- [2026-12-24] Análisis de las últimas noticias de Indra - Bankinter — Bankinter
-- [2026-12-24] Indra Group se alía con Amper para desarrollar un sistema anti-drones para el Ministerio de Defensa - Atalayar — Atalayar
-- [2026-12-23] TESS Defence refuerza su compromiso con el Ministerio de Defensa tras entregar otros 16 vehículos 8×8 Dragón en diciembre y llegar a las 145 unidades | Actuali… — Indra Group
-- [2026-12-16] Goldman y UBS elevan su participación en Indra en pleno rally - Expansión — Expansión
+- [2026-12-28] Indra Sistemas S A : IndraMind adquiere los activos de Graphext para ampliar sus capacidades en la IA agéntica y el análisis avanzado de datos - MarketScreener… — MarketScreener España
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)
 N/D (sin transacciones recientes de directivos en Yahoo Finance)

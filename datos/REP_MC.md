@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · Repsol (REP.MC)
-Generado: 2026-12-31 17:58 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2027-01-01 07:33 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -20,22 +20,22 @@ Generado: 2026-12-31 17:58 UTC · Precio de cierre: 2026-12-31 · Fuente mercado
 ## 1. Precio y técnico (regla 8)
 | Métrica | Valor | Fuente / nota |
 |---|---|---|
-| Precio último cierre | 29,45 | yfinance (2026-12-31) |
-| Media 200 sesiones (SMA200) | 25,67 | calculado sobre cierres diarios 5a |
-| Distancia a SMA200 | +14,7 % | calculado |
+| Precio último cierre | 28,95 | yfinance (2026-12-30) |
+| Media 200 sesiones (SMA200) | 25,64 | calculado sobre cierres diarios 5a |
+| Distancia a SMA200 | +12,9 % | calculado |
 | Media 50 sesiones (SMA50) | 28,63 | calculado |
-| Distancia a SMA50 | +2,9 % | calculado |
+| Distancia a SMA50 | +1,1 % | calculado |
 | Tendencia (precio vs SMA200 y pendiente) | alcista | calculado |
 | Máximo 52 semanas | 31,64 | calculado |
-| Distancia al máximo 52s | -6,9 % | calculado |
+| Distancia al máximo 52s | -8,5 % | calculado |
 | Mínimo 52 semanas | 14,95 | calculado |
-| Distancia al mínimo 52s | +97,0 % | calculado |
-| Posición en el rango 52s (0=mín, 1=máx) | 0,87 | calculado |
-| RSI(14) diario | 62,4 | calculado (Wilder) |
-| RSI(14) semanal | 57,9 | calculado (Wilder) |
-| RSI(14) mensual | 76,4 | calculado |
+| Distancia al mínimo 52s | +93,7 % | calculado |
+| Posición en el rango 52s (0=mín, 1=máx) | 0,84 | calculado |
+| RSI(14) diario | 58,6 | calculado (Wilder) |
+| RSI(14) semanal | 56,4 | calculado (Wilder) |
+| RSI(14) mensual | 75,8 | calculado |
 | Soportes (mínimos 20/60/120/252 sesiones) | 25,55 / 25,55 / 23,68 / 14,95 | calculado |
-| Rentabilidad 1 mes / 6 meses / 1 año | +2,5 % / +33,7 % / +91,5 % | calculado |
+| Rentabilidad 1 mes / 6 meses / 1 año | +1,5 % / +31,9 % / +84,0 % | calculado |
 | Volatilidad anualizada (1a) | 35,5 % | calculado |
 | Volumen medio 60 sesiones | 3,4 M | yfinance |
 
@@ -43,11 +43,11 @@ Generado: 2026-12-31 17:58 UTC · Precio de cierre: 2026-12-31 · Fuente mercado
 | Métrica | Actual | Fuente |
 |---|---|---|
 | Capitalización (market cap) | 30,61 B | yfinance |
-| Valor empresa (EV) | 37,73 B | yfinance / calculado |
+| Valor empresa (EV) | 38,27 B | yfinance / calculado |
 | PER trailing (últimos 12m) | 5,23x | yfinance |
 | PER forward (estimado analistas) | 5,89x | yfinance |
-| EV/EBITDA | 3,53x | yfinance / calculado |
-| EV/EBIT | 11,47x | calculado |
+| EV/EBITDA | 3,58x | yfinance / calculado |
+| EV/EBIT | 11,64x | calculado |
 | EV/Ventas | 0,62x | yfinance |
 | P/FCF (market cap / flujo de caja libre) | 17,29x | calculado |
 | Rentabilidad del FCF (FCF yield) | 5,8 % | calculado |
@@ -60,7 +60,7 @@ Generado: 2026-12-31 17:58 UTC · Precio de cierre: 2026-12-31 · Fuente mercado
 | Métrica | Media 5a aprox. | Actual | Actual vs media |
 |---|---|---|---|
 | PER | 5,95x | 5,23x | -12 % |
-| EV/EBITDA | 2,97x | 3,53x | +19 % |
+| EV/EBITDA | 2,97x | 3,58x | +21 % |
 Detalle PER por año: 2022: 3,44x, 2023: 4,62x, 2024: 8,03x, 2025: 7,70x
 Detalle EV/EBITDA por año: 2022: 1,68x, 2023: 2,87x, 2024: 3,32x, 2025: 3,99x
 
@@ -97,7 +97,7 @@ Notas: ROIC estimado = EBIT × (1 − tasa) / (deuda + patrimonio − caja). Tas
 | ¿Paga dividendo? | SÍ | yfinance (histórico de dividendos) |
 | DPS últimos 12 meses | 1,051 | yfinance |
 | Rentabilidad por dividendo actual | 3,6 % | calculado (DPS 12m / precio) |
-| DPS por año | 2000: 0,420, 2001: 0,500, 2002: 0,210, 2003: 0,310, 2004: 0,400, 2005: 0,500, 2006: 0,600, 2007: 0,896, 2008: 1,293, 2009: 1,475, 2010: 0,425, 2011: 1,050, 2012: 1,595, 2013: 0,962, 2014: 1,957, 2015: 0,950, 2016: 0,627, 2017: 0,814, 2018: 0,896, 2019: 0,929, 2020: 0,780, 2021: 0,300, 2022: 0,630, 2023: 0,700, 2024: 0,900, 2025: 0,975, 2026: 1,051 | yfinance |
+| DPS por año | 2000: 0,420, 2001: 0,500, 2002: 0,210, 2003: 0,310, 2004: 0,400, 2005: 0,500, 2006: 0,600, 2007: 0,895, 2008: 1,293, 2009: 1,475, 2010: 0,425, 2011: 1,050, 2012: 1,595, 2013: 0,962, 2014: 1,957, 2015: 0,950, 2016: 0,627, 2017: 0,814, 2018: 0,896, 2019: 0,929, 2020: 0,780, 2021: 0,300, 2022: 0,630, 2023: 0,700, 2024: 0,900, 2025: 0,975, 2026: 1,051 | yfinance |
 | Recortes detectados (>5 % interanual) | 2002: 0,500→0,210; 2010: 1,475→0,425; 2013: 1,595→0,962; 2015: 1,957→0,950; 2016: 0,950→0,627; 2020: 0,929→0,780; 2021: 0,780→0,300 | calculado sobre histórico |
 | Años pagando / racha sin recortes | 27 / 5 | calculado |
 | Payout sobre beneficio (último año) | -63,0 % | calculado |
@@ -110,27 +110,27 @@ No aplica o no se detecta: la empresa tiene beneficio positivo o ingresos signif
 ## 6. Comparables (3 competidoras) — regla: comparar con 3 competidoras
 | Empresa | Mcap | PER | PER fwd | EV/EBITDA | P/B | Margen op. | Margen neto | Div. yield |
 |---|---|---|---|---|---|---|---|---|
-| ExxonMobil Holdings Corporat (XOM) | 662,22 B | 16,70x | 13,33x | 8,84x | 2,49x | 12,9 % | 10,5 % | 2,6 % |
-| Chevron Corporation (CVX) | 417,47 B | 15,40x | 13,16x | 7,61x | 2,15x | 15,0 % | 11,9 % | 3,3 % |
-| TotalEnergies SE (TTE) | 185,01 B | 8,36x | 6,81x | 4,49x | 1,41x | 17,0 % | 10,5 % | 4,5 % |
-| Shell PLC (SHEL) | 276,41 B | 8,58x | 8,82x | 4,79x | 1,43x | 15,2 % | 10,2 % | 3,2 % |
-| BP p.l.c. (BP) | 113,85 B | 13,04x | 7,04x | 10,63x | 7,37x | 13,4 % | 3,8 % | 4,7 % |
-| **Repsol (REP.MC)** | 30,61 B | 5,23x | 5,89x | 3,53x | 1,27x | 4,7 % | 3,5 % | 3,6 % |
+| ExxonMobil Holdings Corporat (XOM) | 667,89 B | 16,84x | 13,45x | 8,94x | 2,51x | 12,9 % | 10,5 % | 2,6 % |
+| Chevron Corporation (CVX) | 421,22 B | 15,54x | 13,28x | 7,71x | 2,17x | 15,0 % | 11,9 % | 3,3 % |
+| TotalEnergies SE (TTE) | 185,05 B | 8,36x | 6,81x | 4,47x | 1,41x | 17,0 % | 10,5 % | 4,5 % |
+| Shell PLC (SHEL) | 277,47 B | 8,62x | 8,85x | 4,81x | 1,43x | 15,2 % | 10,2 % | 3,1 % |
+| BP p.l.c. (BP) | 114,44 B | 13,11x | 7,08x | 10,72x | 7,41x | 13,4 % | 3,8 % | 4,7 % |
+| **Repsol (REP.MC)** | 30,61 B | 5,23x | 5,89x | 3,58x | 1,27x | 4,7 % | 3,5 % | 3,6 % |
 Fuente: Yahoo Finance vía yfinance, misma fecha de descarga. N/D = sin dato.
 
 ## 6b. P/S vs margen neto — método Damodaran (lectura de 3 líneas)
 | Empresa | P/S 12m | Margen neto 12m | P/S ÷ margen («PER implícito») |
 |---|---|---|---|
-| ExxonMobil Holdings Corpor (XOM) | 1,71x | 10,5 % | 16,30x |
-| Chevron Corporation (CVX) | 1,84x | 11,9 % | 15,48x |
+| ExxonMobil Holdings Corpor (XOM) | 1,72x | 10,5 % | 16,44x |
+| Chevron Corporation (CVX) | 1,85x | 11,9 % | 15,61x |
 | TotalEnergies SE (TTE) | 0,86x | 10,5 % | 8,25x |
-| Shell PLC (SHEL) | 0,86x | 10,2 % | 8,45x |
-| BP p.l.c. (BP) | 0,48x | 3,8 % | 12,61x |
+| Shell PLC (SHEL) | 0,86x | 10,2 % | 8,48x |
+| BP p.l.c. (BP) | 0,49x | 3,8 % | 12,68x |
 | **Repsol (REP.MC)** | 0,50x | 9,4 % | 5,34x |
 Fuente: Yahoo Finance vía yfinance (P/S trailing 12m y margen neto TTM), misma fecha de descarga.
 **Lectura Damodaran (3 líneas):**
 1) P/S 12m 0,50x ÷ margen neto 12m 9,4 % = 5,34x de múltiplo implícito (P/S ÷ margen).
-2) Mediana de 5 comparables del sector: 12,61x (rango 8,25x–16,30x de P/S ÷ margen).
+2) Mediana de 5 comparables del sector: 12,68x (rango 8,25x–16,44x de P/S ÷ margen).
 3) El múltiplo implícito está -58 % frente a la mediana → **BARATA** (Damodaran: el P/S solo se lee junto al margen; sin ajustar por crecimiento).
 
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
@@ -138,7 +138,7 @@ Fuente: Yahoo Finance vía yfinance (P/S trailing 12m y margen neto TTM), misma 
 - [2026-12-31] Can Repsol's Completed Buyback Sustain Its Shareholder Returns? - The Globe and Mail — The Globe and Mail
 - [2026-12-31] Key facts: Repsol schedules €0.56/share gross dividend; appoints Suárez mobility director - TradingView — TradingView
 - [2026-12-30] Repsol es el mejor valor del Ibex 35 en 2026: ¿Puede dar alegrías también en 2027? - Estrategias de Inversión — Estrategias de Inversión
-- [2026-12-30] Is Repsol a Buy as Its Low Valuation Meets Earnings Risks? - TradingView — TradingView
+- [2026-12-30] ETFs Investing in Repsol SA (TAH) Stocks - TradingView — TradingView
 - [2026-12-30] Can Repsol's Completed Buyback Sustain Its Shareholder Returns? - Zacks Investment Research — Zacks Investment Research
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)

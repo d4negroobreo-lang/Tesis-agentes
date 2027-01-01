@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · Oracle (ORCL)
-Generado: 2026-12-31 17:58 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2027-01-01 07:34 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -20,38 +20,38 @@ Generado: 2026-12-31 17:58 UTC · Precio de cierre: 2026-12-31 · Fuente mercado
 ## 1. Precio y técnico (regla 8)
 | Métrica | Valor | Fuente / nota |
 |---|---|---|
-| Precio último cierre | 109,84 | yfinance (2026-12-31) |
-| Media 200 sesiones (SMA200) | 146,50 | calculado sobre cierres diarios 5a |
-| Distancia a SMA200 | -25,0 % | calculado |
-| Media 50 sesiones (SMA50) | 115,51 | calculado |
-| Distancia a SMA50 | -4,9 % | calculado |
+| Precio último cierre | 111,04 | yfinance (2026-12-31) |
+| Media 200 sesiones (SMA200) | 146,51 | calculado sobre cierres diarios 5a |
+| Distancia a SMA200 | -24,2 % | calculado |
+| Media 50 sesiones (SMA50) | 115,53 | calculado |
+| Distancia a SMA50 | -3,9 % | calculado |
 | Tendencia (precio vs SMA200 y pendiente) | bajista | calculado |
 | Máximo 52 semanas | 248,46 | calculado |
-| Distancia al máximo 52s | -55,8 % | calculado |
+| Distancia al máximo 52s | -55,3 % | calculado |
 | Mínimo 52 semanas | 92,27 | calculado |
-| Distancia al mínimo 52s | +19,0 % | calculado |
-| Posición en el rango 52s (0=mín, 1=máx) | 0,11 | calculado |
-| RSI(14) diario | 46,1 | calculado (Wilder) |
-| RSI(14) semanal | 41,6 | calculado (Wilder) |
-| RSI(14) mensual | 41,9 | calculado |
+| Distancia al mínimo 52s | +20,3 % | calculado |
+| Posición en el rango 52s (0=mín, 1=máx) | 0,12 | calculado |
+| RSI(14) diario | 47,4 | calculado (Wilder) |
+| RSI(14) semanal | 41,9 | calculado (Wilder) |
+| RSI(14) mensual | 42,1 | calculado |
 | Soportes (mínimos 20/60/120/252 sesiones) | 92,27 / 92,27 / 92,27 / 92,27 | calculado |
-| Rentabilidad 1 mes / 6 meses / 1 año | +0,6 % / -21,1 % / -43,6 % | calculado |
-| Volatilidad anualizada (1a) | 61,9 % | calculado |
-| Volumen medio 60 sesiones | 35,7 M | yfinance |
+| Rentabilidad 1 mes / 6 meses / 1 año | +1,7 % / -20,3 % / -42,9 % | calculado |
+| Volatilidad anualizada (1a) | 61,8 % | calculado |
+| Volumen medio 60 sesiones | 35,8 M | yfinance |
 
 ## 2. Valoración (regla 2)
 | Métrica | Actual | Fuente |
 |---|---|---|
-| Capitalización (market cap) | 344,84 B | yfinance |
-| Valor empresa (EV) | 514,62 B | yfinance / calculado |
-| PER trailing (últimos 12m) | 18,74x | yfinance |
-| PER forward (estimado analistas) | 10,11x | yfinance |
-| EV/EBITDA | 12,98x | yfinance / calculado |
-| EV/EBIT | 21,31x | calculado |
-| EV/Ventas | 6,61x | yfinance |
+| Capitalización (market cap) | 348,60 B | yfinance |
+| Valor empresa (EV) | 507,15 B | yfinance / calculado |
+| PER trailing (últimos 12m) | 18,95x | yfinance |
+| PER forward (estimado analistas) | 10,22x | yfinance |
+| EV/EBITDA | 12,79x | yfinance / calculado |
+| EV/EBIT | 21,00x | calculado |
+| EV/Ventas | 6,52x | yfinance |
 | P/FCF (market cap / flujo de caja libre) | N/D | calculado |
-| Rentabilidad del FCF (FCF yield) | -15,6 % | calculado |
-| Precio / valor contable (P/B) | 4,52x | yfinance |
+| Rentabilidad del FCF (FCF yield) | -15,5 % | calculado |
+| Precio / valor contable (P/B) | 4,57x | yfinance |
 | P/NAV (solo mineras) | N/D — requiere NAV por proyecto, no está en Yahoo; revisar informe anual | - |
 | Beta (5 años mensual) | 1,81 | yfinance |
 | Consenso analistas / precio objetivo | strong_buy · 41 analistas · objetivo 204,25 | yfinance |
@@ -59,10 +59,10 @@ Generado: 2026-12-31 17:58 UTC · Precio de cierre: 2026-12-31 · Fuente mercado
 **Media de 5 años (aproximada con precio medio de cada ejercicio y estados anuales; N/D en años con pérdidas):**
 | Métrica | Media 5a aprox. | Actual | Actual vs media |
 |---|---|---|---|
-| PER | 35,12x | 18,74x | -47 % |
-| EV/EBITDA | 20,59x | 12,98x | -37 % |
-Detalle PER por año: 2023: 32,77x, 2024: 37,00x, 2025: 45,75x, 2026: 24,98x
-Detalle EV/EBITDA por año: 2023: 17,95x, 2024: 20,76x, 2025: 26,81x, 2026: 16,85x
+| PER | 35,13x | 18,95x | -46 % |
+| EV/EBITDA | 20,59x | 12,79x | -38 % |
+Detalle PER por año: 2023: 32,77x, 2024: 37,00x, 2025: 45,75x, 2026: 25,00x
+Detalle EV/EBITDA por año: 2023: 17,95x, 2024: 20,76x, 2025: 26,81x, 2026: 16,86x
 
 ## 3. Cuenta de resultados y balance — 5 ejercicios (regla 1 y 3)
 | Concepto (moneda de la empresa) | 2022 | 2023 | 2024 | 2025 | 2026 |
@@ -110,28 +110,28 @@ No aplica o no se detecta: la empresa tiene beneficio positivo o ingresos signif
 ## 6. Comparables (3 competidoras) — regla: comparar con 3 competidoras
 | Empresa | Mcap | PER | PER fwd | EV/EBITDA | P/B | Margen op. | Margen neto | Div. yield |
 |---|---|---|---|---|---|---|---|---|
-| Microsoft Corporation (MSFT) | 3,37 T | 23,69x | 18,73x | 17,02x | 7,16x | 47,1 % | 41,2 % | 85,0 % |
-| SAP  SE (SAP) | 235,24 B | 25,38x | 21,51x | 273,20x | 63,95x | 29,1 % | 20,4 % | 1,4 % |
-| Salesforce, Inc. (CRM) | 120,26 B | 13,47x | 9,38x | 11,97x | 2,94x | 21,5 % | 21,2 % | 1,1 % |
-| ServiceNow, Inc. (NOW) | 83,11 B | 57,60x | 16,73x | 27,17x | 6,35x | 12,8 % | 9,4 % | 0,0 % |
-| Adobe Inc. (ADBE) | 78,04 B | 10,98x | 6,51x | 7,71x | 6,38x | 35,4 % | 27,4 % | 0,0 % |
-| **Oracle (ORCL)** | 344,84 B | 18,74x | 10,11x | 12,98x | 4,52x | 33,3 % | 25,2 % | 2,3 % |
+| Microsoft Corporation (MSFT) | 3,40 T | 23,87x | 18,88x | 16,85x | 7,22x | 47,1 % | 41,2 % | 86,0 % |
+| SAP  SE (SAP) | 236,89 B | 25,56x | 21,66x | 271,29x | 64,40x | 29,1 % | 20,4 % | 1,4 % |
+| Salesforce, Inc. (CRM) | 121,41 B | 13,59x | 9,47x | 11,94x | 2,96x | 21,5 % | 21,2 % | 1,1 % |
+| ServiceNow, Inc. (NOW) | 84,73 B | 58,73x | 17,06x | 27,37x | 6,47x | 12,8 % | 9,4 % | 0,0 % |
+| Adobe Inc. (ADBE) | 78,70 B | 11,07x | 6,57x | 7,73x | 6,43x | 35,4 % | 27,4 % | 0,0 % |
+| **Oracle (ORCL)** | 348,60 B | 18,95x | 10,22x | 12,79x | 4,57x | 33,3 % | 25,2 % | 2,3 % |
 Fuente: Yahoo Finance vía yfinance, misma fecha de descarga. N/D = sin dato.
 
 ## 6b. P/S vs margen neto — método Damodaran (lectura de 3 líneas)
 | Empresa | P/S 12m | Margen neto 12m | P/S ÷ margen («PER implícito») |
 |---|---|---|---|
-| Microsoft Corporation (MSFT) | 9,73x | 41,2 % | 23,63x |
-| SAP  SE (SAP) | 5,97x | 20,4 % | 29,26x |
-| Salesforce, Inc. (CRM) | 2,65x | 21,2 % | 12,51x |
-| ServiceNow, Inc. (NOW) | 5,39x | 9,4 % | 57,51x |
-| Adobe Inc. (ADBE) | 2,93x | 27,4 % | 10,70x |
-| **Oracle (ORCL)** | 4,43x | 22,8 % | 19,43x |
+| Microsoft Corporation (MSFT) | 9,80x | 41,2 % | 23,81x |
+| SAP  SE (SAP) | 6,01x | 20,4 % | 29,46x |
+| Salesforce, Inc. (CRM) | 2,68x | 21,2 % | 12,63x |
+| ServiceNow, Inc. (NOW) | 5,49x | 9,4 % | 58,64x |
+| Adobe Inc. (ADBE) | 2,95x | 27,4 % | 10,79x |
+| **Oracle (ORCL)** | 4,48x | 22,8 % | 19,65x |
 Fuente: Yahoo Finance vía yfinance (P/S trailing 12m y margen neto TTM), misma fecha de descarga.
 **Lectura Damodaran (3 líneas):**
-1) P/S 12m 4,43x ÷ margen neto 12m 22,8 % = 19,43x de múltiplo implícito (P/S ÷ margen).
-2) Mediana de 5 comparables del sector: 23,63x (rango 10,70x–57,51x de P/S ÷ margen).
-3) El múltiplo implícito está -18 % frente a la mediana → **EN SU PRECIO** (Damodaran: el P/S solo se lee junto al margen; sin ajustar por crecimiento).
+1) P/S 12m 4,48x ÷ margen neto 12m 22,8 % = 19,65x de múltiplo implícito (P/S ÷ margen).
+2) Mediana de 5 comparables del sector: 23,81x (rango 10,79x–58,64x de P/S ÷ margen).
+3) El múltiplo implícito está -17 % frente a la mediana → **EN SU PRECIO** (Damodaran: el P/S solo se lee junto al margen; sin ajustar por crecimiento).
 
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
 - [2026-12-31] What Wall Street Is Watching After Oracle Stock's Brutal 2026 Slide - Investor's Business Daily — Investor's Business Daily
@@ -139,7 +139,7 @@ Fuente: Yahoo Finance vía yfinance (P/S trailing 12m y margen neto TTM), misma 
 - [2026-12-23] ‘Oracle Could Fail, Yes,’ Says Michael Burry. Oracle Stock Is Down 39% This Year, and He Says It Did Something ‘Catastrophically Stupid’ - Yahoo Finance — Yahoo Finance
 - [2026-12-20] Oracle Has Just Delivered Incredible News for Nvidia Investors, Making the AI Stock a No-Brainer Buy - Nasdaq — Nasdaq
 - [2026-12-17] Acciones de Oracle (ORCL): ¿qué hace la empresa y cómo comprarlas desde España? - Rankia — Rankia
-- [2026-12-17] Resultados de Oracle: batió su guía, pero quema 24.400 millones en un trimestre - Rankia — Rankia
+- [2026-12-17] Prediction: This Will Be Oracle’s Stock Price at the End of 2027 - Nasdaq — Nasdaq
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)
 - 2026-12-04 ·  · 11,0 k acc · N/D $ · Officer

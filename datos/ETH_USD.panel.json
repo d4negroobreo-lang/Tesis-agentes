@@ -1,26 +1,28 @@
 {
  "ticker": "ETH-USD",
  "secciones": {
-  "1_negocio": "Ingresos por segmento, materia prima y país: N/D (yfinance, 2026-12-31), se requerirían informes on-chain y estados financieros de la Fundación Ethereum o datos de gas de la red. Márgenes bruto, operativo, neto y ROIC a 3-5 años: N/D (yfinance, 2026-12-31). Comparación con media de 5 años: N/D por ausencia de datos contables históricos tradicionales. Comparación con las 3 competidoras: N/D, ya que no hay competidoras asignadas en el paquete de datos para este criptoactivo.",
-  "2_valoracion": "EV/EBITDA, PER actual y forward, P/FCF, FCF yield y P/B: N/D (yfinance, 2026-12-31). Capitalización de mercado y EV: 193,37 B USD (yfinance, 2026-12-31). Distancia a máximos de 52 semanas (-43,7%) y mínimos (+26,9%) calculada sobre un precio de cierre de 1.579,97 USD frente al rango de 1.245,52 a 2.805,50 USD (yfinance, 2026-12-31). Comparación con media de 5 años y competidoras: N/D por falta de múltiplos históricos y pares en el paquete.",
-  "3_balance_caja": "Deuda neta/EBITDA y cobertura de intereses: N/D (yfinance, 2026-12-31), al tratarse de un protocolo descentralizado sin balance corporativo clásico. Vencimientos y liquidez: N/D, habría que consultar exploradores de bloques y tesorerías de fundaciones asociadas. FCF a 5 años y capex: N/D en el paquete. Dilución y número de acciones: N/D, se requiere consultar la emisión neta de la red en tiempo real.",
-  "4_dividendo": "Rentabilidad por dividendo: No paga dividendo (yfinance, 2026-12-31). Historial de recortes: sin historial de dividendos en Yahoo Finance (2026-12-31). Retención en origen para residente en España: no aplica al no existir retribución vía dividendos.",
-  "5_sector_minerias_petroleo": "No aplica. Ethereum es un activo criptográfico basado en el mecanismo de consenso Proof of Stake, por lo que no cuenta con costes de extracción (AISC o lifting cost), reservas medibles en años de vida ni guías de producción física equiparables a una minera o petrolera.",
-  "6_prebeneficios": "No aplica. La empresa o activo no se clasifica como una compañía pre-beneficios tradicional, ya que registra actividad económica en su red y capitalización de mercado, aunque carece de cuenta de resultados corporativa estándar en las fuentes del paquete.",
-  "7_riesgos": "País sede y Estado accionista: N/D (yfinance, 2026-12-31). Regulación: activo expuesto a marcos regulatorios globales inciertos para criptomonedas. Divisa: cotiza y opera en USD. Concentración y litigios: N/D en el paquete. Ventas de directivos: N/D (sin transacciones recientes de directivos en Yahoo Finance, 2026-12-31).",
-  "8_tecnico": "Precio de cierre: 1.579,97 USD (yfinance, 2026-12-31). Media de 200 sesiones (SMA200): 2.032,43 USD, con una distancia del -22,3% y tendencia bajista (calculado, 2026-12-31). RSI semanal: 36,2 (calculado, 2026-12-31). Soportes clave identificados en mínimos de 20, 60, 120 y 252 sesiones, situándose el soporte principal en 1.245,52 USD (calculado, 2026-12-31).",
-  "9_cartera": "Peso actual en cartera: 0,6 % (cartera.json, 2026-12-31), cumpliendo el límite máximo de 6,0 % por valor. Solapamiento: el tema Cripto acumula un 3,70 % entre 3 posiciones (Bitcoin ETC VanEck 2.49 %, Chainlink 0.61 %, Ethereum 0.6 %) (cartera.json, 2026-12-31). Activos especulativos en conjunto: 13,38 %, superando el límite máximo establecido del 12,0 % (reglas, 2026-12-31).",
-  "10_noticias": "Noticias recientes destacan el rebote de precios junto a Bitcoin y Ripple, el crecimiento de acciones tokenizadas y alertas sobre avances en IA que podrían afectar la seguridad de carteras (Google News RSS / FXStreet / TradingView / Benzinga, 2026-12-30 y 2026-12-31). Ninguna noticia altera la tesis de inversión fundamental de manera concluyente según el paquete.",
-  "11_damodaran": "N/D — sin beneficio neto positivo en 12 meses: el P/S no se puede leer con el margen (P/S N/D, margen neto 12m N/D) (yfinance, 2026-12-31).\nMediana de los 5 comparables del sector: N/D (yfinance, 2026-12-31).\nVeredicto obligatorio: N/D por falta de datos financieros y comparables."
+  "1_negocio": "Ingresos por segmento, materia prima y país: N/D (yfinance). Márgenes bruto, operativo y neto a 3-5 años: N/D (yfinance). ROIC: N/D (yfinance). Comparación con media de 5 años: N/D. Comparación con las 3 competidoras: N/D (sin comparables asignados). Para obtener estos datos habría que consultar informes de la Fundación Ethereum o estados financieros consolidados on-chain.",
+  "2_valoracion": "EV/EBITDA: N/D. PER actual y esperado: N/D. P/FCF y rentabilidad del FCF: N/D. Precio/valor contable: N/D. Distancia a máximos de 52 semanas (-43,1%, yfinance 2027-01-01) y mínimos (+28,1%, yfinance 2027-01-01). Comparación con media de 5 años: N/D. Comparación con las 3 competidoras: N/D. Faltan datos fundamentales tradicionales en yfinance.",
+  "3_balance_caja": "Deuda neta/EBITDA: N/D. Cobertura de intereses: N/D. Vencimientos: N/D. Liquidez: N/D. FCF a 5 años: N/D. Capex: N/D. Dilución (nº de acciones): N/D. Estos datos no aparecen en yfinance para criptomonedas y requerirían auditorías o análisis on-chain específicos.",
+  "4_dividendo": "Rentabilidad por dividendo: 0% (no paga dividendo, yfinance 2027-01-01). Payout sobre FCF: no aplica. Historial de recortes: sin historial de dividendos en yfinance. Retención en origen para residente en España: no aplica al no existir retribución.",
+  "5_sector_minerias_petroleo": "No aplica. Ethereum es un protocolo descentralizado de contratos inteligentes basado en tecnología blockchain (Ethereum USD, yfinance 2027-01-01), por lo que no es una empresa minera ni petrolera.",
+  "6_prebeneficios": "No aplica o no se detecta: la empresa tiene beneficio positivo o ingresos significativos según el paquete de datos (yfinance 2027-01-01).",
+  "7_riesgos": "País sede: N/D (yfinance). Estado accionista: N/D. Regulación: riesgo regulatorio cripto latente. Divisa: USD (yfinance 2027-01-01). Concentración de clientes: N/D. Litigios: N/D. Ventas de directivos: N/D (sin transacciones recientes en yfinance 2027-01-01).",
+  "8_tecnico": "Media de 200 sesiones (SMA200): 2.031,53 (calculado 2027-01-01). Distancia a SMA200: -21,4% (calculado 2027-01-01). Tendencia: bajista (calculado 2027-01-01). RSI semanal: 36,7 (calculado Wilder 2027-01-01). Soportes: 1.303,34 / 1.245,52 (calculado 2027-01-01).",
+  "9_cartera": "Peso actual: 0.6% (cartera.json), cumple el límite de máx. 6.0%. Solapamiento con tema 'Cripto': exposición total de 3.70% repartida en 3 posiciones (Bitcoin ETC VanEck 2.49%, Chainlink 0.61%, Ethereum 0.6%, cartera.json). El conjunto de especulativas está en 13.38%, superando el límite máximo de 12.0% (reglas).",
+  "10_noticias": "Noticias recientes destacan fechas clave para enero de 2027 (BeInCrypto, 2027-01-01), análisis de precios de mercado (FXStreet, 2026-12-31) y avances en IA que podrían afectar la seguridad de los monederos cripto (TradingView, 2026-12-30). Ninguna cambia formalmente la tesis cuantitativa por falta de datos financieros.",
+  "11_damodaran": "N/D — sin beneficio neto positivo en 12 meses: el P/S no se puede leer con el margen (P/S N/D, margen neto 12m N/D) según el bloque 6b del paquete (2027-01-01)."
  },
  "tesis_alcista": [
-  "Capitalización de mercado de 193,37 B USD que respalda su posición como activo líder en infraestructura de contratos inteligentes (yfinance, 2026-12-31).",
-  "Crecimiento del ecosistema de activos tokenizados que escaló cerca de 8 veces (Benzinga, 2026-12-30).",
-  "Comportamiento de rebote técnico reciente con una rentabilidad a 1 mes del +9,1% (yfinance, 2026-12-31)."
+  "Precio actual de 1.596,10 USD con un descuento del 43,1% respecto a su máximo de 52 semanas (yfinance 2027-01-01).",
+  "RSI semanal en 36,7, mostrando condiciones cercanas a la sobreventa técnica (calculado Wilder 2027-01-01).",
+  "Volumen medio robusto de 60 sesiones de 11,95 B asegurando liquidez para operar (yfinance 2027-01-01).",
+  "Peso contenido en cartera del 0,6% por debajo del límite máximo permitido del 6,0% (cartera.json 2027-01-01)."
  ],
  "datos_que_faltan": [
-  "Estados financieros corporativos tradicionales (ingresos, EBIT, beneficio neto y márgenes) (yfinance, 2026-12-31).",
-  "Múltiplos de valoración como PER, EV/EBITDA y P/FCF (yfinance, 2026-12-31).",
-  "Datos sobre competidoras directas y comparables del sector (yfinance, 2026-12-31)."
+  "Estados financieros completos (ingresos, EBIT, EBITDA, beneficio neto) en yfinance.",
+  "Métricas de valoración tradicional como PER, EV/EBITDA y P/FCF.",
+  "Datos sobre el país de origen, empleados y estructura societaria.",
+  "Información sobre transacciones de directivos e insiders."
  ]
 }

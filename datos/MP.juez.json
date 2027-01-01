@@ -1,35 +1,35 @@
 {
  "red_team": [
   {
-   "ataque": "Deterioro operativo crónico y márgenes negativos persistentes.",
-   "evidencia": "Margen neto de -38,3 % y margen operativo de -64,6 % en 2025 (yfinance, 2026-12-31)."
+   "ataque": "Deterioro severo y constante en la rentabilidad operativa y neta desde 2022.",
+   "evidencia": "Margen operativo del 63,5 % en 2022 que se desploma hasta el -64,6 % en 2025; margen neto pasa del 54,8 % al -38,3% (yfinance, 2022-2025)."
   },
   {
-   "ataque": "Consumo masivo de efectivo (Cash Burn) estructural.",
-   "evidencia": "Flujo de caja libre (FCF) de -328,1 M USD en 2025 con un capex de 172,4 M USD (yfinance, 2026-12-31)."
+   "ataque": "Generación de caja libre profundamente negativa y quema masiva de efectivo operativo.",
+   "evidencia": "FCF negativo de -199,2 M (2023), -173,1 M (2024) y -328,1 M (2025); flujo operativo de -155,8 M en 2025 (yfinance, 2023-2025)."
   },
   {
-   "ataque": "Valoración excesiva y desconectada de la realidad financiera actual.",
-   "evidencia": "PER forward de 150,91x y EV/EBITDA de 121,23x con pérdidas operativas (yfinance, 2026-12-31)."
+   "ataque": "Valoración desorbitada e injustificada por fundamentales actuales comparada con sus pares.",
+   "evidencia": "PER forward de 152,15x (+61 % frente a su media de 5 años de 94,38x) y EV/EBITDA de 121,49x, muy por encima de competidores rentables como Neo Performance (PER fwd 13,29x) (yfinance, 2026-12-31)."
   },
   {
-   "ataque": "Dependencia absoluta de catalizadores geopolíticos externos y temporales.",
-   "evidencia": "Subidas recientes de cotización impulsadas exclusivamente por la amenaza de veto de exportación de China (Google News RSS, 2026-12-31)."
+   "ataque": "Cobertura de intereses negativa y endeudamiento creciente.",
+   "evidencia": "Cobertura de intereses (EBIT/int.) de -2,74x y deuda total que asciende a 1,01 B en 2025 (yfinance, 2025)."
   }
  ],
  "veredicto_tras_ataque": "muerta",
  "sentencia": "DESCARTAR",
  "precio_entrada": {
   "rango": "no entrar",
-  "metodo": "La tesis fundamental está quebrada por pérdidas operativas recurrentes y valoración prohibitiva; los rebotes son puramente especulativos.",
-  "margen_seguridad": "Insuficiente o inexistente debido a la falta de beneficios y generación de FCF negativo."
+  "metodo": "La tesis fundamental está quebrada por pérdidas operativas crecientes y múltiplos prohibitivos; ningún soporte técnico justifica la entrada sin VISIBILIDAD de beneficios.",
+  "margen_seguridad": "N/D"
  },
  "tres_argumentos_en_contra": [
-  "1) Margen neto negativo de -38,3 % en 2025 frente a la media positiva de años anteriores (yfinance, 2026-12-31).",
-  "2) FCF profundamente negativo (-328,1 M USD en 2025) que destruye caja a pesar de las inversiones (yfinance, 2026-12-31).",
-  "3) Múltiplos desorbitados con un EV/EBITDA de 121,23x y PER forward de 150,91x sin soporte en los fundamentales (yfinance, 2026-12-31)."
+  "1) Margen operativo y neto negativos (-64,6 % y -38,3 % en 2025) frente a la bonanza de 2022 (yfinance, 2022-2025).",
+  "2) FCF crónicamente negativo (-328,1 M en 2025) a pesar de mantener una gran posición de caja (yfinance, 2025).",
+  "3) Múltiplos extremos con PER forward de 152,15x y EV/EBITDA de 121,49x sin respaldo en beneficios actuales (yfinance, 2026-12-31)."
  ],
- "hecho_que_invalida_la_tesis": "Si el margen operativo anual no supera el 0% y el FCF anual no se vuelve positivo (> 0 M USD) al cierre del siguiente ejercicio fiscal.",
- "que_cambiaria_el_veredicto": "Demostración de rentabilidad operativa sostenida y un FCF positivo recurrente respaldado por contratos a largo plazo, con una valoración EV/EBITDA inferior a 25x.",
+ "hecho_que_invalida_la_tesis": "Si el margen operativo anual no se torna positivo (> 0 %) y el flujo de caja libre sigue siendo inferior a -150 M en los próximos resultados anuales.",
+ "que_cambiaria_el_veredicto": "Un cambio drástico en los costes unitarios (AISC) que devuelva a la empresa a la rentabilidad operativa positiva sostenida y a un PER forward inferior a 25x. Confianza: baja.",
  "confianza": "alta"
 }

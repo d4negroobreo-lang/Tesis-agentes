@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · Hecla Mining (HL)
-Generado: 2026-12-31 18:02 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2027-01-01 07:36 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -24,32 +24,32 @@ Generado: 2026-12-31 18:02 UTC · Precio de cierre: 2026-12-31 · Fuente mercado
 | Media 200 sesiones (SMA200) | 16,27 | calculado sobre cierres diarios 5a |
 | Distancia a SMA200 | -30,2 % | calculado |
 | Media 50 sesiones (SMA50) | 12,72 | calculado |
-| Distancia a SMA50 | -10,7 % | calculado |
+| Distancia a SMA50 | -10,8 % | calculado |
 | Tendencia (precio vs SMA200 y pendiente) | bajista | calculado |
 | Máximo 52 semanas | 34,14 | calculado |
-| Distancia al máximo 52s | -66,7 % | calculado |
+| Distancia al máximo 52s | -66,8 % | calculado |
 | Mínimo 52 semanas | 10,24 | calculado |
-| Distancia al mínimo 52s | +10,9 % | calculado |
+| Distancia al mínimo 52s | +10,8 % | calculado |
 | Posición en el rango 52s (0=mín, 1=máx) | 0,05 | calculado |
 | RSI(14) diario | 40,8 | calculado (Wilder) |
-| RSI(14) semanal | 37,4 | calculado (Wilder) |
-| RSI(14) mensual | 46,8 | calculado |
+| RSI(14) semanal | 37,3 | calculado (Wilder) |
+| RSI(14) mensual | 47,2 | calculado |
 | Soportes (mínimos 20/60/120/252 sesiones) | 10,97 / 10,24 / 10,24 / 10,24 | calculado |
-| Rentabilidad 1 mes / 6 meses / 1 año | -9,2 % / -30,4 % / -41,7 % | calculado |
+| Rentabilidad 1 mes / 6 meses / 1 año | -9,2 % / -30,5 % / -41,7 % | calculado |
 | Volatilidad anualizada (1a) | 70,1 % | calculado |
-| Volumen medio 60 sesiones | 32,9 M | yfinance |
+| Volumen medio 60 sesiones | 33,2 M | yfinance |
 
 ## 2. Valoración (regla 2)
 | Métrica | Actual | Fuente |
 |---|---|---|
-| Capitalización (market cap) | 7,63 B | yfinance |
-| Valor empresa (EV) | 6,66 B | yfinance / calculado |
-| PER trailing (últimos 12m) | 13,52x | yfinance |
+| Capitalización (market cap) | 7,62 B | yfinance |
+| Valor empresa (EV) | 6,88 B | yfinance / calculado |
+| PER trailing (últimos 12m) | 13,51x | yfinance |
 | PER forward (estimado analistas) | 13,30x | yfinance |
-| EV/EBITDA | 6,54x | yfinance / calculado |
-| EV/EBIT | 12,79x | calculado |
-| EV/Ventas | 3,65x | yfinance |
-| P/FCF (market cap / flujo de caja libre) | 18,24x | calculado |
+| EV/EBITDA | 6,75x | yfinance / calculado |
+| EV/EBIT | 13,21x | calculado |
+| EV/Ventas | 3,77x | yfinance |
+| P/FCF (market cap / flujo de caja libre) | 18,23x | calculado |
 | Rentabilidad del FCF (FCF yield) | 5,5 % | calculado |
 | Precio / valor contable (P/B) | 2,70x | yfinance |
 | P/NAV (solo mineras) | N/D — requiere NAV por proyecto, no está en Yahoo; revisar informe anual | - |
@@ -59,8 +59,8 @@ Generado: 2026-12-31 18:02 UTC · Precio de cierre: 2026-12-31 · Fuente mercado
 **Media de 5 años (aproximada con precio medio de cada ejercicio y estados anuales; N/D en años con pérdidas):**
 | Métrica | Media 5a aprox. | Actual | Actual vs media |
 |---|---|---|---|
-| PER | 52,60x | 13,52x | -74 % |
-| EV/EBITDA | 13,56x | 6,54x | -52 % |
+| PER | 52,60x | 13,51x | -74 % |
+| EV/EBITDA | 13,56x | 6,75x | -50 % |
 Detalle PER por año: 2024: 86,79x, 2025: 18,41x
 Detalle EV/EBITDA por año: 2022: 17,97x, 2023: 17,48x, 2024: 10,29x, 2025: 8,48x
 
@@ -110,36 +110,36 @@ No aplica o no se detecta: la empresa tiene beneficio positivo o ingresos signif
 ## 6. Comparables (3 competidoras) — regla: comparar con 3 competidoras
 | Empresa | Mcap | PER | PER fwd | EV/EBITDA | P/B | Margen op. | Margen neto | Div. yield |
 |---|---|---|---|---|---|---|---|---|
-| Coeur Mining, Inc. (CDE) | 11,85 B | 13,49x | 8,34x | 6,10x | 1,14x | 30,2 % | 19,2 % | 36,0 % |
-| First Majestic Silver Corp. (AG) | 5,36 B | 13,78x | 12,51x | 4,66x | 1,76x | 46,9 % | 22,6 % | 53,0 % |
-| Pan American Silver Corp. (PAAS) | 13,54 B | 8,64x | 9,92x | 5,55x | 1,83x | 39,0 % | 35,2 % | 2,3 % |
-| Endeavour Silver Corporation (EXK) | 2,40 B | 18,02x | 12,48x | 6,87x | 3,25x | 30,2 % | 17,2 % | 0,0 % |
-| Silvercorp Metals Inc. (SVM) | 1,48 B | 35,18x | 4,82x | 4,59x | 1,48x | 54,3 % | 9,9 % | 39,0 % |
-| **Hecla Mining (HL)** | 7,63 B | 13,52x | 13,30x | 6,54x | 2,70x | 37,7 % | 22,6 % | 0,2 % |
+| Coeur Mining, Inc. (CDE) | 11,82 B | 13,45x | 8,32x | 6,31x | 1,14x | 30,2 % | 19,2 % | 35,0 % |
+| First Majestic Silver Corp. (AG) | 5,35 B | 13,75x | 12,48x | 4,75x | 1,76x | 46,9 % | 22,6 % | 52,0 % |
+| Pan American Silver Corp. (PAAS) | 13,47 B | 8,60x | 9,87x | 5,70x | 1,82x | 39,0 % | 35,2 % | 2,3 % |
+| Endeavour Silver Corporation (EXK) | 2,39 B | 17,96x | 12,43x | 7,02x | 3,23x | 30,2 % | 17,2 % | 0,0 % |
+| Silvercorp Metals Inc. (SVM) | 1,47 B | 35,00x | 4,79x | 4,73x | 1,47x | 54,3 % | 9,9 % | 38,0 % |
+| **Hecla Mining (HL)** | 7,62 B | 13,51x | 13,30x | 6,75x | 2,70x | 37,7 % | 22,6 % | 0,2 % |
 Fuente: Yahoo Finance vía yfinance, misma fecha de descarga. N/D = sin dato.
 
 ## 6b. P/S vs margen neto — método Damodaran (lectura de 3 líneas)
 | Empresa | P/S 12m | Margen neto 12m | P/S ÷ margen («PER implícito») |
 |---|---|---|---|
-| Coeur Mining, Inc. (CDE) | 3,29x | 19,2 % | 17,11x |
-| First Majestic Silver Corp (AG) | 3,06x | 22,6 % | 13,56x |
-| Pan American Silver Corp. (PAAS) | 3,03x | 35,2 % | 8,63x |
-| Endeavour Silver Corporati (EXK) | 3,08x | 17,2 % | 17,93x |
-| Silvercorp Metals Inc. (SVM) | 3,06x | 9,9 % | 30,77x |
+| Coeur Mining, Inc. (CDE) | 3,28x | 19,2 % | 17,06x |
+| First Majestic Silver Corp (AG) | 3,06x | 22,6 % | 13,53x |
+| Pan American Silver Corp. (PAAS) | 3,02x | 35,2 % | 8,59x |
+| Endeavour Silver Corporati (EXK) | 3,07x | 17,2 % | 17,86x |
+| Silvercorp Metals Inc. (SVM) | 3,04x | 9,9 % | 30,61x |
 | **Hecla Mining (HL)** | 4,18x | 21,0 % | 19,92x |
 Fuente: Yahoo Finance vía yfinance (P/S trailing 12m y margen neto TTM), misma fecha de descarga.
 **Lectura Damodaran (3 líneas):**
 1) P/S 12m 4,18x ÷ margen neto 12m 21,0 % = 19,92x de múltiplo implícito (P/S ÷ margen).
-2) Mediana de 5 comparables del sector: 17,11x (rango 8,63x–30,77x de P/S ÷ margen).
-3) El múltiplo implícito está +16 % frente a la mediana → **EN SU PRECIO** (Damodaran: el P/S solo se lee junto al margen; sin ajustar por crecimiento).
+2) Mediana de 5 comparables del sector: 17,06x (rango 8,59x–30,61x de P/S ÷ margen).
+3) El múltiplo implícito está +17 % frente a la mediana → **EN SU PRECIO** (Damodaran: el P/S solo se lee junto al margen; sin ajustar por crecimiento).
 
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
-- [2026-12-31] Hecla Mining Stock Is Riskier Than Its Fall Suggests - Yahoo Finance — Yahoo Finance
 - [2026-12-31] Hecla Mining's Latest Earnings Report in 3 Points - The Motley Fool — The Motley Fool
-- [2026-12-31] Hecla Mining Gains as Metals Rally Lifts Miners - Quiver Quantitative — Quiver Quantitative
+- [2026-12-31] Hecla Mining Stock Is Riskier Than Its Fall Suggests - Trefis — Trefis
+- [2026-12-31] Hecla Mining Company (HL) Stock Forecasts - Yahoo Finance — Yahoo Finance
+- [2026-12-30] Wall Street Expects Gold, Silver To Recover After Crashing To Multi-Year Lows — Why Fed Rate Hike Breather Could Be The Key - TradingView — TradingView
 - [2026-12-30] Hecla Mining: The Bottom Is Likely In - Seeking Alpha — Seeking Alpha
 - [2026-12-30] Hecla, Pan American, or First Majestic: Which Silver Miner Has the Lowest Costs Heading Into 2027? - The Motley Fool — The Motley Fool
-- [2026-12-29] Hecla Mining (HL) Stock Still Looks Undervalued On Its 143% Three Year Run - Yahoo Finance — Yahoo Finance
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)
 - 2026-11-25 · Purchase at price 10.55 - 10.90 per share. · 10,0 k acc · 107,2 k $ · Director

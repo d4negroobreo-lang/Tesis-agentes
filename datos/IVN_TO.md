@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · Ivanhoe Mines (IVN.TO)
-Generado: 2026-12-31 18:00 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2027-01-01 07:35 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -20,47 +20,47 @@ Generado: 2026-12-31 18:00 UTC · Precio de cierre: 2026-12-31 · Fuente mercado
 ## 1. Precio y técnico (regla 8)
 | Métrica | Valor | Fuente / nota |
 |---|---|---|
-| Precio último cierre | 6,36 | yfinance (2026-12-31) |
+| Precio último cierre | 6,30 | yfinance (2026-12-31) |
 | Media 200 sesiones (SMA200) | 10,44 | calculado sobre cierres diarios 5a |
-| Distancia a SMA200 | -39,0 % | calculado |
+| Distancia a SMA200 | -39,6 % | calculado |
 | Media 50 sesiones (SMA50) | 7,28 | calculado |
-| Distancia a SMA50 | -12,5 % | calculado |
+| Distancia a SMA50 | -13,4 % | calculado |
 | Tendencia (precio vs SMA200 y pendiente) | bajista | calculado |
 | Máximo 52 semanas | 20,34 | calculado |
-| Distancia al máximo 52s | -68,7 % | calculado |
+| Distancia al máximo 52s | -69,0 % | calculado |
 | Mínimo 52 semanas | 5,77 | calculado |
-| Distancia al mínimo 52s | +10,3 % | calculado |
+| Distancia al mínimo 52s | +9,2 % | calculado |
 | Posición en el rango 52s (0=mín, 1=máx) | 0,04 | calculado |
-| RSI(14) diario | 44,4 | calculado (Wilder) |
-| RSI(14) semanal | 30,8 | calculado (Wilder) |
-| RSI(14) mensual | 34,6 | calculado |
+| RSI(14) diario | 42,8 | calculado (Wilder) |
+| RSI(14) semanal | 30,2 | calculado (Wilder) |
+| RSI(14) mensual | 34,5 | calculado |
 | Soportes (mínimos 20/60/120/252 sesiones) | 5,87 / 5,77 / 5,77 / 5,77 | calculado |
-| Rentabilidad 1 mes / 6 meses / 1 año | -4,9 % / -42,7 % / -59,8 % | calculado |
-| Volatilidad anualizada (1a) | 58,6 % | calculado |
+| Rentabilidad 1 mes / 6 meses / 1 año | -5,8 % / -43,3 % / -60,2 % | calculado |
+| Volatilidad anualizada (1a) | 58,4 % | calculado |
 | Volumen medio 60 sesiones | 5,5 M | yfinance |
 
 ## 2. Valoración (regla 2)
 | Métrica | Actual | Fuente |
 |---|---|---|
-| Capitalización (market cap) | 9,08 B | yfinance |
-| Valor empresa (EV) | 9,14 B | yfinance / calculado |
-| PER trailing (últimos 12m) | 42,43x | yfinance |
-| PER forward (estimado analistas) | 14,91x | yfinance |
-| EV/EBITDA | 86,17x | yfinance / calculado |
-| EV/EBIT | 36,70x | calculado |
-| EV/Ventas | 12,68x | yfinance |
+| Capitalización (market cap) | 8,99 B | yfinance |
+| Valor empresa (EV) | 9,61 B | yfinance / calculado |
+| PER trailing (últimos 12m) | 45,00x | yfinance |
+| PER forward (estimado analistas) | 14,76x | yfinance |
+| EV/EBITDA | 90,61x | yfinance / calculado |
+| EV/EBIT | 38,60x | calculado |
+| EV/Ventas | 13,33x | yfinance |
 | P/FCF (market cap / flujo de caja libre) | N/D | calculado |
 | Rentabilidad del FCF (FCF yield) | -3,9 % | calculado |
-| Precio / valor contable (P/B) | 1,07x | yfinance |
+| Precio / valor contable (P/B) | 1,06x | yfinance |
 | P/NAV (solo mineras) | N/D — requiere NAV por proyecto, no está en Yahoo; revisar informe anual | - |
 | Beta (5 años mensual) | 1,83 | yfinance |
-| Consenso analistas / precio objetivo | none · 15 analistas · objetivo 12,01 | yfinance |
+| Consenso analistas / precio objetivo | none · 15 analistas · objetivo 12,03 | yfinance |
 
 **Media de 5 años (aproximada con precio medio de cada ejercicio y estados anuales; N/D en años con pérdidas):**
 | Métrica | Media 5a aprox. | Actual | Actual vs media |
 |---|---|---|---|
-| PER | 62,08x | 42,43x | -32 % |
-| EV/EBITDA | 50,32x | 86,17x | +71 % |
+| PER | 62,08x | 45,00x | -28 % |
+| EV/EBITDA | 50,32x | 90,61x | +80 % |
 Detalle PER por año: 2022: 30,37x, 2023: 45,74x, 2024: 103,50x, 2025: 68,70x
 Detalle EV/EBITDA por año: 2022: 38,66x, 2023: 38,90x, 2024: 61,28x, 2025: 62,43x
 
@@ -100,36 +100,36 @@ No aplica o no se detecta: la empresa tiene beneficio positivo o ingresos signif
 ## 6. Comparables (3 competidoras) — regla: comparar con 3 competidoras
 | Empresa | Mcap | PER | PER fwd | EV/EBITDA | P/B | Margen op. | Margen neto | Div. yield |
 |---|---|---|---|---|---|---|---|---|
-| Freeport-McMoRan, Inc. (FCX) | 80,92 B | 23,69x | 13,87x | 9,08x | 3,86x | 28,6 % | 13,0 % | 1,2 % |
-| Southern Copper Corporation (SCCO) | 125,17 B | 19,53x | 19,44x | 10,91x | 9,55x | 58,6 % | 37,2 % | 3,7 % |
-| Teck Resources Ltd (TECK) | 24,78 B | 9,05x | 13,12x | 3,65x | 1,19x | 37,1 % | 25,2 % | 72,0 % |
-| BHP Group Limited (BHP) | 191,79 B | 19,45x | 15,67x | 6,81x | 3,76x | 42,1 % | 16,7 % | 5,3 % |
-| VALE S.A. (VALE) | 40,56 B | 59,56x | 5,34x | 1,84x | 1,05x | 24,4 % | 1,0 % | 8,9 % |
-| **Ivanhoe Mines (IVN.TO)** | 9,08 B | 42,43x | 14,91x | 86,17x | 1,07x | -21,2 % | 59,2 % | 0 % |
+| Freeport-McMoRan, Inc. (FCX) | 80,79 B | 23,66x | 13,85x | 9,98x | 3,85x | 28,6 % | 13,0 % | 1,1 % |
+| Southern Copper Corporation (SCCO) | 124,51 B | 19,43x | 19,34x | 11,40x | 9,50x | 58,6 % | 37,2 % | 3,6 % |
+| Teck Resources Ltd (TECK) | 24,76 B | 9,04x | 13,11x | 3,79x | 1,19x | 37,1 % | 25,2 % | 69,0 % |
+| BHP Group Limited (BHP) | 192,29 B | 19,60x | 15,71x | 6,94x | 3,77x | 42,1 % | 16,7 % | 5,2 % |
+| VALE S.A. (VALE) | 40,64 B | 59,69x | 5,35x | 1,85x | 1,05x | 24,4 % | 1,0 % | 8,8 % |
+| **Ivanhoe Mines (IVN.TO)** | 8,99 B | 45,00x | 14,76x | 90,61x | 1,06x | -21,2 % | 59,2 % | 0 % |
 Fuente: Yahoo Finance vía yfinance, misma fecha de descarga. N/D = sin dato.
 
 ## 6b. P/S vs margen neto — método Damodaran (lectura de 3 líneas)
 | Empresa | P/S 12m | Margen neto 12m | P/S ÷ margen («PER implícito») |
 |---|---|---|---|
-| Freeport-McMoRan, Inc. (FCX) | 3,06x | 13,0 % | 23,49x |
-| Southern Copper Corporatio (SCCO) | 7,32x | 37,2 % | 19,69x |
-| Teck Resources Ltd (TECK) | 1,64x | 25,2 % | 6,51x |
-| BHP Group Limited (BHP) | 3,26x | 16,7 % | 19,51x |
-| VALE S.A. (VALE) | 0,19x | 1,0 % | 18,53x |
-| **Ivanhoe Mines (IVN.TO)** | 12,60x | 21,5 % | 58,55x |
+| Freeport-McMoRan, Inc. (FCX) | 3,06x | 13,0 % | 23,45x |
+| Southern Copper Corporatio (SCCO) | 7,28x | 37,2 % | 19,59x |
+| Teck Resources Ltd (TECK) | 1,64x | 25,2 % | 6,50x |
+| BHP Group Limited (BHP) | 3,27x | 16,7 % | 19,56x |
+| VALE S.A. (VALE) | 0,19x | 1,0 % | 18,57x |
+| **Ivanhoe Mines (IVN.TO)** | 12,47x | 21,5 % | 57,95x |
 Fuente: Yahoo Finance vía yfinance (P/S trailing 12m y margen neto TTM), misma fecha de descarga.
 **Lectura Damodaran (3 líneas):**
-1) P/S 12m 12,60x ÷ margen neto 12m 21,5 % = 58,55x de múltiplo implícito (P/S ÷ margen).
-2) Mediana de 5 comparables del sector: 19,51x (rango 6,51x–23,49x de P/S ÷ margen).
-3) El múltiplo implícito está +200 % frente a la mediana → **CARA** (Damodaran: el P/S solo se lee junto al margen; sin ajustar por crecimiento).
+1) P/S 12m 12,47x ÷ margen neto 12m 21,5 % = 57,95x de múltiplo implícito (P/S ÷ margen).
+2) Mediana de 5 comparables del sector: 19,56x (rango 6,50x–23,45x de P/S ÷ margen).
+3) El múltiplo implícito está +196 % frente a la mediana → **CARA** (Damodaran: el P/S solo se lee junto al margen; sin ajustar por crecimiento).
 
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
-- [2026-12-28] Gold price declines in line with equities after US strike on Cuba - Mining.com — Mining.com
+- [2027-01-01] Copper price soars in New York as Trump imposes tariff on refined metal - Mining.com — Mining.com
+- [2026-12-31] Press Release - Mining.com — Mining.com
+- [2026-12-30] Hudbay Minerals Inc. (HBM.TO) Stock Price, News, Quote & History - Yahoo! Finance Canada — Yahoo! Finance Canada
 - [2026-12-27] (IVN) Stock Analysis and Trading Signals (IVN:CA) - Stock Traders Daily — Stock Traders Daily
-- [2026-12-26] La industria minera del cobre se enfrenta a un déficit de inversión de 332.000 millones de dólares. - Vietnam.vn — Vietnam.vn
 - [2026-12-25] El regulador de la RDC pide a Kamoa Copper anular una licitación - energynews.pro — energynews.pro
 - [2026-12-25] The Loneliest Trade on Wall Street - Brownstone Research — Brownstone Research
-- [2026-12-24] Invertir en cobre desde España: acciones, ETFs, ETCs y riesgos - Rankia — Rankia
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)
 - 2026-12-16 · Exercise of options at price 2.72 per share. · 90,0 k acc · 245,2 k $ · Director or Senior Officer of Insider or

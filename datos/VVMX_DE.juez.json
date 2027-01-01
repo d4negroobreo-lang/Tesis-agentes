@@ -1,35 +1,35 @@
 {
  "red_team": [
   {
-   "ataque": "Cero visibilidad contable y de valoración por ser un ETF sin datos corporativos tradicionales en Yahoo Finance.",
-   "evidencia": "EV/EBITDA, PER actual y FCF yield: N/D (yfinance, 2026-12-31)."
+   "ataque": "Solapamiento y concentración excesiva en la temática de tierras raras dentro de la cartera global.",
+   "evidencia": "El inversor ya acumula un 2.94 % en el tema a través de 4 posiciones (REMX 2.0 %, MP Materials 0.44 %, VVMX 0.38 %, USA Rare Earth 0.12 %) (cartera.json, 2027-01-01)."
   },
   {
-   "ataque": "Riesgo de concentración excesiva en la temática de tierras raras dentro de la cartera global del inversor.",
-   "evidencia": "El tema 'Tierras raras' acumula 2,94 % entre 4 posiciones (cartera.json, 2026-12-31)."
+   "ataque": "Violación flagrante del límite de riesgo conjunto para activos especulativos.",
+   "evidencia": "La cartera especulativa conjunta alcanza el 13,38 %, superando el límite máximo fijado del 12,0 % (reglas, 2027-01-01)."
   },
   {
-   "ataque": "Incumplimiento grave de los límites de riesgo en activos especulativos en el conjunto de la cartera.",
-   "evidencia": "Especulativas en conjunto: 13,38 %, superando el límite de máx. 12,0 % (cartera.json, 2026-12-31)."
+   "ataque": "Tendencia técnica claramente bajista que invalida compras precipitadas por descuento.",
+   "evidencia": "Precio actual a 9,05 EUR, situado un -29,2 % por debajo de su media de 200 sesiones (SMA200: 12,77 EUR) con tendencia bajista (calculado, 2026-12-30)."
   },
   {
-   "ataque": "Tendencia técnica claramente bajista cotizando muy por debajo de su media móvil de 200 sesiones.",
-   "evidencia": "Precio a 9,05 EUR frente a SMA200 de 12,77 EUR (-29,2 % vs SMA200) con tendencia bajista (calculado, 2026-12-30)."
+   "ataque": "Ausencia total de datos fundamentales y métricas de valoración por tratarse de un ETF.",
+   "evidencia": "PER, EV/EBITDA, P/FCF, ROIC y márgenes se encuentran en N/D (yfinance, 2027-01-01)."
   }
  ],
  "veredicto_tras_ataque": "muerta",
  "sentencia": "DESCARTAR",
  "precio_entrada": {
   "rango": "no entrar",
-  "metodo": "Se descarta la posición debido a la saturación del límite de riesgo en activos especulativos de la cartera (13,38% vs 12% máximo permitido) y la falta total de métricas fundamentales.",
+  "metodo": "Tesis descartada por superar límites de riesgo especulativo en cartera y solapamiento excesivo en tierras raras.",
   "margen_seguridad": "N/D"
  },
  "tres_argumentos_en_contra": [
-  "1) El conjunto de activos especulativos de la cartera ya alcanza el 13,38 %, superando el límite máximo estricto del 12,0 % (cartera.json, 2026-12-31).",
-  "2) Ausencia total de métricas financieras fundamentales, balances o cuentas de resultados corporativas al tratarse de un ETF (yfinance, 2026-12-31).",
-  "3) Estructura de precios en tendencia bajista profunda, cotizando un 29,2 % por debajo de la media de 200 sesiones (calculado, 2026-12-30)."
+  "1) La cartera especulativa conjunta ya alcanza el 13,38 %, superando el límite máximo permitido del 12,0 % (reglas, 2027-01-01).",
+  "2) Existe un solapamiento ineficiente con otras posiciones en la misma temática de tierras raras que suman un 2,94 % (cartera.json, 2027-01-01).",
+  "3) El activo cotiza en tendencia bajista estructural, un -29,2 % por debajo de su SMA200 (calculado, 2026-12-30)."
  ],
- "hecho_que_invalida_la_tesis": "Que el peso conjunto de los activos especulativos en cartera se mantenga por encima del límite del 12,0% establecido en las reglas (cartera.json, 2026-12-31).",
- "que_cambiaria_el_veredicto": "Una reestructuración profunda de la cartera que reduzca la exposición especulativa total por debajo del 12% y la publicación de folletos con desglose de valoración transparente.",
+ "hecho_que_invalida_la_tesis": "Que la suma total de activos especulativos en cartera se mantenga por encima del 12,0% permitido por las reglas de gestión de riesgo (cartera.json, 2027-01-01).",
+ "que_cambiaria_el_veredicto": "Una reducción drástica de la exposición previa en el tema de tierras raras y que el peso conjunto de activos especulativos baje holgadamente por debajo del límite del 12 %.",
  "confianza": "alta"
 }

@@ -1,39 +1,39 @@
 {
  "red_team": [
   {
-   "ataque": "Valoración excesiva e inconsistente frente al sector",
-   "evidencia": "EV/EBITDA de 86,17x frente a la media de 5 años de 50,32x (+71 %) y competidores como TECK (3,65x) o FCX (9,08x) (yfinance, 2026-12-31)."
+   "ataque": "Valoración extrema y desconectada del sector según múltiplos y modelo Damodaran.",
+   "evidencia": "EV/EBITDA de 90,61x frente a la media de 5 años de 50,32x y muy superior a competidoras como Freeport (9,98x) o Teck (3,79x); P/S implícito de 57,95x frente a la mediana del sector de 19,56x (yfinance, cierre 2026-12-31)."
   },
   {
-   "ataque": "Quema de caja operativa y capex desbocado",
-   "evidencia": "Flujo de caja libre (FCF) negativo de -469,3 M USD en 2025 tras un capex de 341,8 M USD, acumulando varios ejercicios de destrucción de caja (yfinance, 2026-12-31)."
+   "ataque": "Destrucción recurrente de caja operativa y libre a pesar de la subida de ingresos.",
+   "evidencia": "Flujo de caja libre (FCF) de -469,3 M y FCF yield de -3,9% en 2025, con un capex elevado de 341,8 M y flujo operativo negativo de -127,5 M (yfinance, cierre 2026-12-31)."
   },
   {
-   "ataque": "Riesgo geopolítico y regulatorio extremo en la RDC",
-   "evidencia": "El regulador de la RDC exige anular una licitación clave a Kamoa Copper, amenazando la continuidad y seguridad jurídica de los activos principales (Google News RSS, 2025-12-25)."
+   "ataque": "Inestabilidad jurídica y riesgo regulatorio crítico en la principal jurisdicción operativa.",
+   "evidencia": "El regulador de la RDC ha solicitado anular una licitación en Kamoa Copper, amenazando la estabilidad de los activos clave de la compañía (Google News, 2026-12-25)."
   },
   {
-   "ataque": "Dilución continua del accionista",
-   "evidencia": "El número de acciones ha aumentado hasta 1.379,8 M en 2025, con una dilución interanual del 4,2 % (yfinance, 2026-12-31)."
+   "ataque": "Margen operativo profundamente negativo frente a la competencia.",
+   "evidencia": "Margen operativo de -21,2% en 2025, mientras competidores directos registran fuertes beneficios operativos como Southern Copper (58,6%) o Freeport (28,6%) (yfinance, cierre 2026-12-31)."
   },
   {
-   "ataque": "Sobreexposición sectorial en cartera",
-   "evidencia": "La cartera ya acumula un 15,11 % en el tema Cobre y las posiciones especulativas alcanzan el 13,38 %, superando el límite conjunto del 12,0 % (cartera.json, 2026-12-31)."
+   "ataque": "Exposición sectorial ya sobredimensionada en cartera y tendencia técnica bajista grave.",
+   "evidencia": "La exposición total al tema 'Cobre' alcanza el 15,11%, superando el límite de 12% para valores especulativos, y la acción cotiza un -39,6% por debajo de su SMA200 (cartera.json y yfinance, cierre 2026-12-31)."
   }
  ],
- "veredicto_tras_ataque": "herida",
- "sentencia": "ESPERAR",
+ "veredicto_tras_ataque": "muerta",
+ "sentencia": "DESCARTAR",
  "precio_entrada": {
-  "rango": "4,50 - 5,20 CAD",
-  "metodo": "Descuento adicional sobre mínimos recientes de 5,77 CAD para compensar el elevado riesgo jurisdiccional y la quema de caja.",
-  "margen_seguridad": "Margen superior al 20 % bajo el soporte actual."
+  "rango": "no entrar",
+  "metodo": "Tesis descartada por riesgo regulatorio extremo en RDC, múltiplos prohibitivos (EV/EBITDA 90x) y saturación del límite de exposición al cobre en cartera (15,11% vs 12% máximo especulativo).",
+  "margen_seguridad": "N/D"
  },
  "tres_argumentos_en_contra": [
-  "1) El EV/EBITDA de 86,17x es exorbitantemente superior a la mediana del sector (6,81x en BHP o 3,65x en TECK) (yfinance, 2026-12-31).",
-  "2) La quema de caja libre de -469,3 M USD en 2025 obliga a depender de financiación externa o dilución adicional (yfinance, 2026-12-31).",
-  "3) La intervención regulatoria en la RDC introduce un riesgo jurisdiccional inasumible para una posición no especulativa (Google News RSS, 2025-12-25)."
+  "1) El EV/EBITDA de 90,61x triplica o cuatriplica el de sus competidoras directas (Freeport 9,98x, Teck 3,79x) y el análisis Damodaran califica la acción como CARA con un múltiplo implícito de 57,95x frente a una mediana sectorial de 19,56x (yfinance, cierre 2026-12-31).",
+  "2) La compañía quema caja masivamente con un FCF de -469,3 M y un flujo de caja operativo negativo de -127,5 M en 2025, lo que invalida la narrativa de solidez financiera inmediata (yfinance, cierre 2026-12-31).",
+  "3) Existe un riesgo geopolítico y regulatorio inminente en la República Democrática del Congo, donde el regulador ha exigido anular licitaciones en Kamoa Copper (Google News, 2026-12-25)."
  ],
- "hecho_que_invalida_la_tesis": "Si el gobierno o regulador de la RDC revoca formalmente los derechos de explotación o licencias de Kamoa Copper.",
- "que_cambiaria_el_veredicto": "Una resolución favorable del conflicto regulatorio en la RDC junto con la demostración de generación de FCF positivo sostenible y un EV/EBITDA por debajo de 20x.",
- "confianza": "baja"
+ "hecho_que_invalida_la_tesis": "Si el regulador de la RDC ejecuta la anulación formal de licitaciones o expropiación en Kamoa Copper, o si la deuda neta/EBITDA supera 3,0x en el siguiente ejercicio.",
+ "que_cambiaria_el_veredicto": "Una resolución favorable y definitiva del conflicto regulatorio en la RDC, una valoración normalizada por debajo de 15x EV/EBITDA, generación neta de FCF positivo sostenido y espacio libre en la regla de exposición al cobre de la cartera.",
+ "confianza": "alta"
 }

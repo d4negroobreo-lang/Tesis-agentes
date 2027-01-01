@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · Vistra (VST)
-Generado: 2026-12-31 17:59 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2027-01-01 07:34 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -20,38 +20,38 @@ Generado: 2026-12-31 17:59 UTC · Precio de cierre: 2026-12-31 · Fuente mercado
 ## 1. Precio y técnico (regla 8)
 | Métrica | Valor | Fuente / nota |
 |---|---|---|
-| Precio último cierre | 139,43 | yfinance (2026-12-31) |
-| Media 200 sesiones (SMA200) | 146,68 | calculado sobre cierres diarios 5a |
-| Distancia a SMA200 | -4,9 % | calculado |
-| Media 50 sesiones (SMA50) | 133,80 | calculado |
-| Distancia a SMA50 | +4,2 % | calculado |
+| Precio último cierre | 138,68 | yfinance (2026-12-31) |
+| Media 200 sesiones (SMA200) | 146,67 | calculado sobre cierres diarios 5a |
+| Distancia a SMA200 | -5,5 % | calculado |
+| Media 50 sesiones (SMA50) | 133,79 | calculado |
+| Distancia a SMA50 | +3,7 % | calculado |
 | Tendencia (precio vs SMA200 y pendiente) | bajista | calculado |
 | Máximo 52 semanas | 181,48 | calculado |
-| Distancia al máximo 52s | -23,2 % | calculado |
+| Distancia al máximo 52s | -23,6 % | calculado |
 | Mínimo 52 semanas | 110,72 | calculado |
-| Distancia al mínimo 52s | +25,9 % | calculado |
-| Posición en el rango 52s (0=mín, 1=máx) | 0,41 | calculado |
-| RSI(14) diario | 52,0 | calculado (Wilder) |
-| RSI(14) semanal | 49,4 | calculado (Wilder) |
-| RSI(14) mensual | 50,1 | calculado |
+| Distancia al mínimo 52s | +25,3 % | calculado |
+| Posición en el rango 52s (0=mín, 1=máx) | 0,40 | calculado |
+| RSI(14) diario | 51,2 | calculado (Wilder) |
+| RSI(14) semanal | 49,1 | calculado (Wilder) |
+| RSI(14) mensual | 49,9 | calculado |
 | Soportes (mínimos 20/60/120/252 sesiones) | 123,05 / 110,72 / 110,72 / 110,72 | calculado |
-| Rentabilidad 1 mes / 6 meses / 1 año | +6,6 % / -7,4 % / -13,7 % | calculado |
+| Rentabilidad 1 mes / 6 meses / 1 año | +6,0 % / -7,9 % / -14,2 % | calculado |
 | Volatilidad anualizada (1a) | 53,8 % | calculado |
 | Volumen medio 60 sesiones | 5,7 M | yfinance |
 
 ## 2. Valoración (regla 2)
 | Métrica | Actual | Fuente |
 |---|---|---|
-| Capitalización (market cap) | 47,32 B | yfinance |
-| Valor empresa (EV) | 70,01 B | yfinance / calculado |
-| PER trailing (últimos 12m) | 18,84x | yfinance |
-| PER forward (estimado analistas) | 14,18x | yfinance |
-| EV/EBITDA | 8,90x | yfinance / calculado |
-| EV/EBIT | 33,26x | calculado |
-| EV/Ventas | 3,40x | yfinance |
-| P/FCF (market cap / flujo de caja libre) | 52,34x | calculado |
+| Capitalización (market cap) | 47,07 B | yfinance |
+| Valor empresa (EV) | 68,72 B | yfinance / calculado |
+| PER trailing (últimos 12m) | 18,25x | yfinance |
+| PER forward (estimado analistas) | 14,10x | yfinance |
+| EV/EBITDA | 8,74x | yfinance / calculado |
+| EV/EBIT | 32,65x | calculado |
+| EV/Ventas | 3,34x | yfinance |
+| P/FCF (market cap / flujo de caja libre) | 52,06x | calculado |
 | Rentabilidad del FCF (FCF yield) | 1,9 % | calculado |
-| Precio / valor contable (P/B) | 12,19x | yfinance |
+| Precio / valor contable (P/B) | 12,12x | yfinance |
 | P/NAV (solo mineras) | N/D — requiere NAV por proyecto, no está en Yahoo; revisar informe anual | - |
 | Beta (5 años mensual) | 1,40 | yfinance |
 | Consenso analistas / precio objetivo | strong_buy · 23 analistas · objetivo 198,92 | yfinance |
@@ -59,8 +59,8 @@ Generado: 2026-12-31 17:59 UTC · Precio de cierre: 2026-12-31 · Fuente mercado
 **Media de 5 años (aproximada con precio medio de cada ejercicio y estados anuales; N/D en años con pérdidas):**
 | Métrica | Media 5a aprox. | Actual | Actual vs media |
 |---|---|---|---|
-| PER | 32,58x | 18,84x | -42 % |
-| EV/EBITDA | 13,65x | 8,90x | -35 % |
+| PER | 32,58x | 18,25x | -44 % |
+| EV/EBITDA | 13,65x | 8,74x | -36 % |
 Detalle PER por año: 2023: 7,71x, 2024: 13,27x, 2025: 76,75x
 Detalle EV/EBITDA por año: 2022: 28,02x, 2023: 4,75x, 2024: 7,08x, 2025: 14,75x
 
@@ -110,27 +110,27 @@ No aplica o no se detecta: la empresa tiene beneficio positivo o ingresos signif
 ## 6. Comparables (3 competidoras) — regla: comparar con 3 competidoras
 | Empresa | Mcap | PER | PER fwd | EV/EBITDA | P/B | Margen op. | Margen neto | Div. yield |
 |---|---|---|---|---|---|---|---|---|
-| Constellation Energy Corpora (CEG) | 93,84 B | 21,45x | 19,95x | 12,49x | 2,87x | 17,9 % | 12,8 % | 63,0 % |
-| NRG Energy, Inc. (NRG) | 21,99 B | 18,30x | 11,15x | 11,21x | 4,76x | 7,9 % | 3,6 % | 1,8 % |
-| Talen Energy Corporation (TLN) | 18,68 B | N/D | 13,34x | 41,94x | 12,86x | 3,3 % | -5,7 % | 0,0 % |
-| American Electric Power Comp (AEP) | 67,24 B | 20,18x | 17,86x | 13,08x | 2,05x | 24,3 % | 14,2 % | 3,1 % |
-| Entergy Corporation (ETR) | 49,81 B | 23,85x | 20,39x | 13,75x | 2,52x | 25,0 % | 14,6 % | 2,6 % |
-| **Vistra (VST)** | 47,32 B | 18,84x | 14,18x | 8,90x | 12,19x | 12,0 % | 4,2 % | 0,8 % |
+| Constellation Energy Corpora (CEG) | 93,95 B | 21,48x | 19,97x | 12,35x | 2,87x | 17,9 % | 12,8 % | 64,0 % |
+| NRG Energy, Inc. (NRG) | 22,02 B | 18,33x | 11,17x | 11,12x | 4,76x | 7,9 % | 3,6 % | 1,8 % |
+| Talen Energy Corporation (TLN) | 18,83 B | N/D | 13,45x | 41,66x | 12,96x | 3,3 % | -5,7 % | 0,0 % |
+| American Electric Power Comp (AEP) | 67,40 B | 20,22x | 17,91x | 13,02x | 2,06x | 24,3 % | 14,2 % | 3,1 % |
+| Entergy Corporation (ETR) | 49,96 B | 23,92x | 20,45x | 13,67x | 2,52x | 25,0 % | 14,6 % | 2,6 % |
+| **Vistra (VST)** | 47,07 B | 18,25x | 14,10x | 8,74x | 12,12x | 12,0 % | 4,2 % | 0,8 % |
 Fuente: Yahoo Finance vía yfinance, misma fecha de descarga. N/D = sin dato.
 
 ## 6b. P/S vs margen neto — método Damodaran (lectura de 3 líneas)
 | Empresa | P/S 12m | Margen neto 12m | P/S ÷ margen («PER implícito») |
 |---|---|---|---|
-| Constellation Energy Corpo (CEG) | 2,74x | 12,8 % | 21,47x |
-| NRG Energy, Inc. (NRG) | 0,63x | 3,6 % | 17,48x |
-| Talen Energy Corporation (TLN) | 4,17x | -5,7 % | N/D |
-| American Electric Power Co (AEP) | 2,85x | 14,2 % | 20,04x |
-| Entergy Corporation (ETR) | 3,55x | 14,6 % | 24,37x |
-| **Vistra (VST)** | 2,30x | 13,1 % | 17,48x |
+| Constellation Energy Corpo (CEG) | 2,74x | 12,8 % | 21,50x |
+| NRG Energy, Inc. (NRG) | 0,63x | 3,6 % | 17,51x |
+| Talen Energy Corporation (TLN) | 4,20x | -5,7 % | N/D |
+| American Electric Power Co (AEP) | 2,85x | 14,2 % | 20,08x |
+| Entergy Corporation (ETR) | 3,56x | 14,6 % | 24,45x |
+| **Vistra (VST)** | 2,29x | 13,1 % | 17,39x |
 Fuente: Yahoo Finance vía yfinance (P/S trailing 12m y margen neto TTM), misma fecha de descarga.
 **Lectura Damodaran (3 líneas):**
-1) P/S 12m 2,30x ÷ margen neto 12m 13,1 % = 17,48x de múltiplo implícito (P/S ÷ margen).
-2) Mediana de 4 comparables del sector: 20,75x (rango 17,48x–24,37x de P/S ÷ margen).
+1) P/S 12m 2,29x ÷ margen neto 12m 13,1 % = 17,39x de múltiplo implícito (P/S ÷ margen).
+2) Mediana de 4 comparables del sector: 20,79x (rango 17,51x–24,45x de P/S ÷ margen).
 3) El múltiplo implícito está -16 % frente a la mediana → **EN SU PRECIO** (Damodaran: el P/S solo se lee junto al margen; sin ajustar por crecimiento).
 
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
@@ -139,7 +139,7 @@ Fuente: Yahoo Finance vía yfinance (P/S trailing 12m y margen neto TTM), misma 
 - [2026-12-30] Vistra Corp. (ZVST.NE) Stock Price, News, Quote & History - Yahoo! Finance Canada — Yahoo! Finance Canada
 - [2026-12-30] Vistra (VST) Stock Looks Reasonable After Fresh Nuclear Power Deals - Yahoo Finance — Yahoo Finance
 - [2026-12-30] GE Vernova vs. Vistra: Which Power Stock Should You Buy for 2027? - The Motley Fool — The Motley Fool
-- [2026-12-28] Resumen semanal: Vistra firma un acuerdo de suministro eléctrico a 20 años con Amazon y se suma al estudio de reactores de X-energy - TradingView — TradingView
+- [2026-12-30] GE Vernova vs. Vistra: Which Power Stock Should You Buy for 2027? - Yahoo Finance — Yahoo Finance
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)
 - 2026-12-21 · Sale at price 150.00 per share. · 200,00 acc · 30,0 k $ · General Counsel

@@ -1,35 +1,35 @@
 {
  "red_team": [
   {
-   "ataque": "Violación de la regla de exposición a activos especulativos: el conjunto de posiciones especulativas asciende al 13,38%, superando el límite conjunto del 12,0%.",
-   "evidencia": "cartera.json, 2026-12-31"
+   "ataque": "Inestabilidad extrema del dividendo",
+   "evidencia": "Recortes drásticos e recurrentes en el histórico de DPS (ej. 2012, 2016, 2020, 2022 y 2024), con racha actual sin recortes de 0 años (calculado sobre histórico, 2027-01-01)."
   },
   {
-   "ataque": "Historial de dividendos altamente errático con múltiples recortes interanuales superiores al 5% y racha de cero años sin recortes.",
-   "evidencia": "yfinance / calculado, 2026-12-31"
+   "ataque": "Tendencia técnica bajista estructural",
+   "evidencia": "Precio último cierre a 48,38 USD frente a una SMA200 de 72,55 USD (-33,3% de distancia), encontrándose un 55,7% por debajo de sus máximos de 52 semanas (yfinance y calculado, 2026-12-31)."
   },
   {
-   "ataque": "Tendencia técnica netamente bajista con el precio un 33,7% por debajo de su media de 200 sesiones y una volatilidad anualizada elevada del 47,4%.",
-   "evidencia": "calculado, 2026-12-31"
+   "ataque": "Incumplimiento de las reglas de riesgo de la cartera por exceso de especulación",
+   "evidencia": "El conjunto de posiciones especulativas alcanza el 13,38%, superando el límite conjunto máximo permitido del 12,0% (cartera.json, 2027-01-01)."
   },
   {
-   "ataque": "Opacidad fundamental inherente a un ETF: ausencia de balances consolidados, métricas de valoración como EV/EBITDA o P/FCF, y costes operativos agregados (AISC).",
-   "evidencia": "yfinance, 2026-12-31"
+   "ataque": "Alta volatilidad anualizada que destruye valor a medio plazo",
+   "evidencia": "Volatilidad anualizada a 1 año del 47,4% con una rentabilidad a 6 meses del -43,0% (calculado, 2026-12-31)."
   }
  ],
  "veredicto_tras_ataque": "herida",
  "sentencia": "ESPERAR",
  "precio_entrada": {
   "rango": "40,52 - 42,92 USD",
-  "metodo": "Soportes técnicos de mínimos identificados en el paquete de datos",
-  "margen_seguridad": "Margen limitado frente al soporte estricto de 40,52 USD (+18,7% sobre mínimo de 52 semanas)"
+  "metodo": "Soportes técnicos clave identificados en mínimos de 20/60/120/252 sesiones",
+  "margen_seguridad": "Esperar a un retesteo de los mínimos de 52 semanas (40,52 USD) para absorber la tendencia bajista."
  },
  "tres_argumentos_en_contra": [
-  "1) El conjunto de posiciones especulativas en cartera alcanza el 13,38%, rebasando el límite máximo permitido del 12,0% (cartera.json, 2026-12-31).",
-  "2) El dividendo ha sufrido recortes recurrentes (ej. caídas fuertes en 2012, 2016, 2022 y 2026), demostrando que carece de estabilidad para rentas pasivas (yfinance, 2026-12-31).",
-  "3) La tendencia técnica es bajista, con el precio cotizando un 33,7% por debajo de la media de 200 sesiones y una volatilidad anualizada del 47,4% (calculado, 2026-12-31)."
+  "1) El dividendo del 4,8% es un espejismo debido al historial constante de recortes cíclicos (calculado sobre histórico, 2027-01-01).",
+  "2) La cartera incumple su límite de activos especulativos (13,38% actual frente a un máximo del 12,0%), prohibiendo añadir riesgo (cartera.json, 2027-01-01).",
+  "3) El ETF cotiza en clara tendencia bajista, un 33,3% por debajo de su SMA200 (calculado, 2026-12-31)."
  ],
- "hecho_que_invalida_la_tesis": "Si el porcentaje conjunto de activos especulativos en la cartera supera el 14% o si el ETF incumpla la normativa de réplica provocando un descuento en el NAV superior al 10%.",
- "que_cambiaria_le_veredicto": "Una reducción de la exposición especulativa global de la cartera por debajo del límite del 12,0% y una estabilización técnica por encima de la media de 200 sesiones (72,55 USD). Confianza: baja.",
- "confianza": "baja"
+ "hecho_que_invalida_la_tesis": "Si el conjunto de posiciones especulativas de la cartera no se reduce por debajo del 12,0% o si REMX perfora el soporte crítico de 40,52 USD.",
+ "que_cambiaria_el_veredicto": "Una reversión de la tendencia alcista superando de forma consistente la SMA200 (72,55 USD) y la resolución de los excesos de riesgo en el bucket especulativo de la cartera.",
+ "confianza": "media"
 }

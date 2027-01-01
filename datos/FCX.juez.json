@@ -1,39 +1,39 @@
 {
  "red_team": [
   {
-   "ataque": "Valoración exigida frente a su propia historia y competidores: el EV/EBITDA actual es de 9,08x, un +34 % superior a su media de 5 años de 6,80x (yfinance, 2026-12-31). Además, el múltiplo implícito de Damodaran (P/S 3,06x / margen neto 13,0%) arroja 23,46x, un +27 % por encima de la mediana de sus comparables (18,53x), lo que indica que está cara (yfinance, 2026-12-31).",
-   "evidencia": "EV/EBITDA 9,08x vs media 5a 6,80x; múltiplo implícito Damodaran 23,46x vs mediana 18,53x (yfinance, 2026-12-31)"
+   "ataque": "Valoración exigente frente a su histórico y comparables",
+   "evidencia": "El EV/EBITDA actual es de 9,98x, un +47 % superior a su media de 5 años de 6,80x, y el múltiplo implícito Damodaran (23,45x) supera en un +26 % la mediana del sector (18,57x) (yfinance, 2026-12-31)."
   },
   {
-   "ataque": "Incumplimiento grave de las reglas de gestión de cartera: el peso actual de FCX es 8,71 %, superando holgadamente el límite máximo establecido de 6,0 % por valor (cartera.json, 2026-12-31). Adicionalmente, el solapamiento en el tema 'Cobre' alcanza el 15,11 % y las posiciones especulativas suman 13,38 %, rebasando su límite conjunto del 12,0 % (cartera.json, 2026-12-31).",
-   "evidencia": "Peso en cartera 8,71 % > máx 6,0 %; exposición al tema cobre 15,11 %; especulativas 13,38 % > máx 12,0 % (cartera.json, 2026-12-31)"
+   "ataque": "Rentabilidad y márgenes muy por debajo del sector",
+   "evidencia": "Margen operativo del 25,1 % y margen neto del 8,5 % en 2025, muy inferiores a competidoras como Southern Copper (58,6 % operativo y 37,2 % neto) (yfinance, 2025)."
   },
   {
-   "ataque": "Degradación continuada de márgenes operativos y rentabilidad: el margen bruto de 2025 se redujo al 28,2 %, situándose por debajo de su media de 5 años, al igual que el margen neto (8,5 %) y el ROIC estimado (11,7 %), que también pierden tracción frente a su histórico (yfinance, 2026-12-31).",
-   "evidencia": "Margen bruto 2025: 28,2 %; margen operativo 25,1 %; margen neto 8,5 %; ROIC 11,7 %, todos inferiores a sus medias históricas (yfinance, 2026-12-31)"
+   "ataque": "Flujo de caja libre decreciente y baja rentabilidad actual por FCF",
+   "evidencia": "El FCF cayó a 1,12 B USD en 2025 tras un capex de 4,49 B USD, situando la rentabilidad del FCF (FCF yield) en un escaso 2,3 % (yfinance, 2025)."
   },
   {
-   "ataque": "Dependencia artificial de catalizadores políticos volátiles y tendencia técnica bajista: la tesis alcista descansa casi en su totalidad en un arancel sorpresa del 15 % impuesto por Trump (Google News, 2026-12-31), un factor regulatorio efímero. Mientras tanto, cotiza un -10,8 % por debajo de su SMA200 (63,16 USD) con una tendencia técnica claramente bajista (yfinance, 2026-12-31).",
-   "evidencia": "Distancia a SMA200: -10,8 % (precio 56,32 USD vs SMA200 63,16 USD); dependencia de arancel de Trump (Google News y yfinance, 2026-12-31)"
+   "ataque": "Incumplimiento de las reglas estrictas de cartera",
+   "evidencia": "El peso actual de FCX es 8,71 %, superando el límite máximo individual del 6,0 % de la regla 9, y la concentración en el tema 'Cobre' alcanza el 15,11 % (cartera.json, 2027-01-01)."
   },
   {
-   "ataque": "Fuertes ventas internas por parte de la directiva en zonas de máximos: el General Counsel ejecutó y vendió masivamente 80.000 acciones a un precio medio de 78,56 USD por un valor superior a 6,3 millones de dólares el 2025-08-25 (SEC EDGAR, 2026-12-31), desacreditando el suelo de valoración actual.",
-   "evidencia": "Venta de 80,0k acciones por el General Counsel a 78,56 USD el 2026-08-25 (SEC EDGAR, 2026-12-31)"
+   "ataque": "Expectativas infladas por noticias coyunturales y tendencia técnica bajista",
+   "evidencia": "El repunte del 10 % impulsado por aranceles de Trump contrasta con una tendencia bajista reflejada en una SMA200 de 63,16 USD, un -10,9 % por encima del precio actual de 56,30 USD (yfinance / Google News RSS, 2026-12-31)."
   }
  ],
- "veredicto_tras_ataque": "herida",
+ "veredicto_tras_ataque": "muerta",
  "sentencia": "DESCARTAR",
  "precio_entrada": {
   "rango": "no entrar",
-  "metodo": "La empresa incumple el límite máximo de peso en cartera (8,71 % vs 6,0 % permitido), está sobrevalorada frente a su historia (EV/EBITDA de 9,08x vs 6,80x) y presenta un riesgo regulatorio excesivo basado en aranceles. Por regla de cumplimiento de cartera, la orden obligatoria es reducir, no comprar.",
-  "margen_seguridad": "N/D"
+  "metodo": "La tesis queda invalidada por sobrepasar los límites de peso en cartera (8,71 % vs 6,0 % máx) y cotizar cara frente a su histórico (EV/EBITDA +47 % vs media) y competidoras.",
+  "margen_seguridad": "Insuficiente"
  },
  "tres_argumentos_en_contra": [
-  "1) Incumplimiento explícito de las reglas de riesgo de la cartera: la posición actual (8,71 %) supera el límite máximo de 6,0 %, y las especulativas rebasan el 12,0 % conjunto (cartera.json, 2026-12-31).",
-  "2) Sobrevaloración manifiesta: EV/EBITDA de 9,08x frente a la media de 5 años de 6,80x (+34 %) y múltiplo implícito de Damodaran un +27 % por encima de la mediana sectorial (yfinance, 2026-12-31).",
-  "3) Deterioro operativo estructural: compresión continua de márgenes en 2025 (bruto del 28,2% y neto del 8,5%) y ROIC decreciente (11,7%) en comparación con sus medias históricas (yfinance, 2026-12-31)."
+  "1) El EV/EBITDA de 9,98x está un +47 % por encima de su media de 5 años (6,80x) (yfinance, 2026-12-31).",
+  "2) Margen operativo (25,1 %) y neto (8,5 %) muy inferiores a los de su comparable Southern Copper Corporation (58,6 % y 37,2 %) (yfinance, 2025).",
+  "3) Incumplimiento directo de la regla de cartera: peso del 8,71 % frente al límite máximo permitido del 6,0 % (cartera.json, 2027-01-01)."
  ],
- "hecho_que_invalida_la_tesis": "La revocación judicial o legislativa del arancel del 15 % al cobre refinado en EE.UU., o una caída del precio de cierre por debajo del soporte crítico de 45,39 USD (mínimo de 52 semanas), lo que destrucciones adicionales de soporte técnico (yfinance, 2026-12-31).",
- "que_cambiaria_el_veredicto": "Una corrección profunda de la cotización que sitúe el EV/EBITDA por debajo de su media histórica de 6,80x, combinada con una reducción previa de la posición en cartera hasta cumplir estrictamente el límite del 6,0 % y la reversión de la tendencia bajista frente a la SMA200.",
- "confianza": "alta"
+ "hecho_que_invalida_la_tesis": "Si la deuda neta sobre EBITDA supera 1,50x o el FCF yield desciende por debajo del 1,0 % en un informe trimestral.",
+ "que_cambiaria_el_veredicto": "Una corrección profunda del precio hacia los soportes de 45,39 USD que comprima los múltiplos a su media histórica y una reducción previa del peso en cartera por debajo del 6,0 %; confianza actual: baja.",
+ "confianza": "baja"
 }

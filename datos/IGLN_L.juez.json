@@ -1,35 +1,31 @@
 {
  "red_team": [
   {
-   "ataque": "Sobreexposición sectorial acumulada en cartera",
-   "evidencia": "El tema 'Oro y plata' ya acumula un 13,07 % (cartera.json, 2026-12-31)"
+   "ataque": "Concentración de riesgo sectorial excesiva en cartera: la exposición al tema 'Oro y plata' ya alcanza un 13.07% con solo tres posiciones (Newmont, IGLN.L, Hecla Mining), sumándose a un 5.14% de peso actual en este ETC individual que roza el límite máximo del 6.0%.",
+   "evidencia": "cartera.json, 2027-01-01"
   },
   {
-   "ataque": "Tendencia técnica bajista profunda",
-   "evidencia": "Precio actual de 68,94 USD un -16,0 % por debajo de la SMA200 (82,11 USD) y caída del -36,0 % desde máximos de 52 semanas (calculado, 2026-12-31)"
+   "ataque": "Tendencia técnica bajista profunda y soporte crítico: el activo cotiza a 68,39 USD, un -16.8% por debajo de su media de 200 sesiones (82,24 USD) y muy cerca de su mínimo de 52 semanas (66,47 USD), situado en el percentil 0.05 de su rango anual.",
+   "evidencia": "calculado, cierre 2026-12-30"
   },
   {
-   "ataque": "Falta absoluta de rentabilidad por dividendo o flujo de caja",
-   "evidencia": "No paga dividendo, 0,0% y ausencia de FCF operativo al ser un ETC de oro físico (yfinance, 2026-12-31)"
-  },
-  {
-   "ataque": "Riesgo de divisa y costes ocultos no especificados",
-   "evidencia": "Exposición al tipo de cambio USD y ausencia de datos sobre TER en el paquete (yfinance, 2026-12-31)"
+   "ataque": "Inexistencia total de flujos de caja y rentabilidad por dividendo: al tratarse de un ETC de oro físico, no genera ningún tipo de rendimiento operativo, dividendo ni interés, dependiendo exclusivamente de la apreciación del subyacente en un entorno de alta volatilidad anualizada (29.0%).",
+   "evidencia": "yfinance, cierre 2026-12-30"
   }
  ],
- "veredicto_tras_ataque": "herida",
+ "veredicto_tras_ataque": "sobrevive",
  "sentencia": "ESPERAR",
  "precio_entrada": {
-  "rango": "66,47 - 68,29 USD",
-  "metodo": "Soportes clave basados en mínimos de 20 a 252 sesiones",
-  "margen_seguridad": "Proximidad al mínimo de 52 semanas (+3,7% sobre 66,47 USD)"
+  "rango": "66,00 - 68,00 USD",
+  "metodo": "Cercanía extrema al soporte clave de mínimos de 52 semanas (66,47 USD) y zona de sobreventa con RSI semanal en 32,9.",
+  "margen_seguridad": "Bajo en el corto plazo debido a la tendencia bajista (-16,8% vs SMA200), pero respaldado por el valor intrínseco del oro físico asignado."
  },
  "tres_argumentos_en_contra": [
-  "1) La exposición total al tema 'Oro y plata' en la cartera ya alcanza el 13,07% combinando Newmont y Hecla Mining (cartera.json, 2026-12-31).",
-  "2) El activo se encuentra en una clara tendencia bajista cotizando un -16,0% por debajo de su media de 200 sesiones (calculado, 2026-12-31).",
-  "3) No genera ningún tipo de rendimiento vía dividendos ni flujo de caja, dependiendo exclusivamente de la apreciación del precio del subyacente (yfinance, 2026-12-31)."
+  "1) Concentración elevada en la temática de metales preciosos (13.07% de la cartera total entre tres activos, cartera.json, 2027-01-01).",
+  "2) Tendencia técnica claramente bajista, cotizando un 16.8% por debajo de su SMA200 (82,24 USD, calculado, cierre 2026-12-30).",
+  "3) Cero generación de rentas o dividendos, dependiendo exclusivamente de la fluctuación del precio del oro en USD y su volatilidad anualizada del 29.0% (yfinance, cierre 2026-12-30)."
  ],
- "hecho_que_invalida_la_tesis": "Si el precio perfora de forma consistente el soporte de 66,47 USD marcando nuevos mínimos de 52 semanas (calculado, 2026-12-31).",
- "que_cambiaria_el_veredicto": "Una reducción previa en otras posiciones del tema 'Oro y plata' para evitar la sobreconcentración sectorial y una reversión confirmada de la tendencia bajista por encima de la SMA50.",
+ "hecho_que_invalida_la_tesis": "Si el precio perfora de forma consistente el soporte mínimo de 52 semanas situado en 66,47 USD con un volumen diario superior a la media de 60 sesiones (439,8k), invalidando el suelo técnico actual.",
+ "que_cambiaria_el_veredicto": "Un cambio en la tendencia técnica superando la SMA200 (82,24 USD) y una reducción del peso conjunto en el tema de metales preciosos por debajo del 10% de la cartera.",
  "confianza": "media"
 }

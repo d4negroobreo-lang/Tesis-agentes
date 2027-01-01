@@ -1,23 +1,9 @@
 [
  {
-  "ticker": "FCX",
-  "titular": "Trump impone un arancel de 15% al cobre refinado desde el 1 de enero; Freeport se dispara en preapertura - Yahoo Finanzas",
-  "fecha": "2026-12-31",
-  "gravedad": "alta",
-  "por_que": "Cambio regulatorio y arancelario de alto impacto en costes y cotización (Yahoo Finanzas, 2026-12-31)"
- },
- {
-  "ticker": "BWXT",
-  "titular": "Resumen semanal: BWXT autoriza recompras de acciones por hasta $375 millones y casi cuadruplica su capacidad de producción de TRISO - TradingView",
-  "fecha": "2026-12-28",
-  "gravedad": "media",
-  "por_que": "Anuncio de recompra de acciones y ampliación importante de capacidad productiva (TradingView, 2026-12-28)"
- },
- {
   "ticker": "IVN.TO",
   "titular": "El regulador de la RDC pide a Kamoa Copper anular una licitación - energynews.pro",
   "fecha": "2026-12-25",
   "gravedad": "alta",
-  "por_que": "Intervención de un regulador extranjero afectando a operaciones clave (energynews.pro, 2026-12-25)"
+  "por_que": "Intervención del regulador en un activo clave (Kamoa Copper) en la RDC (energynews.pro, 2026-12-25)"
  }
 ]

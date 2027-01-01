@@ -1,35 +1,35 @@
 {
  "red_team": [
   {
-   "ataque": "Riesgo geopolítico extremo y control estatal en Kazajistán con graves acusaciones de corrupción recientes.",
-   "evidencia": "Noticias sobre denuncias de corrupción en la empresa productora y exportadora de uranio (Google News RSS, 2026-12-19) y control gubernamental directo (yfinance, 2026-12-30)."
+   "ataque": "Riesgo geopolítico y de intervención estatal bajo Tokayev",
+   "evidencia": "Cambios en las reglas de capitalismo de Estado en Kazajistán (EU Reporter, 2026-12-28)"
   },
   {
-   "ataque": "Falta absoluta de transparencia en costes de extracción (AISC) y reservas probadas, impidiendo calcular la vida útil de las minas.",
-   "evidencia": "Costes de extracción (AISC) y reservas y años de vida: N/D (requiere notas operativas del informe anual)."
+   "ataque": "Riesgo reputacional y de gobernanza por denuncias de corrupción",
+   "evidencia": "Denuncias de corrupción en la principal productora mundial de uranio (El Chubut, 2026-12-19)"
   },
   {
-   "ataque": "Puntaje de exposición al sector ya saturado en cartera y límite de especulativas superado.",
-   "evidencia": "Exposición total al tema 'Nuclear / SMR / uranio': 10,80 % y especulativas en conjunto 13,38 %, superando el límite máximo recomendado del 12,0 % (cartera.json, 2026-12-30)."
+   "ataque": "Exposición a la divisa local frente al dólar (riesgo KZT/USD)",
+   "evidencia": "Moneda financiera KZT para una empresa que cotiza en USD en Londres (yfinance, 2026-12-30)"
   },
   {
-   "ataque": "Riesgo de liquidez y operativa por restricciones de producción y dependencia de contratos a largo plazo en moneda local (KZT).",
-   "evidencia": "Limitaciones de producción frente al crecimiento de la demanda y exposición al tenge (Google News RSS, 2026-12-23 y yfinance, 2026-12-30)."
+   "ataque": "Incertidumbre en costes operativos reales por falta de desglose de AISC",
+   "evidencia": "AISC o lifting cost: N/D (requiere informe operacional trimestral)"
   }
  ],
  "veredicto_tras_ataque": "herida",
  "sentencia": "ESPERAR",
  "precio_entrada": {
-  "rango": "45,00 - 49,80",
-  "metodo": "Soporte técnico clave en mínimos de 52 semanas (49,80) y margen de seguridad adicional del 10% por riesgo jurisdiccional.",
-  "margen_seguridad": "Moderado, condicionado a la resolución del ruido regulatorio y de gobernanza."
+  "rango": "49,80 - 53,60",
+  "metodo": "Soportes clave identificados en el paquete técnico y mínimo de 52 semanas",
+  "margen_seguridad": "Alineado con el soporte técnico más fuerte de las 52 semanas y el soporte menor en 53,60"
  },
  "tres_argumentos_en_contra": [
-  "1) El bloque de empresas especulativas en cartera ya alcanza el 13,38 %, superando el límite máximo permitido del 12,0 % (cartera.json, 2026-12-30).",
-  "2) Existen noticias recientes de graves denuncias de corrupción asociadas a la compañía y operaciones de suministro (Google News RSS, 2026-12-19).",
-  "3) Ausencia total de datos críticos en fuentes públicas sobre el AISC (costes de extracción) y el calendario detallado de vencimientos de deuda."
+  "1) El riesgo geopolítico y regulatorio en Kazajistán bajo la reconfiguración del capitalismo de Estado por Tokayev amenaza la seguridad jurídica de los inversores extranjeros (EU Reporter, 2026-12-28).",
+  "2) Las recientes denuncias de corrupción en la compañía introducen un severo descuento por riesgo de gobernanza (El Chubut, 2026-12-19).",
+  "3) La falta de datos clave como el AISC (coste de extracción por libra) impide calcular con precisión la sensibilidad del FCF ante caídas del precio del uranio (paquete de datos, 2027-01-01)."
  ],
- "hecho_que_invalida_la_tesis": "Si el gobierno de Kazajistán implementa cambios regulatorios o fiscales que reduzcan el margen neto por debajo del 15% o si se confirman sanciones internacionales por los casos de corrupción reportados.",
- "que_cambiaria_el_veredicto": "Disponer del informe anual completo auditado que certifique los costes AISC, el calendario de deuda y una normalización de la gobernanza corporativa, sumado a que la cartera baje su exposición especulativa por debajo del 12%. Confianza: baja.",
- "confianza": "baja"
+ "hecho_que_invalida_la_tesis": "Si el gobierno de Kazajistán implementa expropiaciones parciales, impuestos extraordinarios confiscatorios o restricciones a la repatriación de dividendos que reduzcan el FCF en más de un 30 %.",
+ "que_cambiaria_el_veredicto": "Disponer del informe anual completo con el desglose exacto de AISC, la resolución favorable de las auditorías anticorrupción y una estabilización del riesgo regulatorio en Kazajistán. Confianza: media.",
+ "confianza": "media"
 }

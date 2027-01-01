@@ -1,39 +1,39 @@
 {
  "red_team": [
   {
-   "ataque": "Dilución masiva destructora de valor para el accionista",
-   "evidencia": "Las acciones en circulación pasaron de 59,4 millones en 2024 a 98,0 millones en 2025, lo que representa una dilución interanual del 64,9 % (yfinance, 2026-12-31)."
+   "ataque": "Valoración astronómica y desconectada de fundamentales con un EV/Ventas de 123,81x (yfinance, cierre 2026-12-31) y un P/S de 149,77x (yfinance, cierre 2026-12-31), muy por encima de competidores como Neo Performance Materials (EV/Ventas de 12,47x).",
+   "evidencia": "EV/Ventas 123,81x y P/S 149,77x (yfinance, cierre 2026-12-31)"
   },
   {
-   "ataque": "Quemadura de caja insostenible frente a unos ingresos testimoniales",
-   "evidencia": "Flujo de caja operativo de -256,1 M USD y quema de caja trimestral de 64,0 M USD frente a unos ingresos anuales de apenas 1,6 M USD en 2025 (yfinance, 2026-12-31)."
+   "ataque": "Dilución masiva de accionistas: el número de acciones en circulación explotó de 59,4 millones en 2024 a 98,0 millones en 2025, representando una dilución interanual del 64,9% (yfinance, cierre 2026-12-31).",
+   "evidencia": "Acciones pasaron de 59,4 M a 98,0 M, dilución 64,9% (yfinance, cierre 2026-12-31)"
   },
   {
-   "ataque": "Valoración extrema por ventas con márgenes operativos y netos ruinosos",
-   "evidencia": "EV/Ventas de 127,99x y P/S de 145,82x, acompañados de un margen operativo de -3.621,6 % y margen neto de -19.751,2 % en 2025 (yfinance, 2026-12-31)."
+   "ataque": "Quema de caja insostenible frente a ingresos testimoniales: factura apenas 1,6 M en 2025 (yfinance, cierre 2026-12-31) mientras quema 256,1 M al año en flujo operativo (yfinance, cierre 2026-12-31).",
+   "evidencia": "Ingresos 2025 de 1,6 M vs quema anual de 256,1 M (yfinance, cierre 2026-12-31)"
   },
   {
-   "ataque": "Incumplimiento grave de las normas de riesgo de la cartera en activos especulativos",
-   "evidencia": "Las posiciones especulativas conjuntas suman un 13,38 %, superando el límite máximo permitido del 12,0 % (cartera.json, 2026-12-31)."
+   "ataque": "Pérdidas operativas extremas y ausencia de rentabilidad histórica con un margen operativo de -3.621,6% y margen neto de -19.751,2% en 2025 (yfinance, cierre 2026-12-31).",
+   "evidencia": "Margen operativo -3.621,6% y margen neto -19.751,2% (yfinance, cierre 2026-12-31)"
   },
   {
-   "ataque": "Tendencia técnica bajista profunda y destrucción de capital bursátil",
-   "evidencia": "El precio cotiza a 6,28 USD, un -80,9 % por debajo de sus máximos de 52 semanas (32,80 USD) y un -60,7 % por debajo de su SMA200 (16,00 USD) (yfinance, 2026-12-31)."
+   "ataque": "Expectativas totalmente descontadas por la histeria geopolítica y las restricciones chinas, provocando picos de volatilidad y caídas verticales del -80,3% desde máximos de 52 semanas (yfinance, cierre 2026-12-31).",
+   "evidencia": "Precio actual 6,45 frente a máximo de 32,80, distancia -80,3% (yfinance, cierre 2026-12-31)"
   }
  ],
  "veredicto_tras_ataque": "muerta",
  "sentencia": "DESCARTAR",
  "precio_entrada": {
   "rango": "no entrar",
-  "metodo": "La tesis queda completamente invalidada por la quema extrema de caja operativa, la dilución masiva del 64,9 % y el incumplimiento de los límites de riesgo de la cartera para activos especulativos (13,38 % frente al 12,0 % permitido).",
+  "metodo": "Tesis descartada por destrucción masiva de valor vía dilución, múltiplos absurdos y quema operativa descomunal sin respaldo en ingresos.",
   "margen_seguridad": "N/D"
  },
  "tres_argumentos_en_contra": [
-  "1) La compañía quema 256,1 M USD anuales con un flujo de caja operativo negativo y factura unos exiguos 1,6 M USD en ingresos (yfinance, 2026-12-31).",
-  "2) Se produjo una dilución interanual del 64,9 % en el número de acciones durante 2025, pasando de 59,4 millones a 98,0 millones (yfinance, 2026-12-31).",
-  "3) Las posiciones especulativas conjuntas de la cartera alcanzan el 13,38 %, vulnerando la regla estricta del límite máximo del 12,0 % (cartera.json, 2026-12-31)."
+  "1) Múltiplos prohibitivos: EV/Ventas de 123,81x y P/S de 149,77x para una compañía que apenas factura 1,6 millones (yfinance, cierre 2026-12-31).",
+  "2) Destrucción de valor por dilución brutal: aumento del 64,9% en el recuento de acciones en un solo año, pasando de 59,4 M a 98,0 M (yfinance, cierre 2026-12-31).",
+  "3) Desequilibrio financiero crítico: flujo de caja operativo anual negativo de 256,1 M frente a unos ingresos ridículos de 1,6 M (yfinance, cierre 2026-12-31)."
  ],
- "hecho_que_invalida_la_tesis": "Si las posiciones especulativas conjuntas de la cartera superan el 12,0 % (situándose actualmente en 13,38 %) o si la quema de caja trimestral supera los 70,0 M USD sin un incremento proporcional en los ingresos comerciales por imanes (cartera.json y yfinance, 2026-12-31).",
- "que_cambiaria_el_veredicto": "Un cese drástico de la quema de caja operativa, la validación de contratos comerciales firmes recurrentes que superen los 100 M USD anuales, y la reestructuración de la cartera para que el conjunto de activos especulativos baje holguramente del límite del 12,0 %. Confianza: baja debido a la extrema destrucción de márgenes y la falta de histórico operativo consolidado.",
- "confianza": "baja"
+ "hecho_que_invalida_la_tesis": "Si la quema de caja trimestral supera los 80 M sin que los ingresos trimestrales escalen por encima de los 15 M de forma sostenida en los próximos dos informes trimestrales.",
+ "que_cambiaria_el_veredicto": "Demostrar una senda clara de reducción de pérdidas operativas, contención de la dilución accionarial y un crecimiento de ingresos que justifique un EV/Ventas inferior a 10x.",
+ "confianza": "alta"
 }
