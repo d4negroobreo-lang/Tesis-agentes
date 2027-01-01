@@ -1,28 +1,28 @@
 {
  "ticker": "B02.F",
  "secciones": {
-  "1_negocio": "- Ingresos 2025 de 30,4 M EUR (yfinance, 2027-01-01). Ingresos por segmento, materia prima y país: N/D (requiere nota de desglose en informe anual). Margen bruto 63,6 %, operativo 20,5 % y neto 12,1 % en 2025 (yfinance, 2027-01-01). ROIC estimado de 13,6 % en 2025 (yfinance, 2027-01-01). Media de 5 años: N/D por años previos con pérdidas. Competidoras: N/D, sin comparables en el paquete.",
-  "2_valoracion": "- EV/EBITDA de 43,76x (media 5a aprox: 41,43x), PER 98,50x (media 5a aprox: 50,58x) (yfinance, 2027-01-01). P/FCF: N/D. FCF yield: -4,6 % (yfinance, 2027-01-01). P/B: 41,04x (yfinance, 2027-01-01). Distancia a máximo 52s (-13,3 %) y mínimo 52s (+34,2 %) con precio de 0,99 EUR (yfinance, 2026-12-30). Competidoras: N/D.",
-  "3_balance_caja": "- Deuda neta / EBITDA de 3,38x en 2025 (yfinance, 2027-01-01). Cobertura de intereses (EBIT/int.) de 2,95x en 2025 (yfinance, 2027-01-01). Vencimientos de deuda: N/D (requiere notas del informe anual). Liquidez (current ratio) de 0,75x en 2025 (yfinance, 2027-01-01). FCF de -13,3 M EUR en 2025 y capex de 9,9 M EUR (yfinance, 2027-01-01). Dilución: acciones pasaron de 394,7 M a 439,0 M (+11,2 % en 2025) (yfinance, 2027-01-01).",
-  "4_dividendo": "- La empresa no paga dividendo y no tiene historial de pagos en yfinance (yfinance, 2027-01-01). Payout sobre FCF: N/D. Retención en origen: no aplica al no haber distribución de dividendos.",
-  "5_sector_minerias_petroleo": "No aplica: la empresa pertenece al sector Consumer Cyclical / Apparel Manufacturing (yfinance, 2027-01-01).",
-  "6_prebeneficios": "No aplica: la empresa presenta beneficios positivos recientes, como 3,7 M EUR de beneficio neto en 2025 (yfinance, 2027-01-01).",
-  "7_riesgos": "- País sede: España (yfinance, 2027-01-01). Concentración de clientes, litigios, regulación y divisa: N/D (requiere lectura de informe anual). Ventas de directivos: N/D, sin transacciones recientes registradas en yfinance (yfinance, 2027-01-01).",
-  "8_tecnico": "- Precio de cierre 0,99 EUR frente a SMA200 de 0,93 EUR (+6,2 %) y SMA50 de 0,89 EUR (+10,1 %) (yfinance, 2026-12-30). RSI(14) semanal en 57,4 y diario en 73,5 (yfinance, 2026-12-30). Soportes clave en 0,85 / 0,82 / 0,73 EUR (yfinance, 2026-12-30).",
-  "9_cartera": "- Peso actual en cartera del 5,6 %, superando el límite máximo individual del 2,0 % por valor (cartera.json, 2027-01-01). Solapamiento: 5,60 % concentrado en el tema 'Textil / value España' (cartera.json, 2027-01-01). El bucket especulativo suma un 13,38 %, superando el límite conjunto del 12,0 % (cartera.json, 2027-01-01).",
-  "10_noticias": "- Se registran noticias de Yahoo y Bolsamania sobre acuerdos de la Junta General de Accionistas Extraordinaria el 23-12-2026 y menciones genéricas de mercado (Google News RSS, 2026-12-28). La noticia de junta extraordinaria confirma movimientos corporativos, pero los detalles específicos no cambian la tesis cuantitativa actual (Google News RSS, 2026-12-28).",
+  "1_negocio": "Ingresos por segmentos, materias primas y países: N/D (requiere nota de desglose en informe anual; yfinance, 2027-01-01). Margen bruto 2025: 63,6 %, operativo: 20,5 %, neto: 12,1 % (yfinance, 2027-01-01). Margen bruto medio 5a: N/D, operativo y neto con años negativos (yfinance, 2027-01-01). ROIC 2025: 13,6 %, media 5a: N/D por pérdidas previas (yfinance, 2027-01-01). Competidoras: N/D por falta de comparables asignadas en el paquete (yfinance, 2027-01-01).",
+  "2_valoracion": "EV/EBITDA actual: 43,76x frente a media 5a aprox. de 41,43x (yfinance, 2027-01-01). PER actual: 98,50x frente a media 5a aprox. de 50,58x (yfinance, 2027-01-01). P/FCF: N/D y rentabilidad del FCF: -4,6 % (yfinance, 2027-01-01). Precio/valor contable: 41,04x (yfinance, 2027-01-01). P/NAV: N/D (yfinance, 2027-01-01). Distancia a máximos de 52s (-13,3 %) y mínimos (+34,2 %) (yfinance, 2027-01-01). Competidoras: N/D (yfinance, 2027-01-01).",
+  "3_balance_caja": "Deuda neta / EBITDA 2025: 3,38x (media 5a: N/D, 2025; yfinance, 2027-01-01). Cobertura de intereses 2025: 2,95x (yfinance, 2027-01-01). Vencimientos de deuda: N/D, requiere notas del informe anual (yfinance, 2027-01-01). Liquidez (current ratio) 2025: 0,75x (yfinance, 2027-01-01). FCF a 5 años acumulado negativo, siendo -13,3 M en 2025 (yfinance, 2027-01-01). Capex 2025: 9,9 M (yfinance, 2027-01-01). Dilución: nº de acciones pasó de 344,5 M a 439,0 M en 5 años con diluciones interanuales del 14,6 % (2024) y 11,2 % (2025) (yfinance, 2027-01-01).",
+  "4_dividendo": "No paga dividendo y no hay historial registrado en Yahoo Finance (yfinance, 2027-01-01). Payout sobre FCF: no aplica al ser negativo y no repartir (yfinance, 2027-01-01). Historial de recortes: sin dividendos previos (yfinance, 2027-01-01). Retención en origen para residente en España: no aplica al no haber retribución (yfinance, 2027-01-01).",
+  "5_sector_minerias_petroleo": "No aplica. La empresa pertenece al sector Consumer Cyclical / Apparel Manufacturing (yfinance, 2027-01-01), dedicándose a la industria textil y no a la extracción minera o petrolera.",
+  "6_prebeneficios": "No aplica. La empresa cuenta con ingresos significativos y beneficio neto positivo de 3,7 M en 2025 (yfinance, 2027-01-01).",
+  "7_riesgos": "País sede: España (yfinance, 2027-01-01). Estado accionista: N/D en el paquete (yfinance, 2027-01-01). Regulación y divisa: exposición estándar a normativa UE en EUR (yfinance, 2027-01-01). Concentración de clientes y litigios: N/D (yfinance, 2027-01-01). Ventas de directivos: N/D por ausencia de transacciones registradas (yfinance, 2027-01-01).",
+  "8_tecnico": "Media de 200 sesiones (SMA200): 0,93; precio último cierre a 0,99 (+6,2 % vs SMA200) (yfinance, 2026-12-30). RSI semanal: 57,4 (yfinance, 2026-12-30). Soportes clave identificados en mínimos de sesiones: 0,85 / 0,82 / 0,73 (yfinance, 2026-12-30). Momento técnico alcista pero con RSI diario en zona de sobrecompra (73,5) (yfinance, 2026-12-30).",
+  "9_cartera": "Peso actual en cartera: 5,6 %, superando ampliamente el límite individual de la regla 9 (máx. 2,0 %) (cartera.json, 2027-01-01). Solapamiento: el tema 'Textil / value España' acumula el 5,60 % en esta única posición (cartera.json, 2027-01-01). El conjunto de valores especulativos (bucket Churrascos) alcanza el 13,38 %, rebasando el límite global del 12,0 % (cartera.json, 2027-01-01).",
+  "10_noticias": "Noticias recientes limitadas a resúmenes automáticos de cuentas de resultados y actas de Junta General Extraordinaria sin detalles cualitativos profundos (Google News RSS, 2026-12-30). No hay elementos informativos disruptivos que alteren la tesis actual de valoración o fundamentales (Google News RSS, 2027-01-01).",
   "11_damodaran": "N/D — menos de 2 comparables con margen positivo (P/S 11,02x, margen neto 12m 13,1 %) (yfinance, 2027-01-01)."
  },
  "tesis_alcista": [
-  "Margen operativo recuperado hasta el 20,5 % y margen neto del 12,1 % en 2025 (yfinance, 2027-01-01).",
-  "Tendencia técnica alcista con el precio a +6,2 % sobre la media de 200 sesiones (yfinance, 2026-12-30).",
-  "Reducción de la deuda neta a 28,7 M EUR en 2025 desde los 60,1 M EUR de 2022 (yfinance, 2027-01-01).",
-  "Mejora de la cobertura de intereses hasta 2,95x en 2025 (yfinance, 2027-01-01)."
+  "Recuperación de márgenes operativos y netos en los últimos ejercicios, alcanzando un margen neto del 12,1 % en 2025 (yfinance, 2027-01-01).",
+  "Tendencia técnica alcista cotizando un +6,2 % por encima de su media móvil de 200 sesiones (yfinance, 2026-12-30).",
+  "Reducción progresiva de la deuda neta desde los 60,1 M de 2022 hasta los 28,7 M en 2025 (yfinance, 2027-01-01).",
+  "Generación de beneficio neto positivo sostenido en los dos últimos años tras las pérdidas acumuladas anteriores (yfinance, 2027-01-01)."
  ],
  "datos_que_faltan": [
-  "Desglose de ingresos por segmento, materia prima y país.",
-  "Calendario exacto y detalle de vencimientos de la deuda.",
-  "Datos de empresas comparables en el sector textil para valoración relativa.",
-  "Transacciones recientes de directivos e información detallada de litigios."
+  "Desglose de ingresos por segmentos geográficos y por materias primas (yfinance, 2027-01-01).",
+  "Vencimientos detallados de la deuda en las notas del informe anual (SEC EDGAR, 2027-01-01).",
+  "Lista de competidores comparables directos para aplicar múltiplos sectoriales (yfinance, 2027-01-01).",
+  "Información sobre transacciones de directivos y posibles litigios pendientes (SEC EDGAR, 2027-01-01)."
  ]
 }

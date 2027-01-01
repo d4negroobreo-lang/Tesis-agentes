@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · Kazatomprom (KAP.L)
-Generado: 2027-01-01 07:36 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2027-01-01 17:53 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -20,24 +20,24 @@ Generado: 2027-01-01 07:36 UTC · Precio de cierre: 2026-12-30 · Fuente mercado
 ## 1. Precio y técnico (regla 8)
 | Métrica | Valor | Fuente / nota |
 |---|---|---|
-| Precio último cierre | 56,40 | yfinance (2026-12-30) |
+| Precio último cierre | 57,80 | yfinance (2026-12-31) |
 | Media 200 sesiones (SMA200) | N/D | calculado sobre cierres diarios 5a |
 | Distancia a SMA200 | N/D | calculado |
-| Media 50 sesiones (SMA50) | 58,07 | calculado |
-| Distancia a SMA50 | -2,9 % | calculado |
+| Media 50 sesiones (SMA50) | 58,00 | calculado |
+| Distancia a SMA50 | -0,4 % | calculado |
 | Tendencia (precio vs SMA200 y pendiente) | lateral | calculado |
 | Máximo 52 semanas | 77,10 | calculado |
-| Distancia al máximo 52s | -26,8 % | calculado |
+| Distancia al máximo 52s | -25,0 % | calculado |
 | Mínimo 52 semanas | 49,80 | calculado |
-| Distancia al mínimo 52s | +13,3 % | calculado |
-| Posición en el rango 52s (0=mín, 1=máx) | 0,24 | calculado |
-| RSI(14) diario | 50,2 | calculado (Wilder) |
-| RSI(14) semanal | 40,5 | calculado (Wilder) |
+| Distancia al mínimo 52s | +16,1 % | calculado |
+| Posición en el rango 52s (0=mín, 1=máx) | 0,29 | calculado |
+| RSI(14) diario | 54,8 | calculado (Wilder) |
+| RSI(14) semanal | 44,2 | calculado (Wilder) |
 | RSI(14) mensual | N/D | calculado |
 | Soportes (mínimos 20/60/120/252 sesiones) | 53,60 / 49,80 / 49,80 / 49,80 | calculado |
-| Rentabilidad 1 mes / 6 meses / 1 año | +0,5 % / N/D / N/D | calculado |
+| Rentabilidad 1 mes / 6 meses / 1 año | +5,5 % / N/D / N/D | calculado |
 | Volatilidad anualizada (1a) | 42,9 % | calculado |
-| Volumen medio 60 sesiones | 71,4 k | yfinance |
+| Volumen medio 60 sesiones | 72,1 k | yfinance |
 
 ## 2. Valoración (regla 2)
 | Métrica | Actual | Fuente |
@@ -96,7 +96,7 @@ Notas: ROIC estimado = EBIT × (1 − tasa) / (deuda + patrimonio − caja). Tas
 |---|---|---|
 | ¿Paga dividendo? | SÍ | yfinance (histórico de dividendos) |
 | DPS últimos 12 meses | 2,730 | yfinance |
-| Rentabilidad por dividendo actual | 4,8 % | calculado (DPS 12m / precio) |
+| Rentabilidad por dividendo actual | 4,7 % | calculado (DPS 12m / precio) |
 | DPS por año | 2026: 2,730 | yfinance |
 | Recortes detectados (>5 % interanual) | ninguno detectado | calculado sobre histórico |
 | Años pagando / racha sin recortes | 1 / 0 | calculado |
@@ -115,7 +115,7 @@ No aplica o no se detecta: la empresa tiene beneficio positivo o ingresos signif
 | Nexgen Energy Ltd. (NXE) | 5,02 B | N/D | -58,52x | -35,10x | 3,59x | 0,0 % | 0,0 % | 0,0 % |
 | Denison Mines Corp (DNN) | 1,79 B | N/D | -53,81x | -32,52x | 6,73x | N/D | 0,0 % | 0,0 % |
 | Energy Fuels Inc (UUUU) | 1,74 B | N/D | 13,53x | -25,90x | 1,81x | -62,1 % | -100,0 % | 0,0 % |
-| **Kazatomprom (KAP.L)** | 7,64 B | 7,99x | 0,01x | -0,12x | 0,00x | 42,6 % | 31,6 % | 4,8 % |
+| **Kazatomprom (KAP.L)** | 7,64 B | 7,99x | 0,01x | -0,12x | 0,00x | 42,6 % | 31,6 % | 4,7 % |
 Fuente: Yahoo Finance vía yfinance, misma fecha de descarga. N/D = sin dato.
 
 ## 6b. P/S vs margen neto — método Damodaran (lectura de 3 líneas)

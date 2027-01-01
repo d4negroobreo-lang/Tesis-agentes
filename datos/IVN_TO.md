@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · Ivanhoe Mines (IVN.TO)
-Generado: 2027-01-01 07:35 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2027-01-01 17:52 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -44,7 +44,7 @@ Generado: 2027-01-01 07:35 UTC · Precio de cierre: 2026-12-31 · Fuente mercado
 |---|---|---|
 | Capitalización (market cap) | 8,99 B | yfinance |
 | Valor empresa (EV) | 9,61 B | yfinance / calculado |
-| PER trailing (últimos 12m) | 45,00x | yfinance |
+| PER trailing (últimos 12m) | 42,00x | yfinance |
 | PER forward (estimado analistas) | 14,76x | yfinance |
 | EV/EBITDA | 90,61x | yfinance / calculado |
 | EV/EBIT | 38,60x | calculado |
@@ -59,7 +59,7 @@ Generado: 2027-01-01 07:35 UTC · Precio de cierre: 2026-12-31 · Fuente mercado
 **Media de 5 años (aproximada con precio medio de cada ejercicio y estados anuales; N/D en años con pérdidas):**
 | Métrica | Media 5a aprox. | Actual | Actual vs media |
 |---|---|---|---|
-| PER | 62,08x | 45,00x | -28 % |
+| PER | 62,08x | 42,00x | -32 % |
 | EV/EBITDA | 50,32x | 90,61x | +80 % |
 Detalle PER por año: 2022: 30,37x, 2023: 45,74x, 2024: 103,50x, 2025: 68,70x
 Detalle EV/EBITDA por año: 2022: 38,66x, 2023: 38,90x, 2024: 61,28x, 2025: 62,43x
@@ -105,7 +105,7 @@ No aplica o no se detecta: la empresa tiene beneficio positivo o ingresos signif
 | Teck Resources Ltd (TECK) | 24,76 B | 9,04x | 13,11x | 3,79x | 1,19x | 37,1 % | 25,2 % | 69,0 % |
 | BHP Group Limited (BHP) | 192,29 B | 19,60x | 15,71x | 6,94x | 3,77x | 42,1 % | 16,7 % | 5,2 % |
 | VALE S.A. (VALE) | 40,64 B | 59,69x | 5,35x | 1,85x | 1,05x | 24,4 % | 1,0 % | 8,8 % |
-| **Ivanhoe Mines (IVN.TO)** | 8,99 B | 45,00x | 14,76x | 90,61x | 1,06x | -21,2 % | 59,2 % | 0 % |
+| **Ivanhoe Mines (IVN.TO)** | 8,99 B | 42,00x | 14,76x | 90,61x | 1,06x | -21,2 % | 59,2 % | 0 % |
 Fuente: Yahoo Finance vía yfinance, misma fecha de descarga. N/D = sin dato.
 
 ## 6b. P/S vs margen neto — método Damodaran (lectura de 3 líneas)
@@ -124,12 +124,12 @@ Fuente: Yahoo Finance vía yfinance (P/S trailing 12m y margen neto TTM), misma 
 3) El múltiplo implícito está +196 % frente a la mediana → **CARA** (Damodaran: el P/S solo se lee junto al margen; sin ajustar por crecimiento).
 
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
+- [2027-01-01] Ivanhoe Electric Inc. (IE) Stock Price, News, Quote & History - Yahoo! Finance Canada — Yahoo! Finance Canada
+- [2027-01-01] Ivanhoe Mines (TSX:IVN) Stock Looks Fully Valued On Future Cash Flow - Simply Wall St — Simply Wall St
 - [2027-01-01] Copper price soars in New York as Trump imposes tariff on refined metal - Mining.com — Mining.com
 - [2026-12-31] Press Release - Mining.com — Mining.com
-- [2026-12-30] Hudbay Minerals Inc. (HBM.TO) Stock Price, News, Quote & History - Yahoo! Finance Canada — Yahoo! Finance Canada
+- [2026-12-29] Sherritt shares nearly double after US strikes Cuba - Mining.com — Mining.com
 - [2026-12-27] (IVN) Stock Analysis and Trading Signals (IVN:CA) - Stock Traders Daily — Stock Traders Daily
-- [2026-12-25] El regulador de la RDC pide a Kamoa Copper anular una licitación - energynews.pro — energynews.pro
-- [2026-12-25] The Loneliest Trade on Wall Street - Brownstone Research — Brownstone Research
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)
 - 2026-12-16 · Exercise of options at price 2.72 per share. · 90,0 k acc · 245,2 k $ · Director or Senior Officer of Insider or

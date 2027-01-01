@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · Rio Tinto (RIO)
-Generado: 2027-01-01 07:35 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2027-01-01 17:52 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -134,12 +134,12 @@ Fuente: Yahoo Finance vía yfinance (P/S trailing 12m y margen neto TTM), misma 
 3) El múltiplo implícito está -47 % frente a la mediana → **BARATA** (Damodaran: el P/S solo se lee junto al margen; sin ajustar por crecimiento).
 
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
+- [2027-01-01] Key facts: Rio Tinto expects upper end of copper guidance; exceeds $1.8B productivity target - TradingView — TradingView
 - [2026-12-31] ¿Por qué sube hoy la acción de Rio Tinto? - Investing.com España — Investing.com España
-- [2026-12-31] Why is Rio Tinto stock rallying today? - Investing.com — Investing.com
 - [2026-12-31] Why Is Rio Tinto Stock Trading Higher on Thursday? - TradingView — TradingView
+- [2026-12-31] Why is Rio Tinto stock rallying today? - Investing.com — Investing.com
+- [2026-12-31] Why Is Rio Tinto Stock Trading Higher on Thursday? - Benzinga — Benzinga
 - [2026-12-28] Gráfico de rentabilidades estacionales de Rio Tinto PLC (RIO1.DU) - Yahoo — Yahoo
-- [2026-12-25] La nueva geografía minera: BHP, Lundin, Rio Tinto y Glencore trazan la agenda del cobre argentino, y el litio suma jugadores de China, Francia y Corea - Shale24 — Shale24
-- [2026-12-24] Rio Tinto Plc (RIO) Stock Price and Data - Business Insider — Business Insider
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)
 - 2026-11-13 ·  · 0,00 acc · N/D $ · 

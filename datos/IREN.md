@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · IREN (IREN)
-Generado: 2027-01-01 07:35 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2027-01-01 17:52 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -54,7 +54,7 @@ Generado: 2027-01-01 07:35 UTC · Precio de cierre: 2026-12-31 · Fuente mercado
 | Precio / valor contable (P/B) | 1,00x | yfinance |
 | P/NAV (solo mineras) | N/D — requiere NAV por proyecto, no está en Yahoo; revisar informe anual | - |
 | Beta (5 años mensual) | 4,43 | yfinance |
-| Consenso analistas / precio objetivo | buy · 21 analistas · objetivo 47,67 | yfinance |
+| Consenso analistas / precio objetivo | buy · 22 analistas · objetivo 46,32 | yfinance |
 
 **Media de 5 años (aproximada con precio medio de cada ejercicio y estados anuales; N/D en años con pérdidas):**
 | Métrica | Media 5a aprox. | Actual | Actual vs media |
@@ -121,9 +121,9 @@ Fuente: Yahoo Finance vía yfinance (P/S trailing 12m y margen neto TTM), misma 
 **Lectura (3 líneas):** N/D — sin beneficio neto positivo en 12 meses: el P/S no se puede leer con el margen (P/S 7,71x, margen neto 12m -194,3 %).
 
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
-- [2026-12-30] IREN Limited: precio objetivo a 12 meses sube a $48.3; potencial subida del 242% - TradingView — TradingView
 - [2026-12-30] IREN Limited Stock 12‑Month Price Target Raised to $48.3, Implies 242% Upside - TradingView — TradingView
 - [2026-12-30] IREN Limited: 12-Monats-Kursziel auf $48,3 angehoben, Aufwärtspotenzial von 242% - TradingView — TradingView
+- [2026-12-30] IREN Limited: precio objetivo a 12 meses sube a $48.3; potencial subida del 242% - TradingView — TradingView
 - [2026-12-29] Estado de resultados de Blackstone Minerals Ltd (B9S.HA) - Yahoo — Yahoo
 - [2026-12-28] Cadena de opciones de Yokohama Rubber Co Ltd (YRB.HA) - Yahoo — Yahoo
 - [2026-12-28] Resumen semanal: Confirman proyectos de IREN por 3.2 GW y analistas recortan sus precios objetivo - TradingView — TradingView

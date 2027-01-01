@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · Vistra (VST)
-Generado: 2027-01-01 07:34 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2027-01-01 17:51 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -44,7 +44,7 @@ Generado: 2027-01-01 07:34 UTC · Precio de cierre: 2026-12-31 · Fuente mercado
 |---|---|---|
 | Capitalización (market cap) | 47,07 B | yfinance |
 | Valor empresa (EV) | 68,72 B | yfinance / calculado |
-| PER trailing (últimos 12m) | 18,25x | yfinance |
+| PER trailing (últimos 12m) | 18,74x | yfinance |
 | PER forward (estimado analistas) | 14,10x | yfinance |
 | EV/EBITDA | 8,74x | yfinance / calculado |
 | EV/EBIT | 32,65x | calculado |
@@ -59,7 +59,7 @@ Generado: 2027-01-01 07:34 UTC · Precio de cierre: 2026-12-31 · Fuente mercado
 **Media de 5 años (aproximada con precio medio de cada ejercicio y estados anuales; N/D en años con pérdidas):**
 | Métrica | Media 5a aprox. | Actual | Actual vs media |
 |---|---|---|---|
-| PER | 32,58x | 18,25x | -44 % |
+| PER | 32,58x | 18,74x | -42 % |
 | EV/EBITDA | 13,65x | 8,74x | -36 % |
 Detalle PER por año: 2023: 7,71x, 2024: 13,27x, 2025: 76,75x
 Detalle EV/EBITDA por año: 2022: 28,02x, 2023: 4,75x, 2024: 7,08x, 2025: 14,75x
@@ -115,7 +115,7 @@ No aplica o no se detecta: la empresa tiene beneficio positivo o ingresos signif
 | Talen Energy Corporation (TLN) | 18,83 B | N/D | 13,45x | 41,66x | 12,96x | 3,3 % | -5,7 % | 0,0 % |
 | American Electric Power Comp (AEP) | 67,40 B | 20,22x | 17,91x | 13,02x | 2,06x | 24,3 % | 14,2 % | 3,1 % |
 | Entergy Corporation (ETR) | 49,96 B | 23,92x | 20,45x | 13,67x | 2,52x | 25,0 % | 14,6 % | 2,6 % |
-| **Vistra (VST)** | 47,07 B | 18,25x | 14,10x | 8,74x | 12,12x | 12,0 % | 4,2 % | 0,8 % |
+| **Vistra (VST)** | 47,07 B | 18,74x | 14,10x | 8,74x | 12,12x | 12,0 % | 4,2 % | 0,8 % |
 Fuente: Yahoo Finance vía yfinance, misma fecha de descarga. N/D = sin dato.
 
 ## 6b. P/S vs margen neto — método Damodaran (lectura de 3 líneas)
@@ -134,11 +134,11 @@ Fuente: Yahoo Finance vía yfinance (P/S trailing 12m y margen neto TTM), misma 
 3) El múltiplo implícito está -16 % frente a la mediana → **EN SU PRECIO** (Damodaran: el P/S solo se lee junto al margen; sin ajustar por crecimiento).
 
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
+- [2027-01-01] Vistra Is Down 14% in a Year. What Will It Take to Get VST Stock Back to $160? - TIKR.com — TIKR.com
 - [2026-12-31] Opinion: “Most of the Data Center Load Won’t Show Up” in 2027. That’s a Problem for Constellation and Vistra - TIKR.com — TIKR.com
 - [2026-12-30] CEG vs. VST: Which Nuclear Power Stock Has More Room to Run in 2027? - TradingView — TradingView
-- [2026-12-30] Vistra Corp. (ZVST.NE) Stock Price, News, Quote & History - Yahoo! Finance Canada — Yahoo! Finance Canada
 - [2026-12-30] Vistra (VST) Stock Looks Reasonable After Fresh Nuclear Power Deals - Yahoo Finance — Yahoo Finance
-- [2026-12-30] GE Vernova vs. Vistra: Which Power Stock Should You Buy for 2027? - The Motley Fool — The Motley Fool
+- [2026-12-30] Why Vistra (VST) Stock Is Down Today - Quiver Quantitative — Quiver Quantitative
 - [2026-12-30] GE Vernova vs. Vistra: Which Power Stock Should You Buy for 2027? - Yahoo Finance — Yahoo Finance
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)

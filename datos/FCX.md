@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · Freeport-McMoRan (FCX)
-Generado: 2027-01-01 07:33 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2027-01-01 17:49 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -114,7 +114,7 @@ No aplica o no se detecta: la empresa tiene beneficio positivo o ingresos signif
 | BHP Group Limited (BHP) | 192,29 B | 19,60x | 15,71x | 6,94x | 3,77x | 42,1 % | 16,7 % | 5,2 % |
 | VALE S.A. (VALE) | 40,64 B | 59,69x | 5,35x | 1,85x | 1,05x | 24,4 % | 1,0 % | 8,8 % |
 | Teck Resources Ltd (TECK) | 24,76 B | 9,04x | 13,11x | 3,79x | 1,19x | 37,1 % | 25,2 % | 69,0 % |
-| ANTOFAGASTA PLC ORD 5P (ANTO.L) | 30,39 B | 26,13x | 21,82x | 7,13x | 3,79x | 42,6 % | 17,8 % | 1,9 % |
+| ANTOFAGASTA PLC ORD 5P (ANTO.L) | 30,39 B | 24,66x | 21,82x | 7,13x | 3,79x | 42,6 % | 17,8 % | 1,9 % |
 | **Freeport-McMoRan (FCX)** | 80,79 B | 23,66x | 13,85x | 9,98x | 3,85x | 25,1 % | 8,5 % | 1,3 % |
 Fuente: Yahoo Finance vía yfinance, misma fecha de descarga. N/D = sin dato.
 
@@ -134,12 +134,12 @@ Fuente: Yahoo Finance vía yfinance (P/S trailing 12m y margen neto TTM), misma 
 3) El múltiplo implícito está +26 % frente a la mediana → **CARA** (Damodaran: el P/S solo se lee junto al margen; sin ajustar por crecimiento).
 
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
-- [2026-12-31] Trump acaba de impulsar un 10% las acciones de Freeport-McMoRan - TradingView — TradingView
+- [2027-01-01] Datos clave: Freeport-McMoRan prevé alrededor de 1.3 mil millones de libras; Wells Fargo reduce el precio objetivo a $50 - TradingView — TradingView
+- [2027-01-01] Why Freeport-McMoRan Stock Crushed it on Thursday - The Globe and Mail — The Globe and Mail
+- [2026-12-31] Trump just sent Freeport-McMoRan stock up 10% - TradingView — TradingView
 - [2026-12-31] Freeport-McMoRan respaldada por Goldman Sachs ante los aranceles al cobre - Investing.com España — Investing.com España
+- [2026-12-31] Trump acaba de impulsar un 9% las acciones de Freeport-McMoRan - Invezz — Invezz
 - [2026-12-31] Acciones a seguir: Freeport-McMoRan y Micron mueven a Wall Street - BitFinanzas — BitFinanzas
-- [2026-12-31] ¿Por qué las acciones de Freeport-McMoRan se disparan hoy? - Investing.com España — Investing.com España
-- [2026-12-31] Las acciones mineras de EE. UU. suben al inicio de las operaciones fuera de hora tras nuevos aranceles al cobre -- Market Talk - MarketScreener España — MarketScreener España
-- [2026-12-31] Acciones de mineras de cobre suben tras anuncio de Trump sobre aranceles - Yahoo — Yahoo
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)
 - 2026-11-27 · Stock Gift at price 0.00 per share. · 2,3 k acc · 0,00 $ · Chairman of the Board

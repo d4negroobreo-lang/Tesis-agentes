@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · Chainlink (LINK-USD)
-Generado: 2027-01-01 07:37 UTC · Precio de cierre: 2027-01-01 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2027-01-01 17:54 UTC · Precio de cierre: 2027-01-01 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -20,30 +20,30 @@ Generado: 2027-01-01 07:37 UTC · Precio de cierre: 2027-01-01 · Fuente mercado
 ## 1. Precio y técnico (regla 8)
 | Métrica | Valor | Fuente / nota |
 |---|---|---|
-| Precio último cierre | 7,42 | yfinance (2027-01-01) |
+| Precio último cierre | 7,58 | yfinance (2027-01-01) |
 | Media 200 sesiones (SMA200) | 9,85 | calculado sobre cierres diarios 5a |
-| Distancia a SMA200 | -24,7 % | calculado |
+| Distancia a SMA200 | -23,1 % | calculado |
 | Media 50 sesiones (SMA50) | 8,14 | calculado |
-| Distancia a SMA50 | -8,9 % | calculado |
+| Distancia a SMA50 | -6,9 % | calculado |
 | Tendencia (precio vs SMA200 y pendiente) | bajista | calculado |
 | Máximo 52 semanas | 15,74 | calculado |
-| Distancia al máximo 52s | -52,9 % | calculado |
+| Distancia al máximo 52s | -51,9 % | calculado |
 | Mínimo 52 semanas | 6,71 | calculado |
-| Distancia al mínimo 52s | +10,5 % | calculado |
-| Posición en el rango 52s (0=mín, 1=máx) | 0,08 | calculado |
-| RSI(14) diario | 42,1 | calculado (Wilder) |
-| RSI(14) semanal | 37,3 | calculado (Wilder) |
-| RSI(14) mensual | 41,5 | calculado |
+| Distancia al mínimo 52s | +12,9 % | calculado |
+| Posición en el rango 52s (0=mín, 1=máx) | 0,10 | calculado |
+| RSI(14) diario | 45,6 | calculado (Wilder) |
+| RSI(14) semanal | 38,0 | calculado (Wilder) |
+| RSI(14) mensual | 41,8 | calculado |
 | Soportes (mínimos 20/60/120/252 sesiones) | 6,71 / 6,71 / 6,71 / 6,71 | calculado |
-| Rentabilidad 1 mes / 6 meses / 1 año | +2,6 % / -35,1 % / -20,9 % | calculado |
-| Volatilidad anualizada (1a) | 52,4 % | calculado |
-| Volumen medio 60 sesiones | 249,9 M | yfinance |
+| Rentabilidad 1 mes / 6 meses / 1 año | +4,8 % / -33,7 % / -19,2 % | calculado |
+| Volatilidad anualizada (1a) | 52,5 % | calculado |
+| Volumen medio 60 sesiones | 249,6 M | yfinance |
 
 ## 2. Valoración (regla 2)
 | Métrica | Actual | Fuente |
 |---|---|---|
-| Capitalización (market cap) | 5,77 B | yfinance |
-| Valor empresa (EV) | 5,77 B | yfinance / calculado |
+| Capitalización (market cap) | 5,90 B | yfinance |
+| Valor empresa (EV) | 5,90 B | yfinance / calculado |
 | PER trailing (últimos 12m) | N/D | yfinance |
 | PER forward (estimado analistas) | N/D | yfinance |
 | EV/EBITDA | N/D | yfinance / calculado |
@@ -81,12 +81,12 @@ Sin comparables asignados (ETF, cripto o empresa sin pares claros). N/D.
 **Lectura (3 líneas):** N/D — sin beneficio neto positivo en 12 meses: el P/S no se puede leer con el margen (P/S N/D, margen neto 12m N/D).
 
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
+- [2027-01-01] Previsión semanal de Chainlink: el Stochastic RSI apunta a una posible estabilización pese a la volatilidad reciente - Traders Union — Traders Union
 - [2026-12-31] Mejores criptomonedas de inteligencia artificial en 2027 - Rankia — Rankia
 - [2026-12-30] Chainlink Price Prediction: LINK Falls Below $8 as ETF Outflows Hit Record – Is $7 Next? - CryptoRank — CryptoRank
 - [2026-12-30] Predicción del precio de Chainlink (LINK) para 2026, 2027, 2028–2030, 2040 y más allá - LiteFinance — LiteFinance
-- [2026-12-30] $LINK: 1 de cada 50 tokens está ahora bloqueado en ETFs 👀 - Bybit — Bybit
-- [2026-12-29] Aave proposal seeks to accelerate $477M leveraged ETH unwind - TradingView — TradingView
-- [2026-12-27] 1 FCR a LINK - de Federal Crypto Reserve a Chainlink Tipo de cambio en vivo - Bleap — Bleap
+- [2026-12-30] Chainlink or Dogecoin: ChatGPT Predicts Which Could Gain More by 2031 - 24/7 Wall St. — 24/7 Wall St.
+- [2026-12-29] Predicción del precio de Chainlink 2026, 2027, 2028-2032 - Cryptopolitan — Cryptopolitan
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)
 N/D (sin transacciones recientes de directivos en Yahoo Finance)

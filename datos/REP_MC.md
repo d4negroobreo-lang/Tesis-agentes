@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · Repsol (REP.MC)
-Generado: 2027-01-01 07:33 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2027-01-01 17:50 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -20,22 +20,22 @@ Generado: 2027-01-01 07:33 UTC · Precio de cierre: 2026-12-30 · Fuente mercado
 ## 1. Precio y técnico (regla 8)
 | Métrica | Valor | Fuente / nota |
 |---|---|---|
-| Precio último cierre | 28,95 | yfinance (2026-12-30) |
-| Media 200 sesiones (SMA200) | 25,64 | calculado sobre cierres diarios 5a |
-| Distancia a SMA200 | +12,9 % | calculado |
+| Precio último cierre | 29,45 | yfinance (2026-12-31) |
+| Media 200 sesiones (SMA200) | 25,67 | calculado sobre cierres diarios 5a |
+| Distancia a SMA200 | +14,7 % | calculado |
 | Media 50 sesiones (SMA50) | 28,63 | calculado |
-| Distancia a SMA50 | +1,1 % | calculado |
+| Distancia a SMA50 | +2,9 % | calculado |
 | Tendencia (precio vs SMA200 y pendiente) | alcista | calculado |
 | Máximo 52 semanas | 31,64 | calculado |
-| Distancia al máximo 52s | -8,5 % | calculado |
+| Distancia al máximo 52s | -6,9 % | calculado |
 | Mínimo 52 semanas | 14,95 | calculado |
-| Distancia al mínimo 52s | +93,7 % | calculado |
-| Posición en el rango 52s (0=mín, 1=máx) | 0,84 | calculado |
-| RSI(14) diario | 58,6 | calculado (Wilder) |
-| RSI(14) semanal | 56,4 | calculado (Wilder) |
-| RSI(14) mensual | 75,8 | calculado |
+| Distancia al mínimo 52s | +97,0 % | calculado |
+| Posición en el rango 52s (0=mín, 1=máx) | 0,87 | calculado |
+| RSI(14) diario | 62,4 | calculado (Wilder) |
+| RSI(14) semanal | 57,9 | calculado (Wilder) |
+| RSI(14) mensual | 76,4 | calculado |
 | Soportes (mínimos 20/60/120/252 sesiones) | 25,55 / 25,55 / 23,68 / 14,95 | calculado |
-| Rentabilidad 1 mes / 6 meses / 1 año | +1,5 % / +31,9 % / +84,0 % | calculado |
+| Rentabilidad 1 mes / 6 meses / 1 año | +2,5 % / +33,7 % / +91,5 % | calculado |
 | Volatilidad anualizada (1a) | 35,5 % | calculado |
 | Volumen medio 60 sesiones | 3,4 M | yfinance |
 
@@ -113,7 +113,7 @@ No aplica o no se detecta: la empresa tiene beneficio positivo o ingresos signif
 | ExxonMobil Holdings Corporat (XOM) | 667,89 B | 16,84x | 13,45x | 8,94x | 2,51x | 12,9 % | 10,5 % | 2,6 % |
 | Chevron Corporation (CVX) | 421,22 B | 15,54x | 13,28x | 7,71x | 2,17x | 15,0 % | 11,9 % | 3,3 % |
 | TotalEnergies SE (TTE) | 185,05 B | 8,36x | 6,81x | 4,47x | 1,41x | 17,0 % | 10,5 % | 4,5 % |
-| Shell PLC (SHEL) | 277,47 B | 8,62x | 8,85x | 4,81x | 1,43x | 15,2 % | 10,2 % | 3,1 % |
+| Shell PLC (SHEL) | 277,37 B | 8,62x | 8,85x | 4,81x | 1,43x | 15,2 % | 10,2 % | 3,1 % |
 | BP p.l.c. (BP) | 114,44 B | 13,11x | 7,08x | 10,72x | 7,41x | 13,4 % | 3,8 % | 4,7 % |
 | **Repsol (REP.MC)** | 30,61 B | 5,23x | 5,89x | 3,58x | 1,27x | 4,7 % | 3,5 % | 3,6 % |
 Fuente: Yahoo Finance vía yfinance, misma fecha de descarga. N/D = sin dato.
@@ -134,12 +134,12 @@ Fuente: Yahoo Finance vía yfinance (P/S trailing 12m y margen neto TTM), misma 
 3) El múltiplo implícito está -58 % frente a la mediana → **BARATA** (Damodaran: el P/S solo se lee junto al margen; sin ajustar por crecimiento).
 
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
+- [2027-01-01] Repsol bate a todas las petroleras del mundo en la Bolsa al revalorizarse un 85% durante 2026 - OkDiario — OkDiario
 - [2026-12-31] Repsol genera señales de una fortaleza renovada al calor del rebote del precio del crudo - El Español — El Español
-- [2026-12-31] Can Repsol's Completed Buyback Sustain Its Shareholder Returns? - The Globe and Mail — The Globe and Mail
 - [2026-12-31] Key facts: Repsol schedules €0.56/share gross dividend; appoints Suárez mobility director - TradingView — TradingView
 - [2026-12-30] Repsol es el mejor valor del Ibex 35 en 2026: ¿Puede dar alegrías también en 2027? - Estrategias de Inversión — Estrategias de Inversión
 - [2026-12-30] ETFs Investing in Repsol SA (TAH) Stocks - TradingView — TradingView
-- [2026-12-30] Can Repsol's Completed Buyback Sustain Its Shareholder Returns? - Zacks Investment Research — Zacks Investment Research
+- [2026-12-30] Is Repsol a Buy as Its Low Valuation Meets Earnings Risks? - Zacks Investment Research — Zacks Investment Research
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)
 N/D (sin transacciones recientes de directivos en Yahoo Finance)

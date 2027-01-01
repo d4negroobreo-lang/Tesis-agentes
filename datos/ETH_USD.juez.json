@@ -1,35 +1,35 @@
 {
  "red_team": [
   {
-   "ataque": "Valoración fundamental a ciegas: Imposible calcular PER, EV/EBITDA, P/FCF o ROIC.",
-   "evidencia": "N/D (yfinance, 2027-01-01)"
+   "ataque": "Inexistencia total de estados financieros corporativos, PER, EV/EBITDA y flujos de caja, lo que impide cualquier análisis fundamental de valoración intrínseca.",
+   "evidencia": "PER trailing, EV/EBITDA y FCF a 5 años: N/D (yfinance, 2027-01-01)"
   },
   {
-   "ataque": "Tendencia bajista consolidada: Cotiza un 21,4% por debajo de su media de 200 sesiones.",
-   "evidencia": "Media 200 sesiones (SMA200): 2.031,53, Distancia a SMA200: -21,4% (calculado, 2027-01-01)"
+   "ataque": "Tendencia técnica netamente bajista a largo plazo, cotizando un 20,3% por debajo de su media de 200 sesiones.",
+   "evidencia": "Media 200 sesiones (SMA200): 2.031,64 con precio actual a 1.619,15 (-20,3%) (yfinance, 2027-01-01)"
   },
   {
-   "ataque": "Incumplimiento de reglas de cartera: El conjunto de activos especulativos supera el límite máximo permitido.",
-   "evidencia": "El conjunto de especulativas está en 13.38%, superando el límite máximo de 12.0% (cartera.json, 2027-01-01)"
+   "ataque": "Riesgo tecnológico severo derivado de posibles avances en inteligencia artificial que amenazan la seguridad de las carteras.",
+   "evidencia": "Noticias recientes alertan sobre avances en IA que podrían debilitar la seguridad de carteras (TradingView / Google News RSS, 2026-12-30)"
   },
   {
-   "ataque": "Riesgos tecnológicos y regulatorios latentes sin respaldo de balance.",
-   "evidencia": "Riesgo regulatorio cripto latente y avances en IA que podrían afectar la seguridad (TradingView, 2026-12-30)"
+   "ataque": "Ausencia absoluta de flujos de caja o dividendos, dependiendo exclusivamente de la especulación de precios futuros para obtener retornos.",
+   "evidencia": "Rentabilidad por dividendo: 0% / No paga (yfinance, 2027-01-01)"
   }
  ],
  "veredicto_tras_ataque": "muerta",
  "sentencia": "DESCARTAR",
  "precio_entrada": {
   "rango": "no entrar",
-  "metodo": "La tesis muere por incumplimiento de las reglas de cartera en activos especulativos y ausencia total de fundamentales.",
+  "metodo": "La tesis carece de fundamentos financieros tradicionales y presenta riesgos tecnológicos no mitigados.",
   "margen_seguridad": "N/D"
  },
  "tres_argumentos_en_contra": [
-  "1) El bloque de activos especulatives alcanza el 13,38% de la cartera, superando el límite máximo establecido del 12,0% (cartera.json, 2027-01-01).",
-  "2) Ausencia absoluta de métricas tradicionales de valoración, estados financieros, beneficios o flujos de caja (yfinance, 2027-01-01).",
-  "3) Situación técnica bajista con el precio un 21,4% por debajo de la SMA200 (calculado, 2027-01-01)."
+  "1) Falta total de métricas fundamentales y estados financieros corporativos tradicionales para respaldar una valoración (yfinance, 2027-01-01).",
+  "2) Tendencia bajista estructural con el precio un 20,3% por debajo de la SMA200 y una caída anual del -30,1% (yfinance, 2027-01-01).",
+  "3) Amenazas tecnológicas emergentes vinculadas a la inteligencia artificial que comprometen la seguridad de las carteras (TradingView, 2026-12-30)."
  ],
- "hecho_que_invalida_la_tesis": "Que la exposición conjunta a activos especulativos en la cartera supere el límite del 12,0% (actualmente en 13,38%, cartera.json, 2027-01-01).",
- "que_cambiaria_el_veredicto": "Una bajada general de la exposición especulativa de la cartera por debajo del 12% y la disponibilidad de estados financieros auditados que justifiquen una valoración fundamental sólida.",
+ "hecho_que_invalida_la_tesis": "Una brecha de seguridad a nivel de protocolo o en carteras derivada de avances en IA que vulnere la criptografía base de Ethereum.",
+ "que_cambiaria_el_veredicto": "La disponibilidad de métricas de adopción de flujos de caja on-chain auditados, un cambio a tendencia alcista sostenida sobre la SMA200 y marcos regulatorios totalmente claros.",
  "confianza": "alta"
 }

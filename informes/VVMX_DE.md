@@ -1,72 +1,72 @@
 # VVMX (ETF VanEck Rare Earth) (VVMX.DE) — Informe de tesis
-*Generado: 2027-01-01 07:33 UTC · Motor IA: Google Gemini (gemini-3.5-flash-lite) gratis · Datos: Yahoo Finance (cierre 2026-12-30), Google News RSS, SEC EDGAR*
+*Generado: 2027-01-01 17:49 UTC · Motor IA: Google Gemini (gemini-3.5-flash-lite) gratis · Datos: Yahoo Finance (cierre 2026-12-30), Google News RSS, SEC EDGAR*
 
 ## ⚖️ Veredicto
-### DESCARTAR
-- **Precio de entrada razonado:** **no entrar** — método: Tesis descartada por superar límites de riesgo especulativo en cartera y solapamiento excesivo en tierras raras. · margen de seguridad: N/D
-- **Confianza:** alta · **Veredicto tras el ataque del Red Team:** muerta
+### ESPERAR
+- **Precio de entrada razonado:** **7,44 - 7,99 EUR** — método: Soportes clave calculados en base a mínimos de 52 semanas y mínimos de las últimas sesiones. · margen de seguridad: Compra en los mínimos exactos del rango de 52 semanas para maximizar el descuento sobre la cotización actual de 9,05 EUR.
+- **Confianza:** baja · **Veredicto tras el ataque del Red Team:** herida
 
 ### 🔨 Red Team — intentos de tumbar la tesis
-- **Solapamiento y concentración excesiva en la temática de tierras raras dentro de la cartera global.** — El inversor ya acumula un 2.94 % en el tema a través de 4 posiciones (REMX 2.0 %, MP Materials 0.44 %, VVMX 0.38 %, USA Rare Earth 0.12 %) (cartera.json, 2027-01-01).
-- **Violación flagrante del límite de riesgo conjunto para activos especulativos.** — La cartera especulativa conjunta alcanza el 13,38 %, superando el límite máximo fijado del 12,0 % (reglas, 2027-01-01).
-- **Tendencia técnica claramente bajista que invalida compras precipitadas por descuento.** — Precio actual a 9,05 EUR, situado un -29,2 % por debajo de su media de 200 sesiones (SMA200: 12,77 EUR) con tendencia bajista (calculado, 2026-12-30).
-- **Ausencia total de datos fundamentales y métricas de valoración por tratarse de un ETF.** — PER, EV/EBITDA, P/FCF, ROIC y márgenes se encuentran en N/D (yfinance, 2027-01-01).
+- **Solapamiento y duplicidad de riesgo en cartera sin diversificación real adicional.** — La cartera ya cuenta con un 2.0% en REMX, 0.44% en MP Materials y 0.12% en USA Rare Earth (cartera.json, 2027-01-01).
+- **Tendencia técnica claramente bajista que invalida la tesis de suelo de mercado.** — Precio de cierre a 9,05 frente a una Media de 200 sesiones (SMA200) de 12,77, lo que representa una distancia del -29,2% (calculado, 2026-12-30).
+- **Volatilidad extrema anualizada que destruye valor en horizontes de corto y medio plazo.** — Volatilidad anualizada del 44,1% y rentabilidad a 6 meses de -39,5% (calculado, 2026-12-30).
+- **Opacidad fundamental: ausencia total de estados financieros consolidados, métricas de valoración y desglose de costes en las fuentes estándar.** — PER, EV/EBITDA, ROIC y márgenes aparecen como N/D en las métricas de yfinance (yfinance, 2026-12-30).
 
 ### 🚫 3 argumentos en contra
-1. 1) La cartera especulativa conjunta ya alcanza el 13,38 %, superando el límite máximo permitido del 12,0 % (reglas, 2027-01-01).
-2. 2) Existe un solapamiento ineficiente con otras posiciones en la misma temática de tierras raras que suman un 2,94 % (cartera.json, 2027-01-01).
-3. 3) El activo cotiza en tendencia bajista estructural, un -29,2 % por debajo de su SMA200 (calculado, 2026-12-30).
+1. 1) Duplicidad de riesgos temáticos: la cartera ya acumula un 2.94% en el sector de tierras raras mediante otras posiciones directas y solapadas como REMX y MP Materials (cartera.json, 2027-01-01).
+2. 2) Deterioro técnico severo: el ETF cotiza un -29,2% por debajo de su SMA200 (12,77 EUR) en plena tendencia bajista (calculado, 2026-12-30).
+3. 3) Alta volatilidad y castigo reciente: la volatilidad anualizada del 44,1% y la caída del -39,5% a 6 meses reflejan un activo de riesgo elevado sin soporte fundamental transparente en yfinance (yfinance, 2026-12-30; calculado, 2026-12-30).
 
 ### 💥 Hecho que invalida la tesis
-Que la suma total de activos especulativos en cartera se mantenga por encima del 12,0% permitido por las reglas de gestión de riesgo (cartera.json, 2027-01-01).
+Si el ETF rompe a la baja el soporte crítico de 7,44 EUR establecido en los mínimos de 52 semanas (calculado, 2026-12-30).
 
 ### 🔄 Qué cambiaría el veredicto
-Una reducción drástica de la exposición previa en el tema de tierras raras y que el peso conjunto de activos especulativos baje holgadamente por debajo del límite del 12 %.
+Acceso transparente al folleto con desglose de costes (TER), métricas agregadas de valoración de las compañías subyacentes y una reversión de la cotización por encima de la SMA200.
 
 ## 1. Negocio
-Al tratarse de un ETF (VanEck Rare Earth and Strategic Metals UCITS ETF), los ingresos por segmento, materia prima y país no aplican de forma directa como en una corporación, debiendo consultarse el folleto del fondo (yfinance, 2027-01-01). Márgenes bruto, operativo y neto a 3-5 años: N/D (yfinance, 2027-01-01). ROIC: N/D (yfinance, 2027-01-01). Comparación con media de 5 años: N/D. Comparación con 3 competidoras: sin comparables asignados por ser ETF (paquete de datos, 2027-01-01). Habría que buscar el desglose de cartera en la web oficial de VanEck.
+VVMX es un ETF UCITS que invierte en empresas de tierras raras y metales estratégicos (yfinance, 2026-12-30). Ingresos por segmento, materias primas y países: N/D (requiere consultar folleto del fondo o web del gestor VanEck). Márgenes bruto, operativo y neto a 3-5 años: N/D (sin estados financieros consolidados en Yahoo Finance). ROIC: N/D. Comparación con media de 5 años: N/D. Comparación con 3 competidoras: N/D (sin competidoras asignadas por ser ETF).
 
 ## 2. Valoración
-EV/EBITDA actual: N/D (yfinance, 2027-01-01). PER actual y esperado: N/D (yfinance, 2027-01-01). P/FCF y rentabilidad del FCF: N/D (yfinance, 2027-01-01). Precio/valor contable y P/NAV: N/D (yfinance, 2027-01-01). Distancia a máximos y mínimos de 52 semanas: -51,2 % y +21,6 % respectivamente, con precio de cierre a 9,05 EUR y máximo de 18,54 EUR (yfinance, 2026-12-30). Media de 5 años y 3 competidoras: N/D por falta de datos fundamentales en el paquete (yfinance, 2027-01-01).
+Valoración tradicional no aplicable directamente al tratarse de un ETF. Capitalización, EV, EV/EBITDA, PER actual y forward, P/FCF, FCF yield, P/B y P/NAV: N/D (yfinance, 2026-12-30). Distancia a máximos de 52 semanas (-51,2 %) y mínimos (+21,6 %) calculados sobre cierre de 9,05 frente a rango 7,44 - 18,54 (yfinance, 2026-12-30). Media de 5 años de múltiplos: N/D. Comparación con 3 competidoras: N/D por tratarse de un fondo cotizado.
 
 ## 3. Balance y caja
-Deuda neta/EBITDA: N/D al ser un fondo cotizado ETF (yfinance, 2027-01-01). Cobertura de intereses y vencimientos de deuda: N/D, no aplican directamente a la estructura de un fondo (yfinance, 2027-01-01). Liquidez y FCF a 5 años: N/D (yfinance, 2027-01-01). Capex y dilución (número de acciones): N/D (yfinance, 2027-01-01). Para evaluar la solidez, se debe revisar el informe semestral o anual de VanEck.
+Deuda neta/EBITDA, cobertura de intereses, vencimientos, capex y dilución: N/D al ser un fondo cotizado (ETF) y no una empresa operativa con balance corporativo tradicional (yfinance, 2026-12-30). Liquidez: N/D (necesario consultar folleto para activos bajo gestión o volumen diario). FCF a 5 años: N/D. Para analizar el balance real se debe acudir a la composición detallada de las acciones subyacentes en la cartera del ETF.
 
 ## 4. Dividendo
-Rentabilidad por dividendo: No paga dividendo (yfinance, 2027-01-01). Payout sobre FCF: N/D por ausencia de pagos (yfinance, 2027-01-01). Historial de recortes: sin historial de dividendos registrado (yfinance, 2027-01-01). Retención en origen para residente en España: no aplica al no haber distribución de efectivo (yfinance, 2027-01-01).
+La empresa / fondo no paga dividendo (yfinance, 2026-12-30). Sin historial de dividendos en Yahoo Finance. Retención en origen: no aplica al carecer de distribución de rendimientos (2026-12-30). El fondo es de acumulación (UCITS ETF A USD Acc), reinvirtiendo los posibles cupones o dividendos internos de las mineras que lo componen (yfinance, 2026-12-30).
 
 ## 5. Mineras y petróleo
-No aplica. La empresa analizada es un ETF (VanEck Rare Earth and Strategic Metals UCITS ETF) que agrupa a múltiples compañías del sector de tierras raras y metales estratégicos, por lo que métricas individuales como AISC, reservas o costes de extracción no corresponden directamente al fondo (yfinance, 2027-01-01).
+No aplica. VVMX es un vehículo de inversión colectiva (ETF) que replica una cesta de mineras de tierras raras y metales estratégicos, no una empresa minera individual (yfinance, 2026-12-30). Métricas como AISC, reservas o costes de extracción deben evaluarse a nivel de las compañías subyacentes que componen el fondo y no de forma directa en el ETF.
 
 ## 6. Pre-beneficios (Oklo, NNE y similares)
-No aplica o no se detecta: al tratarse de un vehículo de inversión colectiva (ETF) que replica una cesta de activos mineros e industriales, no opera bajo el modelo de empresa pre-beneficios con quema de caja tradicional (yfinance, 2027-01-01).
+No aplica. VVMX es un ETF diversificado expuesto a un sector industrial y minero global, no una empresa en fase pre-beneficios o start-up biotecnológica (yfinance, 2026-12-30). Las métricas de caja, gasto trimestral y años de autonomía no son aplicables a vehículos de inversión financiera cotizados.
 
 ## 7. Riesgos
-País sede y Estado accionista: N/D (yfinance, 2027-01-01). Regulación y divisa: exposición global a mercados internacionales con riesgo divisa en USD/EUR (yfinance, 2027-01-01). Concentración de clientes y litigios: N/D (yfinance, 2027-01-01). Ventas de directivos: N/D, sin transacciones recientes registradas en las fuentes gratuitas (yfinance, 2027-01-01).
+País sede del fondo y divisa: N/D / EUR (yfinance, 2026-12-30). Riesgo geopolítico elevado por la concentración de tierras raras en China y controles a la exportación (TradingView, 2026-12-31). Concentración temática en metales críticos. Litigios y ventas de directivos: N/D (sin transacciones recientes de directivos en yfinance, 2026-12-30). Regulación sujeta a políticas comerciales internacionales y transiciones energéticas.
 
 ## 8. Técnico (solo momento de entrada)
-Media de 200 sesiones (SMA200): 12,77 EUR, encontrándose el precio actual (-29,2 %) por debajo de la misma con tendencia bajista (calculado, 2026-12-30). RSI semanal: 38,7, reflejando debilidad a medio plazo (calculado, 2026-12-30). Soportes clave identificados en 7,99 EUR y 7,44 EUR (calculado, 2026-12-30). Volumen medio de 60 sesiones: 228,3 k (yfinance, 2026-12-30).
+Precio de cierre de 9,05 EUR (yfinance, 2026-12-30). Media de 200 sesiones (SMA200): 12,77 (calculado, 2026-12-30). Distancia a SMA200: -29,2 %, con tendencia bajista (calculado, 2026-12-30). RSI semanal en 38,7 (calculado, 2026-12-30). Soportes clave en 7,99 / 7,44 EUR (calculado, 2026-12-30). Volatilidad anualizada elevada del 44,1 % (calculado, 2026-12-30). Momento técnico débil pero con rebote reciente a corto plazo (+15,6 % a 1 mes).
 
 ## 9. Mi cartera
-Peso actual en cartera: 0,38 %, cumpliendo holgadamente el límite máximo del 6,0 % por valor (cartera.json, 2027-01-01). Solapamiento con el tema 'Tierras raras': acumula un 2.94 % total a través de 4 posiciones (REMX 2.0 %, MP Materials 0.44 %, VVMX 0.38 %, USA Rare Earth 0.12 %) (cartera.json, 2027-01-01). Cartera especulativa conjunta: 13,38 %, superando el límite máximo fijado del 12,0 % (reglas, 2027-01-01).
+Peso actual en cartera: 0.38 %, cumpliendo el límite máximo de 6.0 % (cartera.json, 2027-01-01). Bucket: Plan / no especulativa (cartera.json, 2027-01-01). Exposición total al tema 'Tierras raras': 2.94 % repartido en 4 posiciones (cartera.json, 2027-01-01). Solapamiento interno con REMX (2.0 %), MP Materials (0.44 %) y USA Rare Earth (0.12 %) (cartera.json, 2027-01-01). Las posiciones especulativas en conjunto suman 13.38 %, superando el límite de 12.0 % de la regla 9 (cartera.json, 2027-01-01).
 
 ## 10. Noticias
-Resumen de noticias recientes: menciones informativas sobre ingresos netos de VanEck Rare Earth ETF (TradingView, 2026-12-30) y listados de participaciones o comparativas de inversión en tierras raras (Zacks Investment Research, 2026-12-29). Veredicto: ninguna de las noticias aporta un cambio fundamental en la tesis de inversión, limitándose a reportes de mercado estándar (Google News RSS, 2026-12-30).
+Noticias recientes destacan la incertidumbre sobre las restricciones a la exportación de China y su impacto en la cadena de suministro tecnológica (TradingView, 2026-12-31). Artículos sectoriales de VanEck sobre metales críticos y análisis de valores del sector (Zacks, 2026-12-29). Ninguna noticia altera la tesis estructural de fondo sobre la dependencia occidental de las tierras raras, limitándose a reflejar la volatilidad geopolítica habitual del sector (Google News RSS, 2026-12-31).
 
 ## 11. Damodaran: P/S vs margen neto (3 líneas)
-Lectura (3 líneas): N/D — sin beneficio neto positivo en 12 meses: el P/S no se puede leer con el margen (P/S N/D, margen neto 12m N/D) (paquete de datos, 2027-01-01). Mediana de los 5 comparables: N/D por carecer de empresas comparables asignadas (paquete de datos, 2027-01-01). Veredicto obligatorio: N/D ante la imposibilidad de aplicar el método Damodaran a un ETF (paquete de datos, 2027-01-01).
+N/D — sin beneficio neto positivo en 12 meses: el P/S no se puede leer con el margen (P/S N/D, margen neto 12m N/D) (yfinance, 2026-12-30). Mediana de los 5 comparables: N/D por tratarse de un ETF sin comparables directos asignados en el paquete (cartera.json, 2026-12-30). Veredicto obligatorio: N/D al carecer de datos fundamentales de cuenta de resultados a nivel de fondo (análisis propio, 2026-12-30).
 
 ## 🐂 Tesis alcista del panel (para que el Red Team la tumbe)
-- Exposición diversificada al mercado estratégico de tierras raras mediante un ETF especializado (yfinance, 2027-01-01)
-- Precio actual cotizando a gran descuento, a una distancia de -51,2 % respecto a sus máximos de 52 semanas (calculado, 2026-12-30)
-- Bajo peso individual en cartera (0,38 %), lo que mitiga el riesgo de concentración de la posición (cartera.json, 2027-01-01)
-- RSI semanal en zona de 38,7, sugiriendo posibles condiciones de sobreventa para compras tácticas escalonadas (calculado, 2026-12-30)
+- Exposición diversificada a la cadena de valor de tierras raras y metales estratégicos esenciales para la transición energética y la inteligencia artificial (TradingView, 2026-12-31).
+- Posición pequeña en cartera (0.38 %) que mitiga el riesgo de una volatilidad anualizada elevada del 44,1 % (cartera.json, 2027-01-01; calculado, 2026-12-30).
+- Cotiza cerca de mínimos de 52 semanas (posición 0,14 en el rango), ofreciendo un punto de entrada deprimido tras una caída del -51,2 % desde máximos (calculado, 2026-12-30).
+- Beneficiario indirecto potencial de las políticas occidentales de desvinculación de China en el suministro de materias primas críticas (TradingView, 2026-12-31).
 
 ## ❓ Datos que faltan
-- Desglose detallado de ingresos y geografías subyacentes de las compañías en cartera del ETF (yfinance, 2027-01-01)
-- Métricas fundamentales de valoración como PER, EV/EBITDA y flujos de caja del fondo (yfinance, 2027-01-01)
-- Datos sobre el patrimonio neto (NAV) oficial por parte del emisor del fondo (VanEck, 2027-01-01)
-- Historial completo de gastos corrientes (TER) y costes de gestión integrales del ETF (yfinance, 2027-01-01)
+- Desglose completo de la cartera de activos subyacentes y ponderación exacta de empresas mineras dentro del ETF (consultar folleto del fondo).
+- Métricas financieras agregadas de beneficios, flujos de caja y múltiplos de valoración del fondo (consultar web oficial de VanEck).
+- Gastos corrientes (TER) y costes de gestión aplicados por el ETF VVMX (consultar documento KIID).
+- Datos de capitalización de mercado y volumen negociado medio en mercados europeos principales (consultar proveedor de datos primario).
 
 ---
 *Análisis automatizado con datos públicos gratuitos y un modelo de IA. Puede contener errores u omisiones. No es asesoramiento financiero personalizado.*
@@ -75,7 +75,7 @@ Lectura (3 líneas): N/D — sin beneficio neto positivo en 12 meses: el P/S no 
 <summary><b>Paquete de datos completo (fuentes y fechas)</b></summary>
 
 # PAQUETE DE DATOS · VVMX (ETF VanEck Rare Earth) (VVMX.DE)
-Generado: 2027-01-01 07:38 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2027-01-01 17:54 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -157,12 +157,12 @@ Sin comparables asignados (ETF, cripto o empresa sin pares claros). N/D.
 **Lectura (3 líneas):** N/D — sin beneficio neto positivo en 12 meses: el P/S no se puede leer con el margen (P/S N/D, margen neto 12m N/D).
 
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
+- [2026-12-31] China's response to export controls is a 'wild card,' but AI demand is unchanged: Ives - TradingView — TradingView
 - [2026-12-30] Ingresos netos de VanEck Rare Earth and Strategic Metals ETF Shs Cert Deposito Arg Repr 0.076923 - TradingView — TradingView
-- [2026-12-29] Por qué invertir en nuestro fondo cotizado en bolsa (ETF) de mineras de oro - VanEck — VanEck
-- [2026-12-29] ETF de Economía Circular | REUS Información general | VanEck Peru - VanEck — VanEck
 - [2026-12-29] Por qué invertir en nuestro fondo cotizado en bolsa (ETF) de mineras junior de oro - VanEck — VanEck
+- [2026-12-29] ETF de Economía Circular | REUS Información general | VanEck Peru - VanEck — VanEck
+- [2026-12-29] Por qué invertir en nuestro fondo cotizado en bolsa (ETF) de mineras de oro - VanEck — VanEck
 - [2026-12-29] Best Rare Earth Stocks to Buy Now December 2026 - Zacks Investment Research — Zacks Investment Research
-- [2026-12-28] Lista de participaciones ETF de REMX, AMEX:REMX - TradingView — TradingView
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)
 N/D (sin transacciones recientes de directivos en Yahoo Finance)

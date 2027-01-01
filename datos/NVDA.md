@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · Nvidia (NVDA)
-Generado: 2027-01-01 07:36 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2027-01-01 17:53 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -134,12 +134,12 @@ Fuente: Yahoo Finance vía yfinance (P/S trailing 12m y margen neto TTM), misma 
 3) El múltiplo implícito está -46 % frente a la mediana → **BARATA** (Damodaran: el P/S solo se lee junto al margen; sin ajustar por crecimiento).
 
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
-- [2026-12-31] "Hemos reducido nuestra posición en Nvidia y aprovechado las bajas valoraciones del software" - Estrategias de Inversión — Estrategias de Inversión
+- [2027-01-01] Datos clave: Las ventas de NVIDIA suben un 103%; su consejo investiga a Huang y EE. UU. indaga sobre el presunto desvío de chips a China - TradingView — TradingView
 - [2026-12-31] Las acciones de Nvidia cierran su peor año desde 2022 con una advertencia de 95 dólares - Yahoo — Yahoo
-- [2026-12-31] META_TITLE_QUOTE - Yahoo Finance — Yahoo Finance
+- [2026-12-31] Nvidia cierra 2026 con una caída del 28% y pierde 1,3 billones en valor - Investing.com España — Investing.com España
+- [2026-12-31] "Hemos reducido nuestra posición en Nvidia y aprovechado las bajas valoraciones del software" - Estrategias de Inversión — Estrategias de Inversión
 - [2026-12-31] Is Nvidia Stock a Buy Below $145? - The Motley Fool — The Motley Fool
-- [2026-12-31] Prediction: Nvidia Stock Will Be Worth This Much by Year-End 2027 - Nasdaq — Nasdaq
-- [2026-12-30] Los problemas de Nvidia en China no son la única preocupación: surge otra amenaza - TradingView — TradingView
+- [2026-12-31] Nvidia Stock Hasn’t Been So Unloved in Years. It Can Have a Better 2027. - Barron's — Barron's
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)
 - 2026-12-23 · Stock Gift at price 0.00 per share. · 35,0 k acc · 0,00 $ · Director

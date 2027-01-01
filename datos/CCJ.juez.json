@@ -1,35 +1,35 @@
 {
  "red_team": [
   {
-   "ataque": "Valoración excesiva e inflada frente a su propia historia.",
-   "evidencia": "PER actual de 99,86x frente a la media de 5 años de 81,48x (+23 %) y EV/EBITDA de 37,07x frente a la media de 26,76x (+39 %) (yfinance y cálculo propio, 2027-01-01)."
+   "ataque": "Valoración excesiva e implosionando desde máximos",
+   "evidencia": "PER trailing de 99,86x, un 23 % superior a su media de 5 años (81,48x) y cotizando a 65,91 USD (-51,1 % desde máximos de 134,88 USD) (yfinance, 2026-12-31)."
   },
   {
-   "ataque": "Fuerte castigo bursátil y tendencia técnica bajista estructural.",
-   "evidencia": "Cotización a 65,91 USD, un 29,3 % por debajo de la SMA200 (93,19 USD) y una caída del 51,1 % desde los máximos de 52 semanas de 134,88 USD (yfinance, 2027-01-01)."
+   "ataque": "Rentabilidad del flujo de caja libre marginal",
+   "evidencia": "P/FCF de 145,66x con una rentabilidad del FCF (FCF yield) de apenas el 0,7 % (yfinance, 2026-12-31)."
   },
   {
-   "ataque": "Historial de inestabilidad y recortes drásticos en la retribución al accionista.",
-   "evidencia": "Recortes de dividendo destacados y documentados en 2012, 2014, 2015 y 2018 (yfinance, 2027-01-01)."
+   "ataque": "Múltiplo EV/EBITDA desalineado con su media histórica",
+   "evidencia": "EV/EBITDA actual de 37,07x frente a la media de 5 años de 26,76x, lo que representa una prima del +39 % (yfinance, 2026-12-31)."
   },
   {
-   "ataque": "Baja rentabilidad sobre el flujo de caja libre actual y múltiplos de flujo prohibitivos.",
-   "evidencia": "P/FCF de 145,66x y una rentabilidad por FCF (FCF yield) de apenas el 0,7 % (yfinance y cálculo propio, 2027-01-01)."
+   "ataque": "Tendencia técnica bajista sin suelo confirmado",
+   "evidencia": "Precio a -29,3 % de la SMA200 (93,19 USD) y un RSI semanal de 35,8 en pleno desplome bursátil (yfinance, 2026-12-31)."
   }
  ],
  "veredicto_tras_ataque": "herida",
  "sentencia": "ESPERAR",
  "precio_entrada": {
   "rango": "50,00 - 56,60 USD",
-  "metodo": "Descuento sobre soportes clave de 52 semanas y búsqueda de un múltiplo EV/EBITDA más cercano a su media histórica de 26,76x.",
-  "margen_seguridad": "Insuficiente al precio actual de 65,91 USD debido a un FCF yield del 0,7 % y un PER de casi 100x."
+  "metodo": "Descuento sobre valoración actual para exigir una FCF yield superior al 2 % y soporte técnico duro de mínimos de 52 semanas (56,60 USD)",
+  "margen_seguridad": "Insuficiente al precio actual (0,7 % FCF yield), requiere mayor compresión de múltiplos"
  },
  "tres_argumentos_en_contra": [
-  "1) El PER actual de 99,86x y el EV/EBITDA de 37,07x superan holgadamente sus respectivas medias de 5 años (81,48x y 26,76x), demostrando que las expectativas alcistas del ciclo ya están descontadas (yfinance y cálculo propio, 2027-01-01).",
-  "2) La rentabilidad por FCF es exigua (0,7 %) con un P/FCF de 145,66x, lo que no compensa el riesgo de una ciclicidad extrema en el mercado del uranio (yfinance y cálculo propio, 2027-01-01).",
-  "3) El valor se encuentra en clara tendencia bajista cotizando un 29,3 % por debajo de su SMA200 (65,91 USD vs 93,19 USD) y a punto de probar soportes críticos (yfinance, 2027-01-01)."
+  "1) El PER trailing de 99,86x y el EV/EBITDA de 37,07x (+39 % vs media de 5 años) descuentan unas expectativas de crecimiento hiperoptimistas que no se corresponden con una rentabilidad de FCF del 0,7% (yfinance, 2026-12-31).",
+  "2) La acción se encuentra en clara tendencia bajista cotizando un -29,3 % por debajo de su SMA200 (93,19 USD), acumulando una caída del 51,1 % desde sus máximos de 52 semanas sin señales claras de suelo técnico (yfinance, 2026-12-31).",
+  "3) Frente a competidoras especulativas con valoraciones muy deprimidas, Cameco carga con una capitalización de 28,71 B y múltiplos muy exigentes que limitan el potencial alcista a corto plazo si el precio del uranio se estanca (yfinance, 2026-12-31)."
  ],
- "hecho_que_invalida_la_tesis": "Si el precio de cierre perfora de forma consistente el soporte mínimo de 52 semanas situado en 56,60 USD (yfinance, 2027-01-01).",
- "que_cambiaria_el_veredicto": "Una corrección más profunda del precio hacia la zona de los 50 USD que comprima el EV/EBITDA por debajo de 25x, combinada con una estabilización de la tendencia técnica por encima de la SMA200. Confianza: media.",
+ "hecho_que_invalida_la_tesis": "Si el EV/EBITDA desciende por debajo de 25,0x manteniendo estables los flujos de caja y el precio del uranio perfora a la baja el soporte de 56,60 USD con aumento drástico de volumen.",
+ "que_cambiaria_el_veredicto": "Una corrección adicional del precio hacia la zona de los 50-55 USD que comprima el PER forward por debajo de 25x y eleve el FCF yield por encima del 2,5%. Confianza actual: media.",
  "confianza": "media"
 }

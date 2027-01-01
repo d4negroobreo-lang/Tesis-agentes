@@ -1,39 +1,39 @@
 {
  "red_team": [
   {
-   "ataque": "Quema de caja masiva e insostenible",
-   "evidencia": "Flujo de caja libre (FCF) de -2,35 B USD en 2026, con un capex de 4,45 B USD (yfinance, cierre 2026-12-31)."
+   "ataque": "Valor de empresa disparado y quema masiva de caja libre por capex descontrolado",
+   "evidencia": "Flujo de caja libre (FCF) de -2,35 B con un capex de 4,45 B en 2026 (yfinance, 2026-12-31)"
   },
   {
-   "ataque": "Explosión de la deuda y riesgo de solvencia",
-   "evidencia": "Deuda neta disparada a 1,94 B USD en 2026 frente a -399,7 M USD en 2025; ratio deuda neta/EBITDA de 16,24x (yfinance, cierre 2026-12-31)."
+   "ataque": "Dilución masiva del accionista para financiar la expansión",
+   "evidencia": "Acciones totales aumentaron a 316,1 millones en 2026 con una dilución interanual del 41,6% (yfinance, 2026-12-31)"
   },
   {
-   "ataque": "Dilución masiva del accionista",
-   "evidencia": "Acciones en circulación de 316,1 M en 2026, con una dilución interanual del 41,6% y del 124,1% en 2025 (yfinance, cierre 2026-12-31)."
+   "ataque": "Endeudamiento desbocado y cobertura de intereses negativa",
+   "evidencia": "Deuda neta / EBITDA de 16,24x y cobertura de intereses (EBIT/int) de -10,96x en 2026 (yfinance, 2026-12-31)"
   },
   {
-   "ataque": "Colapso operativo y destrucción de márgenes",
-   "evidencia": "Margen operativo (EBIT) de -53,6% y margen neto de -99,4% en 2026 (yfinance, cierre 2026-12-31)."
+   "ataque": "Colapso del margen neto y operativo pese al crecimiento de ingresos",
+   "evidencia": "Margen operativo de -53,6% y margen neto de -99,4% en 2026 (yfinance, 2026-12-31)"
   },
   {
-   "ataque": "Incumplimiento grave de límites de cartera",
-   "evidencia": "Peso actual en cartera del 2,94% (supera el límite del 2,0%) y bucket de especulativas en el 13,38% (supera el límite del 12,0%) (cartera.json, 2027-01-01)."
+   "ataque": "Incumplimiento de los límites de riesgo y exposición conjunta de cartera",
+   "evidencia": "Peso actual en cartera del 2,94% supera el límite máximo del 2,0% y la exposición al tema supera el 12% de especulativas (cartera.json, 2027-01-01)"
   }
  ],
  "veredicto_tras_ataque": "muerta",
  "sentencia": "DESCARTAR",
  "precio_entrada": {
   "rango": "no entrar",
-  "metodo": "La tesis queda completamente invalidada por destrucción de caja, endeudamiento extremo y violación flagrante de los límites de riesgo de la cartera.",
+  "metodo": "Tesis invalidada por quema de caja, apalancamiento extremo y violación de límites de cartera",
   "margen_seguridad": "N/D"
  },
  "tres_argumentos_en_contra": [
-  "1) El flujo de caja libre negativo de -2,35 B USD en 2026 hace que el modelo de negocio dependa totalmente de financiación externa en un entorno de tipos restrictivos (yfinance, cierre 2026-12-31).",
-  "2) La deuda neta se ha multiplicado explosivamente hasta 1,94 B USD con un ratio de cobertura de intereses negativo de -10,96x en 2026 (yfinance, cierre 2026-12-31).",
-  "3) La dilución interanual del 41,6% en 2026 y del 124,1% en 2025 destruye sistemáticamente el valor por acción para el inversor minorista (yfinance, cierre 2026-12-31)."
+  "1) Flujo de caja libre profundamente negativo (-2,35 B USD) impulsado por un capex de 4,45 B USD en 2026 (yfinance, 2026-12-31).",
+  "2) Apalancamiento crítico con una ratio de deuda neta sobre EBITDA de 16,24x y cobertura de intereses negativa de -10,96x en 2026 (yfinance, 2026-12-31).",
+  "3) Dilución desmedida del 41,6% en un solo año, elevando las acciones a 316,1 millones y destruyendo el valor por acción (yfinance, 2026-12-31)."
  ],
- "hecho_que_invalida_la_tesis": "Si el FCF anual empeora por debajo de -2,5 B USD o si la empresa realiza una ampliación de capital con un descuento superior al 30% sobre el precio de mercado.",
- "que_cambiaria_el_veredicto": "Un giro radical hacia la rentabilidad positiva sostenida, reducción drástica del capex no financiado, estabilización de la deuda neta por debajo de 3x EBITDA y cumplimiento estricto de los límites de peso en cartera (máximo 2,0%). Confianza: alta en el rechazo.",
+ "hecho_que_invalida_la_tesis": "Si el flujo de caja libre anual de IREN no se vuelve positivo o la deuda neta/EBITDA supera de forma sostenida las 20,0x en los próximos resultados trimestrales.",
+ "que_cambiaria_el_veredicto": "Demostración de rentabilidad neta sostenida, contención drástica del capex sin diluir al accionista y ajuste estricto a los límites de peso de cartera.",
  "confianza": "alta"
 }

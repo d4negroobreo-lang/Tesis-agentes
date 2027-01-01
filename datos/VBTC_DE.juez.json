@@ -1,39 +1,35 @@
 {
  "red_team": [
   {
-   "ataque": "Tendencia bajista consolidada y ruptura de soportes a corto plazo.",
-   "evidencia": "Precio de cierre a 24,03 EUR con una distancia a la media de 200 sesiones (SMA200) de -25,5 %, y una caída del 39,4 % en el último año (yfinance, 2026-12-30)."
+   "ataque": "Inexistencia de métricas de valoración tradicionales y estados financieros auditados accesibles en el paquete",
+   "evidencia": "Capitalización, EV/EBITDA y estados financieros: N/D (yfinance, 2026-12-30)"
   },
   {
-   "ataque": "Falta total de transparencia financiera y contable en las fuentes estándar.",
-   "evidencia": "Capitalización, EV, PER, EV/EBITDA, P/FCF, ratios de balance y estados financieros completos marcados como N/D (yfinance, 2026-12-30)."
+   "ataque": "Tendencia técnica netamente bajista con el precio un 25,5 % por debajo de la media de 200 sesiones",
+   "evidencia": "Media 200 sesiones 32,27, Distancia a SMA200 -25,5 %, Precio último cierre 24,03 (yfinance, 2026-12-30)"
   },
   {
-   "ataque": "Riesgo regulatorio y de contrapartida inherente a los ETNs de criptomonedas.",
-   "evidencia": "Riesgo inherente a ETNs de criptomonedas y custodia (Rankia, 2026-12-19)."
+   "ataque": "Exceso de acumulación de riesgo en el conjunto de posiciones especulativas de la cartera",
+   "evidencia": "Las posiciones especulativas en conjunto suman 13.38 %, superando el límite máximo recomendado de 12.0 % (cartera.json, 2027-01-01)"
   },
   {
-   "ataque": "Excesiva volatilidad anualizada que castiga fuertemente la cartera.",
-   "evidencia": "Volatilidad anualizada a 1 año del 44,8 % con un descenso mensual del -16,7 % (calculado, 2026-12-30)."
-  },
-  {
-   "ataque": "Inexistencia de comparables y métricas de valoración fundamentales (Damodaran).",
-   "evidencia": "Sin comparables asignados y P/S junto a margen neto listados como N/D (yfinance, 2026-12-30)."
+   "ataque": "Alta volatilidad anualizada del activo subyacente que incrementa el riesgo de deterioro patrimonial a corto plazo",
+   "evidencia": "Volatilidad anualizada 44,8 %, Rentabilidad 1 año -39,4 % (calculado, 2026-12-30)"
   }
  ],
  "veredicto_tras_ataque": "herida",
  "sentencia": "ESPERAR",
  "precio_entrada": {
-  "rango": "20,00 EUR - 20,89 EUR",
-  "metodo": "Soporte técnico clave de mínimos de 52 semanas y zona de sobreventa con RSI semanal en 33,2",
-  "margen_seguridad": "Cercano al soporte absoluto de 20,89 EUR (calculado, 2026-12-30)"
+  "rango": "20,00 - 21,50 EUR",
+  "metodo": "Alineación con el soporte de mínimos de 52 semanas (20,89 EUR) y un margen de seguridad adicional ante la tendencia bajista",
+  "margen_seguridad": "Descuento superior al 50 % respecto a máximos de 52 semanas"
  },
  "tres_argumentos_en_contra": [
-  "1) Tendencia de precios claramente bajista con cotización un 25,5 % por debajo de su SMA200 (yfinance, 2026-12-30).",
-  "2) Alta opacidad fundamental al no disponer de estados financieros, múltiplos de valoración ni ratios de balance en las fuentes habituales (yfinance, 2026-12-30).",
-  "3) Elevada volatilidad anualizada del 44,8 % que penaliza el perfil de riesgo general (calculado, 2026-12-30)."
+  "1) El bloque de posiciones especulativas en cartera supera el límite máximo recomendado al situarse en el 13,38 % frente al 12,0 % permitido (cartera.json, 2027-01-01).",
+  "2) La tendencia técnica es claramente bajista, cotizando un 25,5 % por debajo de su media de 200 sesiones (calculado, 2026-12-30).",
+  "3) Acumula una rentabilidad negativa del 39,4 % en el último año con una volatilidad anualizada elevada del 44,8 % (calculado, 2026-12-30)."
  ],
- "hecho_que_invalida_la_tesis": "Si el precio de cierre perfora de forma consistente y con volumen el soporte de 20,89 EUR establecido en los mínimos de 52 semanas (yfinance, 2026-12-30).",
- "que_cambiaria_el_veredicto": "La disponibilidad de los folletos oficiales con el TER exacto, comprobación de la custodia física y un cambio de tendencia alcista por encima de la SMA200.",
- "confianza": "baja"
+ "hecho_que_invalida_la_tesis": "Si el conjunto de posiciones especulativas de la cartera no se reduce por debajo del 12,0% o si el precio perfora de forma consistente el soporte de 20,89 EUR.",
+ "que_cambiaria_el_veredicto": "Una reversión de la tendencia técnica por encima de la SMA200 (32,27 EUR) y la reestructuración del peso en cartera para cumplir estrictamente el límite del 12 % en activos especulativos.",
+ "confianza": "media"
 }

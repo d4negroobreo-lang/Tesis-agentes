@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · Ethereum (ETH-USD)
-Generado: 2027-01-01 07:37 UTC · Precio de cierre: 2027-01-01 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2027-01-01 17:54 UTC · Precio de cierre: 2027-01-01 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -20,30 +20,30 @@ Generado: 2027-01-01 07:37 UTC · Precio de cierre: 2027-01-01 · Fuente mercado
 ## 1. Precio y técnico (regla 8)
 | Métrica | Valor | Fuente / nota |
 |---|---|---|
-| Precio último cierre | 1.596,10 | yfinance (2027-01-01) |
-| Media 200 sesiones (SMA200) | 2.031,53 | calculado sobre cierres diarios 5a |
-| Distancia a SMA200 | -21,4 % | calculado |
-| Media 50 sesiones (SMA50) | 1.586,83 | calculado |
-| Distancia a SMA50 | +0,6 % | calculado |
+| Precio último cierre | 1.619,15 | yfinance (2027-01-01) |
+| Media 200 sesiones (SMA200) | 2.031,64 | calculado sobre cierres diarios 5a |
+| Distancia a SMA200 | -20,3 % | calculado |
+| Media 50 sesiones (SMA50) | 1.587,29 | calculado |
+| Distancia a SMA50 | +2,0 % | calculado |
 | Tendencia (precio vs SMA200 y pendiente) | bajista | calculado |
 | Máximo 52 semanas | 2.805,50 | calculado |
-| Distancia al máximo 52s | -43,1 % | calculado |
+| Distancia al máximo 52s | -42,3 % | calculado |
 | Mínimo 52 semanas | 1.245,52 | calculado |
-| Distancia al mínimo 52s | +28,1 % | calculado |
-| Posición en el rango 52s (0=mín, 1=máx) | 0,22 | calculado |
-| RSI(14) diario | 53,9 | calculado (Wilder) |
-| RSI(14) semanal | 36,7 | calculado (Wilder) |
-| RSI(14) mensual | 42,1 | calculado |
+| Distancia al mínimo 52s | +30,0 % | calculado |
+| Posición en el rango 52s (0=mín, 1=máx) | 0,24 | calculado |
+| RSI(14) diario | 56,3 | calculado (Wilder) |
+| RSI(14) semanal | 37,6 | calculado (Wilder) |
+| RSI(14) mensual | 42,4 | calculado |
 | Soportes (mínimos 20/60/120/252 sesiones) | 1.303,34 / 1.245,52 / 1.245,52 / 1.245,52 | calculado |
-| Rentabilidad 1 mes / 6 meses / 1 año | +10,2 % / -34,7 % / -31,1 % | calculado |
+| Rentabilidad 1 mes / 6 meses / 1 año | +11,8 % / -33,7 % / -30,1 % | calculado |
 | Volatilidad anualizada (1a) | 46,5 % | calculado |
-| Volumen medio 60 sesiones | 11,95 B | yfinance |
+| Volumen medio 60 sesiones | 11,92 B | yfinance |
 
 ## 2. Valoración (regla 2)
 | Métrica | Actual | Fuente |
 |---|---|---|
-| Capitalización (market cap) | 195,34 B | yfinance |
-| Valor empresa (EV) | 195,34 B | yfinance / calculado |
+| Capitalización (market cap) | 198,29 B | yfinance |
+| Valor empresa (EV) | 198,29 B | yfinance / calculado |
 | PER trailing (últimos 12m) | N/D | yfinance |
 | PER forward (estimado analistas) | N/D | yfinance |
 | EV/EBITDA | N/D | yfinance / calculado |
@@ -82,11 +82,11 @@ Sin comparables asignados (ETF, cripto o empresa sin pares claros). N/D.
 
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
 - [2027-01-01] Bitcoin y Ethereum en enero de 2027: 4 fechas clave a seguir - BeInCrypto — BeInCrypto
+- [2027-01-01] Ethereum perdió el 46% en 2026. Las ballenas ahora están comprando los restos - BeInCrypto — BeInCrypto
 - [2026-12-31] Cripto Hoy: ¿Hacia dónde se dirigen el Bitcoin, Ethereum y Ripple? - FXStreet — FXStreet
 - [2026-12-31] Best and worst crypto stocks of 2026: Riot Platforms bucks trend as Coinbase, Strategy and more slide - The Block — The Block
 - [2026-12-30] ¿Hacia dónde se dirigen los precios de BTC, ETH y XRP a partir de ahora? - FXStreet — FXStreet
 - [2026-12-30] Ethereum researcher claims AI advance that could weaken crypto wallet security - TradingView — TradingView
-- [2026-12-30] Un ricercatore di Ethereum sostiene un progresso dell’IA che potrebbe indebolire la sicurezza dei wallet crypto - TradingView — TradingView
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)
 N/D (sin transacciones recientes de directivos en Yahoo Finance)

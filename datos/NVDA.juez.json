@@ -1,35 +1,35 @@
 {
  "red_team": [
   {
-   "ataque": "Ataque técnico y de tendencia: el valor cotiza a 134,85 USD, un -31,4 % por debajo de su SMA200 (196,70 USD) y arrastra una tendencia bajista con un descenso del -27,8 % en 1 año (yfinance, 2026-12-31).",
-   "evidencia": "Precio último cierre: 134,85, SMA200: 196,70, rentabilidad 1 año: -27,8 % (yfinance, 2026-12-31)."
+   "ataque": "Investigaciones gubernamentales y de gobernanza activas sobre el CEO y desvío de chips",
+   "evidencia": "El consejo investiga a Huang y EE. UU. indaga sobre el presunto desvío de chips a China (TradingView, 2027-01-01)"
   },
   {
-   "ataque": "Ataque de saturación temática en cartera: la exposición actual al tema 'Eléctricas + IA (USA)' alcanza el 14,50 % entre 4 posiciones, superando el límite conjunto del 12,0 % para especulativas o acumuladas del tema establecido en las reglas de cartera (cartera.json, 2027-01-01).",
-   "evidencia": "Exposición total al tema 'Eléctricas + IA (USA)': 14.50 %, superando el límite de 12.0 % (cartera.json, 2027-01-01)."
+   "ataque": "Colapso técnico severo y pérdida masiva de momentum frente a la media de 200 sesiones",
+   "evidencia": "Precio a 134,85 frente a SMA200 de 196,70 (-31,4%), tendencia bajista y caída anual del 27,8% (yfinance, 2026-12-31)"
   },
   {
-   "ataque": "Ataque regulatorio y geopolítico: persistencia de restricciones comerciales y problemas específicos en el mercado de China, sumados a nuevas amenazas de mercado no especificadas que lastran el sentimiento inversor (TradingView, 2026-12-30).",
-   "evidencia": "Los problemas de Nvidia en China no son la única preocupación: surge otra amenaza (TradingView, 2026-12-30)."
+   "ataque": "Ventas de acciones por parte de directivos clave en plenas turbulencias regulatorias",
+   "evidencia": "Venta de 30,5 mil acciones por 3,9 M USD por parte del General Counsel el 2026-12-14 (sec edgar, 2026-12-23)"
   },
   {
-   "ataque": "Ataque de sentimiento y flujos: analistas e inversores institucionales están reduciendo posiciones en Nvidia y buscando refugio en otras valoraciones, cerrando la acción su peor año desde 2022 con advertencias bajistas (Estrategias de Inversión y Yahoo, 2026-12-31).",
-   "evidencia": "Las acciones de Nvidia cierran su peor año desde 2022 con una advertencia de 95 dólares (Yahoo, 2026-12-31)."
+   "ataque": "Exposición excesiva concentrada en el mismo subsector de IA dentro de la cartera",
+   "evidencia": "Tema 'Eléctricas + IA (USA)' acumula un 14,50% con Oracle, Vistra, IREN y Nvidia (cartera.json, 2027-01-01)"
   }
  ],
  "veredicto_tras_ataque": "herida",
  "sentencia": "ESPERAR",
  "precio_entrada": {
-  "rango": "118,25 USD - 125,00 USD",
-  "metodo": "Soporte estricto de mínimos de 52 semanas y zona de sobreventa semanal",
-  "margen_seguridad": "Bajo las condiciones técnicas actuales y el incumplimiento del límite conjunto del tema en cartera, se exige mayor descuento."
+  "rango": "118,25 - 125,00 USD",
+  "metodo": "Soportes técnicos en mínimos de 52 semanas (118,25 USD) con margen de seguridad adicional por riesgo regulatorio (yfinance, 2026-12-31)",
+  "margen_seguridad": "Bajo las condiciones actuales de investigación interna y regulatoria, se exige un descuento mayor sobre el soporte para compensar el riesgo de cola."
  },
  "tres_argumentos_en_contra": [
-  "1) El peso conjunto en cartera para el tema 'Eléctricas + IA (USA)' es del 14,50 %, superando el límite máximo permitido del 12,0 % (cartera.json, 2027-01-01).",
-  "2) La tendencia técnica es claramente bajista, situándose un -31,4 % por debajo de la media de 200 sesiones (SMA200 en 196,70 USD) (yfinance, 2026-12-31).",
-  "3) Persisten riesgos geopolíticos graves y restricciones comerciales en China que amenazan los flujos futuros de ingresos (TradingView, 2026-12-30)."
+  "1) Investigaciones abiertas de EE. UU. por presunto desvío de chips a China y pesquisas internas al CEO Jensen Huang (TradingView, 2027-01-01).",
+  "2) Tendencia técnica profundamente bajista, cotizando un 31,4% por debajo de su SMA200 (196,70 USD) tras caer un 27,8% en el año (yfinance, 2026-12-31).",
+  "3) Solapamiento de riesgo elevado en cartera para la temática de IA, que alcanza el 14,50% sumando las posiciones relacionadas (cartera.json, 2027-01-01)."
  ],
- "hecho_que_invalida_la_tesis": "Si la exposición conjunta al tema 'Eléctricas + IA (USA)' se mantiene por encima del 12,0 % y el precio perfora de forma sostenible el soporte crítico de 118,25 USD (mínimo de 52 semanas) con aumento de volumen vendedor.",
- "que_cambiaria_el_veredicto": "Una corrección técnica completa que sitúe el precio en el rango de soporte (<125 USD), junto con una reestructuración de la cartera que reduzca la exposición temática por debajo del límite del 12,0 %.",
+ "hecho_que_invalida_la_tesis": "Si las investigaciones de EE. UU. o del consejo concluyen en sanciones formales o inhabilitación del CEO que recorten el beneficio operativo proyectado por debajo de 100 B USD.",
+ "que_cambiaria_el_veredicto": "El cierre formal y sin sanciones de las investigaciones a Huang y el desvío de chips, unido a la recuperación técnica por encima de la SMA200 (196,70 USD).",
  "confianza": "media"
 }

@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · Cameco (CCJ)
-Generado: 2027-01-01 07:38 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2027-01-01 17:55 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -132,11 +132,11 @@ Fuente: Yahoo Finance vía yfinance (P/S trailing 12m y margen neto TTM), misma 
 
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
 - [2026-12-31] Cameco Is Down 51% From Its January High. What Will It Take to Get Back to $135? - TIKR.com — TIKR.com
-- [2026-12-31] Cameco Corporation (CCO.TO) Stock Price, News, Quote & History - Yahoo! Finance Canada — Yahoo! Finance Canada
+- [2026-12-31] Cameco(CCJ) Stock Price Today | Quotes & News - Moomoo — Moomoo
 - [2026-12-31] Cameco Corporation (CCJ) latest stock news and headlines - Yahoo Finance UK — Yahoo Finance UK
 - [2026-12-30] Freedom Broker inicia cobertura de Cameco con recomendación de compra y objetivo de 81 dólares - Investing.com España — Investing.com España
+- [2026-12-30] Cameco (CCJ) Stock Forecast and Price Target 2027 $CCJ - MarketBeat — MarketBeat
 - [2026-12-30] Cameco (NYSE:CCJ) Stock Picked Up by Analysts at Freedom Broker - MarketBeat — MarketBeat
-- [2026-12-29] Cameco (CCJ) Registers a Bigger Fall Than the Market: Important Facts to Note - Yahoo Finance — Yahoo Finance
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)
 N/D (sin transacciones recientes de directivos en Yahoo Finance)

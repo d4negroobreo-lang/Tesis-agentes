@@ -1,39 +1,39 @@
 {
  "red_team": [
   {
-   "ataque": "Valoración extrema y desconectada del sector según múltiplos y modelo Damodaran.",
-   "evidencia": "EV/EBITDA de 90,61x frente a la media de 5 años de 50,32x y muy superior a competidoras como Freeport (9,98x) o Teck (3,79x); P/S implícito de 57,95x frente a la mediana del sector de 19,56x (yfinance, cierre 2026-12-31)."
+   "ataque": "Valoración desorbitada en EV/EBITDA frente al sector",
+   "evidencia": "EV/EBITDA actual de 90,61x frente a la media de 5 años de 50,32x y muy por encima de competidoras como Teck Resources (3,79x) o Freeport-McMoRan (9,98x) (yfinance, 2026-12-31)."
   },
   {
-   "ataque": "Destrucción recurrente de caja operativa y libre a pesar de la subida de ingresos.",
-   "evidencia": "Flujo de caja libre (FCF) de -469,3 M y FCF yield de -3,9% en 2025, con un capex elevado de 341,8 M y flujo operativo negativo de -127,5 M (yfinance, cierre 2026-12-31)."
+   "ataque": "Flujo de caja libre persistentemente negativo y quema de caja",
+   "evidencia": "FCF de -469,3 M USD en 2025 y -644,1 M USD en 2024, con un FCF yield del -3,9 % (yfinance, 2026-12-31)."
   },
   {
-   "ataque": "Inestabilidad jurídica y riesgo regulatorio crítico en la principal jurisdicción operativa.",
-   "evidencia": "El regulador de la RDC ha solicitado anular una licitación en Kamoa Copper, amenazando la estabilidad de los activos clave de la compañía (Google News, 2026-12-25)."
+   "ataque": "Aumento significativo del apalancamiento financiero",
+   "evidencia": "Deuda neta / EBITDA de 1,69x en 2025, superior al 0,69x de 2024 y al 0,45x de 2022 (yfinance, 2026-12-31)."
   },
   {
-   "ataque": "Margen operativo profundamente negativo frente a la competencia.",
-   "evidencia": "Margen operativo de -21,2% en 2025, mientras competidores directos registran fuertes beneficios operativos como Southern Copper (58,6%) o Freeport (28,6%) (yfinance, cierre 2026-12-31)."
+   "ataque": "Dilución constante del accionista",
+   "evidencia": "Acciones totales aumentaron a 1.379,8 millones en 2025 con una dilución interanual del 4,2 % (yfinance, 2026-12-31)."
   },
   {
-   "ataque": "Exposición sectorial ya sobredimensionada en cartera y tendencia técnica bajista grave.",
-   "evidencia": "La exposición total al tema 'Cobre' alcanza el 15,11%, superando el límite de 12% para valores especulativos, y la acción cotiza un -39,6% por debajo de su SMA200 (cartera.json y yfinance, cierre 2026-12-31)."
+   "ataque": "Sobrevaloración fundamental según múltiplos implícitos Damodaran",
+   "evidencia": "Múltiplo implícito P/S ÷ margen de 57,95x, un +196 % frente a la mediana de 5 comparables del sector de 19,56x (yfinance, 2026-12-31)."
   }
  ],
  "veredicto_tras_ataque": "muerta",
  "sentencia": "DESCARTAR",
  "precio_entrada": {
   "rango": "no entrar",
-  "metodo": "Tesis descartada por riesgo regulatorio extremo en RDC, múltiplos prohibitivos (EV/EBITDA 90x) y saturación del límite de exposición al cobre en cartera (15,11% vs 12% máximo especulativo).",
+  "metodo": "La tesis queda invalidada por múltiplos extremos y destrucción continua de FCF; no hay margen de seguridad a pesar de la caída desde máximos.",
   "margen_seguridad": "N/D"
  },
  "tres_argumentos_en_contra": [
-  "1) El EV/EBITDA de 90,61x triplica o cuatriplica el de sus competidoras directas (Freeport 9,98x, Teck 3,79x) y el análisis Damodaran califica la acción como CARA con un múltiplo implícito de 57,95x frente a una mediana sectorial de 19,56x (yfinance, cierre 2026-12-31).",
-  "2) La compañía quema caja masivamente con un FCF de -469,3 M y un flujo de caja operativo negativo de -127,5 M en 2025, lo que invalida la narrativa de solidez financiera inmediata (yfinance, cierre 2026-12-31).",
-  "3) Existe un riesgo geopolítico y regulatorio inminente en la República Democrática del Congo, donde el regulador ha exigido anular licitaciones en Kamoa Copper (Google News, 2026-12-25)."
+  "1) EV/EBITDA de 90,61x, muy superior a la media de 5 años (50,32x) y al de competidores directos como Freeport-McMoRan (9,98x) o Teck Resources (3,79x) (yfinance, 2026-12-31).",
+  "2) Flujo de caja libre fuertemente negativo (-469,3 M USD en 2025 y -644,1 M USD en 2024) (yfinance, 2026-12-31).",
+  "3) El múltiplo implícito de Damodaran (P/S ÷ margen neto) se sitúa en 57,95x, un +196 % por encima de la mediana del sector (19,56x) (yfinance, 2026-12-31)."
  ],
- "hecho_que_invalida_la_tesis": "Si el regulador de la RDC ejecuta la anulación formal de licitaciones o expropiación en Kamoa Copper, o si la deuda neta/EBITDA supera 3,0x en el siguiente ejercicio.",
- "que_cambiaria_el_veredicto": "Una resolución favorable y definitiva del conflicto regulatorio en la RDC, una valoración normalizada por debajo de 15x EV/EBITDA, generación neta de FCF positivo sostenido y espacio libre en la regla de exposición al cobre de la cartera.",
+ "hecho_que_invalida_la_tesis": "Si el FCF anual no se torna positivo por encima de 0 USD en el ejercicio posterior o la deuda neta/EBITDA supera 2,50x (yfinance, 2026-12-31).",
+ "que_cambiaria_el_veredicto": "Una corrección masiva adicional del precio que reduzca el EV/EBITDA por debajo de 15x y la demostración de generación recurrente de FCF positivo.",
  "confianza": "alta"
 }

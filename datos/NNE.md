@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · Nano Nuclear (NNE)
-Generado: 2027-01-01 07:36 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2027-01-01 17:54 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -103,7 +103,7 @@ No aplica o no se detecta: la empresa tiene beneficio positivo o ingresos signif
 | NuScale Power Corporation (SMR) | 1,17 B | N/D | -4,00x | 0,79x | 0,58x | N/D | 0,0 % | 0,0 % |
 | Oklo Inc. (OKLO) | 3,76 B | N/D | -16,54x | -4,80x | 1,03x | N/D | 0,0 % | 0,0 % |
 | Centrus Energy Corp. (LEU) | 1,56 B | 21,78x | 17,14x | -180,56x | 1,40x | -2,8 % | 16,8 % | 0,0 % |
-| BWX Technologies, Inc. (BWXT) | 12,61 B | 33,98x | 26,38x | 28,29x | 8,89x | 10,4 % | 10,4 % | 78,0 % |
+| BWX Technologies, Inc. (BWXT) | 12,61 B | 33,81x | 26,38x | 28,29x | 8,89x | 10,4 % | 10,4 % | 78,0 % |
 | Cameco Corporation (CCJ) | 28,71 B | 99,86x | 39,32x | 37,07x | 5,57x | 12,9 % | 11,4 % | 25,0 % |
 | **Nano Nuclear (NNE)** | 417,8 M | N/D | -6,24x | 2,39x | 0,69x | N/D | N/D | 0 % |
 Fuente: Yahoo Finance vía yfinance, misma fecha de descarga. N/D = sin dato.
@@ -121,12 +121,12 @@ Fuente: Yahoo Finance vía yfinance (P/S trailing 12m y margen neto TTM), misma 
 **Lectura (3 líneas):** N/D — sin beneficio neto positivo en 12 meses: el P/S no se puede leer con el margen (P/S 347,81x, margen neto 12m 0,0 %).
 
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
-- [2026-12-31] 1 KOc a TWD: Tasa de cambio en tiempo real - WEEX — WEEX
+- [2027-01-01] NANO Nuclear Energy Inc. (NNE) Stock Price, News, Quote & History - Yahoo! Finance Canada — Yahoo! Finance Canada
+- [2026-12-31] El Pentágono compromete un préstamo condicional de 250 millones a Forge Nano - energynews.pro — energynews.pro
 - [2026-12-30] Why Is Nano Nuclear Energy Inc. (NNE) Down 26.1% Since Last Earnings Report? - Eastern Progress — Eastern Progress
 - [2026-12-30] Oklo Is Down 5% Today and 73% This Year as NuScale and Other Nuclear Stocks Slide. Can OKLO Stock Hit $25 by 2027? - 24/7 Wall St. — 24/7 Wall St.
 - [2026-12-29] OKLO vs. NNE: Which Nuclear Stock Offers Better Prospects? - TradingView — TradingView
 - [2026-12-28] Director de Nano Nuclear Energy vende 11.829 dólares en acciones - Investing.com España — Investing.com España
-- [2026-12-28] El DOE selecciona a Hallador Energy para recibir 27,2 millones de dólares para modernizar Merom - Energynews.pro — Energynews.pro
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)
 - 2026-12-24 · Sale at price 7.97 per share. · 1,5 k acc · 11,8 k $ · Director

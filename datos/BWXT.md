@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · BWX Technologies (BWXT)
-Generado: 2027-01-01 07:34 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2027-01-01 17:51 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -44,7 +44,7 @@ Generado: 2027-01-01 07:34 UTC · Precio de cierre: 2026-12-31 · Fuente mercado
 |---|---|---|
 | Capitalización (market cap) | 12,61 B | yfinance |
 | Valor empresa (EV) | 14,06 B | yfinance / calculado |
-| PER trailing (últimos 12m) | 33,98x | yfinance |
+| PER trailing (últimos 12m) | 33,81x | yfinance |
 | PER forward (estimado analistas) | 26,38x | yfinance |
 | EV/EBITDA | 28,29x | yfinance / calculado |
 | EV/EBIT | 31,79x | calculado |
@@ -59,7 +59,7 @@ Generado: 2027-01-01 07:34 UTC · Precio de cierre: 2026-12-31 · Fuente mercado
 **Media de 5 años (aproximada con precio medio de cada ejercicio y estados anuales; N/D en años con pérdidas):**
 | Métrica | Media 5a aprox. | Actual | Actual vs media |
 |---|---|---|---|
-| PER | 29,62x | 33,98x | +15 % |
+| PER | 29,62x | 33,81x | +14 % |
 | EV/EBITDA | 19,73x | 28,29x | +43 % |
 Detalle PER por año: 2022: 19,78x, 2023: 25,01x, 2024: 33,13x, 2025: 40,54x
 Detalle EV/EBITDA por año: 2022: 13,88x, 2023: 16,28x, 2024: 21,58x, 2025: 27,17x
@@ -115,7 +115,7 @@ No aplica o no se detecta: la empresa tiene beneficio positivo o ingresos signif
 | Huntington Ingalls Industrie (HII) | 12,60 B | 17,21x | 15,55x | 12,20x | 2,29x | 6,8 % | 5,4 % | 1,8 % |
 | Transdigm Group Incorporated (TDG) | 68,97 B | 35,58x | 22,44x | 18,97x | -6,90x | 46,5 % | 20,0 % | 0,0 % |
 | L3Harris Technologies, Inc. (LHX) | 50,93 B | 25,47x | 20,08x | 14,36x | 2,52x | 13,3 % | 8,8 % | 1,8 % |
-| **BWX Technologies (BWXT)** | 12,61 B | 33,98x | 26,38x | 28,29x | 8,89x | 10,1 % | 10,3 % | 1,0 % |
+| **BWX Technologies (BWXT)** | 12,61 B | 33,81x | 26,38x | 28,29x | 8,89x | 10,1 % | 10,3 % | 1,0 % |
 Fuente: Yahoo Finance vía yfinance, misma fecha de descarga. N/D = sin dato.
 
 ## 6b. P/S vs margen neto — método Damodaran (lectura de 3 líneas)
@@ -138,8 +138,8 @@ Fuente: Yahoo Finance vía yfinance (P/S trailing 12m y margen neto TTM), misma 
 - [2026-12-31] Is BWX Technologies (BWXT) Stock Reasonable Or Getting Stretched? - Yahoo Finance — Yahoo Finance
 - [2026-12-31] BWX Technologies (BWXT) Expands Buybacks, Is The Stock Fully Priced? - Yahoo Finance — Yahoo Finance
 - [2026-12-30] Can XE's Project Drive Growth in the Advanced Nuclear Energy Market? - TradingView — TradingView
-- [2026-12-29] Bwx Technologies Stock Price Forecast. Should You Buy BWXT? - StockInvest.us — StockInvest.us
 - [2026-12-28] Resumen semanal: BWXT autoriza recompras de acciones por hasta $375 millones y casi cuadruplica su capacidad de producción de TRISO - TradingView — TradingView
+- [2026-12-28] BWX Technologies, Inc. (BWXT) stock price, news, quote and history - Yahoo Finance - Yahoo Finance Singapore — Yahoo Finance Singapore
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)
 - 2026-12-01 ·  · 1,1 k acc · N/D $ · General Counsel

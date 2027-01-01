@@ -1,35 +1,35 @@
 {
  "red_team": [
   {
-   "ataque": "Solapamiento y concentración excesiva en la temática de tierras raras dentro de la cartera global.",
-   "evidencia": "El inversor ya acumula un 2.94 % en el tema a través de 4 posiciones (REMX 2.0 %, MP Materials 0.44 %, VVMX 0.38 %, USA Rare Earth 0.12 %) (cartera.json, 2027-01-01)."
+   "ataque": "Solapamiento y duplicidad de riesgo en cartera sin diversificación real adicional.",
+   "evidencia": "La cartera ya cuenta con un 2.0% en REMX, 0.44% en MP Materials y 0.12% en USA Rare Earth (cartera.json, 2027-01-01)."
   },
   {
-   "ataque": "Violación flagrante del límite de riesgo conjunto para activos especulativos.",
-   "evidencia": "La cartera especulativa conjunta alcanza el 13,38 %, superando el límite máximo fijado del 12,0 % (reglas, 2027-01-01)."
+   "ataque": "Tendencia técnica claramente bajista que invalida la tesis de suelo de mercado.",
+   "evidencia": "Precio de cierre a 9,05 frente a una Media de 200 sesiones (SMA200) de 12,77, lo que representa una distancia del -29,2% (calculado, 2026-12-30)."
   },
   {
-   "ataque": "Tendencia técnica claramente bajista que invalida compras precipitadas por descuento.",
-   "evidencia": "Precio actual a 9,05 EUR, situado un -29,2 % por debajo de su media de 200 sesiones (SMA200: 12,77 EUR) con tendencia bajista (calculado, 2026-12-30)."
+   "ataque": "Volatilidad extrema anualizada que destruye valor en horizontes de corto y medio plazo.",
+   "evidencia": "Volatilidad anualizada del 44,1% y rentabilidad a 6 meses de -39,5% (calculado, 2026-12-30)."
   },
   {
-   "ataque": "Ausencia total de datos fundamentales y métricas de valoración por tratarse de un ETF.",
-   "evidencia": "PER, EV/EBITDA, P/FCF, ROIC y márgenes se encuentran en N/D (yfinance, 2027-01-01)."
+   "ataque": "Opacidad fundamental: ausencia total de estados financieros consolidados, métricas de valoración y desglose de costes en las fuentes estándar.",
+   "evidencia": "PER, EV/EBITDA, ROIC y márgenes aparecen como N/D en las métricas de yfinance (yfinance, 2026-12-30)."
   }
  ],
- "veredicto_tras_ataque": "muerta",
- "sentencia": "DESCARTAR",
+ "veredicto_tras_ataque": "herida",
+ "sentencia": "ESPERAR",
  "precio_entrada": {
-  "rango": "no entrar",
-  "metodo": "Tesis descartada por superar límites de riesgo especulativo en cartera y solapamiento excesivo en tierras raras.",
-  "margen_seguridad": "N/D"
+  "rango": "7,44 - 7,99 EUR",
+  "metodo": "Soportes clave calculados en base a mínimos de 52 semanas y mínimos de las últimas sesiones.",
+  "margen_seguridad": "Compra en los mínimos exactos del rango de 52 semanas para maximizar el descuento sobre la cotización actual de 9,05 EUR."
  },
  "tres_argumentos_en_contra": [
-  "1) La cartera especulativa conjunta ya alcanza el 13,38 %, superando el límite máximo permitido del 12,0 % (reglas, 2027-01-01).",
-  "2) Existe un solapamiento ineficiente con otras posiciones en la misma temática de tierras raras que suman un 2,94 % (cartera.json, 2027-01-01).",
-  "3) El activo cotiza en tendencia bajista estructural, un -29,2 % por debajo de su SMA200 (calculado, 2026-12-30)."
+  "1) Duplicidad de riesgos temáticos: la cartera ya acumula un 2.94% en el sector de tierras raras mediante otras posiciones directas y solapadas como REMX y MP Materials (cartera.json, 2027-01-01).",
+  "2) Deterioro técnico severo: el ETF cotiza un -29,2% por debajo de su SMA200 (12,77 EUR) en plena tendencia bajista (calculado, 2026-12-30).",
+  "3) Alta volatilidad y castigo reciente: la volatilidad anualizada del 44,1% y la caída del -39,5% a 6 meses reflejan un activo de riesgo elevado sin soporte fundamental transparente en yfinance (yfinance, 2026-12-30; calculado, 2026-12-30)."
  ],
- "hecho_que_invalida_la_tesis": "Que la suma total de activos especulativos en cartera se mantenga por encima del 12,0% permitido por las reglas de gestión de riesgo (cartera.json, 2027-01-01).",
- "que_cambiaria_el_veredicto": "Una reducción drástica de la exposición previa en el tema de tierras raras y que el peso conjunto de activos especulativos baje holgadamente por debajo del límite del 12 %.",
- "confianza": "alta"
+ "hecho_que_invalida_la_tesis": "Si el ETF rompe a la baja el soporte crítico de 7,44 EUR establecido en los mínimos de 52 semanas (calculado, 2026-12-30).",
+ "que_cambiaria_el_veredicto": "Acceso transparente al folleto con desglose de costes (TER), métricas agregadas de valoración de las compañías subyacentes y una reversión de la cotización por encima de la SMA200.",
+ "confianza": "baja"
 }

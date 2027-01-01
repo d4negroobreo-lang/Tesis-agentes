@@ -1,89 +1,89 @@
 # Oro físico (ETC iShares) (IGLN.L) — Informe de tesis
-*Generado: 2027-01-01 07:33 UTC · Motor IA: Google Gemini (gemini-3.5-flash-lite) gratis · Datos: Yahoo Finance (cierre 2026-12-30), Google News RSS, SEC EDGAR*
+*Generado: 2027-01-01 17:49 UTC · Motor IA: Google Gemini (gemini-3.5-flash-lite) gratis · Datos: Yahoo Finance (cierre 2026-12-31), Google News RSS, SEC EDGAR*
 
 ## ⚖️ Veredicto
 ### ESPERAR
-- **Precio de entrada razonado:** **66,00 - 68,00 USD** — método: Cercanía extrema al soporte clave de mínimos de 52 semanas (66,47 USD) y zona de sobreventa con RSI semanal en 32,9. · margen de seguridad: Bajo en el corto plazo debido a la tendencia bajista (-16,8% vs SMA200), pero respaldado por el valor intrínseco del oro físico asignado.
-- **Confianza:** media · **Veredicto tras el ataque del Red Team:** sobrevive
+- **Precio de entrada razonado:** **66,00 - 68,00 USD** — método: Cercanía extrema al soporte técnico clave del mínimo de 52 semanas (66,47 USD) · margen de seguridad: Bajo, limitado al soporte técnico dado que no hay valoración fundamental por flujos
+- **Confianza:** baja · **Veredicto tras el ataque del Red Team:** herida
 
 ### 🔨 Red Team — intentos de tumbar la tesis
-- **Concentración de riesgo sectorial excesiva en cartera: la exposición al tema 'Oro y plata' ya alcanza un 13.07% con solo tres posiciones (Newmont, IGLN.L, Hecla Mining), sumándose a un 5.14% de peso actual en este ETC individual que roza el límite máximo del 6.0%.** — cartera.json, 2027-01-01
-- **Tendencia técnica bajista profunda y soporte crítico: el activo cotiza a 68,39 USD, un -16.8% por debajo de su media de 200 sesiones (82,24 USD) y muy cerca de su mínimo de 52 semanas (66,47 USD), situado en el percentil 0.05 de su rango anual.** — calculado, cierre 2026-12-30
-- **Inexistencia total de flujos de caja y rentabilidad por dividendo: al tratarse de un ETC de oro físico, no genera ningún tipo de rendimiento operativo, dividendo ni interés, dependiendo exclusivamente de la apreciación del subyacente en un entorno de alta volatilidad anualizada (29.0%).** — yfinance, cierre 2026-12-30
+- **El tema 'Oro y plata' ya acumula un 13,07 % en cartera (Newmont 6.17 %, IGLN.L 5.14 %, Hecla Mining 1.76 %), superando la diversificación prudente y solapando riesgo de metales preciosos (cartera.json, 2027-01-01).** — cartera.json, 2027-01-01
+- **Tendencia netamente bajista con el precio a -16,0 % de la SMA200 (82,11 USD) y una caída interanual del -17,6 %, lo que indica que comprar aquí es atrapar un cuchillo cayendo (yfinance, 2026-12-31).** — yfinance, 2026-12-31
+- **Ausencia total de datos sobre gastos corrientes (TER), custodia física y auditorías en el paquete principal, exigiendo una fe ciega inaceptable para un inversor escéptico (yfinance, 2027-01-01).** — yfinance, 2027-01-01
 
 ### 🚫 3 argumentos en contra
-1. 1) Concentración elevada en la temática de metales preciosos (13.07% de la cartera total entre tres activos, cartera.json, 2027-01-01).
-2. 2) Tendencia técnica claramente bajista, cotizando un 16.8% por debajo de su SMA200 (82,24 USD, calculado, cierre 2026-12-30).
-3. 3) Cero generación de rentas o dividendos, dependiendo exclusivamente de la fluctuación del precio del oro en USD y su volatilidad anualizada del 29.0% (yfinance, cierre 2026-12-30).
+1. 1) La exposición conjunta al tema de oro y plata en cartera ya alcanza el 13,07 %, generando una concentración excesiva en metales (cartera.json, 2027-01-01).
+2. 2) La tendencia técnica es claramente bajista, situándose un 16,0 % por debajo de la media de 200 sesiones (82,11 USD) (yfinance, 2026-12-31).
+3. 3) Faltan datos críticos en el paquete sobre los costes de gestión (TER) y los detalles específicos de la custodia física de las barras (yfinance, 2027-01-01).
 
 ### 💥 Hecho que invalida la tesis
-Si el precio perfora de forma consistente el soporte mínimo de 52 semanas situado en 66,47 USD con un volumen diario superior a la media de 60 sesiones (439,8k), invalidando el suelo técnico actual.
+Si el precio perfora de forma consistente el soporte clave de 66,47 USD con volumen elevado, invalidando el suelo técnico de 52 semanas (yfinance, 2026-12-31).
 
 ### 🔄 Qué cambiaría el veredicto
-Un cambio en la tendencia técnica superando la SMA200 (82,24 USD) y una reducción del peso conjunto en el tema de metales preciosos por debajo del 10% de la cartera.
+Verificar una bajada en la concentración global de la temática de metales en cartera por debajo del 10 % y confirmar un TER inferior al 0,20% anual en el folleto del emisor.
 
 ## 1. Negocio
-- Ingresos por segmento, materia prima y país: N/D (yfinance, cierre 2026-12-30).
-- Márgenes bruto, operativo y neto a 3-5 años: N/D (yfinance, cierre 2026-12-30).
-- ROIC: N/D (yfinance, cierre 2026-12-30).
-- Comparación con media de 5 años y 3 competidoras: N/D, al tratarse de un ETC de oro físico carente de estados financieros corporativos tradicionales (yfinance, cierre 2026-12-30).
+- Ingresos por segmento, materia prima y país: N/D (yfinance, 2027-01-01), habría que buscar en el folleto del ETC iShares.
+- Márgenes bruto, operativo y neto a 3-5 años: N/D (yfinance, 2027-01-01), por ser un ETC no aplica cuenta de resultados tradicional.
+- ROIC: N/D (yfinance, 2027-01-01).
+- Comparación con media de 5 años y 3 competidoras: N/D (yfinance, 2027-01-01), no hay comparables asignados para este ETF.
 
 ## 2. Valoración
-- EV/EBITDA, PER actual y esperado, P/FCF y P/B: N/D por ser un ETC sin resultados corporativos (yfinance, cierre 2026-12-30).
-- Distancia a máximos de 52 semanas: -36,5 % (calculado, cierre 2026-12-30).
-- Distancia a mínimos de 52 semanas: +2,9 % (calculado, cierre 2026-12-30).
-- Comparativa con media de 5 años y 3 competidoras: N/D por ausencia de datos comparables en el paquete (yfinance, cierre 2026-12-30).
+- EV/EBITDA, PER, P/FCF y P/B: N/D (yfinance, 2027-01-01), métricas no aplicables a un ETC de oro físico.
+- Distancia a máximos y mínimos de 52 semanas: el precio de cierre es 68,94 USD y el máximo de 52 semanas es 107,70 USD, situado a -36,0 % (yfinance, 2026-12-31).
+- Distancia al mínimo de 52 semanas: el mínimo es 66,47 USD, situado a +3,7 % (yfinance, 2026-12-31).
+- Comparación con media de 5 años y 3 competidoras: N/D (yfinance, 2027-01-01).
 
 ## 3. Balance y caja
-- Deuda neta/EBITDA, cobertura de intereses y vencimientos: N/D, al ser un fondo cotizado respaldado por lingotes (yfinance, cierre 2026-12-30).
-- FCF a 5 años y capex: N/D (yfinance, cierre 2026-12-30).
-- Dilución y nº de acciones: N/D en el paquete de datos (yfinance, cierre 2026-12-30).
-- Liquidez: respaldada físicamente por oro allocated (yfinance, cierre 2026-12-30).
+- Deuda neta/EBITDA y cobertura de intereses: N/D (yfinance, 2027-01-01), al tratarse de un ETC respaldado por oro físico sin apalancamiento corporativo.
+- Vencimientos de deuda y liquidez: N/D (yfinance, 2027-01-01), se requiere revisar el folleto del emisor iShares.
+- FCF a 5 años, capex y dilución (número de acciones): N/D (yfinance, 2027-01-01).
 
 ## 4. Dividendo
-- Rentabilidad por dividendo: No paga dividendo (yfinance, cierre 2026-12-30).
-- Payout sobre FCF: No aplica (yfinance, cierre 2026-12-30).
-- Historial de recortes: Sin historial de dividendos (yfinance, cierre 2026-12-30).
-- Retención en origen para residente en España: No aplica al no repartir rentas (yfinance, cierre 2026-12-30).
+- Rentabilidad por dividendo: No paga dividendo (yfinance, 2027-01-01).
+- Payout sobre FCF: No aplica al no generar flujo de caja operativo corporativo (yfinance, 2027-01-01).
+- Historial de recortes: Sin historial de dividendos en Yahoo Finance (yfinance, 2027-01-01).
+- Retención en origen para residente en España: No aplica al no haber distribución de dividendos (yfinance, 2027-01-01).
 
 ## 5. Mineras y petróleo
-No aplica. Se trata de un ETC de oro físico (iShares Physical Gold ETC) y no de una compañía minera ni petrolera (yfinance, cierre 2026-12-30).
+- No aplica: La empresa es un ETC de oro físico y no una minera ni petrolera (yfinance, 2027-01-01).
 
 ## 6. Pre-beneficios (Oklo, NNE y similares)
-No aplica. Es un instrumento de inversión respaldado por activos físicos y no una empresa pre-beneficios o en fase de desarrollo (yfinance, cierre 2026-12-30).
+- No aplica: Es un producto de inversión cotizado respaldado por activo físico y no una empresa pre-beneficios (yfinance, 2027-01-01).
 
 ## 7. Riesgos
-- País sede y Estado accionista: N/D (yfinance, cierre 2026-12-30).
-- Regulación y divisa: cotiza en USD, exposición cambiaria latente (yfinance, cierre 2026-12-30).
-- Litigios y concentración de clientes: N/D en el paquete (yfinance, cierre 2026-12-30).
-- Ventas de directivos: N/D, sin transacciones registradas (yfinance, cierre 2026-12-30).
+- País y Estado accionista: N/D (yfinance, 2027-01-01).
+- Regulación y divisa: Activo cotizado en USD (yfinance, 2027-01-01) expuesto a la fluctuación del tipo de cambio USD/EUR y a la regulación de ETCs en UK.
+- Concentración de clientes, litigios y ventas de directivos: N/D (yfinance, 2027-01-01).
 
 ## 8. Técnico (solo momento de entrada)
-- Media de 200 sesiones (SMA200): 82,24 USD (calculado, cierre 2026-12-30).
-- Distancia a SMA200: -16,8 %, tendencia bajista (calculado, cierre 2026-12-30).
-- RSI semanal: 32,9 (calculado, cierre 2026-12-30).
-- Soportes clave: 68,29 / 66,47 USD (calculado, cierre 2026-12-30).
+- Media de 200 sesiones (SMA200): 82,11 USD, con el precio actual a -16,0 % (yfinance, 2026-12-31).
+- RSI semanal: 33,5, indicando un nivel próximo a sobreventa (yfinance, 2026-12-31).
+- Soportes: Soportes clave identificados en 68,29 y 66,47 USD (yfinance, 2026-12-31).
 
 ## 9. Mi cartera
-- Peso actual en cartera: 5.14 %, cumpliendo el límite máximo del 6.0 % (cartera.json, 2027-01-01).
-- Solapamiento: el tema 'Oro y plata' acumula un 13.07 % entre Newmont (6.17 %), IGLN.L (5.14 %) y Hecla Mining (1.76 %) (cartera.json, 2027-01-01).
-- Especulativas: el conjunto asciende al 13.38 %, superando el límite máximo del 12.0 % estipulado en las reglas (cartera.json, 2027-01-01).
+- Peso actual en cartera: 5,14 %, cumpliendo el límite máximo del 6,0 % por valor (cartera.json, 2027-01-01).
+- Solapamiento temático: El tema 'Oro y plata' acumula un 13,07 % entre 3 posiciones (Newmont 6.17 %, IGLN.L 5.14 %, Hecla Mining 1.76 %) (cartera.json, 2027-01-01).
+- Regla de especulativas: El bloque especulativo alcanza el 13,38 %, superando el límite conjunto del 12,0 % (cartera.json, 2027-01-01).
 
 ## 10. Noticias
-- Noticias recientes recogen menciones en flujos de negociación y análisis de fondos populares para 2027 (Interactive Investor / Yahoo Finance UK, 2026-12-28).
-- Ninguna noticia cambia la tesis estructural del activo, limitándose a reportar interés minorista y previsiones macroeconómicas (Rankia, 2026-12-29).
-- Resto de notas refieren a otros activos de materias primas (extraETF, 2026-12-28).
+- Noticias recientes: Menciones en Interactive Investor sobre volumen de contratación y en Rankia sobre previsiones del precio del oro para 2026 y 2027 (Google News RSS, 2026-12-31).
+- Impacto en la tesis: Ninguna noticia cambia la tesis estructural del activo, ya que reflejan flujos de mercado y análisis macroeconómicos generales (Google News RSS, 2026-12-31).
 
 ## 11. Damodaran: P/S vs margen neto (3 líneas)
-N/D — al tratarse de un ETC de oro físico y no disponer de beneficios netos ni ventas corporativas, el método Damodaran de P/S vs margen neto no es aplicable (yfinance, cierre 2026-12-30).
+- N/D — sin beneficio neto positivo en 12 meses: el P/S no se puede leer con el margen (P/S N/D, margen neto 12m N/D) (yfinance, 2027-01-01).
 
 ## 🐂 Tesis alcista del panel (para que el Red Team la tumbe)
-- Respaldo físico directo en lingotes de oro asignados que mitigan el riesgo de contrapartida del emisor (yfinance, cierre 2026-12-30).
-- Activo tradicionalmente empleado como cobertura eficaz frente a episodios de depreciación monetaria e inflación (Rankia, 2026-12-29).
+- Respaldo físico directo: El ETC iShares Physical Gold ofrece exposición directa al oro físico sin los riesgos operativos de las compañías mineras (yfinance, 2027-01-01).
+- Momento técnico de soporte: El precio se sitúa a +3,7 % del mínimo de 52 semanas con un RSI semanal en 33,5, reflejando condiciones de sobreventa atractivas para entrada táctica (yfinance, 2026-12-31).
+- Diversificación de cartera: Actúa como cobertura frente a la volatilidad macroeconómica dentro del bucket de Oro + Cripto (cartera.json, 2027-01-01).
+- Liquidez y tracción: Mantiene un volumen medio de 60 sesiones de 439,8 k acciones, asegurando una operativa fluida (yfinance, 2026-12-31).
 
 ## ❓ Datos que faltan
-- Estados financieros corporativos completos, ingresos y márgenes operativos (yfinance, cierre 2026-12-30).
-- Desglose de comisiones de gestión (TER) del fondo en el paquete de datos (yfinance, cierre 2026-12-30).
+- Gastos corrientes (TER) específicos del ETC en la fuente de datos principal (yfinance, 2027-01-01).
+- Detalle de la custodia física y auditorías de las barras de oro asignadas al ETC (yfinance, 2027-01-01).
+- Datos sobre el país de constitución legal y domicilio fiscal del vehículo (yfinance, 2027-01-01).
+- Historial completo de flujos de entrada y salida de capital (Creation/Redemption) del fondo (yfinance, 2027-01-01).
 
 ---
 *Análisis automatizado con datos públicos gratuitos y un modelo de IA. Puede contener errores u omisiones. No es asesoramiento financiero personalizado.*
@@ -92,7 +92,7 @@ N/D — al tratarse de un ETC de oro físico y no disponer de beneficios netos n
 <summary><b>Paquete de datos completo (fuentes y fechas)</b></summary>
 
 # PAQUETE DE DATOS · Oro físico (ETC iShares) (IGLN.L)
-Generado: 2027-01-01 07:33 UTC · Precio de cierre: 2026-12-30 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2027-01-01 17:50 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -113,22 +113,22 @@ Generado: 2027-01-01 07:33 UTC · Precio de cierre: 2026-12-30 · Fuente mercado
 ## 1. Precio y técnico (regla 8)
 | Métrica | Valor | Fuente / nota |
 |---|---|---|
-| Precio último cierre | 68,39 | yfinance (2026-12-30) |
-| Media 200 sesiones (SMA200) | 82,24 | calculado sobre cierres diarios 5a |
-| Distancia a SMA200 | -16,8 % | calculado |
-| Media 50 sesiones (SMA50) | 73,85 | calculado |
-| Distancia a SMA50 | -7,4 % | calculado |
+| Precio último cierre | 68,94 | yfinance (2026-12-31) |
+| Media 200 sesiones (SMA200) | 82,11 | calculado sobre cierres diarios 5a |
+| Distancia a SMA200 | -16,0 % | calculado |
+| Media 50 sesiones (SMA50) | 73,63 | calculado |
+| Distancia a SMA50 | -6,4 % | calculado |
 | Tendencia (precio vs SMA200 y pendiente) | bajista | calculado |
 | Máximo 52 semanas | 107,70 | calculado |
-| Distancia al máximo 52s | -36,5 % | calculado |
+| Distancia al máximo 52s | -36,0 % | calculado |
 | Mínimo 52 semanas | 66,47 | calculado |
-| Distancia al mínimo 52s | +2,9 % | calculado |
-| Posición en el rango 52s (0=mín, 1=máx) | 0,05 | calculado |
-| RSI(14) diario | 37,0 | calculado (Wilder) |
-| RSI(14) semanal | 32,9 | calculado (Wilder) |
-| RSI(14) mensual | 46,4 | calculado |
+| Distancia al mínimo 52s | +3,7 % | calculado |
+| Posición en el rango 52s (0=mín, 1=máx) | 0,06 | calculado |
+| RSI(14) diario | 39,7 | calculado (Wilder) |
+| RSI(14) semanal | 33,5 | calculado (Wilder) |
+| RSI(14) mensual | 46,8 | calculado |
 | Soportes (mínimos 20/60/120/252 sesiones) | 68,29 / 66,47 / 66,47 / 66,47 | calculado |
-| Rentabilidad 1 mes / 6 meses / 1 año | -1,2 % / -13,6 % / -19,3 % | calculado |
+| Rentabilidad 1 mes / 6 meses / 1 año | -2,0 % / -14,0 % / -17,6 % | calculado |
 | Volatilidad anualizada (1a) | 29,0 % | calculado |
 | Volumen medio 60 sesiones | 439,8 k | yfinance |
 
@@ -177,9 +177,9 @@ Sin comparables asignados (ETF, cripto o empresa sin pares claros). N/D.
 - [2026-12-31] Daily Trading Flash: 10 most-traded shares 31 December 2026 - Interactive Investor — Interactive Investor
 - [2026-12-29] Previsión del precio del oro en 2026 y 2027: escenarios, factores clave y cómo invertir desde España - Rankia — Rankia
 - [2026-12-29] The most popular funds of 2026 - Interactive Investor — Interactive Investor
-- [2026-12-28] 1 golden ETF I’m buying for my Stocks and Shares ISA in 2027 - Yahoo Finance UK — Yahoo Finance UK
 - [2026-12-28] WisdomTree Corn - EUR Daily Hedged | JE00B3ZQRP79 | A1PCFL - extraETF — extraETF
 - [2026-12-28] WisdomTree Copper 1x Daily Short | JE00B24DK645 | A0V9XV - extraETF — extraETF
+- [2026-12-28] UBS Bloomberg Commodity CMCI SF UCITS ETF (Acc) EUR-Hedged | IE00BYYLVJ24 | A2DQ70 - extraETF — extraETF
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)
 N/D (sin transacciones recientes de directivos en Yahoo Finance)

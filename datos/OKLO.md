@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · Oklo (OKLO)
-Generado: 2027-01-01 07:34 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2027-01-01 17:51 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -115,7 +115,7 @@ Notas: ROIC estimado = EBIT × (1 − tasa) / (deuda + patrimonio − caja). Tas
 | NuScale Power Corporation (SMR) | 1,17 B | N/D | -4,00x | 0,79x | 0,58x | N/D | 0,0 % | 0,0 % |
 | Nano Nuclear Energy Inc. (NNE) | 417,8 M | N/D | -6,24x | 2,39x | 0,69x | N/D | 0,0 % | 0,0 % |
 | Centrus Energy Corp. (LEU) | 1,56 B | 21,78x | 17,14x | -180,56x | 1,40x | -2,8 % | 16,8 % | 0,0 % |
-| BWX Technologies, Inc. (BWXT) | 12,61 B | 33,98x | 26,38x | 28,29x | 8,89x | 10,4 % | 10,4 % | 78,0 % |
+| BWX Technologies, Inc. (BWXT) | 12,61 B | 33,81x | 26,38x | 28,29x | 8,89x | 10,4 % | 10,4 % | 78,0 % |
 | Cameco Corporation (CCJ) | 28,71 B | 99,86x | 39,32x | 37,07x | 5,57x | 12,9 % | 11,4 % | 25,0 % |
 | **Oklo (OKLO)** | 3,76 B | N/D | -16,54x | -4,80x | 1,03x | N/D | N/D | 0 % |
 Fuente: Yahoo Finance vía yfinance, misma fecha de descarga. N/D = sin dato.
@@ -136,9 +136,9 @@ Fuente: Yahoo Finance vía yfinance (P/S trailing 12m y margen neto TTM), misma 
 - [2026-12-31] Oklo Is Down 83% From Its January High. What Will It Take to Get Back to $115? - TIKR.com — TIKR.com
 - [2026-12-31] Oklo Is Down 74% in 2026 While GE Vernova Is Up 19%: Which Is the Better Buy? - TIKR.com — TIKR.com
 - [2026-12-30] Oklo (OKLO) Stock May Be Below Fair Value As Isotope Plans Expand - Yahoo Finance — Yahoo Finance
-- [2026-12-30] Oklo Stock Just Gave Back Two Years of Gains - Yahoo Finance — Yahoo Finance
 - [2026-12-30] Oklo Stock Just Gave Back Two Years of Gains - 24/7 Wall St. — 24/7 Wall St.
-- [2026-12-29] OKLO vs. NNE: Which Nuclear Stock Offers Better Prospects? - TradingView — TradingView
+- [2026-12-30] Oklo Stock Just Gave Back Two Years of Gains - Yahoo Finance — Yahoo Finance
+- [2026-12-30] Oklo Stock Has 3 Catalysts That Could Drive Its Next Major Move - 24/7 Wall St. — 24/7 Wall St.
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)
 - 2026-12-21 · Sale at price 22.75 per share. · 88,00 acc · 2,0 k $ · General Counsel

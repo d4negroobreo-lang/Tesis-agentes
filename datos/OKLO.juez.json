@@ -1,39 +1,39 @@
 {
  "red_team": [
   {
-   "ataque": "Valoración extrema por P/S frente a ingresos casi nulos",
-   "evidencia": "P/S 12m de 1.223,50x con ingresos de 3,1 M USD (yfinance 2027-01-01) y 0,00 USD en ejercicios anteriores hasta 2025 (yfinance 2027-01-01)."
+   "ataque": "Valoración desquiciada basada en P/S extremos sin ingresos reales significativos.",
+   "evidencia": "P/S 12m de 1.223,50x con ingresos de 0,00 USD en 2025 y márgenes netos N/D (yfinance, 2027-01-01)."
   },
   {
-   "ataque": "Dilución masiva de accionistas",
-   "evidencia": "Dilución interanual del 48,0% en 2025, pasando de 98,9 M a 146,4 M de acciones (yfinance 2027-01-01)."
+   "ataque": "Dilución masiva del accionista en los últimos ejercicios.",
+   "evidencia": "Acciones en circulación pasaron de 70,3 millones en 2022 a 146,4 millones en 2025, registrando una dilución interanual del 48,0 % en 2025 (yfinance, 2027-01-01)."
   },
   {
-   "ataque": "Incumplimiento grave de límites de cartera y reglas de riesgo",
-   "evidencia": "Peso actual en cartera de 3,8% frente al límite máximo individual de 2,0%; el conjunto de especulativas alcanza el 13,38% frente al límite conjunto del 12,0% (cartera.json 2027-01-01)."
+   "ataque": "Incumplimiento grave de las normas de riesgo y límites de cartera del inversor.",
+   "evidencia": "Peso actual en cartera del 3,8 %, superando el límite máximo individual del 2,0 %, y las posiciones especulativas suman un 13,38 %, rebasando el límite conjunto del 12,0 % (cartera.json, 2027-01-01)."
   },
   {
-   "ataque": "Ventas de directivos en mínimos recientes",
-   "evidencia": "Ventas registradas por el General Counsel y officers en diciembre de 2026 a precios entre 18,92 y 22,75 USD (SEC EDGAR 2026-12-21)."
+   "ataque": "Colapso técnico severo con tendencia bajista prolongada y lejanía de la media de referencia.",
+   "evidencia": "Precio de cierre en 19,24 USD, un 55,6 % por debajo de la media de 200 sesiones (43,32 USD) y un 83,4 % por debajo de los máximos de 52 semanas (yfinance, 2026-12-31)."
   },
   {
-   "ataque": "Tendencia técnica bajista profunda sin soporte consolidado",
-   "evidencia": "Precio de cierre a 19,24 USD, un -55,6% por debajo de la SMA200 (43,32 USD) y un -83,4% desde sus máximos de 52 semanas (yfinance 2026-12-31)."
+   "ataque": "Modelo de negocio pre-beneficios con quema de caja operativa elevada y ausencia de contratos firmes informados.",
+   "evidencia": "Flujo de caja operativo de -144,4 M USD (12m) y quema de caja anual de 144,4 M USD, sin hitos ni contratos firmes en fuentes gratuitas (yfinance, 2027-01-01)."
   }
  ],
  "veredicto_tras_ataque": "muerta",
  "sentencia": "DESCARTAR",
  "precio_entrada": {
   "rango": "no entrar",
-  "metodo": "La tesis queda invalidada por el grave incumplimiento de los límites de riesgo de la cartera (peso actual 3,8% vs 2,0% máx; especulativas 13,38% vs 12% máx) y la ausencia total de ingresos recurrentes consolidados con múltiplos absurdos (P/S de 1.223,50x).",
+  "metodo": "La tesis muere por incumplimiento crítico de las reglas de cartera (peso y especulación) y riesgo fundamental elevado sin ingresos.",
   "margen_seguridad": "N/D"
  },
  "tres_argumentos_en_contra": [
-  "1) Ausencia total de ingresos consolidados estables (0,00 USD en 2025, yfinance 2027-01-01) combinada con un P/S desorbitado de 1.223,50x (yfinance 2027-01-01).",
-  "2) Violación directa de las reglas de gestión de riesgo: la posición actual (3,8%) duplica el límite individual (2,0%) y el bloque especulativo (13,38%) rebasa el tope conjunto (12,0%) (cartera.json 2027-01-01).",
-  "3) Historial reciente de dilución accionarial descontrolada del 48,0% en 2025 (yfinance 2027-01-01) y ventas de directivos en diciembre de 2026 (SEC EDGAR 2026-12-21)."
+  "1) El peso en cartera (3,8 %) duplica el límite permitido (2,0 %) y el bloque especulativo (13,38 %) infringe el tope conjunto del 12,0 % (cartera.json, 2027-01-01).",
+  "2) Ausencia absoluta de ingresos comerciales (0,00 USD en 2025) combinada con un P/S extremo de 1.223,50x (yfinance, 2027-01-01).",
+  "3) Historial de dilución desbocado, con un incremento de acciones en circulación del 48,0 % interanual en 2025 (yfinance, 2027-01-01)."
  ],
- "hecho_que_invalida_la_tesis": "Si la quema de caja anual supera los 200 M USD sin un incremento proporcional en contratos comerciales firmes auditados por la SEC.",
- "que_cambiaria_el_veredicto": "Reducir el peso en cartera por debajo del límite del 2,0%, demostrar la obtención de ingresos comerciales recurrentes validados y la aprobación regulatoria firme de la NRC sin retrasos adicionales.",
+ "hecho_que_invalida_la_tesis": "Si la empresa no reduce su peso en cartera por debajo del 2,0 % o si se confirma una nueva ampliación de capital que diluya al accionista por encima del 20 % anual en los próximos filings de la SEC.",
+ "que_cambiaria_el_veredicto": "Una reducción forzosa del peso en cartera al límite del 2,0 %, junto con la demostración de ingresos recurrentes estables y contratos comerciales firmes auditados que justifiquen el múltiplo.",
  "confianza": "alta"
 }

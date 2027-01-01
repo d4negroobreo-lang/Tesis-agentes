@@ -1,39 +1,39 @@
 {
  "red_team": [
   {
-   "ataque": "Apalancamiento elevado y deterioro de la cobertura de intereses",
-   "evidencia": "Deuda neta/EBITDA de 3,69x en 2025 frente a 2,31x en 2024; cobertura de intereses cayó a 2,14x en 2025 desde 5,04x en 2024 (yfinance 2026-12-31)."
+   "ataque": "Deterioro severo de márgenes y apalancamiento al alza",
+   "evidencia": "Margen operativo cayó al 12,0 % y margen neto al 4,2 % en 2025 (yfinance, 2025); deuda neta / EBITDA subió a 3,69x frente a 2,31x en 2024 (yfinance, 2025)."
   },
   {
-   "ataque": "Valuación distorsionada por FCF yield exiguo y apalancamiento contable",
-   "evidencia": "P/FCF de 52,06x y FCF yield de solo 1,9%, con un P/B desbocado de 12,12x (yfinance 2026-12-31)."
+   "ataque": "Insiders vendiendo masivamente en máximos",
+   "evidencia": "Múltiples ventas netas de directivos entre 150 y 165 USD, incluyendo al CFO vendiendo 20k acciones a 151,03 USD en sep-2026 (SEC EDGAR, 2026)."
   },
   {
-   "ataque": "Insiders vendiendo masivamente cerca de máximos",
-   "evidencia": "Ventas consecutivas de directivos (CFO, General Counsel y Officers) entre septiembre y diciembre de 2026 a precios de 150,00 - 165,00 USD (SEC EDGAR 2026-12-31)."
+   "ataque": "Liquidez de corto plazo comprometida",
+   "evidencia": "Current ratio de 0,78x en 2025, por debajo del umbral de seguridad de 1,00x (yfinance, 2025)."
   },
   {
-   "ataque": "Riesgo de sobreexpectativa en la demanda de los centros de datos de IA",
-   "evidencia": "Artículos de diciembre de 2026 advierten que la carga de los centros de datos podría no materializarse plenamente en 2027 (Google News RSS 2026-12-31)."
+   "ataque": "Expectativas de IA potencialmente infladas y desplome bursátil reciente",
+   "evidencia": "Acción cae un 14,2 % a 1 año (yfinance, 2026-12-31) y analistas dudan si la carga de los centros de datos se materializará en 2027 (TIKR.com, 2027-01-01)."
   },
   {
-   "ataque": "Tendencia técnica bajista y deterioro de liquidez a corto plazo",
-   "evidencia": "Precio por debajo de la SMA200 (-5,5%) y current ratio en 0,78x en 2025 (yfinance 2026-12-31)."
+   "ataque": "Valoración por P/B desorbitada frente a la media del sector",
+   "evidencia": "P/B de 12,12x (yfinance, 2026-12-31), muy superior a Constellation Energy (2,87x) y NRG Energy (4,76x)."
   }
  ],
  "veredicto_tras_ataque": "herida",
  "sentencia": "ESPERAR",
  "precio_entrada": {
-  "rango": "110,00 - 123,05 USD",
-  "metodo": "Soportes técnicos clave identificados en el paquete (mínimos de 52 semanas y soportes de 60/120 sesiones).",
-  "margen_seguridad": "Descuento adicional del 11% al 20% sobre el cierre actual (138,68 USD) para compensar la caída del FCF yield y la cobertura de intereses."
+  "rango": "110,00 - 123,00 USD",
+  "metodo": "Soportes clave identificados en 123,05 USD y 110,72 USD (yfinance, 2026-12-31) y descuento adicional por deterioro de liquidez.",
+  "margen_seguridad": "Esperar a testear soportes fuertes y ver estabilización del current ratio por encima de 1,0x."
  },
  "tres_argumentos_en_contra": [
-  "1) Cobertura de intereses peligrosa (2,14x en 2025) y deuda neta/EBITDA disparada a 3,69x (yfinance 2026-12-31).",
-  "2) Insiders (CFO, General Counsel) desinvirtiendo a manos llenas entre 150 y 165 USD (SEC EDGAR 2026-12-31).",
-  "3) FCF yield raquítico del 1,9% (P/FCF de 52,06x) que no justifica el riesgo regulatorio ni operativo (yfinance 2026-12-31)."
+  "1) El ratio de liquidez (current ratio) se desplomó a 0,78x en 2025, reflejando tensiones de tesorería a corto plazo (yfinance, 2025).",
+  "2) Intensa actividad de venta de acciones por parte de la directiva y el CFO en el rango de 150-165 USD (SEC EDGAR, 2026).",
+  "3) El margen neto se contrajo fuertemente hasta el 4,2 % en 2025 frente al 14,3 % de 2024 (yfinance, 2025)."
  ],
- "hecho_que_invalida_la_tesis": "Si la cobertura de intereses (EBIT/int.) cae por debajo de 1,5x o la deuda neta/EBITDA supera 4,5x en el próximo informe anual.",
- "que_cambiaria_el_veredicto": "Una corrección profunda del precio hacia la zona de soporte fuerte (110 USD) combinada con una aceleración real de los ingresos por contratos de IA firmados y auditados.",
- "confianza": "media"
+ "hecho_que_invalida_la_tesis": "Si la deuda neta / EBITDA supera 4,50x en el próximo informe anual o el current ratio cae por debajo de 0,70x.",
+ "que_cambiaria_el_veredicto": "Una mejora sostenida en la liquidez por encima de 1,0x, estabilización del margen neto por encima del 10 % y una reversión de las ventas de los directivos hacia compras netas. Confianza: baja por debilidad de balance y falta de desglose de deuda.",
+ "confianza": "baja"
 }

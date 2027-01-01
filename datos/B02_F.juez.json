@@ -1,39 +1,39 @@
 {
  "red_team": [
   {
-   "ataque": "Valoración en burbuja inaceptable con PER de 98,50x y EV/EBITDA de 43,76x",
-   "evidencia": "PER 98,50x y EV/EBITDA 43,76x (yfinance, 2027-01-01)"
+   "ataque": "Valoración extrema e injustificada con PER de 98,50x y EV/EBITDA de 43,76x",
+   "evidencia": "PER actual 98,50x frente a media de 5a de 50,58x; EV/EBITDA 43,76x (yfinance, 2027-01-01)"
   },
   {
-   "ataque": "Destrucción masiva de caja libre (FCF de -13,3 M EUR) y capex superior al flujo operativo",
-   "evidencia": "FCF de -13,3 M EUR y capex de 9,9 M EUR en 2025 (yfinance, 2027-01-01)"
+   "ataque": "Destrucción recurrente de caja (FCF negativo crónico y creciente)",
+   "evidencia": "FCF acumulado negativo de -13,3 M en 2025 y -6,4 M en 2024 (yfinance, 2027-01-01)"
   },
   {
-   "ataque": "Dilución galopante de los accionistas con aumento del 11,2 % en 2025",
-   "evidencia": "Acciones pasaron de 394,7 M a 439,0 M en 2025 (yfinance, 2027-01-01)"
+   "ataque": "Dilución masiva y constante de los accionistas actuales",
+   "evidencia": "Acciones pasaron de 344,5 M a 439,0 M con diluciones interanuales del 14,6% en 2024 y 11,2% en 2025 (yfinance, 2027-01-01)"
   },
   {
-   "ataque": "Riesgo de insolvencia operativa por baja liquidez con un ratio corriente de 0,75x",
-   "evidencia": "Current ratio de 0,75x en 2025 (yfinance, 2027-01-01)"
+   "ataque": "Balance frágil con problemas de liquidez a corto plazo",
+   "evidencia": "Ratio de liquidez (current ratio) de 0,75x en 2025 (yfinance, 2027-01-01)"
   },
   {
-   "ataque": "Incumplimiento grave de las reglas de gestión de cartera al triplicar el peso máximo permitido",
-   "evidencia": "Peso actual del 5,6 % frente al límite de 2,0 % (cartera.json, 2027-01-01)"
+   "ataque": "Incumplimiento grave de los límites de cartera del inversor",
+   "evidencia": "Peso actual del 5,6% frente al límite máximo del 2,0%; bucket especulativo en 13,38% frente al límite del 12,0% (cartera.json, 2027-01-01)"
   }
  ],
  "veredicto_tras_ataque": "muerta",
  "sentencia": "DESCARTAR",
  "precio_entrada": {
   "rango": "no entrar",
-  "metodo": "Tesis completamente destruida por valoración extrema, flujo de caja libre negativo y dilución recurrente.",
+  "metodo": "Tesis destrozada por valoración desproporcionada, dilución severa y quema de caja operativa.",
   "margen_seguridad": "N/D"
  },
  "tres_argumentos_en_contra": [
-  "1) La valoración actual es exagerada, con un PER de 98,50x y un EV/EBITDA de 43,76x que superan ampliamente las medias históricas (yfinance, 2027-01-01).",
-  "2) La empresa quema caja de forma alarmante, registrando un FCF negativo de -13,3 M EUR en 2025 debido a un fuerte capex de 9,9 M EUR (yfinance, 2027-01-01).",
-  "3) Existe una dilución bursátil destructiva para el accionista, con un incremento de acciones del 11,2 % en 2025 tras subir un 14,6 % en 2024 (yfinance, 2027-01-01)."
+  "1) La valoración es prohibitiva con un PER de 98,50x y un EV/EBITDA de 43,76x, muy por encima de sus medias históricas (yfinance, 2027-01-01).",
+  "2) Dilución brutal y continuada del accionista a un ritmo superior al 11%-14% anual, elevando las acciones de 344,5 M a 439,0 M (yfinance, 2027-01-01).",
+  "3) Flujo de caja libre persistentemente negativo (-13,3 M en 2025) a pesar de reportar un beneficio neto positivo nominal (yfinance, 2027-01-01)."
  ],
- "hecho_que_invalida_la_tesis": "Si el flujo de caja libre (FCF) anual no se vuelve positivo (> 0 M EUR) en el próximo ejercicio completo.",
- "que_cambiaria_el_veredicto": "Una reestructuración radical del capital que detenga la dilución, una valoración con PER inferior a 15x y generación sostenida de FCF positivo.",
+ "hecho_que_invalida_la_tesis": "Si la empresa emite nuevas acciones diluyendo a los accionistas por encima del 5% anual o si el FCF anual no se vuelve positivo de forma neta en el próximo ejercicio.",
+ "que_cambiaria_el_veredicto": "Una corrección masiva del precio de mercado que reduzca el PER por debajo de 15x, cese total de la dilución de acciones y demostración de generación de caja libre positiva recurrente.",
  "confianza": "alta"
 }

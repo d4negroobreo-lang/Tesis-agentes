@@ -1,35 +1,35 @@
 {
  "red_team": [
   {
-   "ataque": "Riesgo geopolítico y de intervención estatal bajo Tokayev",
-   "evidencia": "Cambios en las reglas de capitalismo de Estado en Kazajistán (EU Reporter, 2026-12-28)"
+   "ataque": "Riesgo geopolítico y de Estado corporativo bajo Tokayev en Kazajistán (EU Reporter, 2026-12-28)",
+   "evidencia": "EU Reporter, 2026-12-28"
   },
   {
-   "ataque": "Riesgo reputacional y de gobernanza por denuncias de corrupción",
-   "evidencia": "Denuncias de corrupción en la principal productora mundial de uranio (El Chubut, 2026-12-19)"
+   "ataque": "Denuncias de corrupción recientes en la productora estatal (El Chubut, 2026-12-19)",
+   "evidencia": "El Chubut, 2026-12-19"
   },
   {
-   "ataque": "Exposición a la divisa local frente al dólar (riesgo KZT/USD)",
-   "evidencia": "Moneda financiera KZT para una empresa que cotiza en USD en Londres (yfinance, 2026-12-30)"
+   "ataque": "Incertidumbre sobre los costes reales de extracción y reservas (AISC y reservas N/D, yfinance, 2026-12-31)",
+   "evidencia": "yfinance, 2026-12-31"
   },
   {
-   "ataque": "Incertidumbre en costes operativos reales por falta de desglose de AISC",
-   "evidencia": "AISC o lifting cost: N/D (requiere informe operacional trimestral)"
+   "ataque": "Exposición cruzada en cartera: sobreexposición al tema nuclear (10,80 %) y superación del límite conjunto de especulativas (13,38 % vs máx 12,0 %)",
+   "evidencia": "cartera.json, 2027-01-01"
   }
  ],
  "veredicto_tras_ataque": "herida",
  "sentencia": "ESPERAR",
  "precio_entrada": {
   "rango": "49,80 - 53,60",
-  "metodo": "Soportes clave identificados en el paquete técnico y mínimo de 52 semanas",
-  "margen_seguridad": "Alineado con el soporte técnico más fuerte de las 52 semanas y el soporte menor en 53,60"
+  "metodo": "Soportes técnicos clave (mínimos de 52 semanas y soportes recientes)",
+  "margen_seguridad": "Descuento del 7% al 13% sobre el precio actual de 57,80 para compensar el riesgo jurisdiccional"
  },
  "tres_argumentos_en_contra": [
-  "1) El riesgo geopolítico y regulatorio en Kazajistán bajo la reconfiguración del capitalismo de Estado por Tokayev amenaza la seguridad jurídica de los inversores extranjeros (EU Reporter, 2026-12-28).",
-  "2) Las recientes denuncias de corrupción en la compañía introducen un severo descuento por riesgo de gobernanza (El Chubut, 2026-12-19).",
-  "3) La falta de datos clave como el AISC (coste de extracción por libra) impide calcular con precisión la sensibilidad del FCF ante caídas del precio del uranio (paquete de datos, 2027-01-01)."
+  "1) Riesgo jurisdiccional elevado por los cambios regulatorios del capitalismo de Estado en Kazajistán (EU Reporter, 2026-12-28).",
+  "2) Noticia reciente de denuncias de corrupción en la compañía (El Chubut, 2026-12-19).",
+  "3) Incumplimiento parcial de la regla de cartera: las posiciones especulativas en conjunto suman 13,38 %, superando el límite del 12,0 % (cartera.json, 2027-01-01)."
  ],
- "hecho_que_invalida_la_tesis": "Si el gobierno de Kazajistán implementa expropiaciones parciales, impuestos extraordinarios confiscatorios o restricciones a la repatriación de dividendos que reduzcan el FCF en más de un 30 %.",
- "que_cambiaria_el_veredicto": "Disponer del informe anual completo con el desglose exacto de AISC, la resolución favorable de las auditorías anticorrupción y una estabilización del riesgo regulatorio en Kazajistán. Confianza: media.",
+ "hecho_que_invalida_la_tesis": "Si el gobierno de Kazajistán implementa cambios regulatorios o fiscales que reduzcan el margen neto por debajo del 20 % o impongan restricciones a la repatriación de dividendos.",
+ "que_cambiaria_el_veredicto": "Disminuir la exposición conjunta de la cartera en el bucket especulativo por debajo del 12% y obtener claridad sobre las auditorías o investigaciones de corrupción.",
  "confianza": "media"
 }

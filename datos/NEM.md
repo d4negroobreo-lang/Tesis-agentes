@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · Newmont (NEM)
-Generado: 2027-01-01 07:33 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2027-01-01 17:50 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -135,11 +135,11 @@ Fuente: Yahoo Finance vía yfinance (P/S trailing 12m y margen neto TTM), misma 
 
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
 - [2026-12-30] Análisis técnico de Newmont (KALSHI:NEMUSD.P) - TradingView — TradingView
+- [2026-12-30] Cotización Newmont Corp - NEM hoy 2026-12-30 - Bloomberg Línea — Bloomberg Línea
 - [2026-12-30] NEWMONT FONCREAGRO DONA BIENES DE AYUDA HUMANITARIA Y MOTOBOMBAS A INDECI CAJAMARCA PARA REFORZAR LA RESPUESTA ANTE EL FENÓMENO DE EL NIÑO - RCR Peru — RCR Peru
 - [2026-12-30] NEMUSD.P Gráficos y cotizaciones - TradingView — TradingView
-- [2026-12-30] Newmont Corporation (NEM) stock price, news, quote and history - Yahoo Finance Singapore — Yahoo Finance Singapore
+- [2026-12-30] Newmont Mining Corporation (NEM) stock price, news, quote and history - Yahoo Finance UK — Yahoo Finance UK
 - [2026-12-30] Newmont Corp. stock outperforms competitors despite losses on the day - MarketWatch — MarketWatch
-- [2026-12-30] Newmont Corporation (NEWM.VI) Stock Price, News, Quote & History - Yahoo! Finance Canada — Yahoo! Finance Canada
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)
 - 2026-12-01 · Sale at price 106.74 per share. · 3,9 k acc · 414,4 k $ · Chief Executive Officer

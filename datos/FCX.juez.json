@@ -1,39 +1,39 @@
 {
  "red_team": [
   {
-   "ataque": "Valoración exigente frente a su histórico y comparables",
-   "evidencia": "El EV/EBITDA actual es de 9,98x, un +47 % superior a su media de 5 años de 6,80x, y el múltiplo implícito Damodaran (23,45x) supera en un +26 % la mediana del sector (18,57x) (yfinance, 2026-12-31)."
+   "ataque": "Valoración exigente frente a su media histórica y comparables del sector",
+   "evidencia": "EV/EBITDA de 9,98x frente a su media de 5 años de 6,80x (+47%); múltiplo implícito de Damodaran (P/S / margen neto) en 23,45x frente a la mediana del sector de 18,57x (yfinance 2026-12-31)."
   },
   {
-   "ataque": "Rentabilidad y márgenes muy por debajo del sector",
-   "evidencia": "Margen operativo del 25,1 % y margen neto del 8,5 % en 2025, muy inferiores a competidoras como Southern Copper (58,6 % operativo y 37,2 % neto) (yfinance, 2025)."
+   "ataque": "Rentabilidad operativa y neta muy inferior a competidores directos",
+   "evidencia": "Margen operativo del 25,1% y margen neto del 8,5% en 2025, muy por debajo de Southern Copper (58,6% / 37,2%) o BHP (42,1% / 16,7%) (yfinance 2026-12-31)."
   },
   {
-   "ataque": "Flujo de caja libre decreciente y baja rentabilidad actual por FCF",
-   "evidencia": "El FCF cayó a 1,12 B USD en 2025 tras un capex de 4,49 B USD, situando la rentabilidad del FCF (FCF yield) en un escaso 2,3 % (yfinance, 2025)."
+   "ataque": "Exceso de peso actual en cartera e incumplimiento de límites máximos",
+   "evidencia": "El peso actual de Freeport-McMoRan en cartera es del 8,71%, superando el límite máximo individual de la regla 9 fijado en el 6,0% (cartera.json 2026-12-31)."
   },
   {
-   "ataque": "Incumplimiento de las reglas estrictas de cartera",
-   "evidencia": "El peso actual de FCX es 8,71 %, superando el límite máximo individual del 6,0 % de la regla 9, y la concentración en el tema 'Cobre' alcanza el 15,11 % (cartera.json, 2027-01-01)."
+   "ataque": "Deterioro de la conversión de FCF y rentabilidad por dividendo escasa",
+   "evidencia": "P/FCF elevado de 43,27x con una rentabilidad del FCF (FCF yield) de apenas el 2,3% y un dividendo actual del 1,3% con historial de múltiples recortes (yfinance 2026-12-31)."
   },
   {
-   "ataque": "Expectativas infladas por noticias coyunturales y tendencia técnica bajista",
-   "evidencia": "El repunte del 10 % impulsado por aranceles de Trump contrasta con una tendencia bajista reflejada en una SMA200 de 63,16 USD, un -10,9 % por encima del precio actual de 56,30 USD (yfinance / Google News RSS, 2026-12-31)."
+   "ataque": "Tendencia técnica bajista y presión bajista por parte de analistas",
+   "evidencia": "Precio de cierre a 56,30 USD, un -10,9% por debajo de su SMA200 (63,16 USD) y precio objetivo recortado a 50 USD por Wells Fargo (yfinance y Google News RSS 2027-01-01)."
   }
  ],
- "veredicto_tras_ataque": "muerta",
+ "veredicto_tras_ataque": "herida",
  "sentencia": "DESCARTAR",
  "precio_entrada": {
   "rango": "no entrar",
-  "metodo": "La tesis queda invalidada por sobrepasar los límites de peso en cartera (8,71 % vs 6,0 % máx) y cotizar cara frente a su histórico (EV/EBITDA +47 % vs media) y competidoras.",
+  "metodo": "La sentencia es DESCARTAR debido a que la posición ya supera el límite máximo permitido en cartera (8,71% frente al 6,0% máximo) y cotiza cara frente a su propia media histórica de EV/EBITDA y frente a la mediana sectorial.",
   "margen_seguridad": "Insuficiente"
  },
  "tres_argumentos_en_contra": [
-  "1) El EV/EBITDA de 9,98x está un +47 % por encima de su media de 5 años (6,80x) (yfinance, 2026-12-31).",
-  "2) Margen operativo (25,1 %) y neto (8,5 %) muy inferiores a los de su comparable Southern Copper Corporation (58,6 % y 37,2 %) (yfinance, 2025).",
-  "3) Incumplimiento directo de la regla de cartera: peso del 8,71 % frente al límite máximo permitido del 6,0 % (cartera.json, 2027-01-01)."
+  "1) La compañía cotiza con un EV/EBITDA de 9,98x, lo que representa una prima del +47% frente a su media de 5 años (6,80x) (yfinance 2026-12-31).",
+  "2) El peso actual en cartera (8,71%) viola flagrantemente el límite máximo individual establecido en el 6,0% según la regla 9 (cartera.json 2026-12-31).",
+  "3) Sus márgenes operativos (25,1%) y netos (8,5%) son claramente inferiores a los de competidoras de primer orden como Southern Copper o BHP (yfinance 2026-12-31)."
  ],
- "hecho_que_invalida_la_tesis": "Si la deuda neta sobre EBITDA supera 1,50x o el FCF yield desciende por debajo del 1,0 % en un informe trimestral.",
- "que_cambiaria_el_veredicto": "Una corrección profunda del precio hacia los soportes de 45,39 USD que comprima los múltiplos a su media histórica y una reducción previa del peso en cartera por debajo del 6,0 %; confianza actual: baja.",
- "confianza": "baja"
+ "hecho_que_invalida_la_tesis": "Si el EV/EBITDA actual superara de forma sostenida los 11,00x sin un incremento proporcional en el precio del cobre por encima de 4,50 USD/libra, o si la posición en cartera no se reduce por debajo del límite del 6,0%.",
+ "que_cambiaria_el_veredicto": "Una corrección severa del precio de la acción hacia la zona de soportes clave (47,10 / 45,39 USD) que reduzca drásticamente los múltiplos de valoración, combinada con una reestructuración de la cartera que elimine el exceso de peso actual.",
+ "confianza": "alta"
 }

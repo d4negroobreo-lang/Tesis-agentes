@@ -1,35 +1,35 @@
 {
  "red_team": [
   {
-   "ataque": "Dilución masiva destructora de valor por acción.",
-   "evidencia": "El número de acciones pasa de 26,2 M en 2024 a 37,9 M en 2025 y 51,9 M en 2026, con una dilución interanual del 36,8 % en 2026 (yfinance, 2026-12-31)."
+   "ataque": "Dilución masiva destructora de valor por emisión continua de acciones.",
+   "evidencia": "El número de acciones pasó de 26,2 millones en 2024 a 37,9 millones en 2025 y 51,9 millones en 2026, con una dilución interanual del 44,6 % en 2025 y 36,8 % en 2026 (yfinance, 2026-12-31)."
   },
   {
-   "ataque": "Insolvencia operativa a medio plazo por quema de caja acelerada.",
-   "evidencia": "Flujo de caja libre (FCF) negativo de -37,1 M en 2025 frente a -10,2 M en 2024, con un capex que escala a 17,5 M (yfinance, 2026-12-31)."
+   "ataque": "Inexistencia total de ingresos comerciales estables y quema acelerada de caja operativa.",
+   "evidencia": "El flujo de caja libre (FCF) fue de -37,1 M USD en 2025 frente a -10,2 M USD en 2024, con un Capex disparado a 17,5 M USD en 2025 desde 1,7 M USD en 2024 (yfinance, 2026-12-31)."
   },
   {
-   "ataque": "Insiders vendiendo acciones en plena caída bursátil.",
-   "evidencia": "Ventas de directores registradas en diciembre de 2026 (ej. 11,8 k USD el 24-12-2026 y 63,2 k USD el 03-12-2026) y caída del 26,1 % post-resultados (Investing.com España, 2026-12-28; Google News RSS, 2026-12-30)."
+   "ataque": "Incumplimiento crítico de los límites de riesgo de la cartera en activos especulativos.",
+   "evidencia": "El límite de especulativas en conjunto es máx. 12,0 % y el portfolio actual se encuentra en el 13,38 % (cartera.json, 2027-01-01)."
   },
   {
-   "ataque": "Violación flagrante de los límites de riesgo de la cartera en activos especulativos.",
-   "evidencia": "El conjunto de posiciones especulativas (Churrascos) alcanza el 13,38 %, superando el límite máximo establecido del 12,0 % (cartera.json, 2027-01-01)."
+   "ataque": "Insiders vendiendo masivamente en plena caída bursátil y pérdida de momento técnico.",
+   "evidencia": "Transacciones de venta recientes por parte del CEO y directores en noviembre y diciembre de 2026, con una caída del precio del 79,9 % desde máximos de 52 semanas (Investing.com España / yfinance, 2026-12-31)."
   }
  ],
- "veredicto_tras_ataque": "muerta",
+ "veredicto_tras_ataque": "herida",
  "sentencia": "DESCARTAR",
  "precio_entrada": {
   "rango": "no entrar",
-  "metodo": "Tesis invalidada por incumplimiento de normas de cartera (exceso de especulativas) y destrucción por dilución.",
+  "metodo": "La sentencia es DESCARTAR debido al incumplimiento de la regla de exposición especulativa y la sangrante dilución.",
   "margen_seguridad": "N/D"
  },
  "tres_argumentos_en_contra": [
-  "1) Dilución masiva del 36,8 % en 2026, elevando las acciones de 37,9 M a 51,9 M (yfinance, 2026-12-31).",
-  "2) Incumplimiento crítico de la regla de cartera: el bucket especulativo (Churrascos) está en 13,38 %, superando el límite del 12,0 % (cartera.json, 2027-01-01).",
-  "3) Quemadura acelerada de caja con un FCF negativo de -37,1 M en 2025 y ausencia casi total de ingresos consolidados estables (yfinance, 2026-12-31)."
+  "1) Dilución galopante del 36,8 % en 2026 tras un 44,6 % en 2025, elevando el recuento a 51,9 millones de acciones (yfinance, 2026-12-31).",
+  "2) Incumplimiento de la regla de cartera para activos especulativos, situada en el 13,38 % frente al límite del 12,0 % (cartera.json, 2027-01-01).",
+  "3) Quemadura acelerada de efectivo con un FCF negativo de -37,1 M USD en 2025 y ausencia casi total de ingresos consolidados (yfinance, 2026-12-31)."
  ],
- "hecho_que_invalida_la_tesis": "Superar el límite conjunto de 12 % en activos especulativos (actualmente en 13,38 %) sin reducir otra posición previamente (cartera.json, 2027-01-01).",
- "que_cambiaria_el_veredicto": "Reducir drásticamente el peso de otras posiciones especulativas para bajar el bucket por debajo del 12 % y demostrar generación de ingresos comerciales recurrentes firmes.",
- "confianza": "alta"
+ "hecho_que_invalida_la_tesis": "Si la dilución interanual de acciones supera el 30 % adicional en el próximo ejercicio fiscal o la quema de caja trimestral se acelera por encima de los 15 M USD sin contratos comerciales vinculantes firmados.",
+ "que_cambiaria_el_veredicto": "Reducir drásticamente la exposición global a valores especulativos por debajo del límite del 12 %, frenar la dilución de acciones y demostrar ingresos recurrentes firmes mediante contratos comerciales auditados. Confianza: baja.",
+ "confianza": "baja"
 }

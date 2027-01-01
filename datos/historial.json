@@ -52,7 +52,7 @@
    "dia": "2027-01-01",
    "decision": "MANTENER",
    "score": null,
-   "precio": 68.38999938964844
+   "precio": 68.94000244140625
   }
  ],
  "REP.MC": [
@@ -65,8 +65,8 @@
   {
    "dia": "2027-01-01",
    "decision": "VIGILAR",
-   "score": 54,
-   "precio": 28.950000762939453
+   "score": 53,
+   "precio": 29.450000762939453
   }
  ],
  "ORCL": [
@@ -176,7 +176,7 @@
   },
   {
    "dia": "2027-01-01",
-   "decision": "NO AUMENTAR",
+   "decision": "VIGILAR",
    "score": 62,
    "precio": 72.4000015258789
   }
@@ -205,8 +205,8 @@
   {
    "dia": "2027-01-01",
    "decision": "MANTENER",
-   "score": 88,
-   "precio": 56.400001525878906
+   "score": 87,
+   "precio": 57.79999923706055
   }
  ],
  "REMX": [
@@ -260,7 +260,7 @@
   },
   {
    "dia": "2027-01-01",
-   "decision": "NO AUMENTAR",
+   "decision": "VIGILAR",
    "score": 27,
    "precio": 7.739999771118164
   }
@@ -276,7 +276,7 @@
    "dia": "2027-01-01",
    "decision": "MANTENER",
    "score": null,
-   "precio": 7.416999816894531
+   "precio": 7.577000141143799
   }
  ],
  "ETH-USD": [
@@ -290,7 +290,7 @@
    "dia": "2027-01-01",
    "decision": "MANTENER",
    "score": null,
-   "precio": 1596.0999755859375
+   "precio": 1619.1500244140625
   }
  ],
  "MP": [

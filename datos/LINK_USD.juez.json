@@ -1,35 +1,35 @@
 {
  "red_team": [
   {
-   "ataque": "Inexistencia total de estados financieros auditados, ratios de valoración tradicionales (PER, EV/EBITDA, P/FCF) y métricas de balance (deuda, caja, burn rate).",
-   "evidencia": "N/D (yfinance, 2027-01-01)"
+   "ataque": "Inexistencia total de estados financieros e imposibilidad de calcular valoración fundamental.",
+   "evidencia": "N/D en ingresos, márgenes, ROIC, PER y EV/EBITDA (yfinance, 2027-01-01)."
   },
   {
-   "ataque": "Momento técnico claramente bajista y deterioro de la cotización, con el precio un 24,7 % por debajo de su media de 200 sesiones y a solo un 10,5 % del mínimo de 52 semanas.",
-   "evidencia": "Precio último cierre 7,42 USD, SMA200 9,85 USD (-24,7 %), mínimo 52 semanas 6,71 USD (yfinance, 2027-01-01)"
+   "ataque": "Tendencia bajista consolidada con el precio cotizando muy por debajo de la media de 200 sesiones.",
+   "evidencia": "Precio último cierre a 7,58 USD frente a la SMA200 de 9,85 USD, un -23,1 % de distancia (calculado, 2027-01-01)."
   },
   {
-   "ataque": "Presión vendedora institucional y salidas récord de capital en productos cotizados (ETFs), reflejando desinterés o huida de los inversores institucionales a corto plazo.",
-   "evidencia": "Salidas récord de ETFs y caídas por debajo de los 8 USD (CryptoRank / Google News RSS, 2026-12-30)"
+   "ataque": "Presión vendedora macro en el sector cripto con salidas récord de capital en vehículos cotizados.",
+   "evidencia": "Flujos de salida récord en ETFs de criptomonedas y caída de LINK por debajo de 8 USD (CryptoRank, 2026-12-30)."
   },
   {
-   "ataque": "Riesgo regulatorio cripto global latente y dependencia exclusiva de la especulación de mercado sin un flujo de caja contable transparente que respalde una valoración fundamental.",
-   "evidencia": "Riesgo regulatorio cripto global latente y cotización en USD (yfinance, 2027-01-01)"
+   "ataque": "Infracción de las reglas internas de riesgo de la cartera en el agregado de activos especulativos.",
+   "evidencia": "El conjunto de posiciones especulativas alcanza el 13,38 %, superando el límite conjunto establecido de máx. 12,0 % (cartera.json, 2027-01-01)."
   }
  ],
  "veredicto_tras_ataque": "muerta",
  "sentencia": "DESCARTAR",
  "precio_entrada": {
   "rango": "no entrar",
-  "metodo": "La tesis carece de estados financieros, métricas de valoración fundamentales y presenta una tendencia técnica bajista severa sin soporte fundamental contrastable.",
+  "metodo": "La tesis queda invalidada por falta de datos financieros fundamentales y el incumplimiento previo del límite de riesgo conjunto para activos especulativos en cartera.",
   "margen_seguridad": "N/D"
  },
  "tres_argumentos_en_contra": [
-  "1) Ausencia total de datos financieros fundamentales (ingresos, márgenes, ROIC, FCF), lo que impide calcular cualquier valoración racional o margen de seguridad (yfinance, 2027-01-01).",
-  "2) Tendencia técnica fuertemente bajista con el precio cotizando un 24,7 % por debajo de la media de 200 sesiones (9,85 USD) y rozando soportes críticos de 52 semanas en 6,71 USD (yfinance, 2027-01-01).",
-  "3) Deterioro del sentimiento de mercado reflejado en salidas récord de capital en ETFs y cotización a la baja por debajo de los 8 USD (CryptoRank / Google News RSS, 2026-12-30)."
+  "1) Incumplimiento del límite de riesgo de la cartera para activos especulativos (13,38% actual vs 12,0% máximo permitido) (cartera.json, 2027-01-01).",
+  "2) Ausencia absoluta de datos contables, flujos de caja y múltiplos fundamentales que permitan calcular una valoración objetiva (yfinance, 2027-01-01).",
+  "3) Presión bajista de mercado con el precio cotizando un 23,1 % por debajo de su media móvil de 200 sesiones (SMA200 en 9,85 USD) y salidas récord en ETFs (calculado y CryptoRank, 2027-01-01)."
  ],
- "hecho_que_invalida_la_tesis": "Si el volumen medio de 60 sesiones (249,9 M USD) cae por debajo de los 50 M USD o si se produce una intervención regulatoria global coordinada que prohíba el uso de redes de oráculos descentralizados en instituciones financieras.",
- "que_cambiaria_el_veredicto": "La publicación de informes financieros auditados transparentes que demuestren flujos de caja libres recurrentes positivos, junto con un cambio de tendencia técnica sostenido por encima de la media de 200 sesiones.",
+ "hecho_que_invalida_la_tesis": "Si el peso conjunto de la categoría especulativa en la cartera supera el 15 % o si se confirman pérdidas operativas estructurales en los registros oficiales de la red.",
+ "que_cambiaria_el_veredicto": "La disponibilidad de informes financieros auditados que demuestren flujos de caja positivos recurrentes y la reestructuración de la cartera para cumplir estrictamente con los límites de riesgo especulativo.",
  "confianza": "alta"
 }
