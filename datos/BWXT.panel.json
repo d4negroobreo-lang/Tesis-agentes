@@ -1,28 +1,28 @@
 {
  "ticker": "BWXT",
  "secciones": {
-  "1_negocio": "Ingresos crecientes de 2,23 B (2022) a 3,20 B (2025) (yfinance, 2027-01-01). Márgenes operativos y netos recientes en 10,1 % y 10,3 % respectivamente (yfinance, 2027-01-01). ROIC estimado de 13,3 % (yfinance, 2027-01-01). Margen operativo inferior a competidores como Curtiss-Wright (20,0 %) y Transdigm (46,5 %) (yfinance, 2027-01-01). Ingresos por país y materia prima: N/D, requiere informe anual SEC EDGAR.",
-  "2_valoracion": "PER actual de 33,81x frente a media de 5 años de 29,62x (+14 %) (yfinance, 2027-01-01). EV/EBITDA de 28,29x frente a media de 19,73x (+43 %) (yfinance, 2027-01-01). Rentabilidad del FCF de 2,3 %, P/B de 8,89x (yfinance, 2027-01-01). Distancia a máximos de 52 semanas del -42,8 % (yfinance, 2027-01-01). Más cara en múltiplos que comparables como HII o LHX.",
-  "3_balance_caja": "Deuda neta de 1,52 B y ratio de deuda neta/EBITDA de 2,77x en 2025 (yfinance, 2027-01-01). Cobertura de intereses sólida en 10,01x (yfinance, 2027-01-01). FCF positivo de 295,3 M en 2025 con capex de 184,6 M (yfinance, 2027-01-01). Acciones estables en ~91,9 millones sin dilución interanual destacable (yfinance, 2027-01-01). Vencimientos de deuda: N/D, requiere notas del informe anual.",
-  "4_dividendo": "Paga dividendo con DPS de 1,330 TTM y rentabilidad actual del 1,0 % (yfinance, 2027-01-01). Racha de 11 años sin recortes tras ajuste histórico en 2015 (yfinance, 2027-01-01). Payout sobre FCF de -31,3 % (yfinance, 2027-01-01). Retención en origen estimada del 15 % con W-8BEN según convenio España-EE.UU. (IRS/AEAT, 2027-01-01).",
-  "5_sector_minerias_petroleo": "No aplica. BWX Technologies opera en el sector industrial de defensa y componentes nucleares avanzados, no en minería ni extracción de petróleo (yfinance, 2027-01-01).",
-  "6_prebeneficios": "No aplica. La empresa genera ingresos significativos y beneficios netos positivos de 328,9 M en 2025 (yfinance, 2027-01-01).",
-  "7_riesgos": "Empresa de EE.UU. con alta dependencia de contratos gubernamentales y de defensa. Ventas de directivos recientes, incluyendo al CEO vendiendo 10k acciones a ~$171 y ~$204 en 2026 (yfinance, 2027-01-01). Litigios: N/D, requiere revisión de filings SEC.",
-  "8_tecnico": "Precio de cierre a 137,60 USD, por debajo de la SMA200 (168,14) con una distancia de -18,2 % en tendencia bajista (yfinance, 2026-12-31). RSI semanal en 45,8 y soporte clave en 108,17 USD (yfinance, 2026-12-31). Momento técnico delicado para entrada.",
-  "9_cartera": "Peso actual en cartera del 3,56 %, por debajo del límite del 6,0 % (cartera.json, 2027-01-01). El tema Nuclear/SMR/uranio acumula un 10,80 % entre 5 posiciones, cumpliendo el límite conjunto de especulativas si aplica, aunque la exposición total sectorial es elevada (cartera.json, 2027-01-01).",
-  "10_noticias": "Autorización de recompras de acciones por hasta $375 millones y expansión de la capacidad de producción de TRISO (TradingView, 2026-12-28). Noticias de compras y ventas institucionales mixtas el último trimestre (TIKR.com, 2026-12-31). Refuerzan la tesis de crecimiento nuclear pero no invalidan las dudas de valoración.",
-  "11_damodaran": "1) P/S 12m 3,50x ÷ margen neto 12m 10,4 % = 33,64x de múltiplo implícito (yfinance, 2027-01-01). 2) Mediana de los 5 comparables del sector: 24,92x (yfinance, 2027-01-01). 3) CARA (yfinance, 2027-01-01)."
+  "1_negocio": "- Ingresos por segmento: N/D (requiere informe anual SEC EDGAR).\n- Márgenes recientes (2025): bruto 22,9 %, operativo (EBIT) 10,1 %, neto 10,3% (yfinance, cierre 2026-12-31).\n- Media 5a de márgenes: N/D; histórico 2022-2025 muestra caída de operativo (13,8 % a 10,1 %) (yfinance, 2026-12-31).\n- ROIC 2025: 13,3 %; media 5a aprox: N/D (yfinance, 2026-12-31).\n- Competidoras (Margen operativo): Centrus -2,8 %, Curtiss-Wright 20,0 %, HII 6,8 %, Transdigm 46,5 %, L3Harris 13,3% vs BWXT 10,1 % (yfinance, 2026-12-31).",
+  "2_valoracion": "- EV/EBITDA actual: 28,29x frente a media 5a aprox de 19,73x (+43 %); PER actual: 33,81x frente a media 5a de 29,62x (+14 %) (yfinance, 2026-12-31).\n- P/FCF: 43,61x y FCF yield del 2,3 %; P/B: 8,89x (yfinance, 2026-12-31).\n- Distancia a máximos de 52s (-42,8 %) y mínimos (+27,2 %); precio cierre 137,60 USD (yfinance, 2026-12-31).\n- Competidoras EV/EBITDA: Centrus -180,56x, Curtiss-Wright 21,76x, HII 12,20x, Transdigm 18,97x, L3Harris 14,36x (yfinance, 2026-12-31).",
+  "3_balance_caja": "- Deuda neta / EBITDA: 2,77x en 2025 (media 5a: N/D) (yfinance, 2026-12-31).\n- Cobertura de intereses (EBIT/int): 10,01x en 2025 (yfinance, 2026-12-31).\n- Vencimientos de deuda: N/D (requiere notas de SEC EDGAR).\n- Liquidez (current ratio): 2,32x; FCF 2025: 295,3 M USD; Capex: 184,6 M USD (yfinance, 2026-12-31).\n- Dilución interanual: -0,0 % en 2025 con 91,9 millones de acciones (yfinance, 2026-12-31).",
+  "4_dividendo": "- Paga dividendo: SÍ, con rentabilidad actual del 1,0 % y DPS de 1,330 USD últimos 12m (yfinance, 2026-12-31).\n- Payout sobre FCF: -31,3 % (yfinance, 2026-12-31).\n- Historial: Recorte detectado en 2015 (0,286 a 0,203 USD); racha sin recortes de 11 años (yfinance, 2026-12-31).\n- Retención en origen: 15 % con W-8BEN para residentes en España según convenio EE.UU.-España (IRS/AEAT, 2026-12-31).",
+  "5_sector_minerias_petroleo": "No aplica. BWX Technologies opera en el sector industrial de defensa y componentes nucleares, no es una empresa minera ni petrolera (yfinance, 2026-12-31).",
+  "6_prebeneficios": "No aplica. La empresa cuenta con ingresos consolidados de 3,20 B USD y beneficio neto positivo de 328,9 M USD en 2025 (yfinance, 2026-12-31).",
+  "7_riesgos": "- Concentración de clientes en el Gobierno de EE.UU. (defensa/naval), sujeto a recortes presupuestarios (yfinance, 2026-12-31).\n- Ventas de directivos: CEO vendió 10k acciones a ~171 USD (2026-08-12) y 10k acciones a ~205 USD (2026-05-12) (SEC EDGAR, 2026-12-31).\n- Sin litigios graves reseñados en el paquete básico (Google News, 2026-12-31).",
+  "8_tecnico": "- Precio actual de cierre: 137,60 USD, por debajo de la SMA200 (168,14 USD) a una distancia de -18,2% con tendencia bajista (yfinance, 2026-12-31).\n- RSI semanal en 45,8 y RSI diario en 58,3 (yfinance, 2026-12-31).\n- Soportes clave identificados en 125,15 USD y 108,17 USD (yfinance, 2026-12-31).",
+  "9_cartera": "- Peso actual en cartera: 3,56 %, cumpliendo el límite individual de 6,0 % (cartera.json, 2027-01-02).\n- Solapamiento: el tema 'Nuclear / SMR / uranio' acumula 10,80 % entre 5 posiciones (Oklo 3,8 %, BWXT 3.56 %, Kazatomprom 2.17 %, Nano Nuclear 1.04 %, Energy Fuels 0.23 %) (cartera.json, 2027-01-02).\n- El conjunto de posiciones especulativas está en 13,38 %, superando el límite global del 12,0 % (cartera.json, 2027-01-02).",
+  "10_noticias": "- Autorización de recompras de acciones por hasta 375 millones de dólares y cuadruplicación de capacidad de producción de TRISO (TradingView, 2026-12-28).\n- Fondos institucionales como Cathie Wood compraron el último trimestre, mientras otros vendieron (TIKR.com, 2026-12-31).\n- Las noticias refuerzan la tesis de crecimiento nuclear pero plantean dudas sobre valoración exigente (Yahoo Finance, 2026-12-31).",
+  "11_damodaran": "1) P/S 12m 3,50x ÷ margen neto 12m 10,4 % = 33,64x de múltiplo implícito (yfinance, 2026-12-31).\n2) Mediana de los 5 comparables del sector: 24,92x (yfinance, 2026-12-31).\n3) Veredicto obligatorio: CARA (yfinance, 2026-12-31)."
  },
  "tesis_alcista": [
-  "Crecimiento continuo de ingresos hasta 3,20 B en 2025 (yfinance, 2027-01-01)",
-  "Fuerte incremento de capacidad en TRISO y autorización de recompras por $375 millones (TradingView, 2026-12-28)",
-  "Flujo de caja libre positivo y creciente hasta 295,3 M en 2025 (yfinance, 2027-01-01)",
-  "Sólida cobertura de intereses de 10,01x en 2025 (yfinance, 2027-01-01)"
+  "Crecimiento sólido de ingresos hasta 3,20 B USD en 2025 con contratos nucleares y de defensa (yfinance, 2026-12-31)",
+  "Ampliación reciente de la capacidad de producción de combustible TRISO para avanzado nuclear (TradingView, 2026-12-28)",
+  "Autorización de nuevas recompras de acciones por 375 millones de dólares (TradingView, 2026-12-28)",
+  "Flujo de caja libre positivo y creciente hasta 295,3 M USD en 2025 (yfinance, 2026-12-31)"
  ],
  "datos_que_faltan": [
-  "Desglose de ingresos por país y materia prima",
-  "Calendario exacto de vencimientos de deuda en las notas del informe anual",
-  "Detalle de litigios pendientes en los filings de la SEC",
-  "NAV por proyecto específico"
+  "Vencimientos detallados de la deuda a largo plazo (notas SEC EDGAR)",
+  "Desglose de ingresos por segmento de negocio y materia prima (informe anual)",
+  "Precio objetivo detallado por división de negocio (informes de analistas)",
+  "Costes específicos de capital y desglose de ROIC normalizado"
  ]
 }

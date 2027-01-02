@@ -1,35 +1,35 @@
 {
  "red_team": [
   {
-   "ataque": "Historial crónico de recortes de dividendo que destruyen la tesis de rentabilidad por dividendo atractiva.",
-   "evidencia": "Recortes detectados en 2012, 2013, 2016, 2019, 2020, 2022, 2024 y 2026 (yfinance, 2026-12-31)."
+   "ataque": "Historial errático de dividendos con recortes crónicos e impredecibles.",
+   "evidencia": "Recortes detectados en 2012, 2013, 2016, 2019, 2020, 2022, 2024 y 2026 (yfinance, cierre 2026-12-31)."
   },
   {
-   "ataque": "Tendencia técnica profundamente bajista y destrucción masiva de valor desde máximos.",
-   "evidencia": "Distancia al máximo de 52 semanas de -55,7 % y cotización a -33,3 % de la SMA200 (calculado, 2026-12-31)."
+   "ataque": "Tendencia técnica bajista profunda y destrucción masiva de valor a 12 meses.",
+   "evidencia": "Distancia a la media de 200 sesiones de -33,3 % y caída del precio del -33,1 % a 1 año con un precio de 48,38 USD (yfinance, cierre 2026-12-31)."
   },
   {
-   "ataque": "Volatilidad extrema del activo incompatible con una inversión defensiva o previsible.",
-   "evidencia": "Volatilidad anualizada a 1 año del 47,4 % (calculado, 2026-12-31)."
+   "ataque": "Falta absoluta de transparencia fundamental y métricas de valoración estándar.",
+   "evidencia": "EV/EBITDA, EV/Ventas, P/FCF y FCF yield en N/D al tratarse de un ETF (yfinance, cierre 2026-12-31)."
   },
   {
-   "ataque": "Incertidumbre fundamental absoluta por opacidad en estados financieros y métricas clave del ETF.",
-   "evidencia": "Ingresos por segmento, márgenes, ROIC, EV/EBITDA y FCF yield son N/D (yfinance, 2026-12-31)."
+   "ataque": "Alta volatilidad histórica que penaliza severamente el riesgo de cartera.",
+   "evidencia": "Volatilidad anualizada a 1 año del 47,4 % (yfinance, cierre 2026-12-31)."
   }
  ],
  "veredicto_tras_ataque": "herida",
  "sentencia": "ESPERAR",
  "precio_entrada": {
-  "rango": "40,50 - 43,00 USD",
-  "metodo": "Soporte técnico clave correspondiente al mínimo de 52 semanas (40,52) y soportes recientes (42,92)",
-  "margen_seguridad": "Margen basado en la prueba de los mínimos anuales ante la persistencia de la tendencia bajista"
+  "rango": "40,52 - 42,92 USD",
+  "metodo": "Soportes técnicos recientes y mínimos de 52 semanas",
+  "margen_seguridad": "Cercanía al soporte fuerte de 40,52 USD (+19,4 % desde mínimos, -33,3 % vs SMA200) (yfinance, cierre 2026-12-31)."
  },
  "tres_argumentos_en_contra": [
-  "1) El dividendo actual del 4,8 % es un espejismo insostenible respaldado por un historial recurrente de recortes drásticos (yfinance, 2026-12-31).",
-  "2) La tendencia técnica es claramente bajista, con el precio un -33,3 % por debajo de su media de 200 sesiones (calculado, 2026-12-31).",
-  "3) Existe una volatilidad anualizada muy elevada del 47,4 %, lo que incrementa el riesgo de pérdidas adicionales (calculado, 2026-12-31)."
+  "1) El dividendo actual del 4,8 % es un espejismo insostenible dado su historial de múltiples recortes interanuales (yfinance, cierre 2026-12-31).",
+  "2) La tendencia técnica es claramente bajista, cotizando un 33,3 % por debajo de su media de 200 sesiones (yfinance, cierre 2026-12-31).",
+  "3) La opacidad fundamental propia de un ETF impide calcular múltiplos de valoración clave como EV/EBITDA o P/FCF (yfinance, cierre 2026-12-31)."
  ],
- "hecho_que_invalida_la_tesis": "Si el ETF rompe a la baja el soporte crítico de 40,52 USD y la volatilidad anualizada supera el 55 %.",
- "que_cambiaria_el_veredicto": "Un cambio de tendencia a alcista consolidado por encima de la SMA200 (72,55) y una estabilización real en el histórico de distribuciones de dividendo.",
+ "hecho_que_invalida_la_tesis": "Si el precio de cierre perfora de manera sostenida el soporte de 40,52 USD marcando un nuevo mínimo de 52 semanas (yfinance, 2026-12-31).",
+ "que_cambiaria_el_veredicto": "Una reversión de la tendencia bajista con superación de la SMA200 (72,55 USD) y estabilización comprobada en la política de distribución de dividendos.",
  "confianza": "baja"
 }

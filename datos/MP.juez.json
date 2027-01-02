@@ -1,39 +1,31 @@
 {
  "red_team": [
   {
-   "ataque": "Deterioro severo de márgenes y operativa: margen operativo del -64,6 % y margen neto del -38,3 % en 2025 frente al pico positivo histórico (yfinance, 2026-12-31).",
-   "evidencia": "Margen operativo -64,6 %, margen neto -38,3% (yfinance, 2026-12-31)."
+   "ataque": "Deterioro financiero severo y destrucción de FCF",
+   "evidencia": "El flujo de caja libre (FCF) es fuertemente negativo (-328,1 M USD en 2025 y -173,1 M USD en 2024), con un margen operativo que ha caído hasta el -64,6 % en 2025 (yfinance, 2026-12-31)."
   },
   {
-   "ataque": "Valoración desbocada sin respaldo en beneficios: PER forward de 152,15x y EV/EBITDA de 121,49x, muy por encima de competidores como Neo Performance (12,47x EV/EBITDA) (yfinance, 2026-12-31).",
-   "evidencia": "PER forward 152,15x, EV/EBITDA 121,49x (yfinance, 2026-12-31)."
+   "ataque": "Valoración excesiva e injustificada por fundamentales",
+   "evidencia": "Cotiza a un EV/EBITDA de 121,49x y un PER forward de 152,15x, muy por encima de competidores como Lynas (EV/EBITDA 37,23x) (yfinance, 2026-12-31)."
   },
   {
-   "ataque": "Sangría de caja operativa y quema de FCF: FCF negativo de -328,1 M USD en 2025 lastrado por un fuerte capex de 172,4 M USD (yfinance, 2026-12-31).",
-   "evidencia": "FCF -328,1 M USD, capex 172,4 M USD (yfinance, 2026-12-31)."
-  },
-  {
-   "ataque": "Incapacidad de cobertura de intereses: cobertura de intereses (EBIT/int.) negativa de -2,74x en 2025 (yfinance, 2026-12-31).",
-   "evidencia": "Cobertura de intereses -2,74x (yfinance, 2026-12-31)."
-  },
-  {
-   "ataque": "Tendencia técnica bajista profunda: cotización a 42,14 USD, un -16,0 % por debajo de su SMA200 (50,18 USD) y a -45,1 % de sus máximos de 52 semanas (yfinance, 2026-12-31).",
-   "evidencia": "Precio 42,14 USD, SMA200 50,18 USD (yfinance, 2026-12-31)."
+   "ataque": "Incumplimiento de las reglas de riesgo de la cartera por exceso de exposición especulativa",
+   "evidencia": "El conjunto de posiciones especulativas asciende al 13,38 %, superando el límite máximo conjunto del 12,0 % estipulado en las reglas (cartera.json, 2027-01-02)."
   }
  ],
  "veredicto_tras_ataque": "muerta",
  "sentencia": "DESCARTAR",
  "precio_entrada": {
   "rango": "no entrar",
-  "metodo": "La tesis fundamental quema caja, presenta márgenes negativos y múltiplos extremos (EV/EBITDA 121,49x). No hay margen de seguridad.",
+  "metodo": "Tesis invalidada por destrucción de caja, valoración desbocada y vulneración de límites de cartera.",
   "margen_seguridad": "N/D"
  },
  "tres_argumentos_en_contra": [
-  "1) Margen operativo y neto profundamente negativos en 2025 (-64,6 % y -38,3 % respectivamente) (yfinance, 2026-12-31).",
-  "2) Flujo de caja libre fuertemente deficitario (-328,1 M USD) con capex recurrente elevado (yfinance, 2026-12-31).",
-  "3) Valoración excesiva con EV/EBITDA de 121,49x y PER forward de 152,15x que descuentan un crecimiento utópico (yfinance, 2026-12-31)."
+  "1) El margen operativo es profundamente negativo (-64,6 % en 2025), lo que demuestra que el negocio actual no es rentable de forma ordinaria (yfinance, 2026-12-31).",
+  "2) La valoración por múltiplos es extrema (PER forward de 152,15x y EV/EBITDA de 121,49x), penalizada además frente a competidores directos como Lynas (EV/EBITDA de 37,23x) (yfinance, 2026-12-31).",
+  "3) La inclusión de este valor infringe la regla de tope conjunto de posiciones especulativas (13,38% actual vs 12,0% máx.) (cartera.json, 2027-01-02)."
  ],
- "hecho_que_invalida_la_tesis": "Si el margen operativo anual se mantiene en terreno negativo o el EBITDA no supera los 50 M USD en los próximos dos ejercicios.",
- "que_cambiaria_el_veredicto": "Un giro radical hacia la rentabilidad operativa sostenida, un FCF positivo recurrente y una contracción de múltiplos por debajo de las 20x EV/EBITDA. Confianza: baja.",
- "confianza": "baja"
+ "hecho_que_invalida_la_tesis": "Si el FCF anual de 2026 no logra reducir la quema de caja por debajo de -100 M USD o si la deuda neta vuelve a terreno positivo de forma estructural.",
+ "que_cambiaria_el_veredicto": "Un giro radical hacia la rentabilidad operativa positiva sostenida, una valoración razonable por debajo de 25x EV/EBITDA y la resolución del exceso de riesgo en el bucket especulativo de la cartera.",
+ "confianza": "alta"
 }

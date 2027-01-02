@@ -1,39 +1,39 @@
 {
  "red_team": [
   {
-   "ataque": "Apalancamiento y liquidez en deterioro: La liquidez (current ratio) es de 0,71x en 2025, por debajo de 1,00x, y la deuda neta/EBITDA ha empeorado hasta 1,44x frente a 0,63x en 2022.",
+   "ataque": "Colapso del Flujo de Caja Libre (FCF): El FCF se ha derrumbado un 58,8% desde los 40,14 B en 2022 hasta 16,53 B en 2025, mientras el Capex se disparó un 103,8% hasta 19,52 B (yfinance, cierre 2026-12-31).",
    "evidencia": "yfinance, cierre 2026-12-31"
   },
   {
-   "ataque": "Historial crónico de recortes de dividendos: Aunque ofrece un 9,8% de rentabilidad actual con un DPS de 1,625 USD, presenta recortes notables en múltiples ejercicios (2002, 2005, 2012, 2013, 2018, 2020, 2023 y 2025).",
+   "ataque": "Deterioro de la liquidez a corto plazo: El ratio de liquidez (current ratio) se sitúa en 0,71x en 2025, lo que indica que los activos corrientes no cubren los pasivos a corto plazo (yfinance, cierre 2026-12-31).",
    "evidencia": "yfinance, cierre 2026-12-31"
   },
   {
-   "ataque": "Riesgo de injerencia política estatal: Dependencia de Brasil como Estado accionista con historial de control político, lo que introduce un riesgo regulatorio y de asignación de capital no mercantil.",
+   "ataque": "Historial crónico de recortes de dividendo: A pesar del atractivo 9,8% actual, la empresa ha recortado el dividendo en 8 ocasiones (2002, 2005, 2012, 2013, 2018, 2020, 2023 y 2025), evidenciando que su política de retribución es altamente inestable (yfinance, cierre 2026-12-31).",
+   "evidencia": "yfinance, cierre 2026-12-31"
+  },
+  {
+   "ataque": "Riesgo de intervención política y gubernamental (Lula Panic): El Estado brasileño utiliza la compañía con fines políticos, lo que justifica estructuralmente su descuento de valoración y amenaza la rentabilidad futura (Seeking Alpha, 2026-12-30).",
    "evidencia": "Seeking Alpha, 2026-12-30"
   },
   {
-   "ataque": "Tendencia técnica bajista y presión de capex: El precio (16,53 USD) cotiza un -8,7% por debajo de su SMA200 (18,10 USD), combinándose con un capex creciente que alcanza los 19,52 B en 2025.",
+   "ataque": "Aumento de la carga de endeudamiento: La deuda neta / EBITDA ha escalado desde 0,63x en 2022 hasta 1,44x en 2025, encareciendo su perfil de riesgo financiero (yfinance, cierre 2026-12-31).",
    "evidencia": "yfinance, cierre 2026-12-31"
-  },
-  {
-   "ataque": "Exposición especulativa de cartera excedida: La cartera ya registra una exposición especulativa del 13,38%, superando el límite máximo conjunto del 12,0%, con un peso actual de PBR en cartera de 0%.",
-   "evidencia": "cartera.json, 2027-01-01"
   }
  ],
  "veredicto_tras_ataque": "herida",
- "sentencia": "DESCARTAR",
+ "sentencia": "ESPERAR",
  "precio_entrada": {
-  "rango": "no entrar",
-  "metodo": "La sentencia es DESCARTAR debido a que la cartera ya excede el límite de exposición especulativa (13,38% frente al 12% máximo permitido) y la debilidad del current ratio.",
-  "margen_seguridad": "N/D"
+  "rango": "10,46 USD - 12,50 USD",
+  "metodo": "Descuento adicional sobre soporte técnico de mínimos de 52 semanas (10,46 USD) para compensar el riesgo político y la volatilidad del FCF.",
+  "margen_seguridad": "Superior al 25% respecto al precio actual de 16,53 USD."
  },
  "tres_argumentos_en_contra": [
-  "1) El current ratio se sitúa en 0,71x en 2025, reflejando tensiones de liquidez a corto plazo (yfinance, 2026-12-31).",
-  "2) La exposición especulativa global de la cartera ya alcanza el 13,38%, rebasando el límite máximo estipulado del 12,0% (cartera.json, 2027-01-01).",
-  "3) El historial de dividendos muestra una extrema volatilidad con recortes recurrentes en 8 años distintos, mermando la fiabilidad de la rentabilidad por dividendo actual del 9,8% (yfinance, 2026-12-31)."
+  "1) El FCF ha caído un 58,8% entre 2022 (40,14 B) y 2025 (16,53 B) debido a un fuerte incremento del Capex (yfinance, cierre 2026-12-31).",
+  "2) La ratio de liquidez (current ratio) de 0,71x en 2025 refleja debilidad en el balance a corto plazo (yfinance, cierre 2026-12-31).",
+  "3) El dividendo cuenta con un historial de 8 recortes en las últimas dos décadas, demostrando alta volatilidad y nula previsibilidad (yfinance, cierre 2026-12-31)."
  ],
- "hecho_que_invalida_la_tesis": "Si la exposición especulativa conjunta de la cartera se mantiene por encima del límite del 12,0% o el current ratio desciende por debajo de 0,60x en los próximos resultados trimestrales.",
- "que_cambiaria_el_veredicto": "Una reducción de la exposición especulativa global de la cartera por debajo del 12% y una mejora de la liquidez por encima de 1,00x respaldada por notas oficiales de vencimiento de deuda.",
- "confianza": "alta"
+ "hecho_que_invalida_la_tesis": "Si el FCF anual de 2026 desciende por debajo de los 10.000 millones de BRL/USD o el Estado brasileño implementa controles de precios que contraigan el margen operativo por debajo del 20% (yfinance, cierre 2026-12-31).",
+ "que_cambiaria_el_veredicto": "Una estabilización del Capex con recuperación sostenida del FCF por encima de 20.000 millones y un compromiso legal vinculante sobre la política de dividendos que reduzca la injerencia política.",
+ "confianza": "media"
 }

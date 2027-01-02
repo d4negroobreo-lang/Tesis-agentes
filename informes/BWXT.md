@@ -1,73 +1,97 @@
 # BWX Technologies (BWXT) — Informe de tesis
-*Generado: 2027-01-01 17:49 UTC · Motor IA: Google Gemini (gemini-3.5-flash-lite) gratis · Datos: Yahoo Finance (cierre 2026-12-31), Google News RSS, SEC EDGAR*
+*Generado: 2027-01-02 07:16 UTC · Motor IA: Google Gemini (gemini-3.5-flash-lite) gratis · Datos: Yahoo Finance (cierre 2026-12-31), Google News RSS, SEC EDGAR*
 
 ## ⚖️ Veredicto
 ### ESPERAR
-- **Precio de entrada razonado:** **108,17 - 120,00 USD** — método: Soporte clave de 52 semanas en 108,17 USD y descuento sobre valoración actual · margen de seguridad: Insuficiente al precio actual de 137,60 USD dada la expansión de múltiplos y compresión de márgenes operativos
+- **Precio de entrada razonado:** **108,17 USD - 125,15 USD** — método: Soportes técnicos clave identificados en el paquete y descuento cercano a la media histórica de EV/EBITDA de ~20x · margen de seguridad: Descuento superior al 25% sobre el precio actual de 137,60 USD para compensar la compresión de márgenes y el aumento de deuda
 - **Confianza:** media · **Veredicto tras el ataque del Red Team:** herida
 
 ### 🔨 Red Team — intentos de tumbar la tesis
-- **Valoración exigente frente a su propia media histórica y al sector** — PER actual de 33,81x frente a la media de 5 años de 29,62x (+14 %) y EV/EBITDA de 28,29x frente a la media de 19,73x (+43 %) (yfinance, 2027-01-01)
-- **Deterioro de márgenes operativos a pesar del crecimiento de ingresos** — Margen operativo (EBIT) disminuyó del 13,8 % en 2022 al 10,1 % en 2025 (yfinance, 2027-01-01)
-- **Incremento sustancial de la deuda neta y apalancamiento** — Deuda neta subió de 981,4 M en 2024 a 1,52 B en 2025, elevando la ratio deuda neta/EBITDA a 2,77x (yfinance, 2027-01-01)
-- **Ventas de acciones por parte de la alta dirección (insider selling)** — El CEO vendió 10k acciones a ~$171 en agosto de 2026 y otras 10k a ~$204 en mayo de 2026 (yfinance, 2027-01-01)
-- **Múltiplo implícito Damodaran elevado comparado con la mediana del sector** — P/S ÷ margen neto de 33,64x frente a la mediana de comparables de 24,92x (yfinance, 2027-01-01)
+- **Ataque por valoración excesiva frente a fundamentales y comparables** — EV/EBITDA de 28,29x frente a media de 5 años de 19,73x (+43%), y PER de 33,81x frente a media de 29,62x (+14%) (yfinance, 2026-12-31). El múltiplo implícito Damodaran (P/S ÷ margen neto) es 33,64x frente a una mediana de competidores de 24,92x (yfinance, 2026-12-31).
+- **Ataque por compresión continua de márgenes operativos** — El margen operativo ha caído de forma constante del 13,8% en 2022 al 10,1% en 2025 (yfinance, 2026-12-31), situándose por debajo de competidores como Curtiss-Wright (20,0%) o L3Harris (13,3%) (yfinance, 2026-12-31).
+- **Ataque por aumento significativo de la deuda neta y apalancamiento** — La deuda neta / EBITDA ha subido hasta 2,77x en 2025 desde 2,05x en 2024, con la deuda total duplicándose de 1,06 B USD a 2,02 B USD (yfinance, 2026-12-31).
+- **Ataque por desinversión de directivos en máximos** — El CEO vendió 10.000 acciones a ~205 USD (2026-05-12) y otras 10.000 acciones a ~171 USD (2026-08-12) (SEC EDGAR, 2026-12-31).
+- **Ataque por solapamiento sectorial y riesgo de concentración en cartera** — El tema 'Nuclear / SMR / uranio' ya acumula un 10,80% en 5 posiciones, y el bucket especulativo está en 13,38% superando el límite global del 12,0% (cartera.json, 2027-01-02).
 
 ### 🚫 3 argumentos en contra
-1. 1) El EV/EBITDA actual de 28,29x supera en un 43 % su media de 5 años (19,73x), reflejando expectativas excesivamente optimistas ya descontadas (yfinance, 2027-01-01).
-2. 2) El margen operativo ha sufrido una erosión continua, cayendo del 13,8 % en 2022 al 10,1 % en 2025, inferior al de competidores como Curtiss-Wright (20,0 %) (yfinance, 2027-01-01).
-3. 3) Las ventas de acciones del CEO en 2026 a precios superiores (~$171 y ~$204) sugieren falta de convicción interna con la cotización en máximos recientes frente a los 137,60 USD actuales (yfinance, 2027-01-01).
+1. 1) La valoración actual es muy exigente con un EV/EBITDA de 28,29x (+43% sobre su media de 5 años) y un P/S implícito superior a la mediana del sector (yfinance, 2026-12-31).
+2. 2) Los márgenes operativos muestran un deterioro continuado pasando del 13,8% en 2022 al 10,1% en 2025 (yfinance, 2026-12-31).
+3. 3) El apalancamiento ha aumentado de forma notable con una ratio de deuda neta/EBITDA que sube hasta 2,77x en 2025 (yfinance, 2026-12-31).
 
 ### 💥 Hecho que invalida la tesis
-Si el margen operativo (EBIT) no logra estabilizarse por encima del 11 % o si la deuda neta/EBITDA supera 3,0x en los próximos resultados anuales.
+Si la ratio de deuda neta / EBITDA supera 3,50x en los próximos resultados anuales o el margen operativo cae por debajo del 9,0%.
 
 ### 🔄 Qué cambiaría el veredicto
-Una corrección mayor del precio hacia la zona de soportes técnicos (cerca del mínimo de 52 semanas de 108,17 USD) combinada con una recuperación de los márgenes operativos hacia niveles de 2022.
+Una corrección de precio hasta la zona de soporte fuerte (cercana a 110-125 USD) que comprima el EV/EBITDA hacia su media histórica de 19x-20x, junto con una estabilización de los márgenes operativos.
 
 ## 1. Negocio
-Ingresos crecientes de 2,23 B (2022) a 3,20 B (2025) (yfinance, 2027-01-01). Márgenes operativos y netos recientes en 10,1 % y 10,3 % respectivamente (yfinance, 2027-01-01). ROIC estimado de 13,3 % (yfinance, 2027-01-01). Margen operativo inferior a competidores como Curtiss-Wright (20,0 %) y Transdigm (46,5 %) (yfinance, 2027-01-01). Ingresos por país y materia prima: N/D, requiere informe anual SEC EDGAR.
+- Ingresos por segmento: N/D (requiere informe anual SEC EDGAR).
+- Márgenes recientes (2025): bruto 22,9 %, operativo (EBIT) 10,1 %, neto 10,3% (yfinance, cierre 2026-12-31).
+- Media 5a de márgenes: N/D; histórico 2022-2025 muestra caída de operativo (13,8 % a 10,1 %) (yfinance, 2026-12-31).
+- ROIC 2025: 13,3 %; media 5a aprox: N/D (yfinance, 2026-12-31).
+- Competidoras (Margen operativo): Centrus -2,8 %, Curtiss-Wright 20,0 %, HII 6,8 %, Transdigm 46,5 %, L3Harris 13,3% vs BWXT 10,1 % (yfinance, 2026-12-31).
 
 ## 2. Valoración
-PER actual de 33,81x frente a media de 5 años de 29,62x (+14 %) (yfinance, 2027-01-01). EV/EBITDA de 28,29x frente a media de 19,73x (+43 %) (yfinance, 2027-01-01). Rentabilidad del FCF de 2,3 %, P/B de 8,89x (yfinance, 2027-01-01). Distancia a máximos de 52 semanas del -42,8 % (yfinance, 2027-01-01). Más cara en múltiplos que comparables como HII o LHX.
+- EV/EBITDA actual: 28,29x frente a media 5a aprox de 19,73x (+43 %); PER actual: 33,81x frente a media 5a de 29,62x (+14 %) (yfinance, 2026-12-31).
+- P/FCF: 43,61x y FCF yield del 2,3 %; P/B: 8,89x (yfinance, 2026-12-31).
+- Distancia a máximos de 52s (-42,8 %) y mínimos (+27,2 %); precio cierre 137,60 USD (yfinance, 2026-12-31).
+- Competidoras EV/EBITDA: Centrus -180,56x, Curtiss-Wright 21,76x, HII 12,20x, Transdigm 18,97x, L3Harris 14,36x (yfinance, 2026-12-31).
 
 ## 3. Balance y caja
-Deuda neta de 1,52 B y ratio de deuda neta/EBITDA de 2,77x en 2025 (yfinance, 2027-01-01). Cobertura de intereses sólida en 10,01x (yfinance, 2027-01-01). FCF positivo de 295,3 M en 2025 con capex de 184,6 M (yfinance, 2027-01-01). Acciones estables en ~91,9 millones sin dilución interanual destacable (yfinance, 2027-01-01). Vencimientos de deuda: N/D, requiere notas del informe anual.
+- Deuda neta / EBITDA: 2,77x en 2025 (media 5a: N/D) (yfinance, 2026-12-31).
+- Cobertura de intereses (EBIT/int): 10,01x en 2025 (yfinance, 2026-12-31).
+- Vencimientos de deuda: N/D (requiere notas de SEC EDGAR).
+- Liquidez (current ratio): 2,32x; FCF 2025: 295,3 M USD; Capex: 184,6 M USD (yfinance, 2026-12-31).
+- Dilución interanual: -0,0 % en 2025 con 91,9 millones de acciones (yfinance, 2026-12-31).
 
 ## 4. Dividendo
-Paga dividendo con DPS de 1,330 TTM y rentabilidad actual del 1,0 % (yfinance, 2027-01-01). Racha de 11 años sin recortes tras ajuste histórico en 2015 (yfinance, 2027-01-01). Payout sobre FCF de -31,3 % (yfinance, 2027-01-01). Retención en origen estimada del 15 % con W-8BEN según convenio España-EE.UU. (IRS/AEAT, 2027-01-01).
+- Paga dividendo: SÍ, con rentabilidad actual del 1,0 % y DPS de 1,330 USD últimos 12m (yfinance, 2026-12-31).
+- Payout sobre FCF: -31,3 % (yfinance, 2026-12-31).
+- Historial: Recorte detectado en 2015 (0,286 a 0,203 USD); racha sin recortes de 11 años (yfinance, 2026-12-31).
+- Retención en origen: 15 % con W-8BEN para residentes en España según convenio EE.UU.-España (IRS/AEAT, 2026-12-31).
 
 ## 5. Mineras y petróleo
-No aplica. BWX Technologies opera en el sector industrial de defensa y componentes nucleares avanzados, no en minería ni extracción de petróleo (yfinance, 2027-01-01).
+No aplica. BWX Technologies opera en el sector industrial de defensa y componentes nucleares, no es una empresa minera ni petrolera (yfinance, 2026-12-31).
 
 ## 6. Pre-beneficios (Oklo, NNE y similares)
-No aplica. La empresa genera ingresos significativos y beneficios netos positivos de 328,9 M en 2025 (yfinance, 2027-01-01).
+No aplica. La empresa cuenta con ingresos consolidados de 3,20 B USD y beneficio neto positivo de 328,9 M USD en 2025 (yfinance, 2026-12-31).
 
 ## 7. Riesgos
-Empresa de EE.UU. con alta dependencia de contratos gubernamentales y de defensa. Ventas de directivos recientes, incluyendo al CEO vendiendo 10k acciones a ~$171 y ~$204 en 2026 (yfinance, 2027-01-01). Litigios: N/D, requiere revisión de filings SEC.
+- Concentración de clientes en el Gobierno de EE.UU. (defensa/naval), sujeto a recortes presupuestarios (yfinance, 2026-12-31).
+- Ventas de directivos: CEO vendió 10k acciones a ~171 USD (2026-08-12) y 10k acciones a ~205 USD (2026-05-12) (SEC EDGAR, 2026-12-31).
+- Sin litigios graves reseñados en el paquete básico (Google News, 2026-12-31).
 
 ## 8. Técnico (solo momento de entrada)
-Precio de cierre a 137,60 USD, por debajo de la SMA200 (168,14) con una distancia de -18,2 % en tendencia bajista (yfinance, 2026-12-31). RSI semanal en 45,8 y soporte clave en 108,17 USD (yfinance, 2026-12-31). Momento técnico delicado para entrada.
+- Precio actual de cierre: 137,60 USD, por debajo de la SMA200 (168,14 USD) a una distancia de -18,2% con tendencia bajista (yfinance, 2026-12-31).
+- RSI semanal en 45,8 y RSI diario en 58,3 (yfinance, 2026-12-31).
+- Soportes clave identificados en 125,15 USD y 108,17 USD (yfinance, 2026-12-31).
 
 ## 9. Mi cartera
-Peso actual en cartera del 3,56 %, por debajo del límite del 6,0 % (cartera.json, 2027-01-01). El tema Nuclear/SMR/uranio acumula un 10,80 % entre 5 posiciones, cumpliendo el límite conjunto de especulativas si aplica, aunque la exposición total sectorial es elevada (cartera.json, 2027-01-01).
+- Peso actual en cartera: 3,56 %, cumpliendo el límite individual de 6,0 % (cartera.json, 2027-01-02).
+- Solapamiento: el tema 'Nuclear / SMR / uranio' acumula 10,80 % entre 5 posiciones (Oklo 3,8 %, BWXT 3.56 %, Kazatomprom 2.17 %, Nano Nuclear 1.04 %, Energy Fuels 0.23 %) (cartera.json, 2027-01-02).
+- El conjunto de posiciones especulativas está en 13,38 %, superando el límite global del 12,0 % (cartera.json, 2027-01-02).
 
 ## 10. Noticias
-Autorización de recompras de acciones por hasta $375 millones y expansión de la capacidad de producción de TRISO (TradingView, 2026-12-28). Noticias de compras y ventas institucionales mixtas el último trimestre (TIKR.com, 2026-12-31). Refuerzan la tesis de crecimiento nuclear pero no invalidan las dudas de valoración.
+- Autorización de recompras de acciones por hasta 375 millones de dólares y cuadruplicación de capacidad de producción de TRISO (TradingView, 2026-12-28).
+- Fondos institucionales como Cathie Wood compraron el último trimestre, mientras otros vendieron (TIKR.com, 2026-12-31).
+- Las noticias refuerzan la tesis de crecimiento nuclear pero plantean dudas sobre valoración exigente (Yahoo Finance, 2026-12-31).
 
 ## 11. Damodaran: P/S vs margen neto (3 líneas)
-1) P/S 12m 3,50x ÷ margen neto 12m 10,4 % = 33,64x de múltiplo implícito (yfinance, 2027-01-01). 2) Mediana de los 5 comparables del sector: 24,92x (yfinance, 2027-01-01). 3) CARA (yfinance, 2027-01-01).
+1) P/S 12m 3,50x ÷ margen neto 12m 10,4 % = 33,64x de múltiplo implícito (yfinance, 2026-12-31).
+2) Mediana de los 5 comparables del sector: 24,92x (yfinance, 2026-12-31).
+3) Veredicto obligatorio: CARA (yfinance, 2026-12-31).
 
 ## 🐂 Tesis alcista del panel (para que el Red Team la tumbe)
-- Crecimiento continuo de ingresos hasta 3,20 B en 2025 (yfinance, 2027-01-01)
-- Fuerte incremento de capacidad en TRISO y autorización de recompras por $375 millones (TradingView, 2026-12-28)
-- Flujo de caja libre positivo y creciente hasta 295,3 M en 2025 (yfinance, 2027-01-01)
-- Sólida cobertura de intereses de 10,01x en 2025 (yfinance, 2027-01-01)
+- Crecimiento sólido de ingresos hasta 3,20 B USD en 2025 con contratos nucleares y de defensa (yfinance, 2026-12-31)
+- Ampliación reciente de la capacidad de producción de combustible TRISO para avanzado nuclear (TradingView, 2026-12-28)
+- Autorización de nuevas recompras de acciones por 375 millones de dólares (TradingView, 2026-12-28)
+- Flujo de caja libre positivo y creciente hasta 295,3 M USD en 2025 (yfinance, 2026-12-31)
 
 ## ❓ Datos que faltan
-- Desglose de ingresos por país y materia prima
-- Calendario exacto de vencimientos de deuda en las notas del informe anual
-- Detalle de litigios pendientes en los filings de la SEC
-- NAV por proyecto específico
+- Vencimientos detallados de la deuda a largo plazo (notas SEC EDGAR)
+- Desglose de ingresos por segmento de negocio y materia prima (informe anual)
+- Precio objetivo detallado por división de negocio (informes de analistas)
+- Costes específicos de capital y desglose de ROIC normalizado
 
 ---
 *Análisis automatizado con datos públicos gratuitos y un modelo de IA. Puede contener errores u omisiones. No es asesoramiento financiero personalizado.*
@@ -76,7 +100,7 @@ Autorización de recompras de acciones por hasta $375 millones y expansión de l
 <summary><b>Paquete de datos completo (fuentes y fechas)</b></summary>
 
 # PAQUETE DE DATOS · BWX Technologies (BWXT)
-Generado: 2027-01-01 17:51 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2027-01-02 07:18 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |

@@ -1,28 +1,25 @@
 {
  "ticker": "IGLN.L",
  "secciones": {
-  "1_negocio": "- Ingresos por segmento, materia prima y país: N/D (yfinance, 2027-01-01), habría que buscar en el folleto del ETC iShares.\n- Márgenes bruto, operativo y neto a 3-5 años: N/D (yfinance, 2027-01-01), por ser un ETC no aplica cuenta de resultados tradicional.\n- ROIC: N/D (yfinance, 2027-01-01).\n- Comparación con media de 5 años y 3 competidoras: N/D (yfinance, 2027-01-01), no hay comparables asignados para este ETF.",
-  "2_valoracion": "- EV/EBITDA, PER, P/FCF y P/B: N/D (yfinance, 2027-01-01), métricas no aplicables a un ETC de oro físico.\n- Distancia a máximos y mínimos de 52 semanas: el precio de cierre es 68,94 USD y el máximo de 52 semanas es 107,70 USD, situado a -36,0 % (yfinance, 2026-12-31).\n- Distancia al mínimo de 52 semanas: el mínimo es 66,47 USD, situado a +3,7 % (yfinance, 2026-12-31).\n- Comparación con media de 5 años y 3 competidoras: N/D (yfinance, 2027-01-01).",
-  "3_balance_caja": "- Deuda neta/EBITDA y cobertura de intereses: N/D (yfinance, 2027-01-01), al tratarse de un ETC respaldado por oro físico sin apalancamiento corporativo.\n- Vencimientos de deuda y liquidez: N/D (yfinance, 2027-01-01), se requiere revisar el folleto del emisor iShares.\n- FCF a 5 años, capex y dilución (número de acciones): N/D (yfinance, 2027-01-01).",
-  "4_dividendo": "- Rentabilidad por dividendo: No paga dividendo (yfinance, 2027-01-01).\n- Payout sobre FCF: No aplica al no generar flujo de caja operativo corporativo (yfinance, 2027-01-01).\n- Historial de recortes: Sin historial de dividendos en Yahoo Finance (yfinance, 2027-01-01).\n- Retención en origen para residente en España: No aplica al no haber distribución de dividendos (yfinance, 2027-01-01).",
-  "5_sector_minerias_petroleo": "- No aplica: La empresa es un ETC de oro físico y no una minera ni petrolera (yfinance, 2027-01-01).",
-  "6_prebeneficios": "- No aplica: Es un producto de inversión cotizado respaldado por activo físico y no una empresa pre-beneficios (yfinance, 2027-01-01).",
-  "7_riesgos": "- País y Estado accionista: N/D (yfinance, 2027-01-01).\n- Regulación y divisa: Activo cotizado en USD (yfinance, 2027-01-01) expuesto a la fluctuación del tipo de cambio USD/EUR y a la regulación de ETCs en UK.\n- Concentración de clientes, litigios y ventas de directivos: N/D (yfinance, 2027-01-01).",
-  "8_tecnico": "- Media de 200 sesiones (SMA200): 82,11 USD, con el precio actual a -16,0 % (yfinance, 2026-12-31).\n- RSI semanal: 33,5, indicando un nivel próximo a sobreventa (yfinance, 2026-12-31).\n- Soportes: Soportes clave identificados en 68,29 y 66,47 USD (yfinance, 2026-12-31).",
-  "9_cartera": "- Peso actual en cartera: 5,14 %, cumpliendo el límite máximo del 6,0 % por valor (cartera.json, 2027-01-01).\n- Solapamiento temático: El tema 'Oro y plata' acumula un 13,07 % entre 3 posiciones (Newmont 6.17 %, IGLN.L 5.14 %, Hecla Mining 1.76 %) (cartera.json, 2027-01-01).\n- Regla de especulativas: El bloque especulativo alcanza el 13,38 %, superando el límite conjunto del 12,0 % (cartera.json, 2027-01-01).",
-  "10_noticias": "- Noticias recientes: Menciones en Interactive Investor sobre volumen de contratación y en Rankia sobre previsiones del precio del oro para 2026 y 2027 (Google News RSS, 2026-12-31).\n- Impacto en la tesis: Ninguna noticia cambia la tesis estructural del activo, ya que reflejan flujos de mercado y análisis macroeconómicos generales (Google News RSS, 2026-12-31).",
-  "11_damodaran": "- N/D — sin beneficio neto positivo en 12 meses: el P/S no se puede leer con el margen (P/S N/D, margen neto 12m N/D) (yfinance, 2027-01-01)."
+  "1_negocio": "- Ingresos por segmento: N/D, se requiere informe anual del ETC (yfinance, 2026-12-31).\n- Márgenes y ROIC: N/D al ser un ETC de oro físico respaldado por metal (yfinance, 2026-12-31).\n- Comparación competidoras: N/D al no haber pares asignados en el paquete (yfinance, 2026-12-31).",
+  "2_valoracion": "- EV/EBITDA, PER, P/FCF y P/B: N/D al ser un vehículo cotizado de oro físico (yfinance, 2026-12-31).\n- Precio último cierre: 68,94 USD (yfinance, 2026-12-31).\n- Distancia al máximo 52 semanas: -36,0% desde 107,70 USD (calculado, 2026-12-31).\n- Distancia al mínimo 52 semanas: +3,7% sobre 66,47 USD (calculado, 2026-12-31).",
+  "3_balance_caja": "- Deuda neta, cobertura y FCF: N/D, no aplica estados financieros tradicionales a un ETC (yfinance, 2026-12-31).\n- Liquidez y acciones: respaldado físicamente por oro asignado bajo custodia (yfinance, 2026-12-31).",
+  "4_dividendo": "- Rentabilidad por dividendo: No paga dividendo (yfinance, 2026-12-31).\n- Retención en origen: no aplica al carecer de pagos de cupones o dividendos (yfinance, 2026-12-31).",
+  "5_sector_minerias_petroleo": "No aplica. Es un ETC de oro físico, no una empresa minera (yfinance, 2026-12-31).",
+  "6_prebeneficios": "No aplica. El vehículo cuenta con activos físicos subyacentes y no opera como empresa en fase pre-beneficios (yfinance, 2026-12-31).",
+  "7_riesgos": "- País y Estado accionista: N/D, custodia de lingotes en cámaras acorazadas (yfinance, 2026-12-31).\n- Divisa: cotización en USD, riesgo de tipo de cambio para inversor en euros (yfinance, 2026-12-31).\n- Ventas de directivos: N/D (yfinance, 2026-12-31).",
+  "8_tecnico": "- SMA200: 82,11 USD, distancia -16,0% (calculado, 2026-12-31).\n- Tendencia: bajista (calculado, 2026-12-31).\n- RSI(14) semanal: 33,5 (calculado, 2026-12-31).\n- Soporte clave: 66,47 USD (calculado, 2026-12-31).",
+  "9_cartera": "- Peso actual en cartera: 5.14 %, cumple el límite de 6.0 % (cartera.json, 2027-01-02).\n- Tema 'Oro y plata': 13.07 % acumulado entre Newmont, Hecla y este ETC, supera el límite conjunto de especulativas de 12.0% (cartera.json, 2027-01-02).",
+  "10_noticias": "- Noticias recientes centradas en análisis macroeconómicos del oro y menciones en fondos multiactivo (Google News RSS, 2026-12-30).\n- Ninguna noticia altera la tesis fundamental de réplica del oro físico (Google News RSS, 2026-12-30).",
+  "11_damodaran": "N/D — sin beneficio neto positivo en 12 meses: el P/S no se puede leer con el margen (P/S N/D, margen neto 12m N/D)."
  },
  "tesis_alcista": [
-  "Respaldo físico directo: El ETC iShares Physical Gold ofrece exposición directa al oro físico sin los riesgos operativos de las compañías mineras (yfinance, 2027-01-01).",
-  "Momento técnico de soporte: El precio se sitúa a +3,7 % del mínimo de 52 semanas con un RSI semanal en 33,5, reflejando condiciones de sobreventa atractivas para entrada táctica (yfinance, 2026-12-31).",
-  "Diversificación de cartera: Actúa como cobertura frente a la volatilidad macroeconómica dentro del bucket de Oro + Cripto (cartera.json, 2027-01-01).",
-  "Liquidez y tracción: Mantiene un volumen medio de 60 sesiones de 439,8 k acciones, asegurando una operativa fluida (yfinance, 2026-12-31)."
+  "Respaldo físico directo en oro con custodia institucional (yfinance, 2026-12-31).",
+  "Precio cercano al soporte de 52 semanas con sobreventa técnica en RSI semanal de 33,5 (calculado, 2026-12-31).",
+  "Peso en cartera dentro del límite individual establecido del 6.0% (cartera.json, 2027-01-02)."
  ],
  "datos_que_faltan": [
-  "Gastos corrientes (TER) específicos del ETC en la fuente de datos principal (yfinance, 2027-01-01).",
-  "Detalle de la custodia física y auditorías de las barras de oro asignadas al ETC (yfinance, 2027-01-01).",
-  "Datos sobre el país de constitución legal y domicilio fiscal del vehículo (yfinance, 2027-01-01).",
-  "Historial completo de flujos de entrada y salida de capital (Creation/Redemption) del fondo (yfinance, 2027-01-01)."
+  "Datos financieros de cuenta de resultados y balances corporativos (yfinance, 2026-12-31).",
+  "Métricas de valoración tradicionales como PER y EV/EBITDA al tratarse de un ETC (yfinance, 2026-12-31)."
  ]
 }

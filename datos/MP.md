@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · MP Materials (MP)
-Generado: 2027-01-01 17:54 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2027-01-02 07:20 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -123,10 +123,10 @@ Fuente: Yahoo Finance vía yfinance (P/S trailing 12m y margen neto TTM), misma 
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
 - [2026-12-31] December's best-performing materials stocks show mixed full-year returns - TradingView — TradingView
 - [2026-12-31] Why MP Materials Stock Is Falling Today—and Why Long-Term Investors Should Ignore the Noise - Barron's — Barron's
+- [2026-12-31] Why MP Materials (MP) Is Getting Fresh Attention - Yahoo Finance — Yahoo Finance
+- [2026-12-30] Gráfico de rentabilidades estacionales de MP Materials Corp (55H0.DE) - Yahoo — Yahoo
+- [2026-12-30] MP Materials Stock Is Up $8 On China’s Threat. What Would A Rare Earth Ban Really Pay? - Trefis — Trefis
 - [2026-12-29] ¿Por qué las acciones de MP Materials suben hoy? - Investing.com España — Investing.com España
-- [2026-12-29] ¿Por qué sube hoy la acción de MP Materials? - Investing.com México - Finanzas, Bolsa y Forex — Investing.com México - Finanzas, Bolsa y Forex
-- [2026-12-29] What Could Send MP Materials Stock Higher? - Trefis — Trefis
-- [2026-12-28] MP Materials Stock Climbs as China Weighs Rare Earth Export Ban - TradingView — TradingView
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)
 N/D (sin transacciones recientes de directivos en Yahoo Finance)

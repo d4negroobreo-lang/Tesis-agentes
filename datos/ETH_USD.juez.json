@@ -1,35 +1,39 @@
 {
  "red_team": [
   {
-   "ataque": "Inexistencia total de estados financieros corporativos, PER, EV/EBITDA y flujos de caja, lo que impide cualquier análisis fundamental de valoración intrínseca.",
-   "evidencia": "PER trailing, EV/EBITDA y FCF a 5 años: N/D (yfinance, 2027-01-01)"
+   "ataque": "Tendencia técnica bajista profunda con precio cotizando un -24,8 % por debajo de su SMA200",
+   "evidencia": "Precio de cierre 1.526,79 USD frente a SMA200 de 2.029,97 USD (yfinance, 2027-01-02)"
   },
   {
-   "ataque": "Tendencia técnica netamente bajista a largo plazo, cotizando un 20,3% por debajo de su media de 200 sesiones.",
-   "evidencia": "Media 200 sesiones (SMA200): 2.031,64 con precio actual a 1.619,15 (-20,3%) (yfinance, 2027-01-01)"
+   "ataque": "Destrucción de valor interanual masiva con una caída del -45,6 % respecto a máximos de 52 semanas",
+   "evidencia": "Máximo de 52 semanas en 2.805,50 USD y precio actual en 1.526,79 USD (yfinance, 2027-01-02)"
   },
   {
-   "ataque": "Riesgo tecnológico severo derivado de posibles avances en inteligencia artificial que amenazan la seguridad de las carteras.",
-   "evidencia": "Noticias recientes alertan sobre avances en IA que podrían debilitar la seguridad de carteras (TradingView / Google News RSS, 2026-12-30)"
+   "ataque": "Pérdida de tracción relativa frente a su principal comparable del sector cripto (Bitcoin)",
+   "evidencia": "Ethereum perdió terreno frente a Bitcoin durante el cierre de 2026 (TradingView / BeInCrypto, 2027-01-01)"
   },
   {
-   "ataque": "Ausencia absoluta de flujos de caja o dividendos, dependiendo exclusivamente de la especulación de precios futuros para obtener retornos.",
-   "evidencia": "Rentabilidad por dividendo: 0% / No paga (yfinance, 2027-01-01)"
+   "ataque": "Infracción grave de los límites de riesgo de la cartera en el agregado de activos especulativos",
+   "evidencia": "Las posiciones especulativas suman un 13,38 %, superando el límite máximo recomendado del 12,0 % (cartera.json, 2027-01-02)"
+  },
+  {
+   "ataque": "Incertidumbre regulatoria global creciente sin contabilidad tradicional ni flujos auditados",
+   "evidencia": "Escrutinio legal global creciente sobre criptoactivos y ausencia de estados financieros tradicionales (Google News / yfinance, 2027-01-02)"
   }
  ],
- "veredicto_tras_ataque": "muerta",
- "sentencia": "DESCARTAR",
+ "veredicto_tras_ataque": "herida",
+ "sentencia": "ESPERAR",
  "precio_entrada": {
-  "rango": "no entrar",
-  "metodo": "La tesis carece de fundamentos financieros tradicionales y presenta riesgos tecnológicos no mitigados.",
-  "margen_seguridad": "N/D"
+  "rango": "1.200,00 - 1.300,00 USD",
+  "metodo": "Alineación con el soporte crítico plurianual y mínimo de 52 semanas",
+  "margen_seguridad": "Testeo de los mínimos recientes de 1.245,52 USD con un descuento adicional del ~15-20% frente al precio actual"
  },
  "tres_argumentos_en_contra": [
-  "1) Falta total de métricas fundamentales y estados financieros corporativos tradicionales para respaldar una valoración (yfinance, 2027-01-01).",
-  "2) Tendencia bajista estructural con el precio un 20,3% por debajo de la SMA200 y una caída anual del -30,1% (yfinance, 2027-01-01).",
-  "3) Amenazas tecnológicas emergentes vinculadas a la inteligencia artificial que comprometen la seguridad de las carteras (TradingView, 2026-12-30)."
+  "1) El activo se encuentra en una clara tendencia bajista de medio plazo, cotizando un -24,8 % por debajo de su media de 200 sesiones (yfinance, 2027-01-02).",
+  "2) La cartera incumple su propia regla de riesgo al tener las posiciones especulativas en un 13,38 %, superando el límite del 12,0 % (cartera.json, 2027-01-02).",
+  "3) Ethereum sigue perdiendo terreno relativo frente a Bitcoin en el mercado de criptoactivos (TradingView, 2027-01-01)."
  ],
- "hecho_que_invalida_la_tesis": "Una brecha de seguridad a nivel de protocolo o en carteras derivada de avances en IA que vulnere la criptografía base de Ethereum.",
- "que_cambiaria_el_veredicto": "La disponibilidad de métricas de adopción de flujos de caja on-chain auditados, un cambio a tendencia alcista sostenida sobre la SMA200 y marcos regulatorios totalmente claros.",
- "confianza": "alta"
+ "hecho_que_invalida_la_tesis": "Si las posiciones especulativas totales de la cartera superan el 15,0 % o si el precio rompe a la baja el soporte crítico de 1.200,00 USD con volumen institucional vendedor.",
+ "que_cambiaria_el_veredicto": "Una recuperación sostenida por encima de la SMA200 (2.029,97 USD) acompañada de una reducción previa de la exposición especulativa en cartera por debajo del 12,0 %.",
+ "confianza": "media"
 }

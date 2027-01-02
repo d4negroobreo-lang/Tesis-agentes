@@ -1,35 +1,35 @@
 {
  "red_team": [
   {
-   "ataque": "Valoración extrema y desconectada de la realidad comercial actual",
-   "evidencia": "EV/Ventas de 123,81x y P/S 12m de 149,77x para unos ingresos ridículos de 1,6 M USD en 2025 (yfinance, 2026-12-31)."
+   "ataque": "Valoración desquiciada frente a ingresos testimoniales",
+   "evidencia": "Capitalización de 2,42 B USD con ingresos de apenas 1,6 M (yfinance, 2026-12-31) y un EV/Ventas de 123,81x (yfinance, 2026-12-31), muy por encima de competidoras reales como Lynas (P/S 11,51x) o Neo Performance (P/S 2,08x)."
   },
   {
-   "ataque": "Quema masiva de caja operativa y destrucción de rentabilidad",
-   "evidencia": "Flujo de caja operativo de -256,1 M USD (12m) y quema trimestral de 64,0 M USD con un margen operativo de -3.621,6 % en 2025 (yfinance, 2026-12-31)."
+   "ataque": "Sangría operativa y quema masiva de caja",
+   "evidencia": "Margen operativo de -3.621,6 % y flujo de caja operativo anual de -256,1 M USD (yfinance, 2026-12-31), destruyendo valor a un ritmo alarmante a pesar de los 1,10 B en caja."
   },
   {
-   "ataque": "Dilución brutal y opacidad en los pasivos a largo plazo",
-   "evidencia": "Dilución interanual del 64,9 % en 2025 pasando a 98,0 millones de acciones (y mayor número posterior en 12m) y vencimientos de deuda N/D en el paquete (yfinance, 2026-12-31)."
+   "ataque": "Dilución brutal para los accionistas actuales",
+   "evidencia": "Aumento interanual de acciones de 64,9 % en 2025 hasta 98,0 M, escalando hasta 375,3 M de acciones totales (yfinance, 2026-12-31)."
   },
   {
-   "ataque": "Tendencia técnica bajista severa y volatilidad extrema",
-   "evidencia": "Precio a 6,45 USD, un -59,7 % por debajo de la SMA200 (16,00 USD) y volatilidad anualizada del 105,3 % (yfinance, 2026-12-31)."
+   "ataque": "Rendimiento financiero y rentabilidad destruidos",
+   "evidencia": "ROIC de -217,2 % y ROE de -65,9 % en 2025 (yfinance, 2026-12-31), sin historial de beneficios positivos que respalde la valoración."
   }
  ],
  "veredicto_tras_ataque": "muerta",
  "sentencia": "DESCARTAR",
  "precio_entrada": {
   "rango": "no entrar",
-  "metodo": "La tesis queda completamente invalidada por múltiplos absurdos (EV/Ventas > 120x) frente a ingresos testimoniales y hemorragia de caja incontrolada.",
+  "metodo": "La tesis muere por una valoración desproporcionada (EV/Ventas > 123x) frente a ingresos irrelevantes y una quema de caja de 256 M USD anuales.",
   "margen_seguridad": "N/D"
  },
  "tres_argumentos_en_contra": [
-  "1) Múltiplos desquiciados: EV/Ventas de 123,81x y P/S de 149,77x respaldados por solo 1,6 M USD de ingresos en 2025 (yfinance, 2026-12-31).",
-  "2) Destrucción operativa: Margen operativo de -3.621,6 % y flujo de caja operativo anual de -256,1 M USD (yfinance, 2026-12-31).",
-  "3) Dilución feroz al accionista: Incremento de acciones del 64,9 % en 2025 hasta 98,0 millones (yfinance, 2026-12-31)."
+  "1) Valoración extrema con un EV/Ventas de 123,81x y una capitalización de 2,42 B USD para una empresa que apenas factura 1,6 M (yfinance, 2026-12-31).",
+  "2) Quema de caja operativa insostenible de 256,1 M USD anuales, lo que reducirá drásticamente la autonomía de caja real frente a los cálculos teóricos (yfinance, 2026-12-31).",
+  "3) Historial de dilución masiva del 64,9 % interanual en 2025 y un recuento total de 375,3 M de acciones que penaliza al accionista minoritario (yfinance, 2026-12-31)."
  ],
- "hecho_que_invalida_la_tesis": "Si la quema de caja trimestral supera los 80,0 M USD o la dilución anual de acciones excede el 50% adicional sin alcanzar 50 M USD de ingresos recurrentes.",
- "que_cambiaria_el_veredicto": "Demostrar una senda clara de reducción de pérdidas operativas, contratos comerciales firmes y plurianuales auditados que justifiquen un EV/Ventas por debajo de 10x.",
+ "hecho_que_invalida_la_tesis": "Si la quema de caja trimestral supera los 80 M USD o la caja disponible cae por debajo de 500 M USD sin un aumento proporcional y real en los ingresos por imanes.",
+ "que_cambiaria_el_veredicto": "Un crecimiento exponencial de los ingresos comerciales por encima de los 150 M USD anuales con márgenes operativos positivos y estables, acompañado de un cese en la dilución accionarial.",
  "confianza": "alta"
 }

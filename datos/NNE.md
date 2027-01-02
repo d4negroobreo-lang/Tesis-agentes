@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · Nano Nuclear (NNE)
-Generado: 2027-01-01 17:54 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2027-01-02 07:20 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -121,12 +121,12 @@ Fuente: Yahoo Finance vía yfinance (P/S trailing 12m y margen neto TTM), misma 
 **Lectura (3 líneas):** N/D — sin beneficio neto positivo en 12 meses: el P/S no se puede leer con el margen (P/S 347,81x, margen neto 12m 0,0 %).
 
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
+- [2027-01-02] NANO Nuclear Energy (NNE) Stock Looks Like A Bargain On Book Value - Simply Wall St — Simply Wall St
 - [2027-01-01] NANO Nuclear Energy Inc. (NNE) Stock Price, News, Quote & History - Yahoo! Finance Canada — Yahoo! Finance Canada
 - [2026-12-31] El Pentágono compromete un préstamo condicional de 250 millones a Forge Nano - energynews.pro — energynews.pro
 - [2026-12-30] Why Is Nano Nuclear Energy Inc. (NNE) Down 26.1% Since Last Earnings Report? - Eastern Progress — Eastern Progress
 - [2026-12-30] Oklo Is Down 5% Today and 73% This Year as NuScale and Other Nuclear Stocks Slide. Can OKLO Stock Hit $25 by 2027? - 24/7 Wall St. — 24/7 Wall St.
 - [2026-12-29] OKLO vs. NNE: Which Nuclear Stock Offers Better Prospects? - TradingView — TradingView
-- [2026-12-28] Director de Nano Nuclear Energy vende 11.829 dólares en acciones - Investing.com España — Investing.com España
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)
 - 2026-12-24 · Sale at price 7.97 per share. · 1,5 k acc · 11,8 k $ · Director

@@ -1,35 +1,35 @@
 {
  "red_team": [
   {
-   "ataque": "Investigaciones gubernamentales y de gobernanza activas sobre el CEO y desvío de chips",
-   "evidencia": "El consejo investiga a Huang y EE. UU. indaga sobre el presunto desvío de chips a China (TradingView, 2027-01-01)"
+   "ataque": "Ataque regulatorio y de gobernanza: Investigación al CEO Huang y pesquisas de EE. UU. por presunto desvío de chips a China.",
+   "evidencia": "Las ventas de NVIDIA suben un 103%; su consejo investiga a Huang y EE. UU. indaga sobre el presunto desvío de chips a China (Google News RSS, 2027-01-01)."
   },
   {
-   "ataque": "Colapso técnico severo y pérdida masiva de momentum frente a la media de 200 sesiones",
-   "evidencia": "Precio a 134,85 frente a SMA200 de 196,70 (-31,4%), tendencia bajista y caída anual del 27,8% (yfinance, 2026-12-31)"
+   "ataque": "Ataque técnico y momentum de mercado: Tendencia bajista severa con el precio un 31,4 % por debajo de la SMA200 y caída anual del 28 %.",
+   "evidencia": "Media 200 sesiones en 196,70 USD, estando a una distancia del -31,4 % (yfinance, 2026-12-31); Nvidia cierra 2026 con una caída del 28% (Google News RSS, 2026-12-31)."
   },
   {
-   "ataque": "Ventas de acciones por parte de directivos clave en plenas turbulencias regulatorias",
-   "evidencia": "Venta de 30,5 mil acciones por 3,9 M USD por parte del General Counsel el 2026-12-14 (sec edgar, 2026-12-23)"
+   "ataque": "Ataque de riesgo de concentración y rotación institucional: Los inversores están reduciendo posiciones por rotación hacia software y hay falta de desglose de clientes.",
+   "evidencia": "Inversores reducen posiciones por rotación a software (Google News RSS, 2026-12-31); concentración de clientes en grandes tecnológicas (N/D en detalle exacto por cliente, yfinance, 2027-01-02)."
   },
   {
-   "ataque": "Exposición excesiva concentrada en el mismo subsector de IA dentro de la cartera",
-   "evidencia": "Tema 'Eléctricas + IA (USA)' acumula un 14,50% con Oracle, Vistra, IREN y Nvidia (cartera.json, 2027-01-01)"
+   "ataque": "Ataque por capex y compresión de márgenes: El margen bruto ha descendido respecto al ejercicio anterior y el capex crece fuertemente.",
+   "evidencia": "Margen bruto inferior a su media de 5 años (71,1 % en 2026 frente al 75,0 % en 2025, yfinance, 2027-01-02); Capex de 6,04 B USD en 2026 frente a 3,24 B USD en 2025 (yfinance, 2027-01-02)."
   }
  ],
  "veredicto_tras_ataque": "herida",
  "sentencia": "ESPERAR",
  "precio_entrada": {
-  "rango": "118,25 - 125,00 USD",
-  "metodo": "Soportes técnicos en mínimos de 52 semanas (118,25 USD) con margen de seguridad adicional por riesgo regulatorio (yfinance, 2026-12-31)",
-  "margen_seguridad": "Bajo las condiciones actuales de investigación interna y regulatoria, se exige un descuento mayor sobre el soporte para compensar el riesgo de cola."
+  "rango": "110,00 - 120,00 USD",
+  "metodo": "Alineación con el soporte de mínimos de 52 semanas (118,25 USD) y advertencias técnicas bajistas adicionales.",
+  "margen_seguridad": "Descuento adicional del 10-18 % sobre el precio actual de cierre (134,85 USD) para absorber el riesgo regulatorio e investigación al consejo."
  },
  "tres_argumentos_en_contra": [
-  "1) Investigaciones abiertas de EE. UU. por presunto desvío de chips a China y pesquisas internas al CEO Jensen Huang (TradingView, 2027-01-01).",
-  "2) Tendencia técnica profundamente bajista, cotizando un 31,4% por debajo de su SMA200 (196,70 USD) tras caer un 27,8% en el año (yfinance, 2026-12-31).",
-  "3) Solapamiento de riesgo elevado en cartera para la temática de IA, que alcanza el 14,50% sumando las posiciones relacionadas (cartera.json, 2027-01-01)."
+  "1) Investigaciones regulatorias en curso a EE. UU. y al propio CEO Huang por presunto desvío de chips a China (Google News RSS, 2027-01-01).",
+  "2) Deterioro técnico crítico con el precio cotizando un 31,4 % por debajo de la SMA200 (196,70 USD) y una caída del 28 % en el último año (yfinance, 2026-12-31).",
+  "3) Compresión del margen bruto anual que pasa del 75,0 % en 2025 al 71,1 % en 2026, señalando presión competitiva o de costes (yfinance, 2027-01-02)."
  ],
- "hecho_que_invalida_la_tesis": "Si las investigaciones de EE. UU. o del consejo concluyen en sanciones formales o inhabilitación del CEO que recorten el beneficio operativo proyectado por debajo de 100 B USD.",
- "que_cambiaria_el_veredicto": "El cierre formal y sin sanciones de las investigaciones a Huang y el desvío de chips, unido a la recuperación técnica por encima de la SMA200 (196,70 USD).",
+ "hecho_que_invalida_la_tesis": "Si el Departamento de Justicia de EE. UU. o la SEC emiten cargos formales o sanciones económicas superiores a 5.000 millones de USD derivados de la investigación sobre el desvío de chips a China.",
+ "que_cambiaria_el_veredicto": "El cierre formal y sin sanciones de las investigaciones a la cúpula directiva, junto con una ruptura técnica sostenida por encima de la SMA50 (160,82 USD) que confirme suelo de mercado.",
  "confianza": "media"
 }

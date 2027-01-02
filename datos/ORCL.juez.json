@@ -1,39 +1,39 @@
 {
  "red_team": [
   {
-   "ataque": "Desplome catastrófico del flujo de caja libre por un capex desbocado.",
-   "evidencia": "El FCF en 2026 se desploma hasta -23,69 B debido a un capex de 55,66 B (yfinance, 2027-01-01)."
+   "ataque": "Colapso del flujo de caja libre debido al desbocado capex para IA.",
+   "evidencia": "El FCF 2026 se desploma a -23,69 B con un capex de 55,66 B (yfinance, 2026-12-31)."
   },
   {
-   "ataque": "Aumento alarmante del endeudamiento neto sin respaldo de caja operativa suficiente.",
-   "evidencia": "La deuda neta salta a 124,90 B en 2026 con una ratio de deuda neta/EBITDA de 3,83x (yfinance, 2027-01-01)."
+   "ataque": "Explosión del endeudamiento y deterioro de la solvencia.",
+   "evidencia": "La deuda total salta a 156,19 B en 2026 y la deuda neta/EBITDA se mantiene alta en 3,83x frente a su media de 5a N/D (yfinance, 2026-12-31)."
   },
   {
-   "ataque": "Insiders y directivos huyendo del valor mediante fuertes ventas.",
-   "evidencia": "Se registran múltiples ventas de directivos y del CEO en octubre, noviembre y diciembre de 2026 (filings SEC EDGAR, 2026-12-04)."
+   "ataque": "Incumplimiento grave de las reglas de asignación de cartera (sobreexposición).",
+   "evidencia": "El peso actual en cartera es 5,06 %, superando el límite máximo de la regla de 4,0 %, y el tema 'Eléctricas + IA' acumula un 14,50 % (cartera.json, 2027-01-02)."
   },
   {
-   "ataque": "Deterioro severo del margen bruto a pesar del crecimiento de ingresos.",
-   "evidencia": "El margen bruto cae al 65,8% en 2026 frente al 72,8% de 2023 (yfinance, 2027-01-01)."
+   "ataque": "Intenso desprendimiento de acciones por parte de la cúpula directiva.",
+   "evidencia": "Múltiples transacciones de venta registradas por oficiales y directores entre octubre y diciembre de 2026 (SEC EDGAR, 2026-12-04)."
   },
   {
-   "ataque": "Incumplimiento claro de los límites de riesgo de la cartera.",
-   "evidencia": "El peso actual en cartera es del 5,06%, superando el límite máximo individual del 4,0% (cartera.json, 2027-01-01)."
+   "ataque": "Advertencias severas de inversores experimentados sobre decisiones estratégicas de riesgo extremo.",
+   "evidencia": "Michael Burry advierte que Oracle podría fracasar por decisiones 'catastróficamente estúpidas' (Yahoo Finance, 2026-12-23)."
   }
  ],
  "veredicto_tras_ataque": "muerta",
  "sentencia": "DESCARTAR",
  "precio_entrada": {
   "rango": "no entrar",
-  "metodo": "La tesis queda invalidada por destrucción de FCF y riesgo de balance; la posición ya excede el límite máximo de cartera.",
+  "metodo": "La tesis queda completamente invalidada por la quema masiva de caja libre, el sobreendeudamiento, el incumplimiento de los límites estrictos de cartera (peso actual 5.06 % > 4.0 %) y el riesgo temático conjunto.",
   "margen_seguridad": "N/D"
  },
  "tres_argumentos_en_contra": [
-  "1) El flujo de caja libre es profundamente negativo (-23,69 B en 2026) impulsado por un capex desbocado de 55,66 B (yfinance, 2027-01-01).",
-  "2) La deuda neta se dispara hasta 124,90 B, tensionando el balance con una ratio de deuda neta/EBITDA de 3,83x (yfinance, 2027-01-01).",
-  "3) El peso actual en cartera (5,06%) y la concentración en el tema tecnológico superan los límites estrictos de gestión de riesgo (cartera.json, 2027-01-01)."
+  "1) El flujo de caja libre es profundamente negativo (-23,69 B) en 2026 debido a un capex masivo de 55,66 B (yfinance, 2026-12-31).",
+  "2) La deuda total se ha disparado hasta 156,19 B con una ratio de deuda neta/EBITDA de 3,83x (yfinance, 2026-12-31).",
+  "3) La posición actual en cartera infringe los límites de riesgo al pesar un 5,06 % frente al máximo permitido del 4,0 %, además del solapamiento sectorial (cartera.json, 2027-01-02)."
  ],
- "hecho_que_invalida_la_tesis": "Si el FCF anual consolidado no vuelve a terreno positivo superior a 5 B en el próximo ejercicio fiscal.",
- "que_cambiaria_el_veredicto": "Una reducción drástica y sostenida del capex que restablezca un FCF positivo, combinada con desapalancamiento real del balance y una reducción de la posición en cartera por debajo del límite del 4,0%. Confianza: baja.",
+ "hecho_que_invalida_la_tesis": "Si el FCF anual vuelve a terreno positivo superior a +5 B manteniendo la deuda neta/EBITDA por debajo de 2,5x.",
+ "que_cambiaria_el_veredicto": "Una reducción drástica y sostenida del capex sin sacrificar el crecimiento operativo, un saneamiento real del balance reduciendo la deuda total por debajo de 100 B y la completa reestructuración de la cartera para cumplir estrictamente con los límites de peso máximo (4.0 %). Confianza: baja.",
  "confianza": "baja"
 }

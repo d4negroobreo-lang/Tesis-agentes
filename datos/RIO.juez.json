@@ -1,39 +1,39 @@
 {
  "red_team": [
   {
-   "ataque": "Valoración exigente frente a su propia media histórica de 5 años.",
-   "evidencia": "PER actual de 10,53x frente a media de 5 años de 8,39x (+26 %) y EV/EBITDA de 6,37x frente a 4,30x (+48 %) (2_valoracion, 2027-01-01)."
+   "ataque": "Aumento significativo de la deuda neta y compresión del FCF",
+   "evidencia": "La deuda neta / EBITDA subió de 0,25x en 2022 a 0,71x en 2025, y el FCF cayó de 9,38 B USD a 4,50 B USD (yfinance, 2027-01-02)"
   },
   {
-   "ataque": "Deterioro severo del flujo de caja libre debido a un capex desbocado.",
-   "evidencia": "Capex creciente hasta 12,34 B en 2025 frente a 6,75 B en 2022, reduciendo el FCF a 4,50 B (3_balance, 2027-01-01)."
+   "ataque": "Payout sobre FCF insostenible con el nivel actual de caja libre",
+   "evidencia": "Payout sobre FCF último año de -136,6% y un dividendo absoluto que ha sufrido recortes recientes (yfinance, 2027-01-02)"
   },
   {
-   "ataque": "El dividendo actual no está cubierto por el flujo de caja libre, lo que compromete su sostenibilidad.",
-   "evidencia": "Payout sobre FCF de -136,6 % en el último ejercicio, superando el flujo libre disponible (4_dividendo, 2027-01-01)."
+   "ataque": "Deterioro de la rentabilidad sobre el capital (ROIC) frente al histórico",
+   "evidencia": "ROIC 2025 de 13,8%, muy por debajo de la media de 5 años y del 24,2% registrado en 2022 (yfinance, 2027-01-02)"
   },
   {
-   "ataque": "Incremento preocupante del endeudamiento neto en 2025.",
-   "evidencia": "Deuda neta / EBITDA de 0,71x en 2025, muy superior al 0,31x de 2024 y 0,25x de 2022 (3_balance, 2027-01-01)."
+   "ataque": "Sobrevaloración relativa frente a sus propias medias históricas de múltiplos",
+   "evidencia": "PER actual de 10,53x (+26%) frente a su media de 5 años de 8,39x, y EV/EBITDA de 6,37x (+48%) frente a la media de 4,30x (yfinance, 2027-01-02)"
   },
   {
-   "ataque": "Tendencia técnica bajista pronunciada y cotización muy por debajo de la media de largo plazo.",
-   "evidencia": "Precio de cierre en 77,71 bajo la media de 200 sesiones (92,20) con una distancia del -15,7 % y tendencia bajista (1_precio, 2027-01-01)."
+   "ataque": "Tendencia técnica bajista y riesgo de sobreexposición sectorial en la cartera",
+   "evidencia": "Precio de 77,71 USD un -15,7% por debajo de la SMA200 (92,20 USD) y solapamiento del tema Cobre en cartera del 15,11% (yfinance / cartera.json, 2027-01-02)"
   }
  ],
  "veredicto_tras_ataque": "herida",
  "sentencia": "ESPERAR",
  "precio_entrada": {
-  "rango": "65,00 - 72,00 USD",
-  "metodo": "Descuento adicional sobre soportes técnicos y alineación con la media histórica de PER de 8,39x",
-  "margen_seguridad": "Insuficiente al precio actual de 77,71 USD dado el repunte de múltiplos (+26% en PER y +48% en EV/EBITDA vs media 5a)"
+  "rango": "68,00 - 72,00 USD",
+  "metodo": "Descuento adicional sobre mínimos de 52 semanas y convergencia con soportes técnicos clave",
+  "margen_seguridad": "Busca un FCF yield superior al 4% y un PER normalizado inferior a 8,5x"
  },
  "tres_argumentos_en_contra": [
-  "1) El PER actual (10,53x) y el EV/EBITDA (6,37x) superan ampliamente sus medias de 5 años (8,39x y 4,30x respectivamente), encareciendo el activo frente a su ciclo (2_valoracion, 2027-01-01).",
-  "2) El dividendo con rentabilidad del 7,9 % presenta un payout sobre FCF del -136,6 %, lo que indica que se está pagando a crédito o consumiendo caja (4_dividendo, 2027-01-01).",
-  "3) La deuda neta / EBITDA se ha disparado hasta 0,71x en 2025 (desde 0,31x en 2024) impulsada por un capex creciente de 12,34 B (3_balance, 2027-01-01)."
+  "1) El flujo de caja libre (4,50 B USD en 2025) no cubre el dividendo actual, situando el payout sobre FCF en un preocupante -136,6% (yfinance, 2027-01-02).",
+  "2) La deuda neta/EBITDA se ha triplicado desde 2022 (0,25x hasta 0,71x en 2025) debido a un fuerte incremento del capex hasta 12,34 B USD (yfinance, 2027-01-02).",
+  "3) A pesar de cotizar con descuento frente a comparables por Damodaran, sus múltiplos actuales (PER 10,53x y EV/EBITDA 6,37x) están significativamente por encima de sus propias medias históricas de 5 años (yfinance, 2027-01-02)."
  ],
- "hecho_que_invalida_la_tesis": "Si el FCF anual cae por debajo de 3,00 B o la deuda neta/EBITDA supera 1,0x en el siguiente ejercicio completo (3_balance, 2027-01-01).",
- "que_cambiaria_el_veredicto": "Una corrección del precio hacia la zona de soportes (72,13 USD) que comprima el PER hacia su media histórica de ~8,4x, acompañada de una contención del capex que restablezca la cobertura del dividendo mediante FCF positivo.",
+ "hecho_que_invalida_la_tesis": "Si el FCF anual cae por debajo de 3,0 B USD obligando a un recorte drástico del dividendo o si la deuda neta/EBITDA supera 1,20x en los próximos resultados anuales.",
+ "que_cambiaria_el_veredicto": "Una estabilización del capex que eleve el FCF por encima de 7 B USD anuales, un reingreso del precio por encima de la SMA200 (92,20 USD) y una reducción del solapamiento en el tema Cobre en cartera.",
  "confianza": "media"
 }

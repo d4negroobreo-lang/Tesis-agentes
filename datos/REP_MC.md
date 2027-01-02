@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · Repsol (REP.MC)
-Generado: 2027-01-01 17:50 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2027-01-02 07:17 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -97,7 +97,7 @@ Notas: ROIC estimado = EBIT × (1 − tasa) / (deuda + patrimonio − caja). Tas
 | ¿Paga dividendo? | SÍ | yfinance (histórico de dividendos) |
 | DPS últimos 12 meses | 1,051 | yfinance |
 | Rentabilidad por dividendo actual | 3,6 % | calculado (DPS 12m / precio) |
-| DPS por año | 2000: 0,420, 2001: 0,500, 2002: 0,210, 2003: 0,310, 2004: 0,400, 2005: 0,500, 2006: 0,600, 2007: 0,895, 2008: 1,293, 2009: 1,475, 2010: 0,425, 2011: 1,050, 2012: 1,595, 2013: 0,962, 2014: 1,957, 2015: 0,950, 2016: 0,627, 2017: 0,814, 2018: 0,896, 2019: 0,929, 2020: 0,780, 2021: 0,300, 2022: 0,630, 2023: 0,700, 2024: 0,900, 2025: 0,975, 2026: 1,051 | yfinance |
+| DPS por año | 2000: 0,420, 2001: 0,500, 2002: 0,210, 2003: 0,310, 2004: 0,400, 2005: 0,500, 2006: 0,600, 2007: 0,896, 2008: 1,293, 2009: 1,475, 2010: 0,425, 2011: 1,050, 2012: 1,595, 2013: 0,962, 2014: 1,957, 2015: 0,950, 2016: 0,627, 2017: 0,814, 2018: 0,896, 2019: 0,929, 2020: 0,780, 2021: 0,300, 2022: 0,630, 2023: 0,700, 2024: 0,900, 2025: 0,975, 2026: 1,051 | yfinance |
 | Recortes detectados (>5 % interanual) | 2002: 0,500→0,210; 2010: 1,475→0,425; 2013: 1,595→0,962; 2015: 1,957→0,950; 2016: 0,950→0,627; 2020: 0,929→0,780; 2021: 0,780→0,300 | calculado sobre histórico |
 | Años pagando / racha sin recortes | 27 / 5 | calculado |
 | Payout sobre beneficio (último año) | -63,0 % | calculado |
@@ -135,11 +135,11 @@ Fuente: Yahoo Finance vía yfinance (P/S trailing 12m y margen neto TTM), misma 
 
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
 - [2027-01-01] Repsol bate a todas las petroleras del mundo en la Bolsa al revalorizarse un 85% durante 2026 - OkDiario — OkDiario
+- [2027-01-01] ETFs Investing in Repsol SA (GEM) Stocks - TradingView — TradingView
+- [2027-01-01] Price Shock Is Boon for Oil Stocks, Curse for Renewables - EnergyNow.com — EnergyNow.com
 - [2026-12-31] Repsol genera señales de una fortaleza renovada al calor del rebote del precio del crudo - El Español — El Español
 - [2026-12-31] Key facts: Repsol schedules €0.56/share gross dividend; appoints Suárez mobility director - TradingView — TradingView
 - [2026-12-30] Repsol es el mejor valor del Ibex 35 en 2026: ¿Puede dar alegrías también en 2027? - Estrategias de Inversión — Estrategias de Inversión
-- [2026-12-30] ETFs Investing in Repsol SA (TAH) Stocks - TradingView — TradingView
-- [2026-12-30] Is Repsol a Buy as Its Low Valuation Meets Earnings Risks? - Zacks Investment Research — Zacks Investment Research
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)
 N/D (sin transacciones recientes de directivos en Yahoo Finance)

@@ -1,72 +1,106 @@
 # USA Rare Earth (USAR) — Informe de tesis
-*Generado: 2027-01-01 17:49 UTC · Motor IA: Google Gemini (gemini-3.5-flash-lite) gratis · Datos: Yahoo Finance (cierre 2026-12-31), Google News RSS, SEC EDGAR*
+*Generado: 2027-01-02 07:16 UTC · Motor IA: Google Gemini (gemini-3.5-flash-lite) gratis · Datos: Yahoo Finance (cierre 2026-12-31), Google News RSS, SEC EDGAR*
 
 ## ⚖️ Veredicto
 ### DESCARTAR
-- **Precio de entrada razonado:** **no entrar** — método: La tesis queda completamente invalidada por múltiplos absurdos (EV/Ventas > 120x) frente a ingresos testimoniales y hemorragia de caja incontrolada. · margen de seguridad: N/D
+- **Precio de entrada razonado:** **no entrar** — método: La tesis muere por una valoración desproporcionada (EV/Ventas > 123x) frente a ingresos irrelevantes y una quema de caja de 256 M USD anuales. · margen de seguridad: N/D
 - **Confianza:** alta · **Veredicto tras el ataque del Red Team:** muerta
 
 ### 🔨 Red Team — intentos de tumbar la tesis
-- **Valoración extrema y desconectada de la realidad comercial actual** — EV/Ventas de 123,81x y P/S 12m de 149,77x para unos ingresos ridículos de 1,6 M USD en 2025 (yfinance, 2026-12-31).
-- **Quema masiva de caja operativa y destrucción de rentabilidad** — Flujo de caja operativo de -256,1 M USD (12m) y quema trimestral de 64,0 M USD con un margen operativo de -3.621,6 % en 2025 (yfinance, 2026-12-31).
-- **Dilución brutal y opacidad en los pasivos a largo plazo** — Dilución interanual del 64,9 % en 2025 pasando a 98,0 millones de acciones (y mayor número posterior en 12m) y vencimientos de deuda N/D en el paquete (yfinance, 2026-12-31).
-- **Tendencia técnica bajista severa y volatilidad extrema** — Precio a 6,45 USD, un -59,7 % por debajo de la SMA200 (16,00 USD) y volatilidad anualizada del 105,3 % (yfinance, 2026-12-31).
+- **Valoración desquiciada frente a ingresos testimoniales** — Capitalización de 2,42 B USD con ingresos de apenas 1,6 M (yfinance, 2026-12-31) y un EV/Ventas de 123,81x (yfinance, 2026-12-31), muy por encima de competidoras reales como Lynas (P/S 11,51x) o Neo Performance (P/S 2,08x).
+- **Sangría operativa y quema masiva de caja** — Margen operativo de -3.621,6 % y flujo de caja operativo anual de -256,1 M USD (yfinance, 2026-12-31), destruyendo valor a un ritmo alarmante a pesar de los 1,10 B en caja.
+- **Dilución brutal para los accionistas actuales** — Aumento interanual de acciones de 64,9 % en 2025 hasta 98,0 M, escalando hasta 375,3 M de acciones totales (yfinance, 2026-12-31).
+- **Rendimiento financiero y rentabilidad destruidos** — ROIC de -217,2 % y ROE de -65,9 % en 2025 (yfinance, 2026-12-31), sin historial de beneficios positivos que respalde la valoración.
 
 ### 🚫 3 argumentos en contra
-1. 1) Múltiplos desquiciados: EV/Ventas de 123,81x y P/S de 149,77x respaldados por solo 1,6 M USD de ingresos en 2025 (yfinance, 2026-12-31).
-2. 2) Destrucción operativa: Margen operativo de -3.621,6 % y flujo de caja operativo anual de -256,1 M USD (yfinance, 2026-12-31).
-3. 3) Dilución feroz al accionista: Incremento de acciones del 64,9 % en 2025 hasta 98,0 millones (yfinance, 2026-12-31).
+1. 1) Valoración extrema con un EV/Ventas de 123,81x y una capitalización de 2,42 B USD para una empresa que apenas factura 1,6 M (yfinance, 2026-12-31).
+2. 2) Quema de caja operativa insostenible de 256,1 M USD anuales, lo que reducirá drásticamente la autonomía de caja real frente a los cálculos teóricos (yfinance, 2026-12-31).
+3. 3) Historial de dilución masiva del 64,9 % interanual en 2025 y un recuento total de 375,3 M de acciones que penaliza al accionista minoritario (yfinance, 2026-12-31).
 
 ### 💥 Hecho que invalida la tesis
-Si la quema de caja trimestral supera los 80,0 M USD o la dilución anual de acciones excede el 50% adicional sin alcanzar 50 M USD de ingresos recurrentes.
+Si la quema de caja trimestral supera los 80 M USD o la caja disponible cae por debajo de 500 M USD sin un aumento proporcional y real en los ingresos por imanes.
 
 ### 🔄 Qué cambiaría el veredicto
-Demostrar una senda clara de reducción de pérdidas operativas, contratos comerciales firmes y plurianuales auditados que justifiquen un EV/Ventas por debajo de 10x.
+Un crecimiento exponencial de los ingresos comerciales por encima de los 150 M USD anuales con márgenes operativos positivos y estables, acompañado de un cese en la dilución accionarial.
 
 ## 1. Negocio
-Ingresos por 1,6 M USD en 2025 frente a 0,0 en años previos (yfinance, 2026-12-31). Margen bruto 11,9 %, margen operativo -3.621,6 %, margen neto -19.751,2 % en 2025 (yfinance, 2026-12-31). ROIC -217,2 % en 2025, empeorando desde -95,3 % en 2024 y -7,4 % en 2023 (yfinance, 2026-12-31). Media de 5 años de márgenes y ROIC: N/D en los años con pérdidas. Comparación con competidoras: MP Materials (margen op. -12,7 %), Lynas Rare Earths (margen op. 24,5 %), Energy Fuels (margen op. -62,1%) (yfinance, 2026-12-31).
+- Ingresos por segmento, materia prima y país: N/D (requiere informe anual SEC, yfinance 2026-12-31).
+- Márgenes 2025: bruto 11,9 %, operativo -3.621,6 %, neto -19.751,2 % (yfinance, 2026-12-31).
+- ROIC 2025: -217,2 % (yfinance, 2026-12-31).
+- Media de 5 años: N/D para márgenes y ROIC históricos por años previos sin actividad o datos completos (yfinance, 2026-12-31).
+- Competidoras (margen operativo/neto): MP Materials (-12,7 % / -7,6 %), Lynas (24,5 % / 22,7 %), Neo Performance (15,5 % / 1,4 %) (yfinance, 2026-12-31). USAR muestra peor rentabilidad operativa.
 
 ## 2. Valoración
-EV/EBITDA de -13,32x, PER forward de -10,36x y EV/Ventas de 123,81x (yfinance, 2026-12-31). P/FCF: N/D, FCF yield de -10,6 %, P/B de 0,50x y P/NAV: N/D (yfinance, 2026-12-31). Distancia al máximo de 52 semanas (-80,3 %) y al mínimo (+47,6 %) con precio de cierre a 6,45 USD (yfinance, 2026-12-31). Media de 5 años de PER y EV/EBITDA: N/D. Competidoras: MP Materials EV/EBITDA 121,49x; Lynas 37,23x; Energy Fuels -25,90x (yfinance, 2026-12-31).
+- EV/EBITDA: -13,32x; PER forward: -10,36x; P/B: 0,50x; P/NAV: N/D (yfinance, 2026-12-31).
+- Rentabilidad FCF: -10,6 %; P/FCF: N/D por FCF negativo (yfinance, 2026-12-31).
+- Distancia a máximos de 52 semanas (-80,3 %) y mínimos (+47,6 %) (yfinance, 2026-12-31).
+- Media de 5 años: N/D en múltiplos históricos por ausencia de beneficios (yfinance, 2026-12-31).
+- Competidoras EV/EBITDA: MP Materials (121,49x), Lynas (37,23x), Neo Performance (12,47x) (yfinance, 2026-12-31). USAR cotiza con múltiplos negativos por pérdidas.
 
 ## 3. Balance y caja
-Deuda neta/EBITDA: N/D por EBITDA negativo (yfinance, 2026-12-31). Cobertura de intereses de -2.147,81x en 2025 (yfinance, 2026-12-31). Vencimientos de deuda: N/D (requiere notas del informe anual). Liquidez (current ratio) de 10,17x en 2025, frente a 3,22x en 2024 y 1,61x en 2023 (yfinance, 2026-12-31). FCF de -86,3 M USD y capex de 37,4 M USD en 2025 (yfinance, 2026-12-31). Acciones en circulación: 98,0 millones en 2025 con una dilución interanual del 64,9 % (yfinance, 2026-12-31).
+- Deuda neta / EBITDA: N/D por EBITDA negativo (yfinance, 2026-12-31).
+- Cobertura de intereses (EBIT/int.): -2.147,81x en 2025 (yfinance, 2026-12-31).
+- Vencimientos de deuda: N/D (requiere notas del informe anual SEC, 2026-12-31).
+- Liquidez (current ratio): 10,17x; caja y equivalentes: 359,9 M (yfinance, 2026-12-31).
+- FCF 2025: -86,3 M; Capex 2025: 37,4 M (yfinance, 2026-12-31).
+- Dilución interanual 2025: 64,9 %, con 98,0 M de acciones (yfinance, 2026-12-31).
 
 ## 4. Dividendo
-No paga dividendo y no cuenta con historial de dividendos en Yahoo Finance (yfinance, 2026-12-31). Payout sobre FCF: N/D al no existir dividendos (yfinance, 2026-12-31). Retención en origen para residente en España: no aplica al no haber distribución de dividendos (yfinance, 2026-12-31).
+- Rentabilidad por dividendo: 0 % / No paga dividendo (yfinance, 2026-12-31).
+- Payout sobre FCF: N/D al ser negativo y no repartir (yfinance, 2026-12-31).
+- Historial de recortes: sin historial de dividendos en Yahoo Finance (yfinance, 2026-12-31).
+- Retención en origen para residente en España: no aplica al no haber retribución (yfinance, 2026-12-31).
 
 ## 5. Mineras y petróleo
-AISC o lifting cost: N/D en Yahoo Finance (yfinance, 2026-12-31). Reservas, años de vida, producción vs guía y coberturas: N/D en el paquete de datos actual (yfinance, 2026-12-31). Sensibilidad del FCF a +-20 % de la materia prima: N/D por ausencia de datos de costes unitarios y producción desglosada (yfinance, 2026-12-31).
+- AISC o lifting cost: N/D en fuentes públicas gratuitas (yfinance, 2026-12-31).
+- Reservas y años de vida: N/D en Yahoo Finance, requiere informe técnico SEC (yfinance, 2026-12-31).
+- Producción vs guía y coberturas: N/D (yfinance, 2026-12-31).
+- Sensibilidad del FCF a ±20 % de la materia prima: N/D, falta desglose detallado de costes por unidad (ESTIMACIÓN inválida sin datos de estructura de costes base, 2026-12-31).
 
 ## 6. Pre-beneficios (Oklo, NNE y similares)
-Caja e inversiones a corto plazo de 1,10 B USD y deuda total de 671,1 M USD (yfinance, 2026-12-31). Flujo de caja operativo de -256,1 M USD y quema de caja trimestral de 64,0 M USD (yfinance, 2026-12-31). Gasto operativo trimestral medio de 57,2 M USD, resultando en 4,3 años de autonomía con la caja actual (yfinance, 2026-12-31). Hitos y contratos firmes vs cartas de intención: N/D en Yahoo Finance (yfinance, 2026-12-31).
+- Caja e inversiones a corto plazo: 1,10 B (yfinance, 2026-12-31).
+- Gasto operativo trimestral medio: 57,2 M; quema de caja trimestral: 64,0 M (yfinance, 2026-12-31).
+- Años de autonomía: 4,3 años basados en caja y quema anual de 256,1 M (yfinance, 2026-12-31).
+- Hitos, licencias y contratos: N/D en yfinance, requiere revisión de filings SEC (yfinance, 2026-12-31).
+- Dilución: aumento significativo de acciones hasta 375,3 M (yfinance, 2026-12-31).
 
 ## 7. Riesgos
-País sede: Estados Unidos, con exposición reguladora favorable a tierras raras por restricciones chinas (yfinance, 2026-12-31). Divisa de cotización y financiera: USD (yfinance, 2026-12-31). Concentración de clientes y litigios: N/D en el paquete (yfinance, 2026-12-31). Ventas de directivos registradas: 88.400 acciones vendidas a 13,75 USD el 2026-10-02 por un valor de 1,2 M USD, frente a compras de directivos en diciembre y noviembre de 2026 (SEC EDGAR, 2026-12-31).
+- País: Estados Unidos, con apoyo geopolítico a minerales críticos (yfinance, 2026-12-31).
+- Regulación y divisa: exposición a políticas comerciales de EE. UU. y China, riesgo USD (yfinance, 2026-12-31).
+- Litigios y concentración: N/D en yfinance (2026-12-31).
+- Transacciones de directivos: compras recientes de directores y CFO en diciembre 2026 (4,40$ - 6,64$), tras ventas previas de un oficial a 13,75$ en octubre 2026 (Filings SEC, 2026-12-31).
 
 ## 8. Técnico (solo momento de entrada)
-Media de 200 sesiones (SMA200) en 16,00 USD, encontrándose el precio un -59,7 % por debajo (yfinance, 2026-12-31). RSI semanal en 34,0 y RSI diario en 48,8 (yfinance, 2026-12-31). Soportes situados en el mínimo de 52 semanas de 4,37 USD (yfinance, 2026-12-31).
+- Precio de cierre: 6,45 (yfinance, 2026-12-31).
+- Media de 200 sesiones (SMA200): 16,00; distancia: -59,7 %, tendencia bajista (calculado, 2026-12-31).
+- RSI semanal: 34,0 (calculado, 2026-12-31).
+- Soportes: 4,37 como mínimo histórico y reciente de 252 sesiones (calculado, 2026-12-31).
 
 ## 9. Mi cartera
-Peso actual en cartera de 0,12 %, dentro del límite máximo de 6,0 % por valor (cartera.json, 2027-01-01). Solapamiento en el tema 'Tierras raras' con un 2,94 % total entre REMX (2,0 %), MP Materials (0,44 %), VVMX (0,38 %) y USA Rare Earth (0,12 %) (cartera.json, 2027-01-01). El conjunto de posiciones especulativas asciende al 13,38 %, superando el límite conjunto establecido del 12,0 % (cartera.json, 2027-01-01).
+- Peso actual en cartera: 0,12 %, cumpliendo el límite máximo de 6,0 % (cartera.json, 2027-01-02).
+- Solapamiento temático 'Tierras raras': 2,94 % acumulado entre 4 posiciones (REMX 2,0 %, MP Materials 0,44 %, VVMX 0,38 %, USAR 0,12 %) (cartera.json, 2027-01-02).
+- Límite de activos especulativos: conjunto en 13,38 %, superando el límite máximo fijado del 12,0 % (reglas cartera.json, 2027-01-02).
 
 ## 10. Noticias
-Noticias recientes destacan los primeros ingresos por imanes de 1,6 M USD y el impacto de las restricciones chinas a las exportaciones, provocando alta volatilidad con subidas del 30-33 % seguidas de correcciones (Google News RSS, 2026-12-30). Las noticias confirman el inicio comercial pero no alteran la tesis fundamental de fuerte quema de caja y elevados múltiplos de valoración (Google News RSS, 2026-12-30).
+- Noticias recientes destacan la caída del 54% y posterior rebote del 33%, impulsado por restricciones chinas a la exportación y el registro de los primeros ingresos por imanes por 1,6 M (Google News RSS, 2026-12-30 / 2027-01-01).
+- La tesis de escasez y restricciones chinas apoya el catalizador estratégico, aunque la elevada quema de caja mantiene el riesgo operativo (Google News RSS, 2026-12-30).
 
 ## 11. Damodaran: P/S vs margen neto (3 líneas)
-P/S 12m de 149,77x y margen neto 12m de 0,0 %, lo que impide calcular un múltiplo implícito válido (yfinance, 2026-12-31). Mediana de P/S ÷ margen neto de los 5 comparables: N/D por ausencia de margen neto positivo en el sector (yfinance, 2026-12-31). Veredicto obligatorio: N/D — sin beneficio neto positivo en 12 meses (yfinance, 2026-12-31).
+- (1) P/S 12m: 149,77x; Margen neto 12m: 0,0% -> Múltiplo implícito: N/D (yfinance, 2026-12-31).
+- (2) Mediana de los 5 comparables: N/D por ausencia de margen neto positivo comparable (yfinance, 2026-12-31).
+- (3) Veredicto obligatorio: N/D (Bloque 6b del paquete, 2026-12-31).
 
 ## 🐂 Tesis alcista del panel (para que el Red Team la tumbe)
-- Primeros ingresos comerciales por imanes registrados en 2025 por 1,6 M USD (yfinance, 2026-12-31)
-- Restricciones chinas a la exportación de tierras raras que impulsan el valor estratégico de la compañía en EE. UU. (Google News RSS, 2026-12-30)
-- Posición de caja holgada de 1,10 B USD que otorga más de 4 años de autonomía financiera (yfinance, 2026-12-31)
-- Compras recientes de acciones por parte de directores y ejecutivos en noviembre y diciembre de 2026 (SEC EDGAR, 2026-12-31)
+- Primeros ingresos comerciales por imanes registrados de 1,6 M en 2025 (yfinance, 2026-12-31).
+- Restricciones chinas a la exportación que favorecen incentivos y demanda para producción local en EE. UU. (Google News RSS, 2026-12-30).
+- Insiders realizando compras netas de acciones en diciembre de 2026 entre 4,40$ y 6,64$ (Filings SEC, 2026-12-31).
+- Sólida posición de caja a corto plazo con 1,10 B que otorga autonomía estimada de 4,3 años (yfinance, 2026-12-31).
 
 ## ❓ Datos que faltan
-- Desglose detallado de ingresos por materia prima y por país (yfinance)
-- Vencimientos exactos de la deuda en las notas del informe anual (SEC EDGAR)
-- Costes de extracción AISC y datos de reservas mineras probadas (informe anual)
-- Contratos comerciales firmes frente a meras cartas de intención (filings SEC)
+- Desglose de ingresos por segmento de materias primas y países (yfinance, 2026-12-31).
+- Vencimientos detallados de deuda y pasivos exigibles en notas del informe anual (SEC, 2026-12-31).
+- Costes de extracción unitarios (AISC) y estimación de reservas mineras probadas (SEC, 2026-12-31).
+- Detalle de litigios pendientes o contratos comerciales firmes frente a meras cartas de intención (SEC, 2026-12-31).
 
 ---
 *Análisis automatizado con datos públicos gratuitos y un modelo de IA. Puede contener errores u omisiones. No es asesoramiento financiero personalizado.*
@@ -75,7 +109,7 @@ P/S 12m de 149,77x y margen neto 12m de 0,0 %, lo que impide calcular un múltip
 <summary><b>Paquete de datos completo (fuentes y fechas)</b></summary>
 
 # PAQUETE DE DATOS · USA Rare Earth (USAR)
-Generado: 2027-01-01 17:55 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2027-01-02 07:21 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -209,12 +243,12 @@ Fuente: Yahoo Finance vía yfinance (P/S trailing 12m y margen neto TTM), misma 
 **Lectura (3 líneas):** N/D — sin beneficio neto positivo en 12 meses: el P/S no se puede leer con el margen (P/S 149,77x, margen neto 12m 0,0 %).
 
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
+- [2027-01-01] USA Rare Earth (USAR) Stock Could Be A Bargain Despite A 54% Slump - Yahoo Finance — Yahoo Finance
 - [2026-12-30] USA Rare Earth Is Up 33% in a Week. Would a Chinese Export Ban Really Be That Good for It? - TIKR.com — TIKR.com
 - [2026-12-30] Key facts: USA Rare Earth reports first magnet revenue; Chinese export curbs limit output - TradingView — TradingView
 - [2026-12-30] Datos clave: USA Rare Earth registra sus primeros ingresos por imanes; las restricciones chinas a las exportaciones limitan la producción - TradingView — TradingView
 - [2026-12-30] USA Rare Earth Stock Is Falling Today. What Comes Next? - Yahoo Finance — Yahoo Finance
 - [2026-12-30] USA Rare Earth Stock Surges 30% With $1.6 Billion At Risk - Forbes — Forbes
-- [2026-12-30] USA Rare Earth Stock Is Falling Today. What Comes Next? - Nasdaq — Nasdaq
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)
 - 2026-12-16 · Purchase at price 4.66 per share. · 600,0 k acc · 2,8 M $ · Director

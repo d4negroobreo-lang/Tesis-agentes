@@ -1,39 +1,39 @@
 {
  "red_team": [
   {
-   "ataque": "Valor de empresa disparado y quema masiva de caja libre por capex descontrolado",
-   "evidencia": "Flujo de caja libre (FCF) de -2,35 B con un capex de 4,45 B en 2026 (yfinance, 2026-12-31)"
+   "ataque": "Quema masiva de efectivo y capex desbocado sin rentabilidad operativa.",
+   "evidencia": "El flujo de caja libre (FCF) fue de -2,35 B USD en 2026 frente a -1,13 B USD en 2025, con un capex disparado a 4,45 B USD (yfinance, 2026-12-31)."
   },
   {
-   "ataque": "Dilución masiva del accionista para financiar la expansión",
-   "evidencia": "Acciones totales aumentaron a 316,1 millones en 2026 con una dilución interanual del 41,6% (yfinance, 2026-12-31)"
+   "ataque": "Dilución masiva y continua de los accionistas para financiar la operativa.",
+   "evidencia": "El número de acciones pasó a 316,1 M en 2026, con una dilución interanual del 41,6 %, tras un 124,1 % en 2025 (yfinance, 2026-12-31)."
   },
   {
-   "ataque": "Endeudamiento desbocado y cobertura de intereses negativa",
-   "evidencia": "Deuda neta / EBITDA de 16,24x y cobertura de intereses (EBIT/int) de -10,96x en 2026 (yfinance, 2026-12-31)"
+   "ataque": "Colapso del margen neto y deuda neta disparada.",
+   "evidencia": "Margen neto del -99,4 % y deuda neta/EBITDA de 16,24x en 2026 (yfinance, 2026-12-31)."
   },
   {
-   "ataque": "Colapso del margen neto y operativo pese al crecimiento de ingresos",
-   "evidencia": "Margen operativo de -53,6% y margen neto de -99,4% en 2026 (yfinance, 2026-12-31)"
+   "ataque": "Riesgo regulatorio severo e interrupción en la red eléctrica.",
+   "evidencia": "Disputas en la red eléctrica de Texas que presionan la acción de IREN de cara a 2027 (Barchart.com, 2026-12-31)."
   },
   {
-   "ataque": "Incumplimiento de los límites de riesgo y exposición conjunta de cartera",
-   "evidencia": "Peso actual en cartera del 2,94% supera el límite máximo del 2,0% y la exposición al tema supera el 12% de especulativas (cartera.json, 2027-01-01)"
+   "ataque": "Incumplimiento de los límites de riesgo de la propia cartera del inversor.",
+   "evidencia": "Peso actual del 2,94 %, superando el límite máximo individual del 2,0 %, y exposición temática en 'Eléctricas + IA' del 14,50 % frente al límite del 12,0 % (cartera.json, 2027-01-02)."
   }
  ],
  "veredicto_tras_ataque": "muerta",
  "sentencia": "DESCARTAR",
  "precio_entrada": {
   "rango": "no entrar",
-  "metodo": "Tesis invalidada por quema de caja, apalancamiento extremo y violación de límites de cartera",
+  "metodo": "Tesis destrozada por quema de caja extrema, dilución galopante y violaciones de los límites de riesgo de la cartera.",
   "margen_seguridad": "N/D"
  },
  "tres_argumentos_en_contra": [
-  "1) Flujo de caja libre profundamente negativo (-2,35 B USD) impulsado por un capex de 4,45 B USD en 2026 (yfinance, 2026-12-31).",
-  "2) Apalancamiento crítico con una ratio de deuda neta sobre EBITDA de 16,24x y cobertura de intereses negativa de -10,96x en 2026 (yfinance, 2026-12-31).",
-  "3) Dilución desmedida del 41,6% en un solo año, elevando las acciones a 316,1 millones y destruyendo el valor por acción (yfinance, 2026-12-31)."
+  "1) Flujo de caja libre profundamente negativo (-2,35 B USD en 2026) impulsado por un capex descontrolado de 4,45 B USD (yfinance, 2026-12-31).",
+  "2) Dilución destructiva del valor para el accionista del 41,6 % en 2026 y del 124,1 % en 2025 (yfinance, 2026-12-31).",
+  "3) Exposición crítica a riesgos regulatorios y de la red eléctrica en Texas (Barchart.com, 2026-12-31) junto con un incumplimiento flagrante de los límites de peso en cartera (2,94 % vs 2,0 % máx) (cartera.json, 2027-01-02)."
  ],
- "hecho_que_invalida_la_tesis": "Si el flujo de caja libre anual de IREN no se vuelve positivo o la deuda neta/EBITDA supera de forma sostenida las 20,0x en los próximos resultados trimestrales.",
- "que_cambiaria_el_veredicto": "Demostración de rentabilidad neta sostenida, contención drástica del capex sin diluir al accionista y ajuste estricto a los límites de peso de cartera.",
+ "hecho_que_invalida_la_tesis": "Si el FCF anual no se torna positivo o la dilución interanual supera de nuevo el 20% en los próximos 12 meses, la tesis queda completamente invalidada.",
+ "que_cambiaria_el_veredicto": "Un giro radical hacia la rentabilidad neta positiva sostenida, la contención drástica del capex y la resolución favorable de los litigios en la red eléctrica de Texas.",
  "confianza": "alta"
 }

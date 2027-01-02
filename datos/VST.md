@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · Vistra (VST)
-Generado: 2027-01-01 17:51 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2027-01-02 07:18 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -136,10 +136,10 @@ Fuente: Yahoo Finance vía yfinance (P/S trailing 12m y margen neto TTM), misma 
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
 - [2027-01-01] Vistra Is Down 14% in a Year. What Will It Take to Get VST Stock Back to $160? - TIKR.com — TIKR.com
 - [2026-12-31] Opinion: “Most of the Data Center Load Won’t Show Up” in 2027. That’s a Problem for Constellation and Vistra - TIKR.com — TIKR.com
+- [2026-12-31] Amazon’s 20-Year Nuclear Deal Could Make This Energy Stock the Next Big Winner - Yahoo Finance — Yahoo Finance
 - [2026-12-30] CEG vs. VST: Which Nuclear Power Stock Has More Room to Run in 2027? - TradingView — TradingView
 - [2026-12-30] Vistra (VST) Stock Looks Reasonable After Fresh Nuclear Power Deals - Yahoo Finance — Yahoo Finance
-- [2026-12-30] Why Vistra (VST) Stock Is Down Today - Quiver Quantitative — Quiver Quantitative
-- [2026-12-30] GE Vernova vs. Vistra: Which Power Stock Should You Buy for 2027? - Yahoo Finance — Yahoo Finance
+- [2026-12-30] Vistra Corp. (VST) Stock Forecast & Price Prediction 2026–2030 - CoinCodex — CoinCodex
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)
 - 2026-12-21 · Sale at price 150.00 per share. · 200,00 acc · 30,0 k $ · General Counsel

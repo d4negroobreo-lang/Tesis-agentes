@@ -1,39 +1,39 @@
 {
  "red_team": [
   {
-   "ataque": "Valoración exigente frente a su propia media histórica y al sector",
-   "evidencia": "PER actual de 33,81x frente a la media de 5 años de 29,62x (+14 %) y EV/EBITDA de 28,29x frente a la media de 19,73x (+43 %) (yfinance, 2027-01-01)"
+   "ataque": "Ataque por valoración excesiva frente a fundamentales y comparables",
+   "evidencia": "EV/EBITDA de 28,29x frente a media de 5 años de 19,73x (+43%), y PER de 33,81x frente a media de 29,62x (+14%) (yfinance, 2026-12-31). El múltiplo implícito Damodaran (P/S ÷ margen neto) es 33,64x frente a una mediana de competidores de 24,92x (yfinance, 2026-12-31)."
   },
   {
-   "ataque": "Deterioro de márgenes operativos a pesar del crecimiento de ingresos",
-   "evidencia": "Margen operativo (EBIT) disminuyó del 13,8 % en 2022 al 10,1 % en 2025 (yfinance, 2027-01-01)"
+   "ataque": "Ataque por compresión continua de márgenes operativos",
+   "evidencia": "El margen operativo ha caído de forma constante del 13,8% en 2022 al 10,1% en 2025 (yfinance, 2026-12-31), situándose por debajo de competidores como Curtiss-Wright (20,0%) o L3Harris (13,3%) (yfinance, 2026-12-31)."
   },
   {
-   "ataque": "Incremento sustancial de la deuda neta y apalancamiento",
-   "evidencia": "Deuda neta subió de 981,4 M en 2024 a 1,52 B en 2025, elevando la ratio deuda neta/EBITDA a 2,77x (yfinance, 2027-01-01)"
+   "ataque": "Ataque por aumento significativo de la deuda neta y apalancamiento",
+   "evidencia": "La deuda neta / EBITDA ha subido hasta 2,77x en 2025 desde 2,05x en 2024, con la deuda total duplicándose de 1,06 B USD a 2,02 B USD (yfinance, 2026-12-31)."
   },
   {
-   "ataque": "Ventas de acciones por parte de la alta dirección (insider selling)",
-   "evidencia": "El CEO vendió 10k acciones a ~$171 en agosto de 2026 y otras 10k a ~$204 en mayo de 2026 (yfinance, 2027-01-01)"
+   "ataque": "Ataque por desinversión de directivos en máximos",
+   "evidencia": "El CEO vendió 10.000 acciones a ~205 USD (2026-05-12) y otras 10.000 acciones a ~171 USD (2026-08-12) (SEC EDGAR, 2026-12-31)."
   },
   {
-   "ataque": "Múltiplo implícito Damodaran elevado comparado con la mediana del sector",
-   "evidencia": "P/S ÷ margen neto de 33,64x frente a la mediana de comparables de 24,92x (yfinance, 2027-01-01)"
+   "ataque": "Ataque por solapamiento sectorial y riesgo de concentración en cartera",
+   "evidencia": "El tema 'Nuclear / SMR / uranio' ya acumula un 10,80% en 5 posiciones, y el bucket especulativo está en 13,38% superando el límite global del 12,0% (cartera.json, 2027-01-02)."
   }
  ],
  "veredicto_tras_ataque": "herida",
  "sentencia": "ESPERAR",
  "precio_entrada": {
-  "rango": "108,17 - 120,00 USD",
-  "metodo": "Soporte clave de 52 semanas en 108,17 USD y descuento sobre valoración actual",
-  "margen_seguridad": "Insuficiente al precio actual de 137,60 USD dada la expansión de múltiplos y compresión de márgenes operativos"
+  "rango": "108,17 USD - 125,15 USD",
+  "metodo": "Soportes técnicos clave identificados en el paquete y descuento cercano a la media histórica de EV/EBITDA de ~20x",
+  "margen_seguridad": "Descuento superior al 25% sobre el precio actual de 137,60 USD para compensar la compresión de márgenes y el aumento de deuda"
  },
  "tres_argumentos_en_contra": [
-  "1) El EV/EBITDA actual de 28,29x supera en un 43 % su media de 5 años (19,73x), reflejando expectativas excesivamente optimistas ya descontadas (yfinance, 2027-01-01).",
-  "2) El margen operativo ha sufrido una erosión continua, cayendo del 13,8 % en 2022 al 10,1 % en 2025, inferior al de competidores como Curtiss-Wright (20,0 %) (yfinance, 2027-01-01).",
-  "3) Las ventas de acciones del CEO en 2026 a precios superiores (~$171 y ~$204) sugieren falta de convicción interna con la cotización en máximos recientes frente a los 137,60 USD actuales (yfinance, 2027-01-01)."
+  "1) La valoración actual es muy exigente con un EV/EBITDA de 28,29x (+43% sobre su media de 5 años) y un P/S implícito superior a la mediana del sector (yfinance, 2026-12-31).",
+  "2) Los márgenes operativos muestran un deterioro continuado pasando del 13,8% en 2022 al 10,1% en 2025 (yfinance, 2026-12-31).",
+  "3) El apalancamiento ha aumentado de forma notable con una ratio de deuda neta/EBITDA que sube hasta 2,77x en 2025 (yfinance, 2026-12-31)."
  ],
- "hecho_que_invalida_la_tesis": "Si el margen operativo (EBIT) no logra estabilizarse por encima del 11 % o si la deuda neta/EBITDA supera 3,0x en los próximos resultados anuales.",
- "que_cambiaria_el_veredicto": "Una corrección mayor del precio hacia la zona de soportes técnicos (cerca del mínimo de 52 semanas de 108,17 USD) combinada con una recuperación de los márgenes operativos hacia niveles de 2022.",
+ "hecho_que_invalida_la_tesis": "Si la ratio de deuda neta / EBITDA supera 3,50x en los próximos resultados anuales o el margen operativo cae por debajo del 9,0%.",
+ "que_cambiaria_el_veredicto": "Una corrección de precio hasta la zona de soporte fuerte (cercana a 110-125 USD) que comprima el EV/EBITDA hacia su media histórica de 19x-20x, junto con una estabilización de los márgenes operativos.",
  "confianza": "media"
 }

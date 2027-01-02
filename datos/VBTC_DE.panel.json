@@ -1,26 +1,26 @@
 {
  "ticker": "VBTC.DE",
  "secciones": {
-  "1_negocio": "Ingresos por segmento: N/D (yfinance, 2026-12-30). Ingresos por materia prima: N/D. Margen bruto, operativo y neto a 3-5 años: N/D. ROIC: N/D. Comparación con media de 5 años: N/D. Comparación con 3 competidoras: N/D por carecer de comparables asignados. Habría que buscar en el folleto de emisión y la memoria anual de VanEck.",
-  "2_valoracion": "EV/EBITDA: N/D (yfinance, 2026-12-30). PER actual y esperado: N/D. P/FCF y rentabilidad FCF: N/D. Precio/valor contable y P/NAV: N/D. Distancia a máximos de 52 semanas (-45,8 %) y mínimos (+15,0 %) (calculado, 2026-12-30). Comparación con media de 5 años: N/D. Comparación con 3 competidoras: N/D. Habría que buscar en la web oficial del proveedor del ETN.",
-  "3_balance_caja": "Deuda neta/EBITDA: N/D (yfinance, 2026-12-30). Cobertura de intereses: N/D. Vencimientos de deuda: N/D. Liquidez: N/D. FCF a 5 años: N/D. Capex: N/D. Dilución (número de acciones): N/D al tratarse de un ETN sobre criptoactivo. Habría que consultar el folleto legal del fondo en la web de VanEck.",
-  "4_dividendo": "Rentabilidad por dividendo: No paga dividendo (yfinance, 2026-12-30). Payout sobre FCF: N/D al no haber distribución. Historial de recortes: sin historial de dividendos. Retención en origen para residente en España: no aplica al carecer de retribución por este concepto. Datos contrastados mediante el histórico de Yahoo Finance.",
-  "5_sector_minerias_petroleo": "No aplica. VanEck Bitcoin ETN A es un producto financiero cotizado (ETN) referenciado al precio de Bitcoin, no una empresa minera ni petrolera con costes de extracción o reservas físicas.",
-  "6_prebeneficios": "No aplica. La empresa no es una compañía pre-beneficios tradicional, sino un ETN respaldado por un criptoactivo (Bitcoin), por lo que métricas como gasto trimestral de caja o años de autonomía no aplican en este formato.",
-  "7_riesgos": "País sede: N/D (yfinance, 2026-12-30). Estado accionista: N/D. Regulación: riesgo regulatorio inherente a los criptoactivos y ETNs en Europa. Divisa: cotización en EUR (yfinance, 2026-12-30). Concentración de clientes y litigios: N/D. Ventas de directivos: N/D (Yahoo Finance).",
-  "8_tecnico": "Media de 200 sesiones (SMA200): 32,27 (calculado, 2026-12-30). Distancia a SMA200: -25,5 % (calculado). RSI semanal: 33,2 (calculado, Wilder). Soportes: 20,89 (mínimo 52 semanas, calculado, 2026-12-30). Tendencia bajista con el precio a 24,03 EUR y distancia al máximo de 52 semanas de -45,8 %.",
-  "9_cartera": "Peso actual en cartera: 2.49 % (cartera.json, 2027-01-01), por debajo del límite máximo de 6.0 %. Solapamiento en el tema 'Cripto': acumula 3.70 % entre Bitcoin (2.49 %), Chainlink (0.61 %) y Ethereum (0.6 %) (cartera.json). Las posiciones especulativas en conjunto suman 13.38 %, superando el límite máximo recomendado de 12.0 %.",
-  "10_noticias": "Noticias recientes centradas en la operativa de ETFs de Bitcoin en España (Rankia, 2026-12-19), análisis de productos de cobertura (OCU, 2026-12-16) y debates sobre la seguridad criptográfica frente a la IA (VanEck, 2026-12-13). Ninguna noticia altera la tesis fundamental de réplica del subyacente.",
-  "11_damodaran": "N/D — sin beneficio neto positivo en 12 meses: el P/S no se puede leer con el margen (P/S N/D, margen neto 12m N/D) (yfinance, 2026-12-30)."
+  "1_negocio": "- VanEck Bitcoin ETN A es un producto cotizado (ETN) que replica el precio de Bitcoin, sin actividad de negocio tradicional (yfinance, 2027-01-02). \n- Ingresos por segmento, materia prima y país: N/D (yfinance, 2027-01-02), requiere consultar folleto del emisor. \n- Márgenes bruto, operativo, neto y ROIC: N/D por tratarse de un vehículo de inversión (yfinance, 2027-01-02). \n- Comparativa con media de 5 años y 3 competidoras: N/D, sin historial corporativo comparable (yfinance, 2027-01-02).",
+  "2_valoracion": "- Valoración por múltiplos tradicionales (PER, EV/EBITDA, P/FCF, P/B): N/D al ser un ETN de criptomonedas (yfinance, 2027-01-02). \n- Precio último cierre: 24,03 EUR frente a máximo de 52 semanas de 44,29 EUR y mínimo de 20,89 EUR (yfinance, 2026-12-30). \n- Distancia al máximo de 52 semanas: -45,8 % (calculado, 2026-12-30). \n- Comparación con media de 5 años y competidoras: N/D, no existen métricas de valoración empresarial aplicables (yfinance, 2027-01-02).",
+  "3_balance_caja": "- Deuda neta, cobertura de intereses y vencimientos: N/D, no aplica estados de resultados corporativos a un ETN respaldado por activo subyacente (yfinance, 2027-01-02). \n- Liquidez y FCF a 5 años: N/D (yfinance, 2027-01-02). \n- Capex y dilución por número de acciones: N/D, el volumen de títulos varía según la creación y reembolso del creador de mercado (yfinance, 2027-01-02).",
+  "4_dividendo": "- Rentabilidad por dividendo: 0 %, no paga dividendo (yfinance, 2027-01-02). \n- Payout sobre FCF: N/D, sin flujos de caja corporativos (yfinance, 2027-01-02). \n- Historial de recortes: sin historial de dividendos (yfinance, 2027-01-02). \n- Retención en origen para residente en España: no aplica al no existir reparto de dividendos (yfinance, 2027-01-02).",
+  "5_sector_minerias_petroleo": "No aplica: el activo es un ETN de criptomoneda y no una empresa minera o petrolera (yfinance, 2027-01-02).",
+  "6_prebeneficios": "No aplica: es un producto financiero cotizado y no una empresa en fase pre-beneficios (yfinance, 2027-01-02).",
+  "7_riesgos": "- Riesgo regulatorio y de criptoactivos elevado, incluyendo debates sobre criptografía e IA (VanEck, 2026-12-13). \n- Divisa de cotización en EUR con exposición subyacente a Bitcoin (yfinance, 2027-01-02). \n- Concentración de clientes y litigios: N/D en las fuentes disponibles (yfinance, 2027-01-02). \n- Ventas de directivos: N/D, sin transacciones recientes de directivos registradas (yfinance, 2027-01-02).",
+  "8_tecnico": "- Media móvil de 200 sesiones (SMA200): 32,27 EUR; precio a -25,5 % de la SMA200 (calculado, 2026-12-30). \n- RSI(14) semanal: 33,2, en zona cercana a sobreventa (calculado, 2026-12-30). \n- Soportes clave situados en el mínimo de 52 semanas: 20,89 EUR (calculado, 2026-12-30). \n- Tendencia general bajista con una rentabilidad a 1 año del -39,4 % (calculado, 2026-12-30).",
+  "9_cartera": "- Peso actual en cartera: 2.49 %, por debajo del límite máximo de 6.0 % (cartera.json, 2027-01-02). \n- Solapamiento en el tema 'Cripto': exposición total del 3.70 % repartida en 3 posiciones (cartera.json, 2027-01-02). \n- Las posiciones solapadas incluyen Chainlink (0.61 %) y Ethereum (0.6 %) (cartera.json, 2027-01-02). \n- El conjunto de activos especulativos alcanza el 13.38 %, superando el límite conjunto recomendado del 12.0 % (cartera.json, 2027-01-02).",
+  "10_noticias": "- Publicaciones recientes centran el foco en vehículos ETF/ETN de Bitcoin y análisis sobre el impacto de la inteligencia artificial en la criptografía (Rankia / VanEck, 2026-12-19). \n- Las noticias no alteran la tesis fundamental de réplica pasiva del activo subyacente (Google News RSS, 2026-12-19). \n- Filings SEC EDGAR: N/D para este vehículo cotizado en Europa (SEC EDGAR, 2027-01-02).",
+  "11_damodaran": "N/D — sin beneficio neto positivo en 12 meses: el P/S no se puede leer con el margen (P/S N/D, margen neto 12m N/D) (yfinance, 2027-01-02)."
  },
  "tesis_alcista": [
-  "Exposición directa a Bitcoin regulada en Europa mediante estructura ETN (yfinance, 2026-12-30)",
-  "Precio actual cotizando a una distancia del 45,8 % respecto a sus máximos de 52 semanas (calculado, 2026-12-30)",
-  "Peso en cartera controlado del 2,49 %, cumpliendo el límite individual del 6,0 % (cartera.json, 2027-01-01)"
+  "Vehículo regulado en Europa para exposición directa a Bitcoin sin necesidad de monedero autogestionado (Rankia, 2026-12-19).",
+  "Precio actual cotiza un -45,8 % por debajo de sus máximos de 52 semanas, ofreciendo un punto de entrada con descuento relativo (calculado, 2026-12-30).",
+  "RSI semanal en 33,2 indica condiciones de mercado deprimidas propicias para rebotes técnicos (calculado, 2026-12-30)."
  ],
  "datos_que_faltan": [
-  "Estados financieros completos y cuentas de resultados de la entidad emisora",
-  "Métricas de valoración tradicionales como PER, EV/EBITDA y capitalización bursátil",
-  "Datos de volumen institucional detallados y desglose de costes de gestión del ETN"
+  "Datos contables corporativos, ingresos y márgenes al tratarse de un ETN y no una empresa operativa (yfinance, 2027-01-02).",
+  "Desglose de comisiones de gestión (TER) del producto en el paquete de datos (yfinance, 2027-01-02).",
+  "Información sobre contrapartidas y garantías físicas exactas del emisor del ETN (VanEck, 2027-01-02)."
  ]
 }

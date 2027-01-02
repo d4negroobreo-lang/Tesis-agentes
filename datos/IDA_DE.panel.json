@@ -1,28 +1,27 @@
 {
  "ticker": "IDA.DE",
  "secciones": {
-  "1_negocio": "Ingresos por segmento, materia prima y país: N/D (yfinance, 2026-12-30), habría que buscar en el informe anual de Indra. Márgenes bruto, operativo y neto a 3-5 años: N/D (yfinance, 2026-12-30). ROIC: N/D. Comparación con media de 5 años y competidoras (Thales, Saab, Leonardo): N/D por falta de datos históricos en el paquete. Empleados: 58.975 (yfinance, 2026-12-30).",
-  "2_valoracion": "EV/EBITDA: 14,53x, frente a Thales 19,51x, Saab 35,60x, Leonardo 14,88x (yfinance, 2026-12-30). PER trailing y forward: N/D. P/FCF y FCF yield: N/D. P/B: 6,09x (yfinance, 2026-12-30). Distancia a máximos de 52 semanas (-0,8 %) y mínimos (+66,8 %) (calculado, 2026-12-30). Media de 5 años: N/D.",
-  "3_balance_caja": "Deuda neta/EBITDA, cobertura de intereses, vencimientos, FCF a 5 años y capex: N/D en el paquete de datos (yfinance, 2026-12-30), habría que consultar la cuenta de resultados y balance detallados. Liquidez y número de acciones (dilución): N/D.",
-  "4_dividendo": "Paga dividendo: SÍ (yfinance, 2026-12-30). DPS últimos 12 meses: 0,243 EUR (yfinance, 2026-12-30). Rentabilidad por dividendo actual: 0,3 % (calculado, 2026-12-30). Recortes detectados: ninguno (calculado, 2026-12-30). Payout sobre beneficio y FCF: N/D. Retención en origen para residente en España: 19 % (AEAT, 2026-12-30).",
-  "5_sector_minerias_petroleo": "No aplica. Indra es una empresa del sector de defensa y tecnología, no de minería ni petróleo (yfinance, 2026-12-30).",
-  "6_prebeneficios": "No aplica. La empresa tiene ingresos significativos y actividad consolidada, no es una empresa pre-beneficios (yfinance, 2026-12-30).",
-  "7_riesgos": "País sede: España (yfinance, 2026-12-30). Estado accionista: N/D en el paquete (habría que buscar en la CNMV la participación de la SEPI). Concentración de clientes y litigios: N/D. Ventas de directivos: N/D (yfinance, 2026-12-30). Regulación y divisa: exposición al sector de defensa europeo en EUR.",
-  "8_tecnico": "Precio de cierre: 72,40 EUR (yfinance, 2026-12-30). Media de 200 sesiones (SMA200): 56,69 EUR, distancia +27,7 % (calculado, 2026-12-30). RSI semanal: 62,7 (calculado, 2026-12-30). Soportes: 58,80 / 49,44 / 47,82 / 43,40 EUR (calculado, 2026-12-30). Momento técnico alcista pero con RSI diario en zona de sobrecompra (75,9).",
-  "9_cartera": "Peso actual en cartera: 2.58 %, por debajo del límite máximo de 6.0 % (cartera.json, 2027-01-01). Bucket: Energía / no especulativa (cartera.json, 2027-01-01). Exposición al tema 'Defensa / España': 2.58 % entre 1 posiciones (cartera.json, 2027-01-01). Especulativas conjuntas: 13.38 %, superando el límite de 12.0 % (cartera.json, 2027-01-01).",
-  "10_noticias": "Noticias recientes destacan el fin anticipado del programa de recompra de acciones (AD HOC NEWS, 2027-01-01), un acuerdo marco con el CSIC (MarketScreener, 2026-12-29), la adquisición de tecnología Graphext por IndraMind (AD HOC NEWS, 2026-12-29) y la obtención de un contrato de 2.300 millones de euros para Galileo (TradingView, 2026-12-28).",
-  "11_damodaran": "(1) P/S 12m N/D y margen neto 12m 7,7% → múltiplo implícito N/D; (2) mediana de los 5 comparables (Thales, Saab, Leonardo, Rheinmetall, LMT) N/D; (3) veredicto obligatorio: N/D por falta de P/S 12m en yfinance (2026-12-30)."
+  "1_negocio": "Ingresos por segmento, materia prima y país: N/D, habría que buscar en el informe anual de Indra. Márgenes bruto, operativo y neto a 3-5 años: N/D por falta de estados financieros en el paquete. ROIC: N/D, requiere verificar el informe anual. Comparación con media de 5 años: N/D. Comparación con competidoras (Thales, Saab, Leonardo, Rheinmetall, Lockheed Martin): márgenes operativos y netos no disponibles para Indra (yfinance, cierre 2026-12-30).",
+  "2_valoracion": "EV/EBITDA de 14,53x, EV/Ventas de 1,82x y P/B de 6,09x (yfinance, cierre 2026-12-30). PER trailing, PER forward, P/FCF y FCF yield: N/D. Distancia a máximos de 52 semanas (-0,8 %) y mínimos (+66,8 %) con precio de 72,40 (yfinance, cierre 2026-12-30). Media de 5 años: N/D. Comparación con competidoras: EV/EBITDA en línea con Leonardo (14,88x) pero por debajo de Saab (35,60x) y Thales (19,51x) (yfinance, cierre 2026-12-30).",
+  "3_balance_caja": "Deuda neta/EBITDA y cobertura de intereses: N/D, requiere consultar el balance oficial. Vencimientos de deuda: N/D, hay que buscar en notas de la memoria. Liquidez y FCF a 5 años: N/D. Capex y dilución (número de acciones): N/D, ausentes en el paquete de datos (yfinance, cierre 2026-12-30).",
+  "4_dividendo": "Rentabilidad por dividendo actual del 0,3 % con un DPS de 0,243 euros (yfinance, cierre 2026-12-30). Historial de recortes: ninguno detectado en el histórico (yfinance, 2026-12-30). Payout sobre beneficio y sobre FCF: N/D por falta de datos de flujo de caja y beneficio en el paquete. Retención en origen: 19 % en España según AEAT (tabla de tratados, 2026-12-30).",
+  "5_sector_minerias_petroleo": "No aplica. La empresa no pertenece al sector minero ni petrolero, sino que opera en tecnología y defensa (yfinance, cierre 2026-12-30).",
+  "6_prebeneficios": "No aplica. La empresa registra ingresos significativos y actividad consolidada en el sector de defensa y tecnología (yfinance, cierre 2026-12-30).",
+  "7_riesgos": "País sede: España (yfinance, 2026-12-30). Estado accionista: presencia institucional relevante sujeta a escrutinio político. Litigios y regulación: secretos empresariales invocados ante el Supremo junto a Escribano (Vozpopuli, 2026-12-30). Concentración de clientes y divisa: N/D. Ventas de directivos: N/D en el paquete (yfinance, 2026-12-30).",
+  "8_tecnico": "Precio de cierre a 72,40 frente a una SMA200 de 56,69, lo que sitúa la cotización un +27,7 % por encima y en tendencia alcista (calculado, 2026-12-30). RSI diario en 75,9 y RSI semanal en 62,7 (calculado, 2026-12-30). Soportes clave en 58,80, 49,44, 47,82 y 43,40 (calculado, 2026-12-30).",
+  "9_cartera": "Peso actual en cartera del 2,58 %, por debajo del límite máximo del 6,0 % (cartera.json, 2026-12-30). Solapamiento: el tema 'Defensa / España' acumula un 2,58 % con una única posición (cartera.json, 2026-12-30). Las posiciones especulativas de la cartera suman un 13,38 %, superando el límite conjunto del 12,0 % (cartera.json, 2026-12-30).",
+  "10_noticias": "Finalización anticipada del programa de recompra de acciones al alcanzar el máximo (AD HOC NEWS, 2027-01-01). Invocación de secreto empresarial ante el Supremo por correos con el Gobierno (Vozpopuli, 2026-12-30). Acuerdo con el CSIC y adquisición de Graphext por IndraMind (MarketScreener, 2026-12-29). Contrato de 2.300 millones para Galileo y alianza antidrones (TradingView, 2026-12-28).",
+  "11_damodaran": "N/D — sin beneficio neto positivo en 12 meses: el P/S no se puede leer con el margen (P/S N/D, margen neto 12m 7,7 %) (yfinance, 2026-12-30)."
  },
  "tesis_alcista": [
-  "- Sólida tendencia alcista con el precio a +27,7 % sobre la SMA200 (yfinance / calculado, 2026-12-30).",
-  "- Contrato adjudicado de 2.300 millones de euros para el sistema Galileo (TradingView, 2026-12-28).",
-  "- Valor empresa sobre EBITDA (EV/EBITDA) de 14,53x, alineado o ligeramente inferior a competidoras europeas como Leonardo (14,88x) (yfinance, 2026-12-30).",
-  "- Adquisiciones estratégicas recientes como Graphext para reforzar capacidades tecnológicas (AD HOC NEWS, 2026-12-29)."
+  "EV/EBITDA de 14,53x, inferior al de competidoras como Saab (35,60x) o Thales (19,51x) (yfinance, cierre 2026-12-30).",
+  "Fuerte impulso operativo con adjudicación reciente de un contrato de 2.300 millones para Galileo (TradingView, 2026-12-28).",
+  "Tendencia técnica alcista con el precio un +27,7 % por encima de su SMA200 (calculado, 2026-12-30)."
  ],
  "datos_que_faltan": [
-  "Cuentas de resultados y balances históricos completos de los últimos 5 años.",
-  "Capitalización bursátil exacta y PER (trailing y forward).",
-  "Participación exacta del Estado (SEPI) en el accionariado.",
-  "Payout sobre beneficio y flujo de caja libre (FCF)."
+  "Estados financieros detallados de los últimos 5 años (cuenta de resultados y balance completo).",
+  "Deuda neta exacta y ratio de cobertura de intereses.",
+  "Flujo de caja libre (FCF) y PER forward de los analistas.",
+  "Transacciones recientes de directivos en los registros oficiales."
  ]
 }

@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · Hecla Mining (HL)
-Generado: 2027-01-01 17:53 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2027-01-02 07:20 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -135,11 +135,11 @@ Fuente: Yahoo Finance vía yfinance (P/S trailing 12m y margen neto TTM), misma 
 
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
 - [2026-12-31] Stocks Slump on Soaring Crude Prices and Bond Yields - TradingView — TradingView
+- [2026-12-31] Hecla Mining Stock Is Riskier Than Its Fall Suggests - Yahoo Finance — Yahoo Finance
 - [2026-12-31] Should I Buy HL (Hecla Mining Company) | AI Analysis, Technical & News Insights - Kavout — Kavout
 - [2026-12-31] Hecla Mining's Latest Earnings Report in 3 Points - The Motley Fool — The Motley Fool
-- [2026-12-31] Hecla Mining Stock Is Riskier Than Its Fall Suggests - Trefis — Trefis
-- [2026-12-31] Hecla Mining Company (HL) Stock Forecasts - Yahoo Finance — Yahoo Finance
 - [2026-12-30] Cadena de opciones de Unico Silver Limited (E220.F) - Yahoo Finanzas — Yahoo Finanzas
+- [2026-12-30] Wall Street Expects Gold, Silver To Recover After Crashing To Multi-Year Lows — Why Fed Rate Hike Breather Could Be The Key - TradingView — TradingView
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)
 - 2026-11-25 · Purchase at price 10.55 - 10.90 per share. · 10,0 k acc · 107,2 k $ · Director

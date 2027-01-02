@@ -1,39 +1,35 @@
 {
  "red_team": [
   {
-   "ataque": "Sobrecompra técnica extrema e inminente agotamiento del rally",
-   "evidencia": "RSI diario en 75,9 (calculado, 2026-12-30) y distancia al máximo de 52 semanas de solo -0,8 % (calculado, 2026-12-30)."
+   "ataque": "Sobrecompra técnica extrema e inostenibilidad del rally reciente.",
+   "evidencia": "RSI diario en 75,9 y distancia del +27,7 % sobre la SMA200 (calculado, 2026-12-30)."
   },
   {
-   "ataque": "Opacidad de gobernanza y riesgos legales/políticos encubiertos",
-   "evidencia": "Indra y los Escribano invocan el secreto empresarial ante el Supremo para proteger sus correos con el Gobierno de Sánchez (Vozpopuli, 2026-12-30)."
+   "ataque": "Riesgo legal y regulatorio por opacidad institucional.",
+   "evidencia": "Invocación de secreto empresarial ante el Supremo por correos con el Gobierno (Vozpopuli, 2026-12-30)."
   },
   {
-   "ataque": "Fin de los soportes artificiales de cotización por recompra",
-   "evidencia": "El programa de recompra de acciones alcanza el máximo y termina antes de tiempo (AD HOC NEWS, 2027-01-01)."
+   "ataque": "Ausencia total de visibilidad financiera y contable en el paquete de datos.",
+   "evidencia": "Estados financieros de 5 años, deuda neta, FCF y PER son N/D (yfinance, cierre 2026-12-30)."
   },
   {
-   "ataque": "Rentabilidad por dividendo ridícula que no compensa el riesgo de mercado",
-   "evidencia": "Rentabilidad por dividendo actual del 0,3 % con un DPS de 0,243 EUR (yfinance / calculado, 2026-12-30)."
-  },
-  {
-   "ataque": "Ausencia total de visibilidad fundamental en balances y caja",
-   "evidencia": "Faltan cuentas de resultados, flujos de caja y deuda neta/EBITDA en el paquete de datos (yfinance, 2026-12-30)."
+   "ataque": "Incumplimiento de las reglas de riesgo de la cartera en activos especulativos.",
+   "evidencia": "Las posiciones especulativas suman un 13,38 %, superando el límite conjunto del 12,0 % (cartera.json, 2026-12-30)."
   }
  ],
  "veredicto_tras_ataque": "herida",
  "sentencia": "ESPERAR",
  "precio_entrada": {
-  "rango": "49,44 - 56,69 EUR",
-  "metodo": "Confluencia entre la SMA200 (56,69 EUR) y el soporte técnico de 49,44 EUR (calculado, 2026-12-30).",
-  "margen_seguridad": "Corrección desde los máximos actuales (72,40 EUR) para purgar la sobrecompra (RSI 75,9) y compensar la falta de datos fundamentales."
+  "rango": "58,80 - 62,09 EUR",
+  "metodo": "Soporte clave de sesiones y cercanía a la SMA50 para corregir la sobrecompra del RSI de 75,9.",
+  "margen_seguridad": "Corrección de un 15-20 % desde los máximos actuales de 72,40 EUR (yfinance, cierre 2026-12-30)."
  },
  "tres_argumentos_en_contra": [
-  "1) El valor cotiza prácticamente en máximos de 52 semanas (-0,8 %) con un RSI diario de 75,9 en zona de clara sobrecompra (calculado, 2026-12-30).",
-  "2) El catalizador artificial de soporte de precio ha desaparecido al finalizar anticipadamente el programa de recompra de acciones (AD HOC NEWS, 2027-01-01).",
-  "3) Existen controversias políticas y judiciales recientes que involucran la ocultación de correos con el Gobierno ante el Tribunal Supremo (Vozpopuli, 2026-12-30)."
+  "1) RSI diario en 75,9 reflejando un activo sobrecomprado tras subir un 43,3 % anual (calculado, 2026-12-30).",
+  "2) Litigios y opacidad política tras invocar secreto empresarial ante el Tribunal Supremo (Vozpopuli, 2026-12-30).",
+  "3) Falta absoluta de estados financieros y ratios de apalancamiento en el paquete para verificar la tesis alcista (yfinance, 2026-12-30)."
  ],
- "hecho_que_invalida_la_tesis": "Si el precio perfora a la baja la media de 200 sesiones (SMA200 en 56,69 EUR, calculado 2026-12-30) acompañado de un incremento drástico en el volumen de venta institucional.",
- "que_cambiaria_el_veredicto": "La aportación de estados financieros históricos completos de 5 años que confirmen una conversión de flujo de caja libre sólida y una corrección técnica del precio hacia la zona de soporte.",
+ "hecho_que_invalida_la_tesis": "Si el precio perfora a la baja el soporte de la SMA50 (62,09 EUR) con volumen elevado (yfinance, 2026-12-30).",
+ "que_cambiaria_el_veredicto": "Disponer de los estados financieros completos de los últimos 3 años que confirmen crecimiento de FCF y una reducción de la deuda neta, además de una corrección técnica hacia la zona de soportes.",
  "confianza": "baja"
 }

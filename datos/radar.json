@@ -1,9 +1,30 @@
 [
  {
+  "ticker": "FCX",
+  "titular": "Key facts: Freeport-McMoRan expects about 1.3 billion pounds; Wells Fargo cuts target to $50 - TradingView",
+  "fecha": "2027-01-01",
+  "gravedad": "media",
+  "por_que": "Recorte de precio objetivo por Wells Fargo (TradingView, 2027-01-01)"
+ },
+ {
+  "ticker": "ORCL",
+  "titular": "Oracle corrige una vulnerabilidad crítica que llevaba 24 años oculta y permitía controlar servidores sin iniciar sesión - Escudo Digital",
+  "fecha": "2026-12-17",
+  "gravedad": "alta",
+  "por_que": "Vulnerabilidad crítica histórica de seguridad en servidores (Escudo Digital, 2026-12-17)"
+ },
+ {
   "ticker": "BWXT",
   "titular": "Resumen semanal: BWXT autoriza recompras de acciones por hasta $375 millones y casi cuadruplica su capacidad de producción de TRISO - TradingView",
   "fecha": "2026-12-28",
   "gravedad": "media",
-  "por_que": "Anuncio de recompra significativa de acciones y expansión de capacidad productiva (TradingView, 2026-12-28)."
+  "por_que": "Ampliación significativa de programa de recompras y capacidad productiva (TradingView, 2026-12-28)"
+ },
+ {
+  "ticker": "IREN",
+  "titular": "What to Know About the Texas Grid Dispute Pressuring IREN Stock Heading into 2027 - Barchart.com",
+  "fecha": "2026-12-31",
+  "gravedad": "alta",
+  "por_que": "Disputa regulatoria/operativa en la red eléctrica de Texas (Barchart.com, 2026-12-31)"
  }
 ]

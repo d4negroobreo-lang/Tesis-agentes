@@ -1,6 +1,6 @@
-# Resumen de cartera — 2027-01-01 17:49 UTC
+# Resumen de cartera — 2027-01-02 07:16 UTC
 
-*Motor IA: Google Gemini (gemini-3.5-flash-lite) gratis · Cierre de mercado: 2027-01-01 · Posiciones analizadas: 25 · Análisis automatizado con datos públicos gratuitos y un modelo de IA. Puede contener errores u omisiones. No es asesoramiento financiero personalizado.*
+*Motor IA: Google Gemini (gemini-3.5-flash-lite) gratis · Cierre de mercado: 2027-01-02 · Posiciones analizadas: 25 · Análisis automatizado con datos públicos gratuitos y un modelo de IA. Puede contener errores u omisiones. No es asesoramiento financiero personalizado.*
 
 ## Tabla
 | Ticker | Nombre | Peso % | Precio | POS 52s | PER | EV/EBITDA | FCF yield | DN/EBITDA | Div % | RSI sem | vs SMA200 | Veredicto | Damod. (P/S vs margen) |
@@ -18,16 +18,16 @@
 | IVN.TO | Ivanhoe Mines | 3,11 | 6,30 | 0,04 | 42,00x | 90,61x | -3,9 % | 1,69x | 0,0 % | 30 | -40 % | DESCARTAR | CARA |
 | IREN | IREN | 2,94 | 12,63 | 0,03 | 28,07x | N/D | N/D | 16,24x | 0,0 % | 33 | -67 % | DESCARTAR | N/D |
 | IDA.DE | Indra | 2,58 | 72,40 | 0,98 | N/D | 14,53x | N/D | N/D | 0,3 % | 63 | +28 % | ESPERAR | N/D |
-| VBTC.DE | Bitcoin (ETC VanEck) | 2,49 | 24,03 | 0,13 | N/D | N/D | N/D | N/D | 0,0 % | 33 | -26 % | ESPERAR | N/D |
+| VBTC.DE | Bitcoin (ETC VanEck) | 2,49 | 24,03 | 0,13 | N/D | N/D | N/D | N/D | 0,0 % | 33 | -26 % | DESCARTAR | N/D |
 | KAP.L | Kazatomprom | 2,17 | 57,80 | 0,29 | 7,99x | -0,12x | N/D | -0,13x | 4,7 % | 44 | N/D | ESPERAR | N/D |
 | REMX | REMX (ETF tierras rara | 2,00 | 48,38 | 0,11 | 21,31x | N/D | N/D | N/D | 4,8 % | 37 | -33 % | ESPERAR | N/D |
 | NVDA | Nvidia | 1,91 | 134,85 | 0,13 | 14,48x | 13,15x | 2,4 % | 0,00x | 0,6 % | 35 | -31 % | ESPERAR | BARATA |
 | HL | Hecla Mining | 1,76 | 11,35 | 0,05 | 13,51x | 6,75x | 5,5 % | 0,05x | 0,2 % | 37 | -30 % | ESPERAR | EN SU PRECIO |
 | NNE | Nano Nuclear | 1,04 | 7,74 | 0,04 | -6,24x | 2,39x | -9,6 % | N/D | 0,0 % | 30 | -56 % | DESCARTAR | N/D |
-| LINK-USD | Chainlink | 0,61 | 7,58 | 0,10 | N/D | N/D | N/D | N/D | 0,0 % | 38 | -23 % | DESCARTAR | N/D |
-| ETH-USD | Ethereum | 0,60 | 1.619,15 | 0,24 | N/D | N/D | N/D | N/D | 0,0 % | 38 | -20 % | DESCARTAR | N/D |
+| LINK-USD | Chainlink | 0,61 | 7,09 | 0,04 | N/D | N/D | N/D | N/D | 0,0 % | 36 | -28 % | DESCARTAR | N/D |
+| ETH-USD | Ethereum | 0,60 | 1.526,79 | 0,18 | N/D | N/D | N/D | N/D | 0,0 % | 35 | -25 % | ESPERAR | N/D |
 | MP | MP Materials | 0,44 | 42,14 | 0,23 | 152,15x | 121,49x | -5,5 % | -21,88x | 0,0 % | 47 | -16 % | DESCARTAR | N/D |
-| VVMX.DE | VVMX (ETF VanEck Rare  | 0,38 | 9,05 | 0,14 | N/D | N/D | N/D | N/D | 0,0 % | 39 | -29 % | ESPERAR | N/D |
+| VVMX.DE | VVMX (ETF VanEck Rare  | 0,38 | 9,05 | 0,14 | N/D | N/D | N/D | N/D | 0,0 % | 39 | -29 % | DESCARTAR | N/D |
 | UUUU | Energy Fuels | 0,23 | 6,56 | 0,08 | 13,53x | -25,90x | -5,3 % | N/D | 0,0 % | 35 | -50 % | DESCARTAR | N/D |
 | USAR | USA Rare Earth | 0,12 | 6,45 | 0,07 | -10,36x | -13,32x | -10,6 % | N/D | 0,0 % | 34 | -60 % | DESCARTAR | N/D |
 
@@ -44,20 +44,20 @@ Leyenda: POS 52s = posición en el rango de 52 semanas (0 = mínimo, 1 = máximo
 - **OKLO**: REDUCIR. quema caja y diluye más de un 10 %; el Red Team da la tesis por muerta; el sector Energía y nuclear pesa 20.47 % (aviso 20 %, máximo 25 %); pesa 3.80 % y el tope de especulativa es 2 %; puntuación 6/100 (cobertura 63 %)
 - **BWXT**: MANTENER. el sector Energía y nuclear pesa 20.47 % (aviso 20 %, máximo 25 %); puntuación 60/100 (cobertura 95 %)
 - **RIO**: NO AUMENTAR. el sector Materiales y minería pesa 25.98 % (aviso 20 %, máximo 25 %); puntuación 65/100 (cobertura 87 %)
-- **IVN.TO**: REVISAR TESIS (antes: NO AUMENTAR). el Red Team da la tesis por muerta; el sector Materiales y minería pesa 25.98 % (aviso 20 %, máximo 25 %); sin Fair Value no se recomienda vender; puntuación 27/100 (cobertura 80 %)
+- **IVN.TO**: REVISAR TESIS. el Red Team da la tesis por muerta; el sector Materiales y minería pesa 25.98 % (aviso 20 %, máximo 25 %); sin Fair Value no se recomienda vender; puntuación 27/100 (cobertura 80 %)
 - **IREN**: REVISAR TESIS. deuda neta/EBITDA > 4; quema caja y diluye más de un 10 %; el Red Team da la tesis por muerta; pesa 2.94 % y el tope de especulativa es 2 %; sin Fair Value no se recomienda vender; puntuación 17/100 (cobertura 72 %)
 - **IDA.DE**: VIGILAR. cobertura de datos 18 %: insuficiente; puntuación 62/100 (cobertura 18 %)
-- **VBTC.DE**: MANTENER. sin métricas empresariales: solo límites y exposición
+- **VBTC.DE**: MANTENER. el Red Team da la tesis por muerta; sin métricas empresariales: solo límites y exposición
 - **KAP.L**: MANTENER. el sector Energía y nuclear pesa 20.47 % (aviso 20 %, máximo 25 %); puntuación 87/100 (cobertura 73 %)
 - **REMX**: NO AUMENTAR. el sector Materiales y minería pesa 25.98 % (aviso 20 %, máximo 25 %); sin métricas empresariales: solo límites y exposición
 - **NVDA**: MANTENER. puntuación 86/100 (cobertura 95 %)
 - **HL**: NO AUMENTAR. el sector Materiales y minería pesa 25.98 % (aviso 20 %, máximo 25 %); puntuación 66/100 (cobertura 80 %)
-- **NNE**: VIGILAR (antes: NO AUMENTAR). el sector Energía y nuclear pesa 20.47 % (aviso 20 %, máximo 25 %); cobertura de datos 42 %: insuficiente; puntuación 27/100 (cobertura 42 %)
+- **NNE**: NO AUMENTAR (antes: VIGILAR). el Red Team da la tesis por muerta; el sector Energía y nuclear pesa 20.47 % (aviso 20 %, máximo 25 %); puntuación 27/100 (cobertura 42 %)
 - **LINK-USD**: MANTENER. el Red Team da la tesis por muerta; sin métricas empresariales: solo límites y exposición
-- **ETH-USD**: MANTENER. el Red Team da la tesis por muerta; sin métricas empresariales: solo límites y exposición
+- **ETH-USD**: MANTENER. sin métricas empresariales: solo límites y exposición
 - **MP**: REVISAR TESIS. el Red Team da la tesis por muerta; el sector Materiales y minería pesa 25.98 % (aviso 20 %, máximo 25 %); sin Fair Value no se recomienda vender; puntuación 22/100 (cobertura 80 %)
-- **VVMX.DE**: NO AUMENTAR. el sector Materiales y minería pesa 25.98 % (aviso 20 %, máximo 25 %); sin métricas empresariales: solo límites y exposición
-- **UUUU**: NO AUMENTAR (antes: REVISAR TESIS). quema caja y diluye más de un 10 %; el sector Energía y nuclear pesa 20.47 % (aviso 20 %, máximo 25 %); puntuación 14/100 (cobertura 70 %)
+- **VVMX.DE**: NO AUMENTAR. el Red Team da la tesis por muerta; el sector Materiales y minería pesa 25.98 % (aviso 20 %, máximo 25 %); sin métricas empresariales: solo límites y exposición
+- **UUUU**: REVISAR TESIS (antes: NO AUMENTAR). quema caja y diluye más de un 10 %; el Red Team da la tesis por muerta; el sector Energía y nuclear pesa 20.47 % (aviso 20 %, máximo 25 %); sin Fair Value no se recomienda vender; puntuación 14/100 (cobertura 70 %)
 - **USAR**: NO AUMENTAR. quema caja y diluye más de un 10 %; el Red Team da la tesis por muerta; el sector Materiales y minería pesa 25.98 % (aviso 20 %, máximo 25 %); puntuación 5/100 (cobertura 68 %)
 
 **NO HAY OPORTUNIDADES QUE CUMPLAN LOS CRITERIOS**
@@ -72,6 +72,9 @@ Leyenda: POS 52s = posición en el rango de 52 semanas (0 = mínimo, 1 = máximo
 - ⚠️ **Especulativas (bucket Churrascos): 13,38 %** — superan tu tope conjunto del 12.0 % en 1,38 pp
 
 ## 🚨 Radar de noticias (alertas)
-- **BWXT** · media · [2026-12-28] Resumen semanal: BWXT autoriza recompras de acciones por hasta $375 millones y casi cuadruplica su capacidad de producción de TRISO - TradingView — *Anuncio de recompra significativa de acciones y expansión de capacidad productiva (TradingView, 2026-12-28).*
+- **FCX** · media · [2027-01-01] Key facts: Freeport-McMoRan expects about 1.3 billion pounds; Wells Fargo cuts target to $50 - TradingView — *Recorte de precio objetivo por Wells Fargo (TradingView, 2027-01-01)*
+- **ORCL** · alta · [2026-12-17] Oracle corrige una vulnerabilidad crítica que llevaba 24 años oculta y permitía controlar servidores sin iniciar sesión - Escudo Digital — *Vulnerabilidad crítica histórica de seguridad en servidores (Escudo Digital, 2026-12-17)*
+- **BWXT** · media · [2026-12-28] Resumen semanal: BWXT autoriza recompras de acciones por hasta $375 millones y casi cuadruplica su capacidad de producción de TRISO - TradingView — *Ampliación significativa de programa de recompras y capacidad productiva (TradingView, 2026-12-28)*
+- **IREN** · alta · [2026-12-31] What to Know About the Texas Grid Dispute Pressuring IREN Stock Heading into 2027 - Barchart.com — *Disputa regulatoria/operativa en la red eléctrica de Texas (Barchart.com, 2026-12-31)*
 
 Los informes completos por empresa están en `informes/<TICKER>.md` y el panel visual en `docs/index.html`.

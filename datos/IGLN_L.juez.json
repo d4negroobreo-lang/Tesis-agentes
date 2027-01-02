@@ -1,31 +1,35 @@
 {
  "red_team": [
   {
-   "ataque": "El tema 'Oro y plata' ya acumula un 13,07 % en cartera (Newmont 6.17 %, IGLN.L 5.14 %, Hecla Mining 1.76 %), superando la diversificación prudente y solapando riesgo de metales preciosos (cartera.json, 2027-01-01).",
-   "evidencia": "cartera.json, 2027-01-01"
+   "ataque": "Violación del límite conjunto de activos especulativos/oro por concentración en cartera.",
+   "evidencia": "El tema 'Oro y plata' suma un 13.07 % superando el límite conjunto de especulativas del 12.0% (cartera.json, 2027-01-02)."
   },
   {
-   "ataque": "Tendencia netamente bajista con el precio a -16,0 % de la SMA200 (82,11 USD) y una caída interanual del -17,6 %, lo que indica que comprar aquí es atrapar un cuchillo cayendo (yfinance, 2026-12-31).",
-   "evidencia": "yfinance, 2026-12-31"
+   "ataque": "Tendencia bajista consolidada que rompe la media móvil de largo plazo.",
+   "evidencia": "Precio de cierre a 68,94 USD frente a una SMA200 de 82,11 USD (-16,0% de distancia) con tendencia bajista (calculado, 2026-12-31)."
   },
   {
-   "ataque": "Ausencia total de datos sobre gastos corrientes (TER), custodia física y auditorías en el paquete principal, exigiendo una fe ciega inaceptable para un inversor escéptico (yfinance, 2027-01-01).",
-   "evidencia": "yfinance, 2027-01-01"
+   "ataque": "Fuerte corrección anual y volatilidad elevada sin protección de flujos de caja.",
+   "evidencia": "Rentabilidad a 1 año de -17,6 % y volatilidad anualizada del 29,0 % sin pago de dividendos (calculado y yfinance, 2026-12-31)."
+  },
+  {
+   "ataque": "Riesgo de tipo de cambio desfavorable para inversor en euros.",
+   "evidencia": "Cotización en USD y moneda financiera USD para inversor en España (yfinance, 2026-12-31)."
   }
  ],
  "veredicto_tras_ataque": "herida",
  "sentencia": "ESPERAR",
  "precio_entrada": {
-  "rango": "66,00 - 68,00 USD",
-  "metodo": "Cercanía extrema al soporte técnico clave del mínimo de 52 semanas (66,47 USD)",
-  "margen_seguridad": "Bajo, limitado al soporte técnico dado que no hay valoración fundamental por flujos"
+  "rango": "65,00 - 67,00 USD",
+  "metodo": "Alineación con el soporte clave de 52 semanas (66,47 USD) y mayor margen de seguridad ante la tendencia bajista.",
+  "margen_seguridad": "Descuento adicional sobre el precio actual de 68,94 USD buscando el suelo del rango anual."
  },
  "tres_argumentos_en_contra": [
-  "1) La exposición conjunta al tema de oro y plata en cartera ya alcanza el 13,07 %, generando una concentración excesiva en metales (cartera.json, 2027-01-01).",
-  "2) La tendencia técnica es claramente bajista, situándose un 16,0 % por debajo de la media de 200 sesiones (82,11 USD) (yfinance, 2026-12-31).",
-  "3) Faltan datos críticos en el paquete sobre los costes de gestión (TER) y los detalles específicos de la custodia física de las barras (yfinance, 2027-01-01)."
+  "1) La exposición total al tema 'Oro y plata' alcanza el 13.07 %, incumpliendo el límite conjunto de 12.0% para este tipo de activos en cartera (cartera.json, 2027-01-02).",
+  "2) La cotización se encuentra en clara tendencia bajista, un 16,0 % por debajo de la SMA200 (82,11 USD) (calculado, 2026-12-31).",
+  "3) El activo no genera dividendos ni flujos de caja, dependiendo exclusivamente de la apreciación del precio en un entorno de alta volatilidad anualizada del 29,0 % (yfinance y calculado, 2026-12-31)."
  ],
- "hecho_que_invalida_la_tesis": "Si el precio perfora de forma consistente el soporte clave de 66,47 USD con volumen elevado, invalidando el suelo técnico de 52 semanas (yfinance, 2026-12-31).",
- "que_cambiaria_el_veredicto": "Verificar una bajada en la concentración global de la temática de metales en cartera por debajo del 10 % y confirmar un TER inferior al 0,20% anual en el folleto del emisor.",
- "confianza": "baja"
+ "hecho_que_invalida_la_tesis": "Si la exposición conjunta al tema 'Oro y plata' se mantiene por encima del 12.0% tras rebalanceo o si el soporte de 52 semanas de 66,47 USD es perforado a la baja.",
+ "que_cambiaria_el_veredicto": "Reducir la exposición global al tema de oro y plata por debajo del límite del 12% y ver una ruptura alcista confirmada de la SMA50 (73,63 USD). Confianza: media.",
+ "confianza": "media"
 }

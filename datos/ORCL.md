@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · Oracle (ORCL)
-Generado: 2027-01-01 17:51 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2027-01-02 07:17 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -139,7 +139,7 @@ Fuente: Yahoo Finance vía yfinance (P/S trailing 12m y margen neto TTM), misma 
 - [2026-12-23] ‘Oracle Could Fail, Yes,’ Says Michael Burry. Oracle Stock Is Down 39% This Year, and He Says It Did Something ‘Catastrophically Stupid’ - Yahoo Finance — Yahoo Finance
 - [2026-12-20] Oracle Has Just Delivered Incredible News for Nvidia Investors, Making the AI Stock a No-Brainer Buy - Nasdaq — Nasdaq
 - [2026-12-17] Acciones de Oracle (ORCL): ¿qué hace la empresa y cómo comprarlas desde España? - Rankia — Rankia
-- [2026-12-17] Prediction: This Will Be Oracle’s Stock Price at the End of 2027 - Nasdaq — Nasdaq
+- [2026-12-17] Oracle corrige una vulnerabilidad crítica que llevaba 24 años oculta y permitía controlar servidores sin iniciar sesión - Escudo Digital — Escudo Digital
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)
 - 2026-12-04 ·  · 11,0 k acc · N/D $ · Officer

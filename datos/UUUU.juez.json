@@ -1,35 +1,35 @@
 {
  "red_team": [
   {
-   "ataque": "Deterioro drástico de la rentabilidad operativa",
-   "evidencia": "Margen operativo (EBIT) de -153,4 % en 2025, muy inferior a los márgenes positivos de competidores como Cameco (12,9 %) (yfinance, 2026-12-31)."
+   "ataque": "Ataque 1: Dilución masiva del accionista y destrucción de valor recurrente mediante emisiones de acciones.",
+   "evidencia": "El número de acciones en circulación pasó de 157,3 millones en 2022 a 224,7 millones en 2025, registrando una dilución interanual del 30,7 % en 2025 (yfinance, 2026-12-31)."
   },
   {
-   "ataque": "Dilución masiva para los accionistas actuales",
-   "evidencia": "El número de acciones aumentó un 30,7 % interanual en 2025, pasando de 172,0 M a 224,7 M (yfinance, 2026-12-31)."
+   "ataque": "Ataque 2: Deterioro severo y creciente de la rentabilidad operativa y flujos de caja libres profundamente negativos.",
+   "evidencia": "Margen operativo (EBIT) de -153,4 % y FCF de -141,3 M USD en 2025, empeorando drásticamente frente a los -75,0 M USD de 2024 (yfinance, 2026-12-31)."
   },
   {
-   "ataque": "Destrucción recurrente y creciente de flujo de caja libre (FCF)",
-   "evidencia": "FCF negativo de -141,3 M en 2025 frente a -75,0 M en 2024, evidenciando capex elevado sin retorno inmediato (yfinance, 2026-12-31)."
+   "ataque": "Ataque 3: Incremento exponencial de la deuda total que compromete la supuesta solidez financiera.",
+   "evidencia": "La deuda total saltó desde 2,2 M USD en 2024 hasta 675,7 M USD en 2025, generando una deuda neta de 611,0 M USD (yfinance, 2026-12-31)."
   },
   {
-   "ataque": "Tendencia técnica bajista extrema y pérdida de soportes",
-   "evidencia": "Cotización actual a 6,56 $, un -49,8 % por debajo de la SMA200 (13,06 $) y a solo un +38,7 % de sus mínimos de 52 semanas (yfinance, 2026-12-31)."
+   "ataque": "Ataque 4: Acción en clara tendencia bajista estructural cotizando muy por debajo de su media de largo plazo.",
+   "evidencia": "Precio de cierre en 6,56 USD, un -49,8 % por debajo de la SMA200 (13,06 USD) y a -76,5 % de sus máximos de 52 semanas (yfinance, 2026-12-31)."
   }
  ],
- "veredicto_tras_ataque": "herida",
+ "veredicto_tras_ataque": "muerta",
  "sentencia": "DESCARTAR",
  "precio_entrada": {
   "rango": "no entrar",
-  "metodo": "A pesar de la caja disponible, la destrucción de FCF y la brutal dilución impiden justificar un precio de entrada hasta ver giro operativo.",
+  "metodo": "La tesis queda invalidada por destrucción de márgenes, explosión de la deuda y dilución extrema; ningún múltiplo actual justifica la compra.",
   "margen_seguridad": "N/D"
  },
  "tres_argumentos_en_contra": [
-  "1) El margen operativo de 2025 se desploma hasta el -153,4 %, perdiendo dinero de forma acelerada frente a la rentabilidad positiva de comparables como Cameco (12,9 %) (yfinance, 2026-12-31).",
-  "2) Dilución inaceptable del 30,7 % interanual en 2025, elevando las acciones en circulación y castigando al accionista minoritario (yfinance, 2026-12-31).",
-  "3) Tendencia técnica profundamente bajista con una caída del -76,5 % desde máximos de 52 semanas y cotizando un -49,8 % por debajo de la SMA200 (yfinance, 2026-12-31)."
+  "1) La dilución interanual del 30,7 % en 2025 destruye la participación del inversor minorista (yfinance, 2026-12-31).",
+  "2) La deuda total escaló de forma alarmante hasta los 675,7 M USD en 2025 desde los 2,2 M USD previos (yfinance, 2026-12-31).",
+  "3) El flujo de caja libre es crónicamente negativo (-141,3 M USD en 2025), acelerando la quema de recursos (yfinance, 2026-12-31)."
  ],
- "hecho_que_invalida_la_tesis": "Si el flujo de caja libre (FCF) anual empeora por encima de -160 M en el próximo ejercicio fiscal o la dilución interanual supera el 25% adicional.",
- "que_cambiaria_el_veredicto": "Un giro radical hacia márgenes operativos positivos sostenidos, contención estricta de la dilución accionarial y demostración de rentabilidad real en sus proyectos de tierras raras y uranio.",
+ "hecho_que_invalida_la_tesis": "Si la quema de caja anual supera los 100 M USD sin un incremento proporcional y verificado en contratos firmes de venta que garanticen el break-even operativo.",
+ "que_cambiaria_el_veredicto": "Un giro radical hacia la rentabilidad neta positiva sostenida, la contención definitiva de la dilución accionarial y una reducción drástica de la deuda neta.",
  "confianza": "alta"
 }

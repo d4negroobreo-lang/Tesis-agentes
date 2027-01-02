@@ -1,39 +1,39 @@
 {
  "red_team": [
   {
-   "ataque": "Valoración extrema e injustificada con PER de 98,50x y EV/EBITDA de 43,76x",
-   "evidencia": "PER actual 98,50x frente a media de 5a de 50,58x; EV/EBITDA 43,76x (yfinance, 2027-01-01)"
+   "ataque": "Valoración desorbitada e insostenible",
+   "evidencia": "PER trailing de 98,50x, un +95% por encima de su media de 5 años (50,58x); P/B de 41,04x (yfinance, 2026-12-30)"
   },
   {
-   "ataque": "Destrucción recurrente de caja (FCF negativo crónico y creciente)",
-   "evidencia": "FCF acumulado negativo de -13,3 M en 2025 y -6,4 M en 2024 (yfinance, 2027-01-01)"
+   "ataque": "Destrucción crónica de caja y capex no cubierto",
+   "evidencia": "FCF negativo todos los años entre 2022 y 2025 (-13,3 M en 2025) con un FCF yield de -4,6% (yfinance, 2026-12-30)"
   },
   {
-   "ataque": "Dilución masiva y constante de los accionistas actuales",
-   "evidencia": "Acciones pasaron de 344,5 M a 439,0 M con diluciones interanuales del 14,6% en 2024 y 11,2% en 2025 (yfinance, 2027-01-01)"
+   "ataque": "Dilución masiva del accionista para sobrevivir",
+   "evidencia": "Número de acciones pasó de 344,5 M en 2023 a 439,0 M en 2025, con una dilución interanual del 14,6% en 2024 y del 11,2% en 2025 (yfinance, 2026-12-30)"
   },
   {
-   "ataque": "Balance frágil con problemas de liquidez a corto plazo",
-   "evidencia": "Ratio de liquidez (current ratio) de 0,75x en 2025 (yfinance, 2027-01-01)"
+   "ataque": "Problemas graves de liquidez a corto plazo",
+   "evidencia": "Current ratio de 0,75x en 2025 (y 0,34x en 2024), muy por debajo del umbral de seguridad de 1,0x (yfinance, 2026-12-30)"
   },
   {
-   "ataque": "Incumplimiento grave de los límites de cartera del inversor",
-   "evidencia": "Peso actual del 5,6% frente al límite máximo del 2,0%; bucket especulativo en 13,38% frente al límite del 12,0% (cartera.json, 2027-01-01)"
+   "ataque": "Incumplimiento masivo de las reglas de gestión de cartera",
+   "evidencia": "Peso actual en cartera del 5,6% frente al límite máximo del 2,0%; bucket especulativo al 13,38% frente al límite del 12,0% (cartera.json, 2027-01-02)"
   }
  ],
  "veredicto_tras_ataque": "muerta",
  "sentencia": "DESCARTAR",
  "precio_entrada": {
   "rango": "no entrar",
-  "metodo": "Tesis destrozada por valoración desproporcionada, dilución severa y quema de caja operativa.",
+  "metodo": "Tesis completamente destruida por dilución, insolvencia técnica (current ratio < 1) y valoración extrema. No existe precio de entrada viable.",
   "margen_seguridad": "N/D"
  },
  "tres_argumentos_en_contra": [
-  "1) La valoración es prohibitiva con un PER de 98,50x y un EV/EBITDA de 43,76x, muy por encima de sus medias históricas (yfinance, 2027-01-01).",
-  "2) Dilución brutal y continuada del accionista a un ritmo superior al 11%-14% anual, elevando las acciones de 344,5 M a 439,0 M (yfinance, 2027-01-01).",
-  "3) Flujo de caja libre persistentemente negativo (-13,3 M en 2025) a pesar de reportar un beneficio neto positivo nominal (yfinance, 2027-01-01)."
+  "1) La valoración es extrema con un PER de 98,50x (+95% vs media de 5 años) y un P/B de 41,04x (yfinance, 2026-12-30).",
+  "2) La empresa quema caja de forma sistemática con un FCF de -13,3 M en 2025 y un FCF yield del -4,6% (yfinance, 2026-12-30).",
+  "3) Sufre una dilución recurrente y severa del accionista del 14,6% en 2024 y 11,2% en 2025, elevando las acciones de 344,5 M a 439,0 M (yfinance, 2026-12-30)."
  ],
- "hecho_que_invalida_la_tesis": "Si la empresa emite nuevas acciones diluyendo a los accionistas por encima del 5% anual o si el FCF anual no se vuelve positivo de forma neta en el próximo ejercicio.",
- "que_cambiaria_el_veredicto": "Una corrección masiva del precio de mercado que reduzca el PER por debajo de 15x, cese total de la dilución de acciones y demostración de generación de caja libre positiva recurrente.",
+ "hecho_que_invalida_la_tesis": "Si la empresa no logra revertir su current ratio por encima de 1,0x o realiza una nueva ampliación de capital dilutiva superior al 10%",
+ "que_cambiaria_el_veredicto": "Un cambio drástico hacia la generación positiva y recurrente de flujo de caja libre, cese de la dilución accionarial, limpieza total de la deuda y una valoración con un PER inferior a 15x.",
  "confianza": "alta"
 }

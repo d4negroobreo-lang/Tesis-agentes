@@ -1,71 +1,70 @@
 # Chainlink (LINK-USD) — Informe de tesis
-*Generado: 2027-01-01 17:49 UTC · Motor IA: Google Gemini (gemini-3.5-flash-lite) gratis · Datos: Yahoo Finance (cierre 2027-01-01), Google News RSS, SEC EDGAR*
+*Generado: 2027-01-02 07:16 UTC · Motor IA: Google Gemini (gemini-3.5-flash-lite) gratis · Datos: Yahoo Finance (cierre 2027-01-02), Google News RSS, SEC EDGAR*
 
 ## ⚖️ Veredicto
 ### DESCARTAR
-- **Precio de entrada razonado:** **no entrar** — método: La tesis queda invalidada por falta de datos financieros fundamentales y el incumplimiento previo del límite de riesgo conjunto para activos especulativos en cartera. · margen de seguridad: N/D
+- **Precio de entrada razonado:** **no entrar** — método: La tesis se basa únicamente en un rebote técnico con ausencia total de datos fundamentales y estados financieros. · margen de seguridad: N/D
 - **Confianza:** alta · **Veredicto tras el ataque del Red Team:** muerta
 
 ### 🔨 Red Team — intentos de tumbar la tesis
-- **Inexistencia total de estados financieros e imposibilidad de calcular valoración fundamental.** — N/D en ingresos, márgenes, ROIC, PER y EV/EBITDA (yfinance, 2027-01-01).
-- **Tendencia bajista consolidada con el precio cotizando muy por debajo de la media de 200 sesiones.** — Precio último cierre a 7,58 USD frente a la SMA200 de 9,85 USD, un -23,1 % de distancia (calculado, 2027-01-01).
-- **Presión vendedora macro en el sector cripto con salidas récord de capital en vehículos cotizados.** — Flujos de salida récord en ETFs de criptomonedas y caída de LINK por debajo de 8 USD (CryptoRank, 2026-12-30).
-- **Infracción de las reglas internas de riesgo de la cartera en el agregado de activos especulativos.** — El conjunto de posiciones especulativas alcanza el 13,38 %, superando el límite conjunto establecido de máx. 12,0 % (cartera.json, 2027-01-01).
+- **Inexistencia total de fundamentales y opacidad contable** — Ingresos, EBIT, beneficio neto, ROIC, EV/EBITDA y PER se encuentran totalmente en N/D (yfinance, 2027-01-02)
+- **Valoración a ciegas sin múltiplos ni flujos de caja libre** — P/FCF y FCF yield están en N/D, impidiendo aplicar cualquier modelo de descuento de flujos (yfinance, 2027-01-02)
+- **Colapso técnico severo y tendencia bajista implacable** — Precio de cierre a 7,09 USD un -27,9 % por debajo de la SMA200 (9,84 USD) y un -54,9 % desde máximos de 52 semanas (15,74 USD) (yfinance, 2027-01-02)
+- **Presión bajista por flujos institucionales negativos** — Salidas récord de ETFs y cotización cayendo por debajo de 8 USD (Google News RSS, 2026-12-30)
 
 ### 🚫 3 argumentos en contra
-1. 1) Incumplimiento del límite de riesgo de la cartera para activos especulativos (13,38% actual vs 12,0% máximo permitido) (cartera.json, 2027-01-01).
-2. 2) Ausencia absoluta de datos contables, flujos de caja y múltiplos fundamentales que permitan calcular una valoración objetiva (yfinance, 2027-01-01).
-3. 3) Presión bajista de mercado con el precio cotizando un 23,1 % por debajo de su media móvil de 200 sesiones (SMA200 en 9,85 USD) y salidas récord en ETFs (calculado y CryptoRank, 2027-01-01).
+1. 1) Ausencia total de estados financieros auditados, ingresos, márgenes y ROIC en las fuentes disponibles (yfinance, 2027-01-02).
+2. 2) Tendencia técnica profundamente bajista, cotizando un -27,9 % por debajo de su media de 200 sesiones (9,84 USD) (yfinance, 2027-01-02).
+3. 3) Deterioro del sentimiento de mercado con salidas récord de ETFs y perforación de soportes clave (Google News RSS, 2026-12-30).
 
 ### 💥 Hecho que invalida la tesis
-Si el peso conjunto de la categoría especulativa en la cartera supera el 15 % o si se confirman pérdidas operativas estructurales en los registros oficiales de la red.
+La pérdida definitiva del soporte de 52 semanas situado en 6,71 USD (yfinance, 2027-01-02).
 
 ### 🔄 Qué cambiaría el veredicto
-La disponibilidad de informes financieros auditados que demuestren flujos de caja positivos recurrentes y la reestructuración de la cartera para cumplir estrictamente con los límites de riesgo especulativo.
+La publicación de estados financieros auditados que demuestren flujos de caja positivos recurrentes y una valoración fundamental atractiva frente a comparables.
 
 ## 1. Negocio
-Ingresos por segmento, materia prima y país: N/D (yfinance, 2027-01-01). Márgenes bruto, operativo y neto a 3-5 años: N/D (yfinance, 2027-01-01). ROIC: N/D (yfinance, 2027-01-01). Comparación con media de 5 años: N/D por falta de estados financieros en la fuente. Comparación con 3 competidoras: N/D, sin comparables asignados en el paquete (yfinance, 2027-01-01). Habría que buscar los datos en los informes oficiales de la fundación o en terminales de pago avanzadas.
+Ingresos por segmento, materia prima y país: N/D (yfinance, 2027-01-02). Márgenes bruto, operativo y neto a 3-5 años: N/D (yfinance, 2027-01-02). ROIC: N/D (yfinance, 2027-01-02). Comparación con su media de 5 años: N/D (yfinance, 2027-01-02). Comparación con las 3 competidoras: N/D, sin comparables asignados (yfinance, 2027-01-02). Habría que buscar estados financieros detallados en fuentes de criptoactivos o exploradores on-chain.
 
 ## 2. Valoración
-EV/EBITDA, PER actual y esperado, P/FCF, rentabilidad del FCF y P/B: N/D (yfinance, 2027-01-01). P/NAV en mineras: N/D, no aplica (yfinance, 2027-01-01). Distancia a máximos de 52 semanas (-51,9%) y mínimos (+12,9%): calculado sobre un precio de cierre de 7,58 USD con máximo de 15,74 USD y mínimo de 6,71 USD (yfinance, 2027-01-01). Comparación con media de 5 años y 3 competidoras: N/D por ausencia de múltiplos históricos y pares en el paquete de datos (yfinance, 2027-01-01).
+EV/EBITDA, PER actual y esperado, P/FCF, rentabilidad FCF, P/B: N/D (yfinance, 2027-01-02). P/NAV en mineras: N/D (yfinance, 2027-01-02). Distancia a máximos de 52 semanas (-54,9 %) y mínimos (+5,6 %) calculado sobre precio de cierre 7,09 USD (yfinance, 2027-01-02). Comparación con media de 5 años: N/D (yfinance, 2027-01-02). Comparación con 3 competidoras: N/D, sin comparables (yfinance, 2027-01-02).
 
 ## 3. Balance y caja
-Deuda neta/EBITDA: N/D (yfinance, 2027-01-01). Cobertura de intereses: N/D (yfinance, 2027-01-01). Vencimientos de deuda: N/D, no consta en el paquete (yfinance, 2027-01-01). Liquidez: N/D (yfinance, 2027-01-01). FCF a 5 años y capex: N/D (yfinance, 2027-01-01). Dilución y número de acciones: N/D en el paquete (yfinance, 2027-01-01). Habría que revisar los registros de la blockchain y la tesorería del protocolo.
+Deuda neta/EBITDA: N/D (yfinance, 2027-01-02). Cobertura de intereses: N/D (yfinance, 2027-01-02). Vencimientos: N/D (yfinance, 2027-01-02). Liquidez y FCF a 5 años: N/D (yfinance, 2027-01-02). Capex: N/D (yfinance, 2027-01-02). Dilución o número de acciones: N/D en el paquete (yfinance, 2027-01-02).
 
 ## 4. Dividendo
-Rentabilidad por dividendo: No paga dividendo (yfinance, 2027-01-01). Payout sobre FCF: no aplica al no repartir contraprestaciones (yfinance, 2027-01-01). Historial de recortes: sin historial de dividendos en Yahoo Finance (yfinance, 2027-01-01). Retención en origen para residente en España: no aplica al carecer de retribución (yfinance, 2027-01-01).
+Rentabilidad por dividendo: No paga dividendo (yfinance, 2027-01-02). Payout sobre FCF: no aplica al no repartir (yfinance, 2027-01-02). Historial de recortes: sin historial de dividendos (yfinance, 2027-01-02). Retención en origen para residente en España: no aplica al no pagar (yfinance, 2027-01-02).
 
 ## 5. Mineras y petróleo
-No aplica. Chainlink es un activo de criptomonedas y red de oráculos descentralizados, no una empresa minera ni petrolera (yfinance, 2027-01-01).
+No aplica. Chainlink es un activo criptográfico y red de oráculos descentralizados, no una empresa minera o petrolera (yfinance, 2027-01-02).
 
 ## 6. Pre-beneficios (Oklo, NNE y similares)
-No aplica o no se detecta. La fuente yfinance no proporciona estados de resultados completos ni clasificación formal de start-up pre-beneficios (yfinance, 2027-01-01).
+No aplica. La empresa cuenta con capitalización de mercado significativa de 5,52 B USD, por lo que no se clasifica como una startup pre-beneficios típica en fase inicial (yfinance, 2027-01-02).
 
 ## 7. Riesgos
-País sede y Estado accionista: N/D (yfinance, 2027-01-01). Regulación: activo cripto expuesto a futuros cambios normativos globales (Google News, 2027-01-01). Divisa: cotiza en USD (yfinance, 2027-01-01). Concentración de clientes y litigios: N/D en el paquete (yfinance, 2027-01-01). Ventas de directivos: N/D sin transacciones recientes registradas en Yahoo Finance (yfinance, 2027-01-01).
+País sede y Estado accionista: N/D (yfinance, 2027-01-02). Regulación de criptoactivos y oráculos altamente volátil y sujeta a cambios normativos (Google News RSS, 2027-01-01). Divisa de cotización: USD (yfinance, 2027-01-02). Concentración de clientes y litigios: N/D (yfinance, 2027-01-02). Ventas de directivos: N/D sin transacciones recientes registradas (yfinance, 2027-01-02).
 
 ## 8. Técnico (solo momento de entrada)
-Precio último cierre: 7,58 USD (yfinance, 2027-01-01). Media de 200 sesiones (SMA200): 9,85 USD con una distancia del -23,1% (calculado, 2027-01-01). Tendencia: bajista (calculado, 2027-01-01). RSI semanal: 38,0 (calculado, 2027-01-01). Soportes clave en mínimos de 6,71 USD (calculado, 2027-01-01). Momento de entrada con precio cotizando un 51,9% por debajo de máximos de 52 semanas (calculado, 2027-01-01).
+Media de 200 sesiones (SMA200): 9,84 USD frente a precio de cierre 7,09 USD, distancia de -27,9 % (yfinance, 2027-01-02). RSI semanal: 36,1, indicando debilidad pero cerca de zona de sobreventa (yfinance, 2027-01-02). Soportes: 6,71 USD basado en mínimos recientes (yfinance, 2027-01-02). Momento de entrada con tendencia bajista clara.
 
 ## 9. Mi cartera
-Peso actual en cartera: 0.61 %, cumpliendo el límite máximo de 6.0 % por valor (cartera.json, 2027-01-01). Solapamiento: el tema Cripto acumula un 3.70 % entre Bitcoin ETC VanEck (2.49 %), Chainlink (0.61 %) y Ethereum (0.6 %) (cartera.json, 2027-01-01). El conjunto de posiciones especulativas alcanza el 13.38 %, superando el límite conjunto establecido de máx. 12.0 % (reglas y cartera.json, 2027-01-01).
+Peso actual en cartera: 0,61 %, por debajo del límite máximo de 6,0 % (cartera.json, 2027-01-02). Solapamiento con tema 'Cripto': acumula 3,70 % entre Bitcoin (2,49 %), Chainlink (0,61 %) y Ethereum (0,60 %) (cartera.json, 2027-01-02). Activos especulativos en conjunto: 13,38 %, superando el límite máximo establecido de 12,0 % (cartera.json, 2027-01-02).
 
 ## 10. Noticias
-Noticias recientes destacan flujos de salida récord en ETFs de criptomonedas y una caída del precio de LINK por debajo de los 8 USD a finales de diciembre de 2026 (CryptoRank, 2026-12-30). Informes de análisis técnico apuntan a una posible estabilización mediante el Stochastic RSI a inicios de enero de 2027 (Traders Union, 2027-01-01). Estas noticias reflejan el castigo bajista a corto plazo, incrementando la presión de mercado sin invalidar los fundamentos de la red de oráculos.
+Noticias recientes muestran caídas por debajo de 8 USD y salidas récord de ETFs, con previsiones mixtas de analistas para 2027 (Google News RSS, 2027-01-01). Las noticias reflejan presión bajista a corto plazo, pero no alteran la tesis estructural subyacente de adopción de oráculos (Google News RSS, 2027-01-01).
 
 ## 11. Damodaran: P/S vs margen neto (3 líneas)
-N/D — sin beneficio neto positivo en 12 meses: el P/S no se puede leer con el margen (P/S N/D, margen neto 12m N/D) (yfinance, 2027-01-01).
+N/D — sin beneficio neto positivo en 12 meses: el P/S no se puede leer con el margen (P/S N/D, margen neto 12m N/D) (yfinance, 2027-01-02). Mediana de los 5 comparables: N/D por ausencia de comparables asignados (yfinance, 2027-01-02). Veredicto obligatorio: N/D debido a la falta de datos financieros netos en fuentes gratuitas (yfinance, 2027-01-02).
 
 ## 🐂 Tesis alcista del panel (para que el Red Team la tumbe)
-- Precio de cierre actual de 7,58 USD con un descuento del -51,9 % respecto a sus máximos de 52 semanas (yfinance, 2027-01-01).
-- Indicadores de sobreventa moderada con un RSI semanal en 38,0 que apunta a potenciales fases de estabilización técnica (calculado y Traders Union, 2027-01-01).
-- Exposición contenida en cartera del 0,61 %, respetando de forma estricta el límite individual del 6,0 % (cartera.json, 2027-01-01).
+- Posición testimonial en cartera del 0,61 %, cumpliendo el límite individual de 6,0 % (cartera.json, 2027-01-02).
+- Precio actual de 7,09 USD cotiza cerca del soporte de 52 semanas situado en 6,71 USD (yfinance, 2027-01-02).
+- RSI semanal en 36,1 muestra condiciones cercanas a la sobreventa técnica (yfinance, 2027-01-02).
 
 ## ❓ Datos que faltan
-- Estados financieros completos (ingresos, márgenes bruto y neto, ROIC) en yfinance.
-- Múltiplos de valoración históricos (PER, EV/EBITDA, P/FCF) y estimaciones de analistas.
-- Desglose de deuda, liquidez y flujos de caja operativos o de inversión.
-- Transacciones de directivos e información oficial de gobernanza o país sede.
+- Estados financieros completos (ingresos, EBIT, beneficio neto, ROIC) (yfinance, 2027-01-02).
+- Múltiplos de valoración históricos y comparables de sector (yfinance, 2027-01-02).
+- Información sobre deuda, FCF y política de tesorería de la entidad subyacente (yfinance, 2027-01-02).
 
 ---
 *Análisis automatizado con datos públicos gratuitos y un modelo de IA. Puede contener errores u omisiones. No es asesoramiento financiero personalizado.*
@@ -74,7 +73,7 @@ N/D — sin beneficio neto positivo en 12 meses: el P/S no se puede leer con el 
 <summary><b>Paquete de datos completo (fuentes y fechas)</b></summary>
 
 # PAQUETE DE DATOS · Chainlink (LINK-USD)
-Generado: 2027-01-01 17:54 UTC · Precio de cierre: 2027-01-01 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2027-01-02 07:20 UTC · Precio de cierre: 2027-01-02 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -95,30 +94,30 @@ Generado: 2027-01-01 17:54 UTC · Precio de cierre: 2027-01-01 · Fuente mercado
 ## 1. Precio y técnico (regla 8)
 | Métrica | Valor | Fuente / nota |
 |---|---|---|
-| Precio último cierre | 7,58 | yfinance (2027-01-01) |
-| Media 200 sesiones (SMA200) | 9,85 | calculado sobre cierres diarios 5a |
-| Distancia a SMA200 | -23,1 % | calculado |
-| Media 50 sesiones (SMA50) | 8,14 | calculado |
-| Distancia a SMA50 | -6,9 % | calculado |
+| Precio último cierre | 7,09 | yfinance (2027-01-02) |
+| Media 200 sesiones (SMA200) | 9,84 | calculado sobre cierres diarios 5a |
+| Distancia a SMA200 | -27,9 % | calculado |
+| Media 50 sesiones (SMA50) | 8,08 | calculado |
+| Distancia a SMA50 | -12,2 % | calculado |
 | Tendencia (precio vs SMA200 y pendiente) | bajista | calculado |
 | Máximo 52 semanas | 15,74 | calculado |
-| Distancia al máximo 52s | -51,9 % | calculado |
+| Distancia al máximo 52s | -54,9 % | calculado |
 | Mínimo 52 semanas | 6,71 | calculado |
-| Distancia al mínimo 52s | +12,9 % | calculado |
-| Posición en el rango 52s (0=mín, 1=máx) | 0,10 | calculado |
-| RSI(14) diario | 45,6 | calculado (Wilder) |
-| RSI(14) semanal | 38,0 | calculado (Wilder) |
-| RSI(14) mensual | 41,8 | calculado |
+| Distancia al mínimo 52s | +5,6 % | calculado |
+| Posición en el rango 52s (0=mín, 1=máx) | 0,04 | calculado |
+| RSI(14) diario | 36,9 | calculado (Wilder) |
+| RSI(14) semanal | 36,1 | calculado (Wilder) |
+| RSI(14) mensual | 41,0 | calculado |
 | Soportes (mínimos 20/60/120/252 sesiones) | 6,71 / 6,71 / 6,71 / 6,71 | calculado |
-| Rentabilidad 1 mes / 6 meses / 1 año | +4,8 % / -33,7 % / -19,2 % | calculado |
+| Rentabilidad 1 mes / 6 meses / 1 año | -0,5 % / -38,1 % / -24,1 % | calculado |
 | Volatilidad anualizada (1a) | 52,5 % | calculado |
-| Volumen medio 60 sesiones | 249,6 M | yfinance |
+| Volumen medio 60 sesiones | 248,4 M | yfinance |
 
 ## 2. Valoración (regla 2)
 | Métrica | Actual | Fuente |
 |---|---|---|
-| Capitalización (market cap) | 5,90 B | yfinance |
-| Valor empresa (EV) | 5,90 B | yfinance / calculado |
+| Capitalización (market cap) | 5,52 B | yfinance |
+| Valor empresa (EV) | 5,52 B | yfinance / calculado |
 | PER trailing (últimos 12m) | N/D | yfinance |
 | PER forward (estimado analistas) | N/D | yfinance |
 | EV/EBITDA | N/D | yfinance / calculado |
@@ -157,11 +156,11 @@ Sin comparables asignados (ETF, cripto o empresa sin pares claros). N/D.
 
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
 - [2027-01-01] Previsión semanal de Chainlink: el Stochastic RSI apunta a una posible estabilización pese a la volatilidad reciente - Traders Union — Traders Union
+- [2027-01-01] What Could 500 Chainlink or 5,000 XRP Be Worth by 2031? - 24/7 Wall St. — 24/7 Wall St.
 - [2026-12-31] Mejores criptomonedas de inteligencia artificial en 2027 - Rankia — Rankia
 - [2026-12-30] Chainlink Price Prediction: LINK Falls Below $8 as ETF Outflows Hit Record – Is $7 Next? - CryptoRank — CryptoRank
 - [2026-12-30] Predicción del precio de Chainlink (LINK) para 2026, 2027, 2028–2030, 2040 y más allá - LiteFinance — LiteFinance
 - [2026-12-30] Chainlink or Dogecoin: ChatGPT Predicts Which Could Gain More by 2031 - 24/7 Wall St. — 24/7 Wall St.
-- [2026-12-29] Predicción del precio de Chainlink 2026, 2027, 2028-2032 - Cryptopolitan — Cryptopolitan
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)
 N/D (sin transacciones recientes de directivos en Yahoo Finance)

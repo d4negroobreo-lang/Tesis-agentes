@@ -11,6 +11,12 @@
    "decision": "NO AUMENTAR",
    "score": 62,
    "precio": 56.29999923706055
+  },
+  {
+   "dia": "2027-01-02",
+   "decision": "NO AUMENTAR",
+   "score": 62,
+   "precio": 56.29999923706055
   }
  ],
  "NEM": [
@@ -22,6 +28,12 @@
   },
   {
    "dia": "2027-01-01",
+   "decision": "NO AUMENTAR",
+   "score": 94,
+   "precio": 105.94999694824219
+  },
+  {
+   "dia": "2027-01-02",
    "decision": "NO AUMENTAR",
    "score": 94,
    "precio": 105.94999694824219
@@ -39,6 +51,12 @@
    "decision": "REVISAR TESIS",
    "score": 27,
    "precio": 0.9850000143051147
+  },
+  {
+   "dia": "2027-01-02",
+   "decision": "REVISAR TESIS",
+   "score": 27,
+   "precio": 0.9850000143051147
   }
  ],
  "IGLN.L": [
@@ -50,6 +68,12 @@
   },
   {
    "dia": "2027-01-01",
+   "decision": "MANTENER",
+   "score": null,
+   "precio": 68.94000244140625
+  },
+  {
+   "dia": "2027-01-02",
    "decision": "MANTENER",
    "score": null,
    "precio": 68.94000244140625
@@ -67,6 +91,12 @@
    "decision": "VIGILAR",
    "score": 53,
    "precio": 29.450000762939453
+  },
+  {
+   "dia": "2027-01-02",
+   "decision": "VIGILAR",
+   "score": 53,
+   "precio": 29.450000762939453
   }
  ],
  "ORCL": [
@@ -78,6 +108,12 @@
   },
   {
    "dia": "2027-01-01",
+   "decision": "NO AUMENTAR",
+   "score": 60,
+   "precio": 111.04000091552734
+  },
+  {
+   "dia": "2027-01-02",
    "decision": "NO AUMENTAR",
    "score": 60,
    "precio": 111.04000091552734
@@ -95,6 +131,12 @@
    "decision": "VIGILAR",
    "score": 58,
    "precio": 138.67999267578125
+  },
+  {
+   "dia": "2027-01-02",
+   "decision": "VIGILAR",
+   "score": 58,
+   "precio": 138.67999267578125
   }
  ],
  "OKLO": [
@@ -106,6 +148,12 @@
   },
   {
    "dia": "2027-01-01",
+   "decision": "REDUCIR",
+   "score": 6,
+   "precio": 19.239999771118164
+  },
+  {
+   "dia": "2027-01-02",
    "decision": "REDUCIR",
    "score": 6,
    "precio": 19.239999771118164
@@ -123,6 +171,12 @@
    "decision": "MANTENER",
    "score": 60,
    "precio": 137.60000610351562
+  },
+  {
+   "dia": "2027-01-02",
+   "decision": "MANTENER",
+   "score": 60,
+   "precio": 137.60000610351562
   }
  ],
  "RIO": [
@@ -134,6 +188,12 @@
   },
   {
    "dia": "2027-01-01",
+   "decision": "NO AUMENTAR",
+   "score": 65,
+   "precio": 77.70999908447266
+  },
+  {
+   "dia": "2027-01-02",
    "decision": "NO AUMENTAR",
    "score": 65,
    "precio": 77.70999908447266
@@ -151,6 +211,12 @@
    "decision": "REVISAR TESIS",
    "score": 27,
    "precio": 6.300000190734863
+  },
+  {
+   "dia": "2027-01-02",
+   "decision": "REVISAR TESIS",
+   "score": 27,
+   "precio": 6.300000190734863
   }
  ],
  "IREN": [
@@ -162,6 +228,12 @@
   },
   {
    "dia": "2027-01-01",
+   "decision": "REVISAR TESIS",
+   "score": 17,
+   "precio": 12.630000114440918
+  },
+  {
+   "dia": "2027-01-02",
    "decision": "REVISAR TESIS",
    "score": 17,
    "precio": 12.630000114440918
@@ -179,6 +251,12 @@
    "decision": "VIGILAR",
    "score": 62,
    "precio": 72.4000015258789
+  },
+  {
+   "dia": "2027-01-02",
+   "decision": "VIGILAR",
+   "score": 62,
+   "precio": 72.4000015258789
   }
  ],
  "VBTC.DE": [
@@ -190,6 +268,12 @@
   },
   {
    "dia": "2027-01-01",
+   "decision": "MANTENER",
+   "score": null,
+   "precio": 24.027999877929688
+  },
+  {
+   "dia": "2027-01-02",
    "decision": "MANTENER",
    "score": null,
    "precio": 24.027999877929688
@@ -207,6 +291,12 @@
    "decision": "MANTENER",
    "score": 87,
    "precio": 57.79999923706055
+  },
+  {
+   "dia": "2027-01-02",
+   "decision": "MANTENER",
+   "score": 87,
+   "precio": 57.79999923706055
   }
  ],
  "REMX": [
@@ -218,6 +308,12 @@
   },
   {
    "dia": "2027-01-01",
+   "decision": "NO AUMENTAR",
+   "score": null,
+   "precio": 48.380001068115234
+  },
+  {
+   "dia": "2027-01-02",
    "decision": "NO AUMENTAR",
    "score": null,
    "precio": 48.380001068115234
@@ -235,6 +331,12 @@
    "decision": "MANTENER",
    "score": 86,
    "precio": 134.85000610351562
+  },
+  {
+   "dia": "2027-01-02",
+   "decision": "MANTENER",
+   "score": 86,
+   "precio": 134.85000610351562
   }
  ],
  "HL": [
@@ -246,6 +348,12 @@
   },
   {
    "dia": "2027-01-01",
+   "decision": "NO AUMENTAR",
+   "score": 66,
+   "precio": 11.350000381469727
+  },
+  {
+   "dia": "2027-01-02",
    "decision": "NO AUMENTAR",
    "score": 66,
    "precio": 11.350000381469727
@@ -263,6 +371,12 @@
    "decision": "VIGILAR",
    "score": 27,
    "precio": 7.739999771118164
+  },
+  {
+   "dia": "2027-01-02",
+   "decision": "NO AUMENTAR",
+   "score": 27,
+   "precio": 7.739999771118164
   }
  ],
  "LINK-USD": [
@@ -277,6 +391,12 @@
    "decision": "MANTENER",
    "score": null,
    "precio": 7.577000141143799
+  },
+  {
+   "dia": "2027-01-02",
+   "decision": "MANTENER",
+   "score": null,
+   "precio": 7.0929999351501465
   }
  ],
  "ETH-USD": [
@@ -291,6 +411,12 @@
    "decision": "MANTENER",
    "score": null,
    "precio": 1619.1500244140625
+  },
+  {
+   "dia": "2027-01-02",
+   "decision": "MANTENER",
+   "score": null,
+   "precio": 1526.7900390625
   }
  ],
  "MP": [
@@ -302,6 +428,12 @@
   },
   {
    "dia": "2027-01-01",
+   "decision": "REVISAR TESIS",
+   "score": 22,
+   "precio": 42.13999938964844
+  },
+  {
+   "dia": "2027-01-02",
    "decision": "REVISAR TESIS",
    "score": 22,
    "precio": 42.13999938964844
@@ -319,6 +451,12 @@
    "decision": "NO AUMENTAR",
    "score": null,
    "precio": 9.04699993133545
+  },
+  {
+   "dia": "2027-01-02",
+   "decision": "NO AUMENTAR",
+   "score": null,
+   "precio": 9.04699993133545
   }
  ],
  "UUUU": [
@@ -333,6 +471,12 @@
    "decision": "NO AUMENTAR",
    "score": 14,
    "precio": 6.559999942779541
+  },
+  {
+   "dia": "2027-01-02",
+   "decision": "REVISAR TESIS",
+   "score": 14,
+   "precio": 6.559999942779541
   }
  ],
  "USAR": [
@@ -344,6 +488,12 @@
   },
   {
    "dia": "2027-01-01",
+   "decision": "NO AUMENTAR",
+   "score": 5,
+   "precio": 6.449999809265137
+  },
+  {
+   "dia": "2027-01-02",
    "decision": "NO AUMENTAR",
    "score": 5,
    "precio": 6.449999809265137

@@ -1,35 +1,35 @@
 {
  "red_team": [
   {
-   "ataque": "Inexistencia total de estados financieros e imposibilidad de calcular valoración fundamental.",
-   "evidencia": "N/D en ingresos, márgenes, ROIC, PER y EV/EBITDA (yfinance, 2027-01-01)."
+   "ataque": "Inexistencia total de fundamentales y opacidad contable",
+   "evidencia": "Ingresos, EBIT, beneficio neto, ROIC, EV/EBITDA y PER se encuentran totalmente en N/D (yfinance, 2027-01-02)"
   },
   {
-   "ataque": "Tendencia bajista consolidada con el precio cotizando muy por debajo de la media de 200 sesiones.",
-   "evidencia": "Precio último cierre a 7,58 USD frente a la SMA200 de 9,85 USD, un -23,1 % de distancia (calculado, 2027-01-01)."
+   "ataque": "Valoración a ciegas sin múltiplos ni flujos de caja libre",
+   "evidencia": "P/FCF y FCF yield están en N/D, impidiendo aplicar cualquier modelo de descuento de flujos (yfinance, 2027-01-02)"
   },
   {
-   "ataque": "Presión vendedora macro en el sector cripto con salidas récord de capital en vehículos cotizados.",
-   "evidencia": "Flujos de salida récord en ETFs de criptomonedas y caída de LINK por debajo de 8 USD (CryptoRank, 2026-12-30)."
+   "ataque": "Colapso técnico severo y tendencia bajista implacable",
+   "evidencia": "Precio de cierre a 7,09 USD un -27,9 % por debajo de la SMA200 (9,84 USD) y un -54,9 % desde máximos de 52 semanas (15,74 USD) (yfinance, 2027-01-02)"
   },
   {
-   "ataque": "Infracción de las reglas internas de riesgo de la cartera en el agregado de activos especulativos.",
-   "evidencia": "El conjunto de posiciones especulativas alcanza el 13,38 %, superando el límite conjunto establecido de máx. 12,0 % (cartera.json, 2027-01-01)."
+   "ataque": "Presión bajista por flujos institucionales negativos",
+   "evidencia": "Salidas récord de ETFs y cotización cayendo por debajo de 8 USD (Google News RSS, 2026-12-30)"
   }
  ],
  "veredicto_tras_ataque": "muerta",
  "sentencia": "DESCARTAR",
  "precio_entrada": {
   "rango": "no entrar",
-  "metodo": "La tesis queda invalidada por falta de datos financieros fundamentales y el incumplimiento previo del límite de riesgo conjunto para activos especulativos en cartera.",
+  "metodo": "La tesis se basa únicamente en un rebote técnico con ausencia total de datos fundamentales y estados financieros.",
   "margen_seguridad": "N/D"
  },
  "tres_argumentos_en_contra": [
-  "1) Incumplimiento del límite de riesgo de la cartera para activos especulativos (13,38% actual vs 12,0% máximo permitido) (cartera.json, 2027-01-01).",
-  "2) Ausencia absoluta de datos contables, flujos de caja y múltiplos fundamentales que permitan calcular una valoración objetiva (yfinance, 2027-01-01).",
-  "3) Presión bajista de mercado con el precio cotizando un 23,1 % por debajo de su media móvil de 200 sesiones (SMA200 en 9,85 USD) y salidas récord en ETFs (calculado y CryptoRank, 2027-01-01)."
+  "1) Ausencia total de estados financieros auditados, ingresos, márgenes y ROIC en las fuentes disponibles (yfinance, 2027-01-02).",
+  "2) Tendencia técnica profundamente bajista, cotizando un -27,9 % por debajo de su media de 200 sesiones (9,84 USD) (yfinance, 2027-01-02).",
+  "3) Deterioro del sentimiento de mercado con salidas récord de ETFs y perforación de soportes clave (Google News RSS, 2026-12-30)."
  ],
- "hecho_que_invalida_la_tesis": "Si el peso conjunto de la categoría especulativa en la cartera supera el 15 % o si se confirman pérdidas operativas estructurales en los registros oficiales de la red.",
- "que_cambiaria_el_veredicto": "La disponibilidad de informes financieros auditados que demuestren flujos de caja positivos recurrentes y la reestructuración de la cartera para cumplir estrictamente con los límites de riesgo especulativo.",
+ "hecho_que_invalida_la_tesis": "La pérdida definitiva del soporte de 52 semanas situado en 6,71 USD (yfinance, 2027-01-02).",
+ "que_cambiaria_el_veredicto": "La publicación de estados financieros auditados que demuestren flujos de caja positivos recurrentes y una valoración fundamental atractiva frente a comparables.",
  "confianza": "alta"
 }
