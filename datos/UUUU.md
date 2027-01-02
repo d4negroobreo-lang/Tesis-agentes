@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · Energy Fuels (UUUU)
-Generado: 2027-01-02 07:21 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2027-01-02 18:02 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -133,12 +133,12 @@ Fuente: Yahoo Finance vía yfinance (P/S trailing 12m y margen neto TTM), misma 
 **Lectura (3 líneas):** N/D — sin beneficio neto positivo en 12 meses: el P/S no se puede leer con el margen (P/S 14,82x, margen neto 12m -100,0 %).
 
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
+- [2027-01-01] UUUU Stock Rises Premarket As Energy Fuels Targets One Million Pounds Of Uranium Output — Sees 35% Growth In 2027 Contract Sales - Stocktwits — Stocktwits
 - [2026-12-31] These 10 energy stocks posted the biggest gains in December 2026 - TradingView — TradingView
 - [2026-12-31] AI-Driven Power Demand Fuels Nuclear Expansion: 4 Stocks in Focus - TradingView — TradingView
-- [2026-12-30] Precio de acciones, noticias, cotización e historial de Clean Energy Fuels Corp. (WIQ.F) - Yahoo — Yahoo
-- [2026-12-30] USAR, MP, CRML, UUUU Head For 2026 Losses — Thailand Seeks Myanmar Mine Suspensions As China Weighs Export Curbs - TradingView — TradingView
-- [2026-12-30] Energy Fuels Stock Price Forecast. Should You Buy UUUU? - StockInvest.us — StockInvest.us
+- [2026-12-31] Energy Fuels Stock Price Forecast. Should You Buy UUUU? - StockInvest.us — StockInvest.us
 - [2026-12-29] Is Trending Stock Energy Fuels Inc (UUUU) a Buy Now? - NewsBreak: Local News & Alerts — NewsBreak: Local News & Alerts
+- [2026-12-29] Clean Energy Fuels Stock Price Forecast. Should You Buy CLNE? - StockInvest.us — StockInvest.us
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)
 - 2026-11-03 · Stock Award(Grant) at price 0.00 per share. · 2,1 k acc · 0,00 $ · Director

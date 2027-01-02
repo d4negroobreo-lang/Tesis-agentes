@@ -1,39 +1,39 @@
 {
  "red_team": [
   {
-   "ataque": "Valoración desbocada frente al sector y daño patrimonial por FCF negativo crónico.",
-   "evidencia": "EV/EBITDA de 90,61x frente a la media de 5 años de 50,32x y la mediana de comparables (FCX 9,98x, SCCO 11,40x, TECK 3,79x); FCF negativo de -469,3 M USD en 2025 (yfinance, 2026-12-31)."
+   "ataque": "Valoración desbocada frente a competidores directos en EV/EBITDA.",
+   "evidencia": "EV/EBITDA de 90,61x en 2025, muy por encima de su media de 5 años de 50,32x y lejísimos de Freeport-McMoRan (9,98x) o Teck Resources (3,79x) (yfinance, 2027-01-02)."
   },
   {
-   "ataque": "Dilución constante del accionista para financiar operaciones.",
-   "evidencia": "Número de acciones de 1.379,8 millones en 2025 con una dilución interanual del 4,2 %, tras un 7,4 % en 2024 (yfinance, 2026-12-31)."
+   "ataque": "Flujo de caja libre sistemáticamente negativo a pesar del aumento de ingresos.",
+   "evidencia": "FCF de -509,5 M USD en 2023, -644,1 M USD en 2024 y -469,3 M USD en 2025, con un capex elevado de 341,8 M USD en 2025 (yfinance, 2027-01-02)."
   },
   {
-   "ataque": "Margen operativo ruinoso y dependencia de flujos distorsionados.",
-   "evidencia": "Margen operativo EBIT de -21,2 % en 2025, mientras que el margen neto del 59,2 % está artificialmente inflado por extraordinarios no operativos frente a competidores sólidos (SCCO margen operativo 58,6%) (yfinance, 2026-12-31)."
+   "ataque": "Destructiva dilución continua del accionista para financiar operaciones.",
+   "evidencia": "Dilución interanual de acciones del 7,4 % en 2024 y del 4,2 % en 2025, alcanzando 1.379,8 M de acciones (yfinance, 2027-01-02)."
   },
   {
-   "ataque": "Riesgo jurisdiccional extremo y opacidad en activos clave.",
-   "evidencia": "Principales activos mineros situados en la República Democrática del Congo (RDC) y ausencia total en Yahoo Finance de costes AISC y años de vida de reservas (yfinance, 2026-12-31)."
+   "ataque": "Riesgo jurisdiccional crítico por operar en la RDC bajo un marco regulatorio volátil.",
+   "evidencia": "País sede Canadá pero operaciones principales en RDC, exponiendo a riesgo jurisdiccional severo (yfinance, 2027-01-02)."
   },
   {
-   "ataque": "Sobreexposición sectorial en cartera y tendencia técnica destructiva.",
-   "evidencia": "Exposición total al tema Cobre del 15,11 % (superando umbrales de diversificación) y precio a -39,6 % de su SMA200 con tendencia bajista y RSI semanal en 30,2 (carterajson y calculado, 2027-01-02)."
+   "ataque": "Sobrevaloración flagrante según el múltiplo implícito de Damodaran frente al sector.",
+   "evidencia": "P/S ÷ margen neto (PER implícito) de 57,95x, un +196 % por encima de la mediana sectorial de 19,56x (yfinance, 2027-01-02)."
   }
  ],
  "veredicto_tras_ataque": "muerta",
  "sentencia": "DESCARTAR",
  "precio_entrada": {
   "rango": "no entrar",
-  "metodo": "La tesis ha muerto por valoración absurda (EV/EBITDA 90x), FCF negativo recurrente y riesgo jurisdiccional sin compensar.",
-  "margen_seguridad": "N/D"
+  "metodo": "La tesis alcista ha muerto por valoración excesiva, FCF negativo recurrente y dilución; no se justifica ninguna entrada actual.",
+  "margen_seguridad": "Insuficiente"
  },
  "tres_argumentos_en_contra": [
-  "1) El EV/EBITDA de 90,61x triplica o cuadruplica el de competidores directos como Freeport-McMoRan (9,98x) o Teck Resources (3,79x) (yfinance, 2026-12-31).",
-  "2) La empresa quema caja masivamente con un FCF de -469,3 M USD en 2025 y un capex recurrente elevado que obliga a diluir al accionista un 4,2 % anual (yfinance, 2026-12-31).",
-  "3) El margen operativo es profundamente negativo (-21,2% en 2025), demostrando que el negocio minero central no genera beneficios operativos reales a los precios actuales (yfinance, 2026-12-31)."
+  "1) El EV/EBITDA de 90,61x triplica o cuatriplica el de competidores como Freeport-McMoRan (9,98x) y Teck Resources (3,79x) (yfinance, 2027-01-02).",
+  "2) La compañía quema caja de forma crónica, con un FCF negativo de -469,3 M USD en 2025 y un FCF yield del -3,9 % (yfinance, 2027-01-02).",
+  "3) El múltiplo implícito de Damodaran (57,95x) está un +196 % por encima de la mediana del sector (19,56x), confirmando que está muy cara (yfinance, 2027-01-02)."
  ],
- "hecho_que_invalida_la_tesis": "Si el FCF anual no se vuelve positivo de manera sostenida por encima de los 100 M USD en los próximos 12 meses o si se produce una expropiación/cambio regulatorio confiscatorio en la República Democrática del Congo.",
- "que_cambiaria_el_veredicto": "Una corrección masiva del precio que sitúe el EV/EBITDA por debajo de 12x, un FCF positivo recurrente certificado y una reducción drástica de la dilución accionarial.",
+ "hecho_que_invalida_la_tesis": "Si el FCF anual no se vuelve positivo de manera sostenida superior a 100 M USD en los próximos 12 meses, la tesis queda totalmente invalidada por incapacidad de generar caja real.",
+ "que_cambiaria_el_veredicto": "Una corrección masiva del precio que sitúe el EV/EBITDA por debajo de 15x, combinada con un flujo de caja libre positivo y sostenido, y la eliminación de la dilución accionarial.",
  "confianza": "alta"
 }

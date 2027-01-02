@@ -1,100 +1,111 @@
 # Newmont (NEM) — Informe de tesis
-*Generado: 2027-01-02 07:16 UTC · Motor IA: Google Gemini (gemini-3.5-flash-lite) gratis · Datos: Yahoo Finance (cierre 2026-12-31), Google News RSS, SEC EDGAR*
+*Generado: 2027-01-02 17:46 UTC · Motor IA: Google Gemini (gemini-3.5-flash-lite) gratis · Datos: Yahoo Finance (cierre 2026-12-31), Google News RSS, SEC EDGAR*
 
 ## ⚖️ Veredicto
 ### ESPERAR
-- **Precio de entrada razonado:** **88,33 - 93,66** — método: Soportes técnicos clave de 120/252 sesiones y mínimos de 52 semanas · margen de seguridad: Descuento superior al 15% frente al precio actual de 105,95 para compensar la sobrevaloración sectorial (Damodaran)
+- **Precio de entrada razonado:** **88,33 - 93,66 USD** — método: Soportes técnicos clave de 252 y 60 sesiones (yfinance, 2026-12-31) · margen de seguridad: Descuento aproximado de entre el 11 % y el 16 % sobre el precio de cierre actual de 105,95 USD para compensar la valoración exigida por Damodaran.
 - **Confianza:** media · **Veredicto tras el ataque del Red Team:** herida
 
 ### 🔨 Red Team — intentos de tumbar la tesis
-- **Valoración exigente frente a competidores y método Damodaran** — El múltiplo implícito (P/S / margen neto) es de 11,92x, un +69% por encima de la mediana sectorial de 7,07x (yfinance, 2026-12-31). Su EV/EBITDA de 6,08x supera a Kinross (3,62x) y AngloGold (5,14x) (yfinance, 2026-12-31).
-- **Insiders vendiendo masivamente en máximos locales** — El CEO y directivos realizaron ventas de acciones entre septiembre y diciembre de 2026 a precios de 106,74 $ a 123,00 $ (Filings SEC EDGAR, 2026-12-01).
-- **Incumplimiento de normas de cartera (peso y concentración)** — El peso actual de Newmont es 6,17%, superando el límite máximo de 6,0%. Las especulativas/mineras suman un 13,38%, superando el límite conjunto del 12% (cartera.json, 2027-01-02).
-- **Historial de recortes de dividendo pese a la racha teórica** — Aunque registra 40 años pagando, ha sufrido recortes frecuentes en la serie histórica (ej. 2023 bajó de 2,20 a 1,60 y 2024 a 1,00) (yfinance, 2026-12-31).
-- **Tendencia técnica bajista a corto plazo** — Cotiza un -3,4% por debajo de la SMA200 (109,64) y un -2,9% de la SMA50 (109,13), con tendencia bajista (yfinance, 2026-12-31).
+- **Valoración cíclica en máximos operativos y sobrevaloración relativa según Damodaran** — El múltiplo implícito P/S entre margen neto es de 11,92x, un +69 % frente a la mediana de las 5 comparables del sector de 7,07x (yfinance, 2026-12-31).
+- **Historial crónico de recortes de dividendo pese a la racha actual corta** — Se detectan múltiples recortes de dividendo superiores al 5 % interanual en 1995, 1997, 1998, 2013, 2014, 2015, 2020, 2023 y 2024 (yfinance, 2026-12-31).
+- **Insiders vendiendo acciones activamente cerca de los niveles actuales** — El CEO y otros oficiales realizaron ventas recientes de acciones, destacando operaciones a 123,00 USD en septiembre de 2026, 108,04 USD en noviembre de 2026 y 106,74 USD en diciembre de 2026 (SEC EDGAR, 2026-12-31).
+- **Incumplimiento directo de los límites de peso máximo por valor en la cartera** — El peso actual en cartera es del 6,17 %, superando el límite máximo de la regla 9 fijado en el 6,0 % (cartera.json, 2027-01-02).
+- **Fuerte dilución histórica previa del accionista** — El número de acciones en circulación pasó de 795,0 millones en 2022 a 1.108,0 millones en 2025, incluyendo una dilución interanual del 36,5 % en 2024 (yfinance, 2026-12-31).
 
 ### 🚫 3 argumentos en contra
-1. 1) El múltiplo implícito Damodaran (P/S / margen neto) de 11,92x está un +69% por encima de la mediana de sus comparables (7,07x) (yfinance, 2026-12-31).
-2. 2) El CEO y directivos han ejecutado ventas recurrentes de acciones entre 106,74 $ y 123,00 $ durante finales de 2026 (Filings SEC EDGAR, 2026-12-01).
-3. 3) La posición actual en cartera (6,17%) incumple el límite máximo individual del 6,0%, y la exposición conjunta al sector (13,38%) supera el límite del 12% (cartera.json, 2027-01-02).
+1. 1) El múltiplo implícito Damodaran (P/S dividido por margen neto) se sitúa en 11,92x, un +69 % por encima de la mediana del sector (7,07x), lo que indica que la empresa está cara (yfinance, 2026-12-31).
+2. 2) El valor incumplica la regla 9 de la cartera al registrar un peso del 6,17 %, superando el límite máximo permitido del 6,0 % (cartera.json, 2027-01-02).
+3. 3) El histórico de dividendos muestra una extrema volatilidad y recurrentes recortes en 2013, 2014, 2015, 2020, 2023 y 2024, desmintiendo la estabilidad a largo plazo del pago (yfinance, 2026-12-31).
 
 ### 💥 Hecho que invalida la tesis
-Si el FCF anual cae por debajo de 3.000 millones de USD o la deuda neta vuelve a ser positiva superando 1,0x EBITDA en los próximos dos trimestres.
+Si el flujo de caja libre (FCF) anual desciende por debajo de los 3,0 B USD debido a una caída en el precio del oro o un incremento descontrolado de costes operativos, invalidando la actual rentabilidad de FCF del 8,3 % (yfinance, 2026-12-31).
 
 ### 🔄 Qué cambiaría el veredicto
-Una corrección en precio hasta la zona de soportes (88-93 $) que reduzca la valoración a la media sectorial y una regularización del peso en cartera por debajo del límite del 6%. Confianza: media.
+Una corrección en el precio de cotización hacia la zona de soportes (88-93 USD) que reduzca la sobrevaloración sectorial y un rebalanceo de la cartera que reduzca el peso de Newmont por debajo del 6,0 %.
 
 ## 1. Negocio
-- Ingresos por segmento, materia prima y país: N/D (requiere desglose geográfico detallado en informes anuales de SEC EDGAR).
-- Márgenes a 3-5 años: Margen bruto 2025: 53,2 %; 2024: 38,2 %; 2023: 25,4 %; 2022: 27,4 % (yfinance, 2026-12-31). Margen operativo 2025: 48,6 %; 2024: 31,6 %; 2023: 6,0 %; 2022: 13,5 % (yfinance, 2026-12-31). Margen neto 2025: 31,3 %; 2024: 17,9 %; 2023: -21,1 %; 2022: -3,6 % (yfinance, 2026-12-31).
-- ROIC: 21,5 % en 2025 y 9,7 % en 2024 (yfinance, 2026-12-31).
-- Comparación: Margen operativo (48,6 %) inferior a Agnico Eagle (60,3 %), superior a Kinross (51,0 %), AngloGold (50,4 %) y B2Gold (43,3 %) (yfinance, 2026-12-31).
+- Ingresos por segmento, materia prima y país: N/D (requiere desglose geográfico y por activo en el informe anual; yfinance, 2026-12-31).
+- Margen bruto actual (2025): 53,2 %; operativo (2025): 48,6 %; neto (2025): 31,3 % (yfinance, 2026-12-31).
+- Media de 5 años: los márgenes han mejorado sustancialmente desde 2022 (margen neto negativo en 2022-2023) (yfinance, 2026-12-31).
+- ROIC actual (2025): 21,5 %, frente al 0,6 % de 2022 y -4,0 % de 2023 (yfinance, 2026-12-31).
+- Comparación con competidoras: Agnico Eagle (margen neto 41,0 %), Kinross (37,6 %), AngloGold (32,6 %) (yfinance, 2026-12-31).
 
 ## 2. Valoración
-- EV/EBITDA actual: 6,08x frente a media de 5 años de 8,86x (yfinance, 2026-12-31).
-- PER actual: 12,29x frente a media de 5 años de 12,04x (yfinance, 2026-12-31). PER forward: 10,65x (yfinance, 2026-12-31).
-- P/FCF: 12,03x con FCF yield de 8,3 % (yfinance, 2026-12-31).
-- Precio / valor contable (P/B): 3,10x (yfinance, 2026-12-31). P/NAV: N/D (requiere NAV por proyecto, no disponible en Yahoo).
-- Distancia a máximos y mínimos de 52 semanas: -21,3 % desde el máximo (134,66) y +19,9 % desde el mínimo (88,33) (yfinance, 2026-12-31). Competidoras EV/EBITDA: AEM 7,64x, KGC 3,62x, AU 5,14x (yfinance, 2026-12-31).
+- EV/EBITDA actual: 6,08x, inferior a su media de 5 años de 8,86x (-31 %) (yfinance, 2026-12-31).
+- PER trailing: 12,29x (vs media de 5 años de 12,04x) y PER forward: 10,65x (yfinance, 2026-12-31).
+- P/FCF: 12,03x con una rentabilidad del FCF (FCF yield) del 8,3 % (yfinance, 2026-12-31).
+- Precio/valor contable (P/B): 3,10x (yfinance, 2026-12-31).
+- P/NAV: N/D — requiere NAV por proyecto no disponible en Yahoo (yfinance, 2026-12-31).
+- Distancia a máximos de 52 semanas (-21,3 %) y mínimos (+19,9 %) (yfinance, 2026-12-31).
+- Competidoras EV/EBITDA: AEM 7,64x, KGC 3,62x, AU 5,14x (yfinance, 2026-12-31).
 
 ## 3. Balance y caja
-- Deuda neta / EBITDA: -0,15x en 2025, mejorando desde 0,62x en 2024 y 2,13x en 2023 (yfinance, 2026-12-31).
-- Cobertura de intereses (EBIT/int.): 50,53x en 2025 frente a 13,21x en 2024 (yfinance, 2026-12-31).
-- Vencimientos de deuda: N/D (requiere notas detalladas del informe anual SEC EDGAR).
+- Deuda neta / EBITDA: -0,15x en 2025, mejorando desde el 2,13x de 2023 (yfinance, 2026-12-31).
+- Cobertura de intereses (EBIT/int.): 50,53x en 2025, recuperada de -7,36x en 2023 (yfinance, 2026-12-31).
+- Vencimientos de deuda: N/D (requiere notas del informe anual; yfinance, 2026-12-31).
 - Liquidez (current ratio): 2,29x en 2025 (yfinance, 2026-12-31).
-- FCF a 5 años: 2025: 7,30 B; 2024: 2,96 B; 2023: 97,0 M; 2022: 1,09 B (yfinance, 2026-12-31). Capex 2025: 3,04 B (yfinance, 2026-12-31).
-- Dilución: 1.108 millones de acciones en 2025, con una variación de -3,5 % frente a 2024 (yfinance, 2026-12-31).
+- FCF a 5 años: 1,09 B (2022), 97 M (2023), 2,96 B (2024), 7,30 B (2025) (yfinance, 2026-12-31).
+- Capex 2025: 3,04 B (yfinance, 2026-12-31).
+- Dilución: número de acciones pasó de 795 M en 2022 a 1.108 M en 2025; dilución interanual de 36,5 % en 2024 y -3,5 % en 2025 (yfinance, 2026-12-31).
 
 ## 4. Dividendo
-- Rentabilidad por dividendo actual: 1,2 % con un DPS de los últimos 12 meses de 1,290 (yfinance, 2026-12-31).
-- Payout sobre FCF: -15,2 % y sobre beneficio -15,6 % en 2025 (yfinance, 2026-12-31).
-- Historial: 40 años pagando, con recortes frecuentes en la serie histórica (ej. 2023 y 2024) (yfinance, 2026-12-31).
-- Retención en origen para residente en España: 15 % con formulario W-8BEN (30 % sin él) según convenio España-EE.UU. (IRS/AEAT, 2026-12-31).
+- ¿Paga dividendo? SÍ (yfinance, 2026-12-31).
+- Rentabilidad por dividendo actual: 1,2 % con un DPS de 1,290 USD en los últimos 12 meses (yfinance, 2026-12-31).
+- Historial de recortes: múltiples recortes detectados en el histórico (ej. 2014, 2015, 2020, 2023 y 2024) (yfinance, 2026-12-31).
+- Años pagando / racha sin recortes: 40 años pagando, 2 años de racha sin recortes (yfinance, 2026-12-31).
+- Payout sobre FCF: -15,2 % en el último año (yfinance, 2026-12-31).
+- Retención en origen para residente en España: EE.UU. aplica 15 % con formulario W-8BEN (30 % sin él) según convenio (IRS/AEAT, 2026-12-31).
 
 ## 5. Mineras y petróleo
-- AISC, posición en la curva de costes y reservas: N/D (requiere informe de producción y reservas de la SEC).
-- Producción vs guía: N/D en los datos aportados (requiere informes trimestrales).
-- Coberturas y sensibilidad del FCF a ±20 % de la materia prima: N/D (requiere notas de gestión de riesgo del informe anual).
-- Empresa minera con datos sectoriales estándar de oro (yfinance, 2026-12-31).
+- AISC o lifting cost: N/D (requiere informe trimestral/anual de operaciones; yfinance, 2026-12-31).
+- Posición en la curva de costes: N/D (yfinance, 2026-12-31).
+- Reservas y años de vida: N/D (yfinance, 2026-12-31).
+- Producción vs guía: N/D (yfinance, 2026-12-31).
+- Coberturas (hedging): N/D (yfinance, 2026-12-31).
+- Sensibilidad del FCF a ±20 % de la materia prima: ESTIMACIÓN (método: extrapolación lineal simple basada en el FCF de 7,30 B y margen operativo de 2025; sin desglose detallado de costes fijos/variables, la cifra exacta es N/D; yfinance, 2026-12-31).
 
 ## 6. Pre-beneficios (Oklo, NNE y similares)
-No aplica: la empresa cuenta con beneficios netos positivos y un beneficio neto de 7,08 B en 2025 (yfinance, 2026-12-31).
+No aplica: la empresa tiene beneficio positivo e ingresos significativos de 22,67 B USD en 2025 (yfinance, 2026-12-31).
 
 ## 7. Riesgos
-- País sede: Estados Unidos, con operaciones globales expuestas a jurisdicciones mineras complejas (yfinance, 2026-12-31).
-- Estado accionista y regulación: N/D en el paquete de datos actual.
-- Ventas de directivos registradas: CEO y directivos vendieron bloques de acciones entre septiembre y diciembre de 2026 a precios entre 106,74 $ y 123,00 $ (filings SEC EDGAR, 2026-12-01).
-- Concentración de clientes y litigios: N/D sin acceso a informes anuales completos.
+- País sede: Estados Unidos, con operaciones mineras globales expuestas a jurisdicciones diversas (yfinance, 2026-12-31).
+- Estado accionista / regulación / divisa / concentración de clientes: N/D en el paquete actual (yfinance, 2026-12-31).
+- Litigios: N/D (yfinance, 2026-12-31).
+- Ventas de directivos: se registran múltiples ventas recientes del CEO y oficiales (ej. 2026-12-01 a 106,74 USD; 2026-11-02 a 108,04 USD; 2026-09-01 a 123,00 USD) (SEC EDGAR, 2026-12-31).
 
 ## 8. Técnico (solo momento de entrada)
-- Precio último cierre: 105,95 (yfinance, 2026-12-31).
-- Tendencia bajista: cotiza un -3,4 % por debajo de la SMA200 (109,64) y un -2,9 % de la SMA50 (109,13) (yfinance, 2026-12-31).
-- RSI(14) semanal en 47,4 y diario en 46,9 (yfinance, 2026-12-31).
-- Soportes clave identificados en 100,42, 93,66 y mínimos de 88,33 (yfinance, 2026-12-31).
+- Precio último cierre: 105,95 USD (yfinance, 2026-12-31).
+- Media de 200 sesiones (SMA200): 109,64 USD; distancia del -3,4 % con tendencia bajista (yfinance, 2026-12-31).
+- RSI(14) semanal: 47,4; RSI diario: 46,9 (yfinance, 2026-12-31).
+- Soportes clave: 100,42 / 93,66 / 88,33 USD (yfinance, 2026-12-31).
 
 ## 9. Mi cartera
-- Peso actual en cartera: 6,17 %, superando el límite máximo individual de 6,0 % establecido por las reglas (cartera.json, 2027-01-02).
-- Solapamiento: La exposición al tema 'Oro y plata' alcanza el 13,07 %, distribuido entre Newmont (6,17 %), Oro físico ETC iShares (5,14 %) y Hecla Mining (1,76 %) (cartera.json, 2027-01-02).
-- Regla de especulativas: El conjunto totaliza 13,38 %, superando el límite de 12 % fijado para este segmento (cartera.json, 2027-01-02).
+- Peso actual en cartera: 6,17 %, incumpliendo el límite máximo de la regla 9 fijado en el 6,0 % (cartera.json, 2027-01-02).
+- Solapamiento temático: el tema 'Oro y plata' acumula un 13,07 % con 3 posiciones (Newmont 6,17 %, Oro físico ETC 5.14 %, Hecla Mining 1.76 %) (cartera.json, 2027-01-02).
+- Especulativas: el conjunto suma 13,38 %, superando el límite del 12,0 % (cartera.json, 2027-01-02).
 
 ## 10. Noticias
-- Noticias recientes recogen pagos de regalías en Santa Cruz, análisis técnicos de cotización y donaciones corporativas locales en Perú (Google News RSS, 2026-12-30).
-- Ninguna de las noticias recientes altera de forma fundamental la tesis de inversión a largo plazo de la compañía (Google News RSS, 2027-01-01).
+- Noticias recientes incluyen el cobro adelantado de regalías en Santa Cruz por 20,5 M USD y donaciones humanitarias en Cajamarca (Google News RSS, 2027-01-01).
+- El resto de noticias se limita a análisis técnicos y cotizaciones bursátiles de fin de año (Google News RSS, 2026-12-31).
+- Veredicto: Ninguna noticia operativa o extraordinaria cambia la tesis de inversión fundamental (Google News RSS, 2027-01-02).
 
 ## 11. Damodaran: P/S vs margen neto (3 líneas)
-- (1) P/S 12m de 4,14x dividido por margen neto 12m de 34,7 % resulta en un múltiplo implícito de 11,92x (yfinance, 2026-12-31).
-- (2) La mediana de las 5 comparables del sector es 7,07x (yfinance, 2026-12-31).
-- (3) Veredicto obligatorio: CARA, al cotizar su múltiplo implícito un +69 % por encima de la mediana sectorial (yfinance, 2026-12-31).
+1) P/S 12m 4,14x ÷ margen neto 12m 34,7 % = 11,92x de múltiplo implícito (P/S ÷ margen) (yfinance, 2026-12-31).
+2) Mediana de 5 comparables del sector: 7,07x (rango 5,21x–13,58x de P/S ÷ margen) (yfinance, 2026-12-31).
+3) El múltiplo implícito está +69 % frente a la mediana → CARA (Damodaran: el P/S solo se lee junto al margen; sin ajustar por crecimiento) (yfinance, 2026-12-31).
 
 ## 🐂 Tesis alcista del panel (para que el Red Team la tumbe)
-- Sólida generación de FCF de 7,30 B USD y FCF yield del 8,3 % al cierre de 2025 (yfinance, 2026-12-31).
-- Deuda neta negativa (-2,06 B USD) con un ratio deuda neta/EBITDA de -0,15x en 2025 (yfinance, 2026-12-31).
-- Fuerte expansión del margen neto hasta el 31,3 % y del margen operativo hasta el 48,6 % en 2025 (yfinance, 2026-12-31).
+- Fuerte generación de flujo de caja libre (FCF) alcanzando 7,30 B USD en 2025 y una rentabilidad de FCF del 8,3% (yfinance, 2026-12-31).
+- Desapalancamiento notable con una deuda neta negativa de -2,06 B USD y un ratio deuda neta/EBITDA de -0,15x en 2025 (yfinance, 2026-12-31).
+- Mejora estructural de márgenes, con un margen operativo del 48,6% y ROIC del 21,5% en 2025 (yfinance, 2026-12-31).
+- Valoración por EV/EBITDA de 6,08x, cotizando un 31% por debajo de su media histórica de 5 años (yfinance, 2026-12-31).
 
 ## ❓ Datos que faltan
-- AISC (Coste All-In Sustaining) y reservas probadas por proyecto (informe anual SEC EDGAR).
-- Desglose de vencimientos exactos de la deuda financiera (notas de deuda SEC EDGAR).
-- Guía oficial de producción futura y volumen de ventas para los próximos ejercicios.
+- Desglose detallado de AISC (All-In Sustaining Costs) por mina y proyecto (requiere informe anual/operativo).
+- Vencimientos exactos de la deuda y notas detalladas sobre pasivos a largo plazo (requiere informe SEC 10-K).
+- Cifras precisas de reservas probadas y probables, así y años de vida útil de los activos mineros.
+- NAV (Net Asset Value) por proyecto para valorar correctamente los activos mineros frente al precio de mercado.
 
 ---
 *Análisis automatizado con datos públicos gratuitos y un modelo de IA. Puede contener errores u omisiones. No es asesoramiento financiero personalizado.*
@@ -103,7 +114,7 @@ No aplica: la empresa cuenta con beneficios netos positivos y un beneficio neto 
 <summary><b>Paquete de datos completo (fuentes y fechas)</b></summary>
 
 # PAQUETE DE DATOS · Newmont (NEM)
-Generado: 2027-01-02 07:17 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2027-01-02 17:47 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -158,7 +169,7 @@ Generado: 2027-01-02 07:17 UTC · Precio de cierre: 2026-12-31 · Fuente mercado
 | Precio / valor contable (P/B) | 3,10x | yfinance |
 | P/NAV (solo mineras) | N/D — requiere NAV por proyecto, no está en Yahoo; revisar informe anual | - |
 | Beta (5 años mensual) | 0,57 | yfinance |
-| Consenso analistas / precio objetivo | buy · 14 analistas · objetivo 131,99 | yfinance |
+| Consenso analistas / precio objetivo | none · 14 analistas · objetivo 131,99 | yfinance |
 
 **Media de 5 años (aproximada con precio medio de cada ejercicio y estados anuales; N/D en años con pérdidas):**
 | Métrica | Media 5a aprox. | Actual | Actual vs media |
@@ -239,11 +250,11 @@ Fuente: Yahoo Finance vía yfinance (P/S trailing 12m y margen neto TTM), misma 
 
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
 - [2027-01-01] Santa Cruz ya cobró por adelantado US$20,5 millones de las regalías mineras de 2027 - Minería & Desarrollo — Minería & Desarrollo
+- [2026-12-31] Newmont Corporation (NEM.AX) Stock Price, News, Quote & History - Yahoo! Finance Canada — Yahoo! Finance Canada
+- [2026-12-31] Newmont Mining Stock Price Forecast. Should You Buy NEM? - StockInvest.us — StockInvest.us
 - [2026-12-30] Análisis técnico de Newmont (KALSHI:NEMUSD.P) - TradingView — TradingView
 - [2026-12-30] Cotización Newmont Corp - NEM hoy 2026-12-30 - Bloomberg Línea — Bloomberg Línea
 - [2026-12-30] NEWMONT FONCREAGRO DONA BIENES DE AYUDA HUMANITARIA Y MOTOBOMBAS A INDECI CAJAMARCA PARA REFORZAR LA RESPUESTA ANTE EL FENÓMENO DE EL NIÑO - RCR Peru — RCR Peru
-- [2026-12-30] NEMUSD.P Gráficos y cotizaciones - TradingView — TradingView
-- [2026-12-30] Newmont Mining Corporation (NEM) stock price, news, quote and history - Yahoo Finance UK — Yahoo Finance UK
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)
 - 2026-12-01 · Sale at price 106.74 per share. · 3,9 k acc · 414,4 k $ · Chief Executive Officer

@@ -1,104 +1,73 @@
 # Vistra (VST) — Informe de tesis
-*Generado: 2027-01-02 07:16 UTC · Motor IA: Google Gemini (gemini-3.5-flash-lite) gratis · Datos: Yahoo Finance (cierre 2026-12-31), Google News RSS, SEC EDGAR*
+*Generado: 2027-01-02 17:46 UTC · Motor IA: Google Gemini (gemini-3.5-flash-lite) gratis · Datos: Yahoo Finance (cierre 2026-12-31), Google News RSS, SEC EDGAR*
 
 ## ⚖️ Veredicto
 ### ESPERAR
-- **Precio de entrada razonado:** **110,72 USD - 123,05 USD** — método: Soportes técnicos clave y coincidencia con el mínimo de 52 semanas · margen de seguridad: Descuento adicional del 11% al 20% sobre el precio de cierre de 138,68 USD para compensar el deterioro del balance
+- **Precio de entrada razonado:** **110,72 - 123,05 USD** — método: Soportes técnicos clave y mínimos de 52 semanas, buscando un margen de seguridad adicional ante el apalancamiento financiero · margen de seguridad: Descuento adicional del 11% al 20% sobre el precio de cierre actual (138,68 USD)
 - **Confianza:** media · **Veredicto tras el ataque del Red Team:** herida
 
 ### 🔨 Red Team — intentos de tumbar la tesis
-- **Deterioro severo del balance y aumento de la palanca financiera** — La ratio de deuda neta / EBITDA escaló hasta 3,69x en 2025, frente a 2,31x en 2024 y 2,47x en 2023 (yfinance, 2027-01-02)
-- **Colapso de la cobertura de intereses y debilidad en la liquidez a corto plazo** — La cobertura de intereses (EBIT/int.) cayó a 2,14x en 2025 (desde 5,04x en 2024) y el current ratio empeoró a 0,78x (yfinance, 2027-01-02)
-- **Insiders vendiendo masivamente en máximos mientras el CEO compra de forma testimonial** — El CFO vendió 20k acciones a ~151 USD y el General Counsel vendió 200 acciones a 150 USD entre sep-dic 2026, frente a una compra aislada del CEO de 6,7k acciones a ~135 USD (SEC EDGAR, 2027-01-02)
-- **Expectativas de demanda por centros de datos ya descontadas y bajo riesgo de ejecución temporal** — Informes de mercado advierten que la demanda real de centros de datos podría no materializarse completamente en 2027, con la acción acumulando una caída del -14,2 % a 1 año (TIKR.com, 2027-01-01)
-- **Valoración excesiva por precio sobre valor contable y compresión interanual de márgenes** — El P/B se sitúa en un elevado 12,12x y el margen neto se hundió hasta el 4,2 % en 2025 desde el 14,3 % en 2024 (yfinance, 2027-01-02)
+- **Deterioro severo del balance y apalancamiento fuera de control** — La deuda neta / EBITDA se disparó a 3,69x en 2025 (desde 2,31x en 2024 y 2,47x en 2023), mientras la cobertura de intereses cayó a 2,14x (desde 5,04x en 2024) y el ratio de liquidez (current ratio) empeoró a 0,78x (yfinance, 2027-01-02).
+- **Colapso en la rentabilidad operativa y neta real** — El margen neto de 2025 se desplomó al 4,2% (frente al 14,3% en 2024 y 9,1% en 2023), y el ROIC se redujo al 7,3% (frente al 16,4% en 2024) (yfinance, 2027-01-02).
+- **Insiders vendiendo masivamente en máximos mientras el CEO compra simbólicamente** — Múltiples transacciones de venta de directivos entre septiembre y diciembre de 2026 (ej. CFO vendió 20k acciones a 151,03 USD en sep-2026; General Counsel vendió 200 acciones a 150,00 USD en dic-2026), frente a una única compra menor del CEO en sep-2026 a 135,25-135,99 USD (SEC EDGAR vía yfinance, 2026-12-21).
+- **Valoración exigente por múltiplos patrimoniales y de flujo de caja libre** — P/B de 12,12x (muy superior a la media del sector), P/FCF de 52,06x y una escasa FCF yield del 1,9% (yfinance, 2027-01-02).
+- **Riesgo de concentración de temática y exceso de riesgo especulativo en cartera** — El tema 'Eléctricas + IA (USA)' ya acumula un 14,50% y el conjunto de posiciones especulativas de la cartera alcanza el 13,38%, superando el límite conjunto del 12,0% permitido por las reglas (cartera.json, 2027-01-02).
 
 ### 🚫 3 argumentos en contra
-1. 1) El endeudamiento se disparó hasta 3,69x EV/EBITDA y la cobertura de intereses se redujo a 2,14x en 2025 (yfinance, 2027-01-02)
-2. 2) Los directivos (CFO y General Counsel) han realizado ventas netas significativas de millones de dólares en la segunda mitad de 2026 (SEC EDGAR, 2027-01-02)
-3. 3) La liquidez a corto plazo es deficitaria con un current ratio de 0,78x y un Capex elevado de 2,75 B que supera con creces el FCF de 1,32 B (yfinance, 2027-01-02)
+1. 1) El ratio de deuda neta sobre EBITDA empeoró drásticamente hasta 3,69x en 2025 y la cobertura de intereses se redujo a 2,14x (yfinance, 2027-01-02).
+2. 2) Fuerte caída del margen neto hasta el 4,2% en 2025 y un P/FCF elevado de 52,06x con una rentabilidad FCF de solo el 1,9% (yfinance, 2027-01-02).
+3. 3) Ejecución de ventas netas por parte de directivos clave (CFO, General Counsel) durante la segunda mitad de 2026 (SEC EDGAR vía yfinance, 2026-12-21).
 
 ### 💥 Hecho que invalida la tesis
-Si la ratio de deuda neta / EBITDA supera 4,0x en el próximo informe anual o si la cobertura de intereses cae por debajo de 1,5x.
+Si la ratio Deuda Neta / EBITDA supera 4,0x en los resultados trimestrales o si se retrasa la monetización de los contratos de centros de datos de IA más allá de 2027.
 
 ### 🔄 Qué cambiaría el veredicto
-Una mejora drástica en la conversión de FCF que reduzca la deuda neta por debajo de 2,5x EBITDA y compras netas sostenibles de los directivos en el mercado abierto.
+Una reducción demostrable del apalancamiento por debajo de 2,5x de deuda neta/EBITDA, una estabilización de los márgenes netos por encima del 10% y la resolución del exceso de exposición especulativa en la cartera.
 
 ## 1. Negocio
-- Ingresos por segmento/materia prima/país: N/D (requiere nota de desglose geográfico y por combustible del informe anual, SEC EDGAR).
-- Márgenes (2025): margen bruto 32,9 %, operativo 12,0 %, neto 4,2% (yfinance, 2027-01-02).
-- Media de 5 años: margen operativo y neto volátiles con pérdidas en 2022 (-8,0 % operativo, -10,0 % neto) (yfinance, 2027-01-02).
-- ROIC 2025: 7,3 %; media 5 años N/D (calculado, 2027-01-02).
-- Competidoras (margen neto 2025): Constellation Energy 12,8 %, NRG Energy 3,6 %, Talen Energy -5,7% (yfinance, 2027-01-02).
+Ingresos por segmento, materia prima y país: N/D (requiere desglose en el informe anual SEC EDGAR, yfinance 2027-01-02). Margen bruto 2025: 32,9% frente al 43,7% en 2024 y 37,4% en 2023 (yfinance 2027-01-02). Margen operativo 2025: 12,0% (media 5a aprox. N/D por años negativos; 2024: 23,7%, 2023: 18,3%) (yfinance 2027-01-02). Margen neto 2025: 4,2% (2024: 14,3%, 2023: 9,1%) (yfinance 2027-01-02). ROIC 2025: 7,3% (media 5a N/D; 2024: 16,4%, 2023: 11,8%) (yfinance 2027-01-02). Competidoras margen neto: Constellation Energy 12,8%, NRG Energy 3,6%, Talen Energy -5,7% (yfinance 2027-01-02).
 
 ## 2. Valoración
-- EV/EBITDA actual: 8,74x frente a media de 5 años de 13,65x (yfinance, 2027-01-02).
-- PER actual (trailing): 18,74x frente a media de 5 años de 32,58x (yfinance, 2027-01-02).
-- P/FCF: 52,06x; Rentabilidad FCF: 1,9 %; Precio/Valor contable: 12,12x (yfinance, 2027-01-02).
-- P/NAV: N/D en mineras, no aplica (yfinance, 2027-01-02).
-- Distancia a máximos de 52 semanas (-23,6 %) y mínimos (+25,3 %) (calculado, 2027-01-02).
-- Competidoras (PER trailing): Constellation 21,48x, NRG 18,33x, Talen N/D (yfinance, 2027-01-02).
+EV/EBITDA actual: 8,74x (media 5a aprox. 13,65x; -36%) (yfinance 2027-01-02). PER actual: 18,74x, PER forward: 14,10x (media 5a aprox. 32,58x; -42%) (yfinance 2027-01-02). P/FCF: 52,06x y FCF yield: 1,9% (yfinance 2027-01-02). P/B: 12,12x (yfinance 2027-01-02). P/NAV: N/D (yfinance 2027-01-02). Distancia a máximos de 52 semanas: -23,6%, distancia a mínimos: +25,3% (yfinance 2027-01-02). Competidoras EV/EBITDA: Constellation 12,35x, NRG 11,12x, Talen 41,66x (yfinance 2027-01-02).
 
 ## 3. Balance y caja
-- Deuda neta / EBITDA: 3,69x en 2025 (deuda neta 19,28 B, EBITDA 5,23 B) (yfinance, 2027-01-02).
-- Cobertura de intereses (EBIT/int.): 2,14x en 2025 (yfinance, 2027-01-02).
-- Vencimientos de deuda: N/D (requiere notas de la SEC EDGAR).
-- Liquidez (current ratio): 0,78x en 2025 (yfinance, 2027-01-02).
-- FCF: 1,32 B en 2025; Capex: 2,75 B (yfinance, 2027-01-02).
-- Dilución: reducción de acciones a 345,7 M en 2025, dilución interanual -2,0 % (yfinance, 2027-01-02).
+Deuda neta / EBITDA 2025: 3,69x (2024: 2,31x, 2023: 2,47x) (yfinance 2027-01-02). Cobertura de intereses 2025: 2,14x (2024: 5,04x) (yfinance 2027-01-02). Vencimientos de deuda: N/D (requiere notas del informe anual SEC EDGAR, yfinance 2027-01-02). Liquidez (current ratio) 2025: 0,78x (yfinance 2027-01-02). FCF 2025: 1,32 B USD, capex: 2,75 B USD (yfinance 2027-01-02). Dilución interanual 2025: -2,0%, nº de acciones: 345,7 M (yfinance 2027-01-02).
 
 ## 4. Dividendo
-- ¿Paga dividendo?: SÍ (yfinance, 2027-01-02).
-- Rentabilidad actual: 0,8 % con DPS de 1,145 USD (yfinance, 2027-01-02).
-- Historial: recortes detectados en 2019 (2,320 a 0,500), 9 años pagando, 7 sin recortes (yfinance, 2027-01-02).
-- Payout sobre FCF: -37,8 % (yfinance, 2027-01-02).
-- Retención en origen: EE.UU. 15 % con W-8BEN (IRS/AEAT, 2027-01-02).
+Rentabilidad por dividendo actual: 0,8% con DPS de 1,145 USD (yfinance 2027-01-02). Payout sobre FCF 2025: -37,8% (yfinance 2027-01-02). Historial: racha de 7 años sin recortes tras el recorte de 2019 de 2,320 a 0,500 USD (yfinance 2027-01-02). Retención en origen para residente en España: 15% con W-8BEN según convenio EE.UU.-España (IRS/AEAT, verificar caso concreto).
 
 ## 5. Mineras y petróleo
-No aplica. Vistra es una compañía de utilities e Independent Power Producers (yfinance, 2027-01-02).
+No aplica. Vistra es una compañía de Utilities / Utilities - Independent Power Producers centrada en generación eléctrica y comercialización, no en minería ni petróleo (yfinance 2027-01-02).
 
 ## 6. Pre-beneficios (Oklo, NNE y similares)
-No aplica. La empresa cuenta con ingresos significativos y beneficios positivos (yfinance, 2027-01-02).
+No aplica. La empresa cuenta con ingresos significativos y beneficios positivos, reportando 17,74 B USD de ingresos y 752,0 M USD de beneficio neto en 2025 (yfinance 2027-01-02).
 
 ## 7. Riesgos
-- País: Estados Unidos; regulación estricta del sector eléctrico (yfinance, 2027-01-02).
-- Divisa: Dólar estadounidense (USD) (yfinance, 2027-01-02).
-- Litigios y concentración de clientes: N/D (requiere filings completos en SEC EDGAR).
-- Ventas de directivos recientes: múltiples ventas detectadas entre septiembre y diciembre de 2026 (ej. CFO vendió 20k acc a ~151 USD, General Counsel vendió 200 acc a 150 USD), con una compra testimonial del CEO (6,7k acc a ~135 USD) (SEC EDGAR, 2027-01-02).
+País: Estados Unidos, divisa USD (yfinance 2027-01-02). Concentración y regulación del sector eléctrico en EE.UU. (yfinance 2027-01-02). Litigios: N/D (requiere SEC EDGAR). Ventas recientes de directivos: múltiples transacciones de venta entre septiembre y diciembre de 2026 (ej. CFO vendió 20k acc a 151,03 USD en sep-2026; General Counsel vendió 200 acc a 150,00 USD en dic-2026), frente a una única compra del CEO en sep-2026 a 135,25-135,99 USD (SEC EDGAR vía yfinance, 2026-12-21).
 
 ## 8. Técnico (solo momento de entrada)
-- Precio último cierre: 138,68 USD (yfinance, 2026-12-31).
-- Media de 200 sesiones (SMA200): 146,67 USD; distancia -5,5 %; tendencia bajista (calculado, 2026-12-31).
-- RSI semanal: 49,1 (calculado, 2026-12-31).
-- Soportes clave: 123,05 USD y 110,72 USD (calculado, 2026-12-31).
+Media de 200 sesiones (SMA200): 146,67 USD; precio a 138,68 USD se encuentra un 5,5% por debajo, con tendencia bajista (yfinance 2027-01-31). RSI semanal: 49,1 (yfinance 2027-01-31). Soportes clave en 123,05 USD y mínimo de 52 semanas en 110,72 USD (yfinance 2027-01-31).
 
 ## 9. Mi cartera
-- Peso actual en cartera: 4,59 %, por debajo del límite máximo de 6,0 % (cartera.json, 2027-01-02).
-- Solapamiento temático 'Eléctricas + IA (USA)': exposición total del 14,50 % repartida en 4 posiciones (Oracle 5.06 %, Vistra 4.59 %, IREN 2.94 %, Nvidia 1.91 %), superando el límite conjunto especulativo del 12,0 % (cartera.json, 2027-01-02).
-- Bucket: Energía + Plan, clasificada como no especulativa (cartera.json, 2027-01-02).
+Peso actual en cartera: 4.59%, cumpliendo el límite del 6.0% (cartera.json, 2027-01-02). Solapamiento elevado en el tema 'Eléctricas + IA (USA)' con 14.50% total entre 4 posiciones (Oracle 5.06%, Vistra 4.59%, IREN 2.94%, Nvidia 1.91%) (cartera.json, 2027-01-02). El conjunto de posiciones especulativas es del 13.38%, superando el límite conjunto del 12.0% de las reglas (cartera.json, 2027-01-02).
 
 ## 10. Noticias
-- Noticias recientes recogen acuerdos nucleares a largo plazo vinculados a centros de datos y Amazon (Yahoo Finance, 2026-12-31).
-- Informes de mercado debaten si la demanda real de los centros de datos se materializará completamente en 2027 (TIKR.com, 2026-12-31).
-- La acción acumula una caída del 14 % en el último año a pesar de los catalizadores de IA y nuclear (TIKR.com, 2027-01-01).
-- Estas noticias refuerzan la tesis de crecimiento por IA pero introducen dudas sobre los plazos de ejecución (Google News, 2027-01-02).
+Noticias recientes destacan acuerdos nucleares a largo plazo con gigantes tecnológicos (ej. Amazon en diciembre de 2026) y debate sobre el impacto real de la demanda de los centros de datos en 2027, cotizando un 14% abajo en el último año (Google News RSS / TIKR.com, 2027-01-01). Las noticias reafirman la tesis de demanda por IA pero advierten sobre los plazos de ejecución de la carga (Google News RSS, 2026-12-31).
 
 ## 11. Damodaran: P/S vs margen neto (3 líneas)
-1) P/S 12m 2,29x ÷ margen neto 12m 13,1 % = 17,39x de múltiplo implícito.
-2) Mediana de 4 comparables del sector: 20,79x.
-3) Veredicto obligatorio: EN SU PRECIO.
+(1) P/S 12m 2,29x ÷ margen neto 12m 13,1% = 17,39x de múltiplo implícito (yfinance 2027-01-02). (2) Mediana de 4 comparables del sector: 20,79x (yfinance 2027-01-02). (3) Veredicto obligatorio: EN SU PRECIO (yfinance 2027-01-02).
 
 ## 🐂 Tesis alcista del panel (para que el Red Team la tumbe)
-- EV/EBITDA de 8,74x, cotizando un 36 % por debajo de su media histórica de 5 años (yfinance, 2027-01-02)
-- Acuerdos nucleares estratégicos a largo plazo para abastecer la demanda energética de centros de datos (Yahoo Finance, 2026-12-31)
-- Reducción neta del recuento de acciones en circulación mediante recompra, con una dilución interanual negativa del -2,0 % en 2025 (yfinance, 2027-01-02)
-- Múltiplo implícito P/S sobre margen neto (17,39x) un 16 % por debajo de la mediana del sector (Damodaran, 2027-01-02)
+- EV/EBITDA de 8,74x frente a su media histórica de 5 años de 13,65x (-36%), mostrando descuento relativo (yfinance 2027-01-02).
+- Acuerdos nucleares a largo plazo con grandes tecnológicas (como Amazon) para abastecer centros de datos de IA (Google News RSS, 2026-12-31).
+- PER forward estimado de 14,10x, por debajo del PER trailing de 18,74x, anticipando crecimiento de beneficios (yfinance 2027-01-02).
+- Posicionamiento estratégico en generación independiente con activos nucleares y flexibles en EE.UU. (yfinance 2027-01-02).
 
 ## ❓ Datos que faltan
-- Desglose detallado de ingresos por segmento de negocio y materia prima (SEC EDGAR)
-- Calendario exacto de vencimientos de la deuda total (SEC EDGAR)
-- Detalle sobre litigios pendientes y riesgos regulatorios específicos en los mercados donde opera (SEC EDGAR)
-- Concentración de clientes y contratos firmados con grandes tecnológicas para centros de datos (SEC EDGAR)
+- Desglose de ingresos por segmento, materia prima exacta y país (requiere informe anual SEC EDGAR).
+- Calendario detallado de vencimientos de deuda a largo plazo (requiere notas de la memoria anual).
+- Detalle de litigios abiertos o pasivos regulatorios potenciales (requiere filings SEC).
+- NAV por proyecto para valoración por múltiplos de activos netos (N/D en fuentes estándar).
 
 ---
 *Análisis automatizado con datos públicos gratuitos y un modelo de IA. Puede contener errores u omisiones. No es asesoramiento financiero personalizado.*
@@ -107,7 +76,7 @@ No aplica. La empresa cuenta con ingresos significativos y beneficios positivos 
 <summary><b>Paquete de datos completo (fuentes y fechas)</b></summary>
 
 # PAQUETE DE DATOS · Vistra (VST)
-Generado: 2027-01-02 07:18 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2027-01-02 17:49 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -246,8 +215,8 @@ Fuente: Yahoo Finance vía yfinance (P/S trailing 12m y margen neto TTM), misma 
 - [2026-12-31] Opinion: “Most of the Data Center Load Won’t Show Up” in 2027. That’s a Problem for Constellation and Vistra - TIKR.com — TIKR.com
 - [2026-12-31] Amazon’s 20-Year Nuclear Deal Could Make This Energy Stock the Next Big Winner - Yahoo Finance — Yahoo Finance
 - [2026-12-30] CEG vs. VST: Which Nuclear Power Stock Has More Room to Run in 2027? - TradingView — TradingView
+- [2026-12-30] Talen Energy leads utilities stocks with the highest RSI readings - TradingView — TradingView
 - [2026-12-30] Vistra (VST) Stock Looks Reasonable After Fresh Nuclear Power Deals - Yahoo Finance — Yahoo Finance
-- [2026-12-30] Vistra Corp. (VST) Stock Forecast & Price Prediction 2026–2030 - CoinCodex — CoinCodex
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)
 - 2026-12-21 · Sale at price 150.00 per share. · 200,00 acc · 30,0 k $ · General Counsel

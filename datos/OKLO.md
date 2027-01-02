@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · Oklo (OKLO)
-Generado: 2027-01-02 07:18 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2027-01-02 17:49 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -133,12 +133,12 @@ Fuente: Yahoo Finance vía yfinance (P/S trailing 12m y margen neto TTM), misma 
 **Lectura (3 líneas):** N/D — sin beneficio neto positivo en 12 meses: el P/S no se puede leer con el margen (P/S 1.223,50x, margen neto 12m 0,0 %).
 
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
-- [2026-12-31] Oklo Is Down 83% From Its January High. What Will It Take to Get Back to $115? - TIKR.com — TIKR.com
-- [2026-12-31] Oklo Is Down 74% in 2026 While GE Vernova Is Up 19%: Which Is the Better Buy? - TIKR.com — TIKR.com
+- [2027-01-01] Oklo Inc (OKLO) Stock Price, Quote, News & History - Benzinga — Benzinga
 - [2026-12-30] Oklo (OKLO) Stock May Be Below Fair Value As Isotope Plans Expand - Yahoo Finance — Yahoo Finance
-- [2026-12-30] Oklo Stock Just Gave Back Two Years of Gains - 24/7 Wall St. — 24/7 Wall St.
 - [2026-12-30] Oklo Stock Just Gave Back Two Years of Gains - Yahoo Finance — Yahoo Finance
+- [2026-12-30] Oklo Stock Has 3 Catalysts That Could Drive Its Next Major Move - Yahoo Finance — Yahoo Finance
 - [2026-12-30] Oklo Stock Has 3 Catalysts That Could Drive Its Next Major Move - 24/7 Wall St. — 24/7 Wall St.
+- [2026-12-30] Oklo Is Down 5% Today and 73% This Year as NuScale and Other Nuclear Stocks Slide. Can OKLO Stock Hit $25 by 2027? - 24/7 Wall St. — 24/7 Wall St.
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)
 - 2026-12-21 · Sale at price 22.75 per share. · 88,00 acc · 2,0 k $ · General Counsel

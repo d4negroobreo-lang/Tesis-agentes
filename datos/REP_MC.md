@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · Repsol (REP.MC)
-Generado: 2027-01-02 07:17 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2027-01-02 17:48 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -54,7 +54,7 @@ Generado: 2027-01-02 07:17 UTC · Precio de cierre: 2026-12-31 · Fuente mercado
 | Precio / valor contable (P/B) | 1,27x | yfinance |
 | P/NAV (solo mineras) | N/D — requiere NAV por proyecto, no está en Yahoo; revisar informe anual | - |
 | Beta (5 años mensual) | -0,15 | yfinance |
-| Consenso analistas / precio objetivo | buy · 25 analistas · objetivo 31,35 | yfinance |
+| Consenso analistas / precio objetivo | none · 25 analistas · objetivo 31,35 | yfinance |
 
 **Media de 5 años (aproximada con precio medio de cada ejercicio y estados anuales; N/D en años con pérdidas):**
 | Métrica | Media 5a aprox. | Actual | Actual vs media |
@@ -112,7 +112,7 @@ No aplica o no se detecta: la empresa tiene beneficio positivo o ingresos signif
 |---|---|---|---|---|---|---|---|---|
 | ExxonMobil Holdings Corporat (XOM) | 667,89 B | 16,84x | 13,45x | 8,94x | 2,51x | 12,9 % | 10,5 % | 2,6 % |
 | Chevron Corporation (CVX) | 421,22 B | 15,54x | 13,28x | 7,71x | 2,17x | 15,0 % | 11,9 % | 3,3 % |
-| TotalEnergies SE (TTE) | 185,05 B | 8,36x | 6,81x | 4,47x | 1,41x | 17,0 % | 10,5 % | 4,5 % |
+| TotalEnergies SE (TTE) | 184,90 B | 8,36x | 6,81x | 4,47x | 1,41x | 17,0 % | 10,5 % | 4,5 % |
 | Shell PLC (SHEL) | 277,37 B | 8,62x | 8,85x | 4,81x | 1,43x | 15,2 % | 10,2 % | 3,1 % |
 | BP p.l.c. (BP) | 114,44 B | 13,11x | 7,08x | 10,72x | 7,41x | 13,4 % | 3,8 % | 4,7 % |
 | **Repsol (REP.MC)** | 30,61 B | 5,23x | 5,89x | 3,58x | 1,27x | 4,7 % | 3,5 % | 3,6 % |
@@ -138,8 +138,8 @@ Fuente: Yahoo Finance vía yfinance (P/S trailing 12m y margen neto TTM), misma 
 - [2027-01-01] ETFs Investing in Repsol SA (GEM) Stocks - TradingView — TradingView
 - [2027-01-01] Price Shock Is Boon for Oil Stocks, Curse for Renewables - EnergyNow.com — EnergyNow.com
 - [2026-12-31] Repsol genera señales de una fortaleza renovada al calor del rebote del precio del crudo - El Español — El Español
+- [2026-12-31] Repsol, S.A. (REPYY) Stock Price, News, Quote & History - Yahoo! Finance Canada — Yahoo! Finance Canada
 - [2026-12-31] Key facts: Repsol schedules €0.56/share gross dividend; appoints Suárez mobility director - TradingView — TradingView
-- [2026-12-30] Repsol es el mejor valor del Ibex 35 en 2026: ¿Puede dar alegrías también en 2027? - Estrategias de Inversión — Estrategias de Inversión
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)
 N/D (sin transacciones recientes de directivos en Yahoo Finance)

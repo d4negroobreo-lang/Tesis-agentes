@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · REMX (ETF tierras raras) (REMX)
-Generado: 2027-01-02 07:19 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2027-01-02 17:55 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -94,8 +94,8 @@ Sin comparables asignados (ETF, cripto o empresa sin pares claros). N/D.
 - [2026-12-30] Ingresos netos de VanEck Rare Earth and Strategic Metals ETF Shs Cert Deposito Arg Repr 0.076923 - TradingView — TradingView
 - [2026-12-30] Basic earnings per share (basic EPS) of VanEck Rare Earth and Strategic Metals ETF Shs Cert Deposito Arg Repr 0.076923 Shs – BCBA:REMX - TradingView — TradingView
 - [2026-12-30] VanEck Rare Earth and Strategic Metals ETF Shs Cert Deposito Arg Repr 0.076923 Shs Dividends – BCBA:REMX - TradingView — TradingView
+- [2026-12-29] Lista de participaciones ETF de REMX, AMEX:REMX - TradingView — TradingView
 - [2026-12-29] Critical Metals is up 19.4% as rare earth stocks rally - Opening Bell Daily — Opening Bell Daily
-- [2026-12-28] Lista de participaciones ETF de REMX, AMEX:REMX - TradingView — TradingView
 - [2026-12-24] Rare Earth ETFs Likely to Remain Resilient Despite U.S. Chip Restrictions - TradingView — TradingView
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)

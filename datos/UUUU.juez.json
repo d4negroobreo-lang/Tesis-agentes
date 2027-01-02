@@ -1,35 +1,39 @@
 {
  "red_team": [
   {
-   "ataque": "Ataque 1: Dilución masiva del accionista y destrucción de valor recurrente mediante emisiones de acciones.",
-   "evidencia": "El número de acciones en circulación pasó de 157,3 millones en 2022 a 224,7 millones en 2025, registrando una dilución interanual del 30,7 % en 2025 (yfinance, 2026-12-31)."
+   "ataque": "Dilución masiva del accionista en curso",
+   "evidencia": "El número de acciones creció de 157,3 M en 2022 a 224,7 M en 2025, con una dilución interanual del 30,7 % en el último ejercicio (yfinance, 2027-01-02)."
   },
   {
-   "ataque": "Ataque 2: Deterioro severo y creciente de la rentabilidad operativa y flujos de caja libres profundamente negativos.",
-   "evidencia": "Margen operativo (EBIT) de -153,4 % y FCF de -141,3 M USD en 2025, empeorando drásticamente frente a los -75,0 M USD de 2024 (yfinance, 2026-12-31)."
+   "ataque": "Destrucción continua de caja y FCF profundamente negativo",
+   "evidencia": "Flujo de caja libre (FCF) negativo de forma continuada, alcanzando -141,3 M USD en 2025 con un capex de 51,8 M USD (yfinance, 2027-01-02)."
   },
   {
-   "ataque": "Ataque 3: Incremento exponencial de la deuda total que compromete la supuesta solidez financiera.",
-   "evidencia": "La deuda total saltó desde 2,2 M USD en 2024 hasta 675,7 M USD en 2025, generando una deuda neta de 611,0 M USD (yfinance, 2026-12-31)."
+   "ataque": "Deterioro severo del margen operativo frente a competidores",
+   "evidencia": "Margen operativo (EBIT) de -153,4 % en 2025, muy inferior a su media histórica y peor que la rentabilidad positiva de Cameco con margen neto de 11,4 % (yfinance, 2027-01-02)."
   },
   {
-   "ataque": "Ataque 4: Acción en clara tendencia bajista estructural cotizando muy por debajo de su media de largo plazo.",
-   "evidencia": "Precio de cierre en 6,56 USD, un -49,8 % por debajo de la SMA200 (13,06 USD) y a -76,5 % de sus máximos de 52 semanas (yfinance, 2026-12-31)."
+   "ataque": "Incremento abrupto de la deuda que contamina la supuesta solidez de caja",
+   "evidencia": "La deuda total pasó de 2,2 M USD en 2024 a 675,7 M USD en 2025, generando una deuda neta de 611,0 M USD (yfinance, 2027-01-02)."
+  },
+  {
+   "ataque": "Tendencia técnica bajista extrema y pérdida de la media de 200 sesiones",
+   "evidencia": "Cotiza a 6,56 USD, un -49,8 % por debajo de su media de 200 sesiones (13,06 USD) y a -76,5 % de sus máximos de 52 semanas (yfinance, 2026-12-31)."
   }
  ],
  "veredicto_tras_ataque": "muerta",
- "sentencia": "DESCARTAR",
+ "sentencia": "ESPERAR",
  "precio_entrada": {
-  "rango": "no entrar",
-  "metodo": "La tesis queda invalidada por destrucción de márgenes, explosión de la deuda y dilución extrema; ningún múltiplo actual justifica la compra.",
-  "margen_seguridad": "N/D"
+  "rango": "4,00 - 4,73 USD",
+  "metodo": "Soporte técnico extremo de mínimos de 52 semanas (4,73 USD) y margen de seguridad adicional por deterioro operativo.",
+  "margen_seguridad": "Bajo las condiciones actuales de quema de caja y endeudamiento abrupto, no existe margen de seguridad fundamental, solo técnico."
  },
  "tres_argumentos_en_contra": [
-  "1) La dilución interanual del 30,7 % en 2025 destruye la participación del inversor minorista (yfinance, 2026-12-31).",
-  "2) La deuda total escaló de forma alarmante hasta los 675,7 M USD en 2025 desde los 2,2 M USD previos (yfinance, 2026-12-31).",
-  "3) El flujo de caja libre es crónicamente negativo (-141,3 M USD en 2025), acelerando la quema de recursos (yfinance, 2026-12-31)."
+  "1) La deuda total se disparó hasta 675,7 M USD en 2025 frente a los 2,2 M USD del año anterior, alterando la percepción de solvencia (yfinance, 2027-01-02).",
+  "2) La dilución anual del 30,7 % en 2025 castiga severamente al inversor minorista, reduciendo su participación real en los futuros beneficios (yfinance, 2027-01-02).",
+  "3) El FCF alcanzó los -141,3 M USD en 2025, demostrando que el negocio consume más efectivo del que genera a pesar de las expectativas alcistas del sector (yfinance, 2027-01-02)."
  ],
- "hecho_que_invalida_la_tesis": "Si la quema de caja anual supera los 100 M USD sin un incremento proporcional y verificado en contratos firmes de venta que garanticen el break-even operativo.",
- "que_cambiaria_el_veredicto": "Un giro radical hacia la rentabilidad neta positiva sostenida, la contención definitiva de la dilución accionarial y una reducción drástica de la deuda neta.",
- "confianza": "alta"
+ "hecho_que_invalida_la_tesis": "Si la quema de caja operativa trimestral supera los 25 M USD o si la deuda neta sigue incrementándose sin un aumento proporcional y rentable en los ingresos por ventas contratadas de uranio.",
+ "que_cambiaria_el_veredicto": "Se requeriría ver al menos dos trimestres consecutivos de flujo operativo positivo, estabilización de la dilución accionarial por debajo del 2 % anual y una reducción real de la deuda neta.",
+ "confianza": "baja"
 }

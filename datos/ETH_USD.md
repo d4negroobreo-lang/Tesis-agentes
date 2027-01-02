@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · Ethereum (ETH-USD)
-Generado: 2027-01-02 07:20 UTC · Precio de cierre: 2027-01-02 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2027-01-02 17:58 UTC · Precio de cierre: 2027-01-02 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -20,30 +20,30 @@ Generado: 2027-01-02 07:20 UTC · Precio de cierre: 2027-01-02 · Fuente mercado
 ## 1. Precio y técnico (regla 8)
 | Métrica | Valor | Fuente / nota |
 |---|---|---|
-| Precio último cierre | 1.526,79 | yfinance (2027-01-02) |
-| Media 200 sesiones (SMA200) | 2.029,97 | calculado sobre cierres diarios 5a |
-| Distancia a SMA200 | -24,8 % | calculado |
-| Media 50 sesiones (SMA50) | 1.577,87 | calculado |
-| Distancia a SMA50 | -3,2 % | calculado |
+| Precio último cierre | 1.506,51 | yfinance (2027-01-02) |
+| Media 200 sesiones (SMA200) | 2.029,87 | calculado sobre cierres diarios 5a |
+| Distancia a SMA200 | -25,8 % | calculado |
+| Media 50 sesiones (SMA50) | 1.577,46 | calculado |
+| Distancia a SMA50 | -4,5 % | calculado |
 | Tendencia (precio vs SMA200 y pendiente) | bajista | calculado |
 | Máximo 52 semanas | 2.805,50 | calculado |
-| Distancia al máximo 52s | -45,6 % | calculado |
+| Distancia al máximo 52s | -46,3 % | calculado |
 | Mínimo 52 semanas | 1.245,52 | calculado |
-| Distancia al mínimo 52s | +22,6 % | calculado |
-| Posición en el rango 52s (0=mín, 1=máx) | 0,18 | calculado |
-| RSI(14) diario | 46,5 | calculado (Wilder) |
-| RSI(14) semanal | 34,9 | calculado (Wilder) |
-| RSI(14) mensual | 41,5 | calculado |
+| Distancia al mínimo 52s | +21,0 % | calculado |
+| Posición en el rango 52s (0=mín, 1=máx) | 0,17 | calculado |
+| RSI(14) diario | 44,6 | calculado (Wilder) |
+| RSI(14) semanal | 34,5 | calculado (Wilder) |
+| RSI(14) mensual | 41,4 | calculado |
 | Soportes (mínimos 20/60/120/252 sesiones) | 1.303,34 / 1.245,52 / 1.245,52 / 1.245,52 | calculado |
-| Rentabilidad 1 mes / 6 meses / 1 año | +4,7 % / -37,9 % / -34,2 % | calculado |
+| Rentabilidad 1 mes / 6 meses / 1 año | +3,3 % / -38,7 % / -35,0 % | calculado |
 | Volatilidad anualizada (1a) | 46,6 % | calculado |
-| Volumen medio 60 sesiones | 11,92 B | yfinance |
+| Volumen medio 60 sesiones | 11,95 B | yfinance |
 
 ## 2. Valoración (regla 2)
 | Métrica | Actual | Fuente |
 |---|---|---|
-| Capitalización (market cap) | 186,75 B | yfinance |
-| Valor empresa (EV) | 186,75 B | yfinance / calculado |
+| Capitalización (market cap) | 184,44 B | yfinance |
+| Valor empresa (EV) | 184,44 B | yfinance / calculado |
 | PER trailing (últimos 12m) | N/D | yfinance |
 | PER forward (estimado analistas) | N/D | yfinance |
 | EV/EBITDA | N/D | yfinance / calculado |
@@ -83,10 +83,10 @@ Sin comparables asignados (ETF, cripto o empresa sin pares claros). N/D.
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
 - [2027-01-01] Bitcoin y Ethereum en enero de 2027: 4 fechas clave a seguir - BeInCrypto — BeInCrypto
 - [2027-01-01] Tu guía a Bitcoin, Ethereum & la Web 3.0 - Decrypt — Decrypt
-- [2027-01-01] Ethereum perdió el 46% en 2026. Las ballenas ahora están comprando los restos - Yahoo — Yahoo
+- [2027-01-01] Ethereum perdió el 46% en 2026. Las ballenas ahora están comprando los restos - BeInCrypto — BeInCrypto
+- [2027-01-01] Ethereum : +92 millions de nouvelles adresses en 2026, merci aux arnaqueurs ? - TradingView — TradingView
 - [2026-12-31] Ethereum Gained 4.8% and Still Lost Ground to Bitcoin para COINBASE:BTCUSD de TradingClue - TradingView — TradingView
-- [2026-12-31] Cripto Hoy: ¿Hacia dónde se dirigen el Bitcoin, Ethereum y Ripple? - FXStreet — FXStreet
-- [2026-12-31] Best and worst crypto stocks of 2026: Riot Platforms bucks trend as Coinbase, Strategy and more slide - The Block — The Block
+- [2026-12-31] Crypto : Vitalik Buterin propose des wallets Ethereum résistants au quantique - TradingView — TradingView
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)
 N/D (sin transacciones recientes de directivos en Yahoo Finance)

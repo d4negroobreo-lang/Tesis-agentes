@@ -1,26 +1,27 @@
 {
  "ticker": "LINK-USD",
  "secciones": {
-  "1_negocio": "Ingresos por segmento, materia prima y país: N/D (yfinance, 2027-01-02). Márgenes bruto, operativo y neto a 3-5 años: N/D (yfinance, 2027-01-02). ROIC: N/D (yfinance, 2027-01-02). Comparación con su media de 5 años: N/D (yfinance, 2027-01-02). Comparación con las 3 competidoras: N/D, sin comparables asignados (yfinance, 2027-01-02). Habría que buscar estados financieros detallados en fuentes de criptoactivos o exploradores on-chain.",
-  "2_valoracion": "EV/EBITDA, PER actual y esperado, P/FCF, rentabilidad FCF, P/B: N/D (yfinance, 2027-01-02). P/NAV en mineras: N/D (yfinance, 2027-01-02). Distancia a máximos de 52 semanas (-54,9 %) y mínimos (+5,6 %) calculado sobre precio de cierre 7,09 USD (yfinance, 2027-01-02). Comparación con media de 5 años: N/D (yfinance, 2027-01-02). Comparación con 3 competidoras: N/D, sin comparables (yfinance, 2027-01-02).",
-  "3_balance_caja": "Deuda neta/EBITDA: N/D (yfinance, 2027-01-02). Cobertura de intereses: N/D (yfinance, 2027-01-02). Vencimientos: N/D (yfinance, 2027-01-02). Liquidez y FCF a 5 años: N/D (yfinance, 2027-01-02). Capex: N/D (yfinance, 2027-01-02). Dilución o número de acciones: N/D en el paquete (yfinance, 2027-01-02).",
-  "4_dividendo": "Rentabilidad por dividendo: No paga dividendo (yfinance, 2027-01-02). Payout sobre FCF: no aplica al no repartir (yfinance, 2027-01-02). Historial de recortes: sin historial de dividendos (yfinance, 2027-01-02). Retención en origen para residente en España: no aplica al no pagar (yfinance, 2027-01-02).",
-  "5_sector_minerias_petroleo": "No aplica. Chainlink es un activo criptográfico y red de oráculos descentralizados, no una empresa minera o petrolera (yfinance, 2027-01-02).",
-  "6_prebeneficios": "No aplica. La empresa cuenta con capitalización de mercado significativa de 5,52 B USD, por lo que no se clasifica como una startup pre-beneficios típica en fase inicial (yfinance, 2027-01-02).",
-  "7_riesgos": "País sede y Estado accionista: N/D (yfinance, 2027-01-02). Regulación de criptoactivos y oráculos altamente volátil y sujeta a cambios normativos (Google News RSS, 2027-01-01). Divisa de cotización: USD (yfinance, 2027-01-02). Concentración de clientes y litigios: N/D (yfinance, 2027-01-02). Ventas de directivos: N/D sin transacciones recientes registradas (yfinance, 2027-01-02).",
-  "8_tecnico": "Media de 200 sesiones (SMA200): 9,84 USD frente a precio de cierre 7,09 USD, distancia de -27,9 % (yfinance, 2027-01-02). RSI semanal: 36,1, indicando debilidad pero cerca de zona de sobreventa (yfinance, 2027-01-02). Soportes: 6,71 USD basado en mínimos recientes (yfinance, 2027-01-02). Momento de entrada con tendencia bajista clara.",
-  "9_cartera": "Peso actual en cartera: 0,61 %, por debajo del límite máximo de 6,0 % (cartera.json, 2027-01-02). Solapamiento con tema 'Cripto': acumula 3,70 % entre Bitcoin (2,49 %), Chainlink (0,61 %) y Ethereum (0,60 %) (cartera.json, 2027-01-02). Activos especulativos en conjunto: 13,38 %, superando el límite máximo establecido de 12,0 % (cartera.json, 2027-01-02).",
-  "10_noticias": "Noticias recientes muestran caídas por debajo de 8 USD y salidas récord de ETFs, con previsiones mixtas de analistas para 2027 (Google News RSS, 2027-01-01). Las noticias reflejan presión bajista a corto plazo, pero no alteran la tesis estructural subyacente de adopción de oráculos (Google News RSS, 2027-01-01).",
-  "11_damodaran": "N/D — sin beneficio neto positivo en 12 meses: el P/S no se puede leer con el margen (P/S N/D, margen neto 12m N/D) (yfinance, 2027-01-02). Mediana de los 5 comparables: N/D por ausencia de comparables asignados (yfinance, 2027-01-02). Veredicto obligatorio: N/D debido a la falta de datos financieros netos en fuentes gratuitas (yfinance, 2027-01-02)."
+  "1_negocio": "- Ingresos por segmento, materia prima y país: N/D (yfinance, 2027-01-02); habría que buscarlo en informes propios del protocolo.\n- Márgenes bruto, operativo y neto a 3-5 años: N/D (yfinance, 2027-01-02); sin estados financieros detallados.\n- ROIC: N/D (yfinance, 2027-01-02).\n- Comparación con su media de 5 años y competidoras: N/D (yfinance, 2027-01-02); no hay pares ni datos históricos suficientes en el paquete.",
+  "2_valoracion": "- EV/EBITDA, PER actual y esperado, P/FCF, FCF yield, P/B y P/NAV: N/D (yfinance, 2027-01-02).\n- Distancia a máximos de 52 semanas: -55,2% sobre un máximo de 15,74 USD (calculado, 2027-01-02).\n- Distancia a mínimos de 52 semanas: +5,0% sobre un mínimo de 6,71 USD (calculado, 2027-01-02).\n- Media de 5 años y comparables: N/D (yfinance, 2027-01-02).",
+  "3_balance_caja": "- Deuda neta/EBITDA y cobertura de intereses: N/D (yfinance, 2027-01-02).\n- Vencimientos y capex: N/D (yfinance, 2027-01-02); no hay estados financieros.\n- Liquidez y FCF a 5 años: N/D (yfinance, 2027-01-02).\n- Dilución (número de acciones): N/D (yfinance, 2027-01-02).",
+  "4_dividendo": "- Rentabilidad por dividendo: No paga dividendo (yfinance, 2027-01-02).\n- Payout sobre FCF: No aplica al no repartir (yfinance, 2027-01-02).\n- Historial de recortes: Sin historial de dividendos (yfinance, 2027-01-02).\n- Retención en origen para residente en España: No aplica mientras no pague (yfinance, 2027-01-02).",
+  "5_sector_minerias_petroleo": "No aplica. Chainlink es un token/protocolo de criptomonedas (oráculos descentralizados), no una empresa minera ni petrolera (yfinance, 2027-01-02).",
+  "6_prebeneficios": "No aplica o no se detecta: la empresa tiene beneficio positivo o ingresos significativos según los registros disponibles (yfinance, 2027-01-02).",
+  "7_riesgos": "- País y Estado accionista: N/D (yfinance, 2027-01-02).\n- Regulación y divisa: Exposición a divisa USD y riesgo regulatorio cripto general (yfinance, 2027-01-02).\n- Concentración de clientes y litigios: N/D (yfinance, 2027-01-02).\n- Ventas de directivos: N/D (yfinance, 2027-01-02).",
+  "8_tecnico": "- Media de 200 sesiones (SMA200): 9,84 USD, con el precio actual a 7,05 USD (-28,4%) (calculado, 2027-01-02).\n- RSI semanal: 35,9, indicando debilidad pero cerca de zona de sobreventa (calculado, 2027-01-02).\n- Soportes: Soportes clave en 6,71 USD (calculado, 2027-01-02).",
+  "9_cartera": "- Peso actual en cartera: 0,61%, cumpliendo el límite máximo de 6,0% (cartera.json, 2027-01-02).\n- Solapamiento: La exposición al tema Cripto es del 3,70% repartida en 3 posiciones (cartera.json, 2027-01-02).\n- Posiciones solapadas: Bitcoin con 2,49% y Ethereum con 0,6% (cartera.json, 2027-01-02).\n- Límite especulativo: El conjunto de especulativas está en el 13,38%, superando el límite de 12,0% (reglas, 2027-01-02).",
+  "10_noticias": "- Salidas récord de ETFs y presión bajista sobre el precio por debajo de los 8 USD (CryptoRank, 2026-12-30).\n- Análisis técnico centrado en el soporte de 6,88 USD (Traders Union, 2027-01-01).\n- La noticia de salidas de ETF cambia la tesis a corto plazo al mostrar desinterés institucional temporal (CryptoRank, 2026-12-30).",
+  "11_damodaran": "- P/S 12m y margen neto 12m: N/D, sin beneficio neto positivo en 12 meses (yfinance, 2027-01-02).\n- Mediana de los 5 comparables: N/D por ausencia de competidores asignados (yfinance, 2027-01-02).\n- Veredicto obligatorio: N/D ante la imposibilidad de calcular el múltiplo implícito (yfinance, 2027-01-02)."
  },
  "tesis_alcista": [
-  "Posición testimonial en cartera del 0,61 %, cumpliendo el límite individual de 6,0 % (cartera.json, 2027-01-02).",
-  "Precio actual de 7,09 USD cotiza cerca del soporte de 52 semanas situado en 6,71 USD (yfinance, 2027-01-02).",
-  "RSI semanal en 36,1 muestra condiciones cercanas a la sobreventa técnica (yfinance, 2027-01-02)."
+  "Precio cotizando muy cerca de los mínimos de 52 semanas (6,71 USD) con un RSI semanal en 35,9, lo que puede ofrecer un punto de entrada atractivo por técnico (calculado, 2027-01-02).",
+  "Infraestructura líder en oráculos descentralizados dentro del sector cripto con adopción en múltiples blockchains (yfinance, 2027-01-02).",
+  "Peso reducido en cartera (0,61%) que limita el impacto negativo global ante caídas sectoriales (cartera.json, 2027-01-02)."
  ],
  "datos_que_faltan": [
-  "Estados financieros completos (ingresos, EBIT, beneficio neto, ROIC) (yfinance, 2027-01-02).",
-  "Múltiplos de valoración históricos y comparables de sector (yfinance, 2027-01-02).",
-  "Información sobre deuda, FCF y política de tesorería de la entidad subyacente (yfinance, 2027-01-02)."
+  "Estados financieros completos (ingresos por segmentos, márgenes bruto, operativo y neto históricos).",
+  "Métricas de valoración fundamentales como PER, EV/EBITDA y P/FCF.",
+  "Datos sobre deuda, capex y flujos de caja operativos.",
+  "Información sobre transacciones de directivos y gobierno corporativo."
  ]
 }

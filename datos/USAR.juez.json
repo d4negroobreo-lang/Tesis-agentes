@@ -1,35 +1,35 @@
 {
  "red_team": [
   {
-   "ataque": "Valoración desquiciada frente a ingresos testimoniales",
-   "evidencia": "Capitalización de 2,42 B USD con ingresos de apenas 1,6 M (yfinance, 2026-12-31) y un EV/Ventas de 123,81x (yfinance, 2026-12-31), muy por encima de competidoras reales como Lynas (P/S 11,51x) o Neo Performance (P/S 2,08x)."
+   "ataque": "Valoración desorbitada basada en meras expectativas frente a una realidad de ventas marginales.",
+   "evidencia": "Ingresos de 1,6 M frente a una capitalización de 2,42 B (P/S de 149,77x) (yfinance, 2026-12-31)."
   },
   {
-   "ataque": "Sangría operativa y quema masiva de caja",
-   "evidencia": "Margen operativo de -3.621,6 % y flujo de caja operativo anual de -256,1 M USD (yfinance, 2026-12-31), destruyendo valor a un ritmo alarmante a pesar de los 1,10 B en caja."
+   "ataque": "Dilución masiva de los accionistas para sostener la operativa.",
+   "evidencia": "El número de acciones pasó de 59,4 M a 98,0 M en 2025, un incremento interanual del 64,9 % (yfinance, 2026-12-31), alcanzando los 375,3 M actuales según el balance ampliado (yfinance, 2026-12-31)."
   },
   {
-   "ataque": "Dilución brutal para los accionistas actuales",
-   "evidencia": "Aumento interanual de acciones de 64,9 % en 2025 hasta 98,0 M, escalando hasta 375,3 M de acciones totales (yfinance, 2026-12-31)."
+   "ataque": "Quema de caja descontrolada y destrucción de valor en el negocio principal.",
+   "evidencia": "Flujo de caja operativo de -256,1 M y quema de caja trimestral de 64,0 M (yfinance, 2026-12-31); margen operativo de -3.621,6 % en 2025 (yfinance, 2026-12-31)."
   },
   {
-   "ataque": "Rendimiento financiero y rentabilidad destruidos",
-   "evidencia": "ROIC de -217,2 % y ROE de -65,9 % en 2025 (yfinance, 2026-12-31), sin historial de beneficios positivos que respalde la valoración."
+   "ataque": "Tendencia técnica bajista extrema que contradice cualquier intento de compra por suelo.",
+   "evidencia": "Distancia a la SMA200 del -59,7 % con la media en 16,00 y precio en 6,45 (yfinance, 2026-12-31)."
   }
  ],
  "veredicto_tras_ataque": "muerta",
  "sentencia": "DESCARTAR",
  "precio_entrada": {
   "rango": "no entrar",
-  "metodo": "La tesis muere por una valoración desproporcionada (EV/Ventas > 123x) frente a ingresos irrelevantes y una quema de caja de 256 M USD anuales.",
+  "metodo": "La tesis queda completamente invalidada por los fundamentales de destrucción de caja y valoración absurda (P/S 149,77x para 1,6 M de ingresos).",
   "margen_seguridad": "N/D"
  },
  "tres_argumentos_en_contra": [
-  "1) Valoración extrema con un EV/Ventas de 123,81x y una capitalización de 2,42 B USD para una empresa que apenas factura 1,6 M (yfinance, 2026-12-31).",
-  "2) Quema de caja operativa insostenible de 256,1 M USD anuales, lo que reducirá drásticamente la autonomía de caja real frente a los cálculos teóricos (yfinance, 2026-12-31).",
-  "3) Historial de dilución masiva del 64,9 % interanual en 2025 y un recuento total de 375,3 M de acciones que penaliza al accionista minoritario (yfinance, 2026-12-31)."
+  "1) Margen neto del -19.751,2 % y EBIT de -298,5 M en 2025 (yfinance, 2026-12-31).",
+  "2) P/S de 149,77x completamente desconectado de los únicos 1,6 M de ingresos reportados (yfinance, 2026-12-31).",
+  "3) Quema de caja anual de 256,1 M que reducirá rápidamente la posición de liquidez a pesar de las ampliaciones (yfinance, 2026-12-31)."
  ],
- "hecho_que_invalida_la_tesis": "Si la quema de caja trimestral supera los 80 M USD o la caja disponible cae por debajo de 500 M USD sin un aumento proporcional y real en los ingresos por imanes.",
- "que_cambiaria_el_veredicto": "Un crecimiento exponencial de los ingresos comerciales por encima de los 150 M USD anuales con márgenes operativos positivos y estables, acompañado de un cese en la dilución accionarial.",
+ "hecho_que_invalida_la_tesis": "Si la quema de caja anual supera los 300 M o los ingresos comerciales no crecen al menos un 500 % interanual en el próximo informe SEC.",
+ "que_cambiaria_el_veredicto": "Demostrar un camino claro hacia la rentabilidad operativa positiva con contratos vinculantes a escala industrial que justifiquen una valoración superior a 2.000 millones de dólares.",
  "confianza": "alta"
 }

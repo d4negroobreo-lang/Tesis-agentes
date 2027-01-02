@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · IREN (IREN)
-Generado: 2027-01-02 07:18 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2027-01-02 17:53 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -123,10 +123,10 @@ Fuente: Yahoo Finance vía yfinance (P/S trailing 12m y margen neto TTM), misma 
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
 - [2026-12-31] What to Know About the Texas Grid Dispute Pressuring IREN Stock Heading into 2027 - Barchart.com — Barchart.com
 - [2026-12-30] IREN Limited Stock 12‑Month Price Target Raised to $48.3, Implies 242% Upside - TradingView — TradingView
-- [2026-12-30] Predicción del Precio de IREN Limited: Acciones IREN 2026–2030 - CoinCodex — CoinCodex
 - [2026-12-30] IREN Limited: 12-Monats-Kursziel auf $48,3 angehoben, Aufwärtspotenzial von 242% - TradingView — TradingView
 - [2026-12-30] IREN Limited: precio objetivo a 12 meses sube a $48.3; potencial subida del 242% - TradingView — TradingView
 - [2026-12-29] Estado de resultados de Blackstone Minerals Ltd (B9S.HA) - Yahoo — Yahoo
+- [2026-12-28] Cadena de opciones de Yokohama Rubber Co Ltd (YRB.HA) - Yahoo — Yahoo
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)
 - 2026-07-01 · Stock Award(Grant) at price 0.00 per share. · 6,7 k acc · 0,00 $ · Director

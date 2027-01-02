@@ -1,39 +1,35 @@
 {
  "red_team": [
   {
-   "ataque": "Dilución masiva y destrucción de valor por emisión de acciones",
-   "evidencia": "El número de acciones pasó de 28,6 millones en 2023 a 51,9 millones en 2026, lo que representa una dilución interanual del 44,6 % en 2025 y del 36,8 % en 2026 (yfinance, 2026-12-31)."
+   "ataque": "Dilución masiva destructora de valor para el accionista minoritario",
+   "evidencia": "El número de acciones pasó de 28,6 millones en 2023 a 51,9 millones en 2026, con una dilución interanual del 44,6% en 2025 y del 36,8% en 2026 (yfinance, cierre 2026-12-31)."
   },
   {
-   "ataque": "Quemadura de caja operativa (burn rate) galopante sin ingresos recurrentes",
-   "evidencia": "El flujo de caja libre (FCF) fue de -37,1 M USD en 2025 con un capex de 17,5 M USD, y pérdidas netas crecientes hasta los -40,1 M USD en 2025 (yfinance, 2026-12-31)."
+   "ataque": "Quemadura de caja operativa acelerada sin ingresos recurrentes consolidados",
+   "evidencia": "El flujo de caja operativo empeoró hasta -19,6 M y el FCF alcanzó los -37,1 M en 2025, frente a -10,2 M en 2024 (yfinance, cierre 2026-12-31)."
   },
   {
-   "ataque": "Insiders vendiendo papel en plena caída de cotización",
-   "evidencia": "Directores realizaron ventas de acciones en diciembre de 2026 a precios entre 7,97 USD y 9,87 USD (yfinance, 2026-12-31)."
+   "ataque": "Insiders vendiendo acciones en el mercado abierto cerca de los mínimos de 52 semanas",
+   "evidencia": "Directores vendieron 1,5 mil acciones a 7,97 USD el 2026-12-24 y 6,4 mil acciones a 9,87 USD el 2026-12-03 (SEC EDGAR, 2026-12-31)."
   },
   {
-   "ataque": "Colapso técnico severo y tendencia bajista estructural",
-   "evidencia": "Cotiza a 7,74 USD, un 56,5 % por debajo de su media de 200 sesiones (17,78 USD) y un 79,9 % abajo de sus máximos de 52 semanas (calculado, 2026-12-31)."
-  },
-  {
-   "ataque": "Incumplimiento de las reglas internas de riesgo por concentración en el bucket",
-   "evidencia": "El bucket de valores especulativos ya alcanza un 13,38 %, superando el límite conjunto máximo permitido del 12,0 % (cartera.json, 2027-01-02)."
+   "ataque": "Infrumplimiento crítico de la regla de control de riesgo de la cartera para activos especulativos",
+   "evidencia": "El nivel actual del conjunto especulativo es del 13,38%, superando el límite máximo establecido del 12,0% (cartera.json, 2027-01-02)."
   }
  ],
- "veredicto_tras_ataque": "muerta",
- "sentencia": "DESCARTAR",
+ "veredicto_tras_ataque": "herida",
+ "sentencia": "DESCARTRAR",
  "precio_entrada": {
   "rango": "no entrar",
-  "metodo": "La tesis muere por destrucción de límites de cartera (especulativas al 13,38% vs 12% máx) y dilución extrema.",
+  "metodo": "La tesis supera los límites de riesgo de activos especulativos en cartera (13,38% frente a 12% máx) y presenta una destrucción por dilución inaceptable.",
   "margen_seguridad": "N/D"
  },
  "tres_argumentos_en_contra": [
-  "1) Dilución accionarial extrema: el recuento de acciones se disparó un 44,6 % en 2025 y un 36,8 % en 2026, destruyendo el valor por acción (yfinance, 2026-12-31).",
-  "2) Incumplimiento directo de reglas de cartera: el bucket especulativo ya pesa un 13,38 %, superando el límite estricto del 12,0 % (cartera.json, 2027-01-02).",
-  "3) Sangría de caja y ausencia de negocio consolidado: FCF negativo de -37,1 M USD en 2025 con ingresos casi nulos (yfinance, 2026-12-31)."
+  "1) La dilución interanual es voraz, alcanzando un incremento de acciones del 44,6% en 2025 y 36,8% en 2026 (yfinance, cierre 2026-12-31).",
+  "2) La exposición global a activos especulativos en la cartera ya se sitúa en el 13,38%, rebasando el límite máximo permitido del 12,0% (cartera.json, 2027-01-02).",
+  "3) Quema un flujo de caja libre anual de -37,1 M (2025) con ingresos prácticamente nulos o en fase de desarrollo muy incipiente (yfinance, cierre 2026-12-31)."
  ],
- "hecho_que_invalida_la_tesis": "Si el bucket de valores especulativos de la cartera supera el 13,38% actual o la dilución interanual supera el 30% en el próximo ejercicio anual.",
- "que_cambiaria_el_veredicto": "Una reducción drástica de la quema de caja, contratos comerciales firmes auditados que garanticen ingresos recurrentes y que el peso del bucket especulativo baje por debajo del límite del 12,0%. Confianza: baja.",
- "confianza": "baja"
+ "hecho_que_invalida_la_tesis": "Si el porcentaje conjunto de activos especulativos en cartera supera de forma sostenida el 12,0% o si la dilución de acciones supera un incremento adicional del 25% anual sin un contrato comercial vinculante de ingresos estables.",
+ "que_cambiaria_el_veredicto": "Una reducción del peso especulativo global de la cartera por debajo del 12% y la demostración de ingresos recurrentes positivos que detengan la quema masiva de caja y la dilución.",
+ "confianza": "alta"
 }

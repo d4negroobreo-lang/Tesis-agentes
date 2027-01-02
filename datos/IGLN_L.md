@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · Oro físico (ETC iShares) (IGLN.L)
-Generado: 2027-01-02 07:17 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2027-01-02 17:47 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -81,12 +81,12 @@ Sin comparables asignados (ETF, cripto o empresa sin pares claros). N/D.
 **Lectura (3 líneas):** N/D — sin beneficio neto positivo en 12 meses: el P/S no se puede leer con el margen (P/S N/D, margen neto 12m N/D).
 
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
+- [2026-12-31] Vanguard FTSE All-World UCITS ETF USD Accumulation (VWRP.L) stock price, news, quote and history - Yahoo Finance UK — Yahoo Finance UK
 - [2026-12-30] WisdomTree Broad Commodities UCITS ETF | IE00BKY4W127 | A2QSKH - extraETF — extraETF
-- [2026-12-30] Guinness Multi-Asset Balanced C USDH Acc (0P0001FBC3) - Yahoo! Finance Canada — Yahoo! Finance Canada
 - [2026-12-30] Daily Trading Flash: 10 most-traded shares 30 December 2026 - Interactive Investor — Interactive Investor
+- [2026-12-30] Guinness Multi-Asset Balanced C USDH Acc (0P0001FBC3) - Yahoo! Finance Canada — Yahoo! Finance Canada
 - [2026-12-29] Previsión del precio del oro en 2026 y 2027: escenarios, factores clave y cómo invertir desde España - Rankia — Rankia
 - [2026-12-29] The most popular funds of 2026 - Interactive Investor — Interactive Investor
-- [2026-12-28] WisdomTree Corn - EUR Daily Hedged | JE00B3ZQRP79 | A1PCFL - extraETF — extraETF
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)
 N/D (sin transacciones recientes de directivos en Yahoo Finance)

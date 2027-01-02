@@ -1,35 +1,35 @@
 {
  "red_team": [
   {
-   "ataque": "Solapamiento y concentración excesiva en el mismo tema",
-   "evidencia": "El inversor ya posee un 2.0 % en REMX, 0.44 % en MP Materials y 0.12 % en USA Rare Earth, sumando un 2.94 % en el tema de tierras raras (cartera.json, 2027-01-02)."
+   "ataque": "Tendencia estructura marcadamente bajista a medio y largo plazo, situándose muy lejos de medias clave y sufriendo fuertes caídas anuales.",
+   "evidencia": "El precio cotiza a 9,05 EUR, un -29,2 % por debajo de su SMA200 (12,77 EUR) y con un rendimiento a 1 año del -28,0 % (yfinance, cierre 2026-12-30)."
   },
   {
-   "ataque": "Infracción de reglas de cartera por activos especulativos",
-   "evidencia": "El conjunto de especulativas está en 13.38 %, superando el límite máximo permitido de 12.0 % (cartera.json, 2027-01-02)."
+   "ataque": "Opacidad total de métricas fundamentales (PER, P/NAV, EV/EBITDA) en el paquete de datos para evaluar el valor real subyacente.",
+   "evidencia": "Capitalización, PER, EV/EBITDA, P/B y P/NAV figuran como N/D en el paquete (yfinance, cierre 2026-12-30)."
   },
   {
-   "ataque": "Falta total de visibilidad fundamental y de valoración",
-   "evidencia": "PER, EV/EBITDA, P/NAV y estados financieros en N/D (yfinance, 2026-12-30), operando a ciegas sobre las compañías subyacentes."
+   "ataque": "Riesgo de sobreconcentración temática en tierras raras y superación de los límites de riesgo en cartera global.",
+   "evidencia": "El tema 'Tierras raras' acumula un 2,94 % en 4 posiciones (incluyendo REMX al 2,0 %) y el bloque especulativo alcanza el 13,38 %, superando el límite del 12,0 % (cartera.json, 2027-01-02)."
   },
   {
-   "ataque": "Tendencia técnica bajista pronunciada",
-   "evidencia": "Precio de cierre a 9,05 EUR, situado un -29,2 % por debajo de su SMA200 (12,77 EUR) con tendencia bajista clara (calculado, 2026-12-30)."
+   "ataque": "Elevada volatilidad sin compensación vía flujos de caja o dividendos para el inversor.",
+   "evidencia": "Volatilidad anualizada del 44,1 % y 0 % de dividendo por tratarse de un ETF de acumulación (yfinance, cierre 2026-12-30)."
   }
  ],
- "veredicto_tras_ataque": "muerta",
- "sentencia": "DESCARTAR",
+ "veredicto_tras_ataque": "herida",
+ "sentencia": "ESPERAR",
  "precio_entrada": {
-  "rango": "no entrar",
-  "metodo": "La tesis muere por sobrepasar el límite de activos especulativos de la cartera y por alta redundancia temática.",
-  "margen_seguridad": "N/D"
+  "rango": "7,44 - 7,99 EUR",
+  "metodo": "Soporte técnico de mínimos de 52 semanas y soporte reciente de 20 sesiones (yfinance, cierre 2026-12-30).",
+  "margen_seguridad": "ESTIMACIÓN: Descuento del 12 % al 18 % sobre el precio actual (9,05 EUR) para aproximarse al soporte mayor en 7,44 EUR (yfinance, cierre 2026-12-30)."
  },
  "tres_argumentos_en_contra": [
-  "1) La cartera ya incumple el límite global de activos especulativos (13,38 % frente al 12,0 % máx) (cartera.json, 2027-01-02).",
-  "2) Alta redundancia y solapamiento con otras 3 posiciones del mismo sector que suman un 2,94 % de exposición (cartera.json, 2027-01-02).",
-  "3) Imposibilidad absoluta de valorar fundamentalmente el activo al estar todos los múltiplos y balances en N/D (yfinance, 2026-12-30)."
+  "1) Tendencia técnica de largo plazo marcadamente bajista, cotizando a un -29,2 % de la SMA200 (12,77 EUR) y sufriendo una caída acumulada del -28,0 % en el último año (yfinance, cierre 2026-12-30).",
+  "2) Imposibilidad de validar la valoración fundamental del vehículo por falta de datos sobre el P/NAV y los múltiplos de las compañías subyacentes (yfinance, cierre 2026-12-30).",
+  "3) Conflicto con las reglas de asignación de cartera: existe solapamiento significativo con el ETF REMX (2,0 %) y las posiciones especulativas globales suman un 13,38 %, rebasando el tope permitido del 12,0 % (cartera.json, 2027-01-02)."
  ],
- "hecho_que_invalida_la_tesis": "Si el conjunto de activos especulativas de la cartera no se reduce por debajo del 12,0% (cartera.json, 2027-01-02).",
- "que_cambiaria_el_veredicto": "Una reestructuración completa de la cartera que libere espacio en el cupo de especulativas y elimine el solapamiento con REMX.",
- "confianza": "alta"
+ "hecho_que_invalida_la_tesis": "Perdida y cierre semanal por debajo del soporte fundamental de mínimos de 52 semanas en 7,44 EUR (yfinance, cierre 2026-12-30).",
+ "que_cambiaria_el_veredicto": "Disponer del desglose de NAV e informes financieros consolidados de las participadas del ETF, reducir las posiciones especulativas en cartera por debajo del 12,0 % (cartera.json, 2027-01-02) y recuperar la SMA200 de 12,77 EUR (yfinance, cierre 2026-12-30).",
+ "confianza": "baja"
 }

@@ -1,31 +1,39 @@
 {
  "red_team": [
   {
-   "ataque": "Deterioro financiero severo y destrucción de FCF",
-   "evidencia": "El flujo de caja libre (FCF) es fuertemente negativo (-328,1 M USD en 2025 y -173,1 M USD en 2024), con un margen operativo que ha caído hasta el -64,6 % en 2025 (yfinance, 2026-12-31)."
+   "ataque": "Deterioro severo y sostenido de la rentabilidad operativa",
+   "evidencia": "Margen operativo de -64,6 % y margen neto de -38,3 % en 2025 (yfinance, 2025), frente a un margen operativo del 63,5 % en 2022 (yfinance, 2022)."
   },
   {
-   "ataque": "Valoración excesiva e injustificada por fundamentales",
-   "evidencia": "Cotiza a un EV/EBITDA de 121,49x y un PER forward de 152,15x, muy por encima de competidores como Lynas (EV/EBITDA 37,23x) (yfinance, 2026-12-31)."
+   "ataque": "Destrucción masiva de flujo de caja libre",
+   "evidencia": "FCF negativo de -328,1 M USD en 2025 y -173,1 M USD en 2024 (yfinance, 2025)."
   },
   {
-   "ataque": "Incumplimiento de las reglas de riesgo de la cartera por exceso de exposición especulativa",
-   "evidencia": "El conjunto de posiciones especulativas asciende al 13,38 %, superando el límite máximo conjunto del 12,0 % estipulado en las reglas (cartera.json, 2027-01-02)."
+   "ataque": "Valoración excesiva e injustificada por múltiplos",
+   "evidencia": "EV/EBITDA de 121,49x y PER forward de 152,15x (yfinance, 2026-12-31), muy por encima de competidores como Neo Performance (EV/EBITDA 12,47x)."
+  },
+  {
+   "ataque": "Incumplimiento de las reglas de riesgo de la cartera por concentración especulativa",
+   "evidencia": "El conjunto de valores especulativos alcanza el 13,38 %, superando el límite conjunto del 12,0 % (cartera.json, 2027-01-02)."
+  },
+  {
+   "ataque": "Estructura de endeudamiento creciente a pesar de acumular caja por financiación",
+   "evidencia": "Deuda total de 1,01 B USD en 2025 frente a 678,5 M USD en 2022 (yfinance, 2025)."
   }
  ],
  "veredicto_tras_ataque": "muerta",
  "sentencia": "DESCARTAR",
  "precio_entrada": {
   "rango": "no entrar",
-  "metodo": "Tesis invalidada por destrucción de caja, valoración desbocada y vulneración de límites de cartera.",
+  "metodo": "Tesis invalidada por destrucción de márgenes operativos y valoración desproporcionada (EV/EBITDA 121,49x con EBIT negativo).",
   "margen_seguridad": "N/D"
  },
  "tres_argumentos_en_contra": [
-  "1) El margen operativo es profundamente negativo (-64,6 % en 2025), lo que demuestra que el negocio actual no es rentable de forma ordinaria (yfinance, 2026-12-31).",
-  "2) La valoración por múltiplos es extrema (PER forward de 152,15x y EV/EBITDA de 121,49x), penalizada además frente a competidores directos como Lynas (EV/EBITDA de 37,23x) (yfinance, 2026-12-31).",
-  "3) La inclusión de este valor infringe la regla de tope conjunto de posiciones especulativas (13,38% actual vs 12,0% máx.) (cartera.json, 2027-01-02)."
+  "1) Margen operativo negativo de -64,6 % en 2025 (yfinance, 2025) que demuestra la incapacidad actual de generar beneficios recurrentes.",
+  "2) Flujo de caja libre fuertemente deficitario (-328,1 M USD en 2025, yfinance, 2025) que quema la caja disponible rápidamente.",
+  "3) Múltiplo EV/EBITDA de 121,49x (yfinance, 2026-12-31) completamente desconectado de la realidad operativa de pérdidas."
  ],
- "hecho_que_invalida_la_tesis": "Si el FCF anual de 2026 no logra reducir la quema de caja por debajo de -100 M USD o si la deuda neta vuelve a terreno positivo de forma estructural.",
- "que_cambiaria_el_veredicto": "Un giro radical hacia la rentabilidad operativa positiva sostenida, una valoración razonable por debajo de 25x EV/EBITDA y la resolución del exceso de riesgo en el bucket especulativo de la cartera.",
+ "hecho_que_invalida_la_tesis": "Si el margen operativo anual no recupera terreno positivo (> 0 %) en los próximos resultados completos.",
+ "que_cambiaria_el_veredicto": "Un giro radical hacia la rentabilidad positiva demostrada mediante la estabilización de costes y márgenes operativos superiores al 15 %, acompañado de un EV/EBITDA inferior a 15x.",
  "confianza": "alta"
 }

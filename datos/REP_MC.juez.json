@@ -1,35 +1,39 @@
 {
  "red_team": [
   {
-   "ataque": "Deterioro estructural de márgenes frente al sector integrado",
-   "evidencia": "El margen operativo (EBIT) de Repsol es del 4,7% en 2025, muy por debajo de competidores como TotalEnergies (17,0%) o Shell (15,2%) (yfinance, 2027-01-02)."
+   "ataque": "Deterioro severo de márgenes y rentabilidad operativa frente a sus pares.",
+   "evidencia": "Margen operativo de Repsol del 4,7 % en 2025 frente al 12,9 % de ExxonMobil, 15,0 % de Chevron, 17,0 % de TotalEnergies y 15,2 % de Shell (yfinance, 2027-01-02)."
   },
   {
-   "ataque": "Explosión de la deuda neta y apalancamiento operativo en tendencia alcista",
-   "evidencia": "La ratio Deuda neta / EBITDA ha escalado desde 0,54x en 2022 hasta 1,65x en 2025 (yfinance, 2027-01-02)."
+   "ataque": "Aumento preocupante de la deuda neta y apalancamiento en los últimos ejercicios.",
+   "evidencia": "La deuda neta subió de 6,85 B EUR en 2022 a 9,98 B EUR en 2025, elevando la ratio deuda neta/EBITDA de 0,54x a 1,65x (yfinance, 2027-01-02)."
   },
   {
-   "ataque": "Historial crónico de recortes en la retribución al accionista",
-   "evidencia": "El dividendo presenta múltiples recortes históricos (destacando 2002, 2010, 2013, 2015, 2016, 2020 y 2021) (yfinance, 2027-01-02)."
+   "ataque": "Degradación de la cobertura de intereses por caída del EBIT.",
+   "evidencia": "La cobertura de intereses (EBIT/intereses) cayó desde 18,30x en 2022 hasta 6,97x en 2025 (yfinance, 2027-01-02)."
   },
   {
-   "ataque": "Euforia de mercado ya descontada en precio tras un rally extremo",
-   "evidencia": "Repsol subió un 85%-91% en 2026 impulsada por el rebote del crudo, situándose a solo -6,9% de sus máximos de 52 semanas (OkDiario / yfinance, 2027-01-01)."
+   "ataque": "Historial errático de dividendos con múltiples recortes en el pasado.",
+   "evidencia": "Recortes de dividendo detectados en 2002, 2010, 2013, 2015, 2016, 2020 y 2021 (yfinance, 2027-01-02)."
+  },
+  {
+   "ataque": "Riesgo de agotamiento del rally bursátil por sobrecompra y dependencia del precio del crudo.",
+   "evidencia": "Revalorización del 91,5 % a 1 año con el precio a 29,45 EUR, un +14,7 % sobre su SMA200 y RSI diario en 62,4 (yfinance, 2026-12-31)."
   }
  ],
  "veredicto_tras_ataque": "herida",
  "sentencia": "ESPERAR",
  "precio_entrada": {
-  "rango": "23,50 - 25,50 EUR",
-  "metodo": "Descuento sobre el soporte clave de 25,55 EUR (yfinance, 2026-12-31) y alineación con la SMA200 de 25,67 EUR.",
-  "margen_seguridad": "Aproximadamente 15% de rebaja frente al cierre actual de 29,45 EUR para compensar el incremento de deuda neta / EBITDA a 1,65x."
+  "rango": "23,50 EUR - 25,50 EUR",
+  "metodo": "Descuento sobre el soporte técnico de la SMA200 (25,67 EUR) y mínimos de referencia (23,68 EUR)",
+  "margen_seguridad": "Margen de seguridad del 15% respecto al precio de cierre actual (29,45 EUR) para absorber la volatilidad del crudo y el apalancamiento creciente."
  },
  "tres_argumentos_en_contra": [
-  "1) Margen operativo y neto muy inferior a la media del sector integrado (4,7% y 3,5% respectivamente en 2025) (yfinance, 2027-01-02).",
-  "2) Incremento rápido del apalancamiento, con la ratio Deuda Neta / EBITDA triplicándose desde 0,54x en 2022 hasta 1,65x en 2025 (yfinance, 2027-01-02).",
-  "3) Historial inestable de dividendos con 7 recortes significativos en las últimas dos décadas (yfinance, 2027-01-02)."
+  "1) Margen operativo de apenas el 4,7 % en 2025, muy inferior al de competidores como TotalEnergies (17,0 %) o Shell (15,2%) (yfinance, 2027-01-02).",
+  "2) Incremento sostenido del apalancamiento financiero, con la deuda neta escalando de 6,85 B EUR en 2022 a 9,98 B EUR en 2025 (yfinance, 2027-01-02).",
+  "3) Historial de dividendos inestable con hasta 7 recortes significativos en las últimas dos décadas (yfinance, 2027-01-02)."
  ],
- "hecho_que_invalida_la_tesis": "Si la ratio Deuda Neta / EBITDA supera 2,0x en los resultados anuales oficiales o el precio perfora de forma consistente el soporte de 23,68 EUR con aumento de volumen.",
- "que_cambiaria_el_veredicto": "Una corrección mayor del precio hacia el rango de soporte técnico que ofrezca un margen de seguridad superior, combinada con una estabilización de la deuda neta por debajo de 1,2x EBITDA.",
+ "hecho_que_invalida_la_tesis": "Si la ratio de deuda neta / EBITDA supera 2,0x o el flujo de caja libre anual vuelve a terreno negativo de forma recurrente en los próximos trimestres.",
+ "que_cambiaria_el_veredicto": "Una estabilización de los márgenes operativos por encima del 8% y una reducción neta de la deuda por debajo de 8 B EUR con un soporte técnico consolidado. Confianza: media.",
  "confianza": "media"
 }

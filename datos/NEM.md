@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · Newmont (NEM)
-Generado: 2027-01-02 07:17 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2027-01-02 17:47 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -54,7 +54,7 @@ Generado: 2027-01-02 07:17 UTC · Precio de cierre: 2026-12-31 · Fuente mercado
 | Precio / valor contable (P/B) | 3,10x | yfinance |
 | P/NAV (solo mineras) | N/D — requiere NAV por proyecto, no está en Yahoo; revisar informe anual | - |
 | Beta (5 años mensual) | 0,57 | yfinance |
-| Consenso analistas / precio objetivo | buy · 14 analistas · objetivo 131,99 | yfinance |
+| Consenso analistas / precio objetivo | none · 14 analistas · objetivo 131,99 | yfinance |
 
 **Media de 5 años (aproximada con precio medio de cada ejercicio y estados anuales; N/D en años con pérdidas):**
 | Métrica | Media 5a aprox. | Actual | Actual vs media |
@@ -135,11 +135,11 @@ Fuente: Yahoo Finance vía yfinance (P/S trailing 12m y margen neto TTM), misma 
 
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
 - [2027-01-01] Santa Cruz ya cobró por adelantado US$20,5 millones de las regalías mineras de 2027 - Minería & Desarrollo — Minería & Desarrollo
+- [2026-12-31] Newmont Corporation (NEM.AX) Stock Price, News, Quote & History - Yahoo! Finance Canada — Yahoo! Finance Canada
+- [2026-12-31] Newmont Mining Stock Price Forecast. Should You Buy NEM? - StockInvest.us — StockInvest.us
 - [2026-12-30] Análisis técnico de Newmont (KALSHI:NEMUSD.P) - TradingView — TradingView
 - [2026-12-30] Cotización Newmont Corp - NEM hoy 2026-12-30 - Bloomberg Línea — Bloomberg Línea
 - [2026-12-30] NEWMONT FONCREAGRO DONA BIENES DE AYUDA HUMANITARIA Y MOTOBOMBAS A INDECI CAJAMARCA PARA REFORZAR LA RESPUESTA ANTE EL FENÓMENO DE EL NIÑO - RCR Peru — RCR Peru
-- [2026-12-30] NEMUSD.P Gráficos y cotizaciones - TradingView — TradingView
-- [2026-12-30] Newmont Mining Corporation (NEM) stock price, news, quote and history - Yahoo Finance UK — Yahoo Finance UK
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)
 - 2026-12-01 · Sale at price 106.74 per share. · 3,9 k acc · 414,4 k $ · Chief Executive Officer

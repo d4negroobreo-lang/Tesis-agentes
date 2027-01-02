@@ -1,39 +1,35 @@
 {
  "red_team": [
   {
-   "ataque": "Tendencia técnica bajista profunda con precio cotizando un -24,8 % por debajo de su SMA200",
-   "evidencia": "Precio de cierre 1.526,79 USD frente a SMA200 de 2.029,97 USD (yfinance, 2027-01-02)"
+   "ataque": "Inexistencia total de estados financieros, ingresos, márgenes y ROIC que permitan calcular un valor intrínseco fundamental.",
+   "evidencia": "N/D (yfinance, 2027-01-02)"
   },
   {
-   "ataque": "Destrucción de valor interanual masiva con una caída del -45,6 % respecto a máximos de 52 semanas",
-   "evidencia": "Máximo de 52 semanas en 2.805,50 USD y precio actual en 1.526,79 USD (yfinance, 2027-01-02)"
+   "ataque": "Tendencia técnica netamente bajista con el precio un 25,8% por debajo de su media de 200 sesiones.",
+   "evidencia": "Distancia a SMA200 del -25,8% y tendencia bajista (calculado, 2027-01-02)"
   },
   {
-   "ataque": "Pérdida de tracción relativa frente a su principal comparable del sector cripto (Bitcoin)",
-   "evidencia": "Ethereum perdió terreno frente a Bitcoin durante el cierre de 2026 (TradingView / BeInCrypto, 2027-01-01)"
+   "ataque": "La acumulación de 'ballenas' y el aumento de direcciones son métricas de sentimiento o actividad en red que no garantizan flujo de caja ni protección frente a caídas adicionales.",
+   "evidencia": "Ethereum perdió el 46% en 2026 (BeInCrypto, 2027-01-01)"
   },
   {
-   "ataque": "Infracción grave de los límites de riesgo de la cartera en el agregado de activos especulativos",
-   "evidencia": "Las posiciones especulativas suman un 13,38 %, superando el límite máximo recomendado del 12,0 % (cartera.json, 2027-01-02)"
-  },
-  {
-   "ataque": "Incertidumbre regulatoria global creciente sin contabilidad tradicional ni flujos auditados",
-   "evidencia": "Escrutinio legal global creciente sobre criptoactivos y ausencia de estados financieros tradicionales (Google News / yfinance, 2027-01-02)"
+   "ataque": "Incumplimiento de los límites de riesgo conjunto de la cartera para activos especulativos.",
+   "evidencia": "Tema Cripto en 13,38% superando el límite conjunto del 12,0% (cartera.json, 2027-01-02)"
   }
  ],
- "veredicto_tras_ataque": "herida",
- "sentencia": "ESPERAR",
+ "veredicto_tras_ataque": "muerta",
+ "sentencia": "DESCARTAR",
  "precio_entrada": {
-  "rango": "1.200,00 - 1.300,00 USD",
-  "metodo": "Alineación con el soporte crítico plurianual y mínimo de 52 semanas",
-  "margen_seguridad": "Testeo de los mínimos recientes de 1.245,52 USD con un descuento adicional del ~15-20% frente al precio actual"
+  "rango": "no entrar",
+  "metodo": "La tesis carece de soporte fundamental contable y viola los límites de riesgo de la cartera en activos especulativos.",
+  "margen_seguridad": "N/D"
  },
  "tres_argumentos_en_contra": [
-  "1) El activo se encuentra en una clara tendencia bajista de medio plazo, cotizando un -24,8 % por debajo de su media de 200 sesiones (yfinance, 2027-01-02).",
-  "2) La cartera incumple su propia regla de riesgo al tener las posiciones especulativas en un 13,38 %, superando el límite del 12,0 % (cartera.json, 2027-01-02).",
-  "3) Ethereum sigue perdiendo terreno relativo frente a Bitcoin en el mercado de criptoactivos (TradingView, 2027-01-01)."
+  "1) Ausencia total de datos fundamentales, balances, PER y flujos de caja que impiden cualquier análisis de valoración tradicional (yfinance, 2027-01-02).",
+  "2) La exposición global al bloque cripto (13,38%) ya supera el límite máximo permitido del 12,0% en cartera (cartera.json, 2027-01-02).",
+  "3) Estructura de precios bajista con una caída anual del 35,0% y una cotización muy por debajo de la media de 200 sesiones (calculado, 2027-01-02)."
  ],
- "hecho_que_invalida_la_tesis": "Si las posiciones especulativas totales de la cartera superan el 15,0 % o si el precio rompe a la baja el soporte crítico de 1.200,00 USD con volumen institucional vendedor.",
- "que_cambiaria_el_veredicto": "Una recuperación sostenida por encima de la SMA200 (2.029,97 USD) acompañada de una reducción previa de la exposición especulativa en cartera por debajo del 12,0 %.",
- "confianza": "media"
+ "hecho_que_invalida_la_tesis": "Si el solapamiento del bloque cripto en cartera se mantiene por encima del 12,0% máximo permitido o si la tendencia técnica perfora el soporte crítico de 1.245,52 USD (mínimo de 52 semanas).",
+ "que_cambiaria_el_veredicto": "La disponibilidad de estados financieros auditados, modelos de valoración de flujo de caja libre aplicables al protocolo, y que la cartera tuviera espacio disponible por debajo del límite de especulativas.",
+ "confianza": "alta"
 }

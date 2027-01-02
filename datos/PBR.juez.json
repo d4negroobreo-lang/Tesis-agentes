@@ -1,39 +1,35 @@
 {
  "red_team": [
   {
-   "ataque": "Colapso del Flujo de Caja Libre (FCF): El FCF se ha derrumbado un 58,8% desde los 40,14 B en 2022 hasta 16,53 B en 2025, mientras el Capex se disparó un 103,8% hasta 19,52 B (yfinance, cierre 2026-12-31).",
-   "evidencia": "yfinance, cierre 2026-12-31"
+   "ataque": "Riesgo político y soberano extremo (Lula Panic) que justifica una valoración perpetuamente deprimida.",
+   "evidencia": "Alto riesgo político en Brasil y control mayoritario del Estado (Google News RSS, 2026-12-30)."
   },
   {
-   "ataque": "Deterioro de la liquidez a corto plazo: El ratio de liquidez (current ratio) se sitúa en 0,71x en 2025, lo que indica que los activos corrientes no cubren los pasivos a corto plazo (yfinance, cierre 2026-12-31).",
-   "evidencia": "yfinance, cierre 2026-12-31"
+   "ataque": "Historial errático de dividendos con recortes severos recientes.",
+   "evidencia": "Recortes detectados: 2023 (6,57 a 2,94) y 2025 (2,87 a 0,83) (calculado sobre histórico, 2026-12-31)."
   },
   {
-   "ataque": "Historial crónico de recortes de dividendo: A pesar del atractivo 9,8% actual, la empresa ha recortado el dividendo en 8 ocasiones (2002, 2005, 2012, 2013, 2018, 2020, 2023 y 2025), evidenciando que su política de retribución es altamente inestable (yfinance, cierre 2026-12-31).",
-   "evidencia": "yfinance, cierre 2026-12-31"
+   "ataque": "Deterioro de la liquidez a corto plazo por debajo de la unidad.",
+   "evidencia": "Liquidez (current ratio) de 0,71x en 2025 (yfinance, 2026-12-31)."
   },
   {
-   "ataque": "Riesgo de intervención política y gubernamental (Lula Panic): El Estado brasileño utiliza la compañía con fines políticos, lo que justifica estructuralmente su descuento de valoración y amenaza la rentabilidad futura (Seeking Alpha, 2026-12-30).",
-   "evidencia": "Seeking Alpha, 2026-12-30"
-  },
-  {
-   "ataque": "Aumento de la carga de endeudamiento: La deuda neta / EBITDA ha escalado desde 0,63x en 2022 hasta 1,44x en 2025, encareciendo su perfil de riesgo financiero (yfinance, cierre 2026-12-31).",
-   "evidencia": "yfinance, cierre 2026-12-31"
+   "ataque": "Incremento acusado del Capex que comprime fuertemente el flujo de caja libre.",
+   "evidencia": "Capex de 19,52 B en 2025 frente a 9,58 B en 2022; FCF reducido a 16,53 B desde 40,14 B (yfinance, 2026-12-31)."
   }
  ],
  "veredicto_tras_ataque": "herida",
  "sentencia": "ESPERAR",
  "precio_entrada": {
-  "rango": "10,46 USD - 12,50 USD",
-  "metodo": "Descuento adicional sobre soporte técnico de mínimos de 52 semanas (10,46 USD) para compensar el riesgo político y la volatilidad del FCF.",
-  "margen_seguridad": "Superior al 25% respecto al precio actual de 16,53 USD."
+  "rango": "12,00 - 14,00 USD",
+  "metodo": "Descuento adicional sobre soportes técnicos y mayor margen de seguridad ante el riesgo político.",
+  "margen_seguridad": "Insuficiente al precio actual de 16,53 USD debido a la volatilidad del 39,5% y el riesgo regulatorio brasileño."
  },
  "tres_argumentos_en_contra": [
-  "1) El FCF ha caído un 58,8% entre 2022 (40,14 B) y 2025 (16,53 B) debido a un fuerte incremento del Capex (yfinance, cierre 2026-12-31).",
-  "2) La ratio de liquidez (current ratio) de 0,71x en 2025 refleja debilidad en el balance a corto plazo (yfinance, cierre 2026-12-31).",
-  "3) El dividendo cuenta con un historial de 8 recortes en las últimas dos décadas, demostrando alta volatilidad y nula previsibilidad (yfinance, cierre 2026-12-31)."
+  "1) Historial constante de recortes de dividendo (ej. 2023 y 2025), lo que invalida la promesa de rentabilidad fija del 9,8% (yfinance, 2026-12-31).",
+  "2) Ratio de liquidez (current ratio) de 0,71x en 2025, reflejando tensiones de tesorería a corto plazo (yfinance, 2026-12-31).",
+  "3) Intervencionismo político estatal latente que limita la asignación óptima de capital frente al aumento del Capex (Google News RSS, 2026-12-30)."
  ],
- "hecho_que_invalida_la_tesis": "Si el FCF anual de 2026 desciende por debajo de los 10.000 millones de BRL/USD o el Estado brasileño implementa controles de precios que contraigan el margen operativo por debajo del 20% (yfinance, cierre 2026-12-31).",
- "que_cambiaria_el_veredicto": "Una estabilización del Capex con recuperación sostenida del FCF por encima de 20.000 millones y un compromiso legal vinculante sobre la política de dividendos que reduzca la injerencia política.",
+ "hecho_que_invalida_la_tesis": "Si el gobierno brasileño aprueba un decreto de control de precios de combustibles que reduzca el margen operativo por debajo del 20% en un trimestre.",
+ "que_cambiaria_el_veredicto": "Una estabilización de la política de dividendos durante al menos 3 años consecutivos y una mejora del ratio de liquidez por encima de 1,00x.",
  "confianza": "media"
 }

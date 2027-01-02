@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · Ivanhoe Mines (IVN.TO)
-Generado: 2027-01-02 07:18 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2027-01-02 17:52 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -124,20 +124,20 @@ Fuente: Yahoo Finance vía yfinance (P/S trailing 12m y margen neto TTM), misma 
 3) El múltiplo implícito está +196 % frente a la mediana → **CARA** (Damodaran: el P/S solo se lee junto al margen; sin ajustar por crecimiento).
 
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
-- [2027-01-01] Ivanhoe Electric Inc. (IE) Stock Price, News, Quote & History - Yahoo! Finance Canada — Yahoo! Finance Canada
 - [2027-01-01] Ivanhoe Mines (TSX:IVN) Stock Looks Fully Valued On Future Cash Flow - Simply Wall St — Simply Wall St
-- [2027-01-01] Lundin Mining Corporation (LUN.TO) Stock Price, News, Quote & History - Yahoo! Finance Canada — Yahoo! Finance Canada
 - [2027-01-01] Copper price soars in New York as Trump imposes tariff on refined metal - Mining.com — Mining.com
+- [2026-12-31] Lundin Mining Corporation (LUN.TO) Stock Price, News, Quote & History - Yahoo! Finance Canada — Yahoo! Finance Canada
+- [2026-12-31] The top 50 biggest mining companies in the world - Mining.com — Mining.com
 - [2026-12-31] IVANHOE CAPITAL PROVIDES ANNUAL UPDATE ON PREVIOUSLY DISCLOSED IVANHOE MINES' SHAREHOLDINGS OF ROBERT FRIEDLAND - PR Newswire Canada — PR Newswire Canada
-- [2026-12-30] (IVN) Strategic Equity Report (IVN:CA) - Stock Traders Daily — Stock Traders Daily
+- [2026-12-27] (IVN) Stock Analysis and Trading Signals (IVN:CA) - Stock Traders Daily — Stock Traders Daily
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)
+- 2026-12-31 ·  · 111,4 k acc · N/D $ · 10% Security Holder of Issuer
+- 2026-12-31 ·  · 111,4 k acc · N/D $ · 10% Security Holder of Issuer
 - 2026-12-16 · Exercise of options at price 2.72 per share. · 90,0 k acc · 245,2 k $ · Director or Senior Officer of Insider or
 - 2026-08-05 · Acquisition in the public market at price 7.92 per share. · 4,2 k acc · 33,4 k $ · Director or Senior Officer of Insider or
 - 2026-08-05 · Acquisition in the public market at price 7.94 per share. · 3,3 k acc · 26,6 k $ · Director or Senior Officer of Insider or
 - 2026-05-21 · Disposition in the public market at price 8.31 per share. · 5,2 k acc · 43,2 k $ · Director or Senior Officer of Insider or
-- 2026-05-21 · Disposition in the public market at price 8.32 per share. · 3,9 k acc · 32,4 k $ · Director or Senior Officer of Insider or
-- 2026-05-21 · Disposition in the public market at price 8.32 per share. · 300,00 acc · 2,5 k $ · Director or Senior Officer of Insider or
 
 ## 9. Avisos de datos
 - Todos los importes están en la moneda de la empresa salvo que se indique.

@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · Freeport-McMoRan (FCX)
-Generado: 2027-01-02 07:16 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2027-01-02 17:46 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -54,7 +54,7 @@ Generado: 2027-01-02 07:16 UTC · Precio de cierre: 2026-12-31 · Fuente mercado
 | Precio / valor contable (P/B) | 3,85x | yfinance |
 | P/NAV (solo mineras) | N/D — requiere NAV por proyecto, no está en Yahoo; revisar informe anual | - |
 | Beta (5 años mensual) | 1,42 | yfinance |
-| Consenso analistas / precio objetivo | none · 22 analistas · objetivo 73,68 | yfinance |
+| Consenso analistas / precio objetivo | buy · 22 analistas · objetivo 73,68 | yfinance |
 
 **Media de 5 años (aproximada con precio medio de cada ejercicio y estados anuales; N/D en años con pérdidas):**
 | Métrica | Media 5a aprox. | Actual | Actual vs media |
@@ -137,9 +137,9 @@ Fuente: Yahoo Finance vía yfinance (P/S trailing 12m y margen neto TTM), misma 
 - [2027-01-01] Key facts: Freeport-McMoRan expects about 1.3 billion pounds; Wells Fargo cuts target to $50 - TradingView — TradingView
 - [2027-01-01] Datos clave: Freeport-McMoRan prevé alrededor de 1.3 mil millones de libras; Wells Fargo reduce el precio objetivo a $50 - TradingView — TradingView
 - [2027-01-01] Why Freeport-McMoRan Stock Crushed it on Thursday - The Globe and Mail — The Globe and Mail
+- [2027-01-01] Freeport-McMoran Plummeted 20% in 3 Months: This J.P. Morgan Analyst Expects a 60% Rebound Soon - Yahoo Finance — Yahoo Finance
 - [2026-12-31] Trump just sent Freeport-McMoRan stock up 10% - TradingView — TradingView
 - [2026-12-31] Freeport-McMoRan respaldada por Goldman Sachs ante los aranceles al cobre - Investing.com España — Investing.com España
-- [2026-12-31] Trump acaba de impulsar un 9% las acciones de Freeport-McMoRan - Invezz — Invezz
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)
 - 2026-11-27 · Stock Gift at price 0.00 per share. · 2,3 k acc · 0,00 $ · Chairman of the Board

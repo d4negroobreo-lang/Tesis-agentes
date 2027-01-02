@@ -1,5 +1,5 @@
 # PAQUETE DE DATOS · Nvidia (NVDA)
-Generado: 2027-01-02 07:20 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2027-01-02 17:56 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -114,7 +114,7 @@ No aplica o no se detecta: la empresa tiene beneficio positivo o ingresos signif
 | Broadcom Inc. (AVGO) | 1,85 T | 41,55x | 12,56x | 29,42x | 16,45x | 51,7 % | 42,7 % | 74,0 % |
 | Taiwan Semiconductor Manufac (TSM) | 1,76 T | 21,98x | 14,49x | 3,10x | 65,13x | 58,0 % | 51,1 % | 1,2 % |
 | Intel Corporation (INTC) | 295,09 B | N/D | 30,95x | 16,09x | 2,57x | 10,3 % | -20,1 % | 0,0 % |
-| QUALCOMM Incorporated (QCOM) | 169,36 B | 12,46x | 13,03x | 16,73x | 5,58x | 20,8 % | 31,6 % | 2,3 % |
+| QUALCOMM Incorporated (QCOM) | 169,36 B | 12,46x | 12,97x | 16,73x | 5,58x | 20,8 % | 31,6 % | 2,3 % |
 | **Nvidia (NVDA)** | 3,24 T | 14,48x | 8,10x | 13,15x | 12,17x | 60,4 % | 55,6 % | 0,6 % |
 Fuente: Yahoo Finance vía yfinance, misma fecha de descarga. N/D = sin dato.
 
@@ -134,12 +134,12 @@ Fuente: Yahoo Finance vía yfinance (P/S trailing 12m y margen neto TTM), misma 
 3) El múltiplo implícito está -46 % frente a la mediana → **BARATA** (Damodaran: el P/S solo se lee junto al margen; sin ajustar por crecimiento).
 
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
+- [2027-01-02] Las 100 mayores empresas del mundo: la caída de Nvidia devuelve a Apple a lo más alto - EL PAÍS — EL PAÍS
 - [2027-01-01] Datos clave: Las ventas de NVIDIA suben un 103%; su consejo investiga a Huang y EE. UU. indaga sobre el presunto desvío de chips a China - TradingView — TradingView
+- [2027-01-01] "Hemos reducido nuestra posición en Nvidia y aprovechado las bajas valoraciones del software" - Vozpopuli — Vozpopuli
 - [2026-12-31] Nvidia cierra 2026 con una caída del 28% y pierde 1,3 billones en valor - Investing.com España — Investing.com España
-- [2026-12-31] "Hemos reducido nuestra posición en Nvidia y aprovechado las bajas valoraciones del software" - Estrategias de Inversión — Estrategias de Inversión
-- [2026-12-31] Las acciones de Nvidia cierran su peor año desde 2022 con una advertencia de 95 dólares - Yahoo — Yahoo
+- [2026-12-31] Las acciones de Nvidia cierran su peor año desde 2022 con una advertencia de 95 dólares - BeInCrypto — BeInCrypto
 - [2026-12-31] META_TITLE_QUOTE - Yahoo Finance — Yahoo Finance
-- [2026-12-31] Is Nvidia Stock a Buy Below $145? - The Motley Fool — The Motley Fool
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)
 - 2026-12-23 · Stock Gift at price 0.00 per share. · 35,0 k acc · 0,00 $ · Director

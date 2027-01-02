@@ -1,39 +1,39 @@
 {
  "red_team": [
   {
-   "ataque": "Valoración extrema e injustificable por ventas o beneficios",
-   "evidencia": "EV/Ventas de 410,27x y P/S de 1.223,50x frente a competidores como BWX (3,50x) (yfinance, 2026-12-31)."
+   "ataque": "Valoración desorbitada por P/S: El EV/Ventas es de 410,27x y el P/S trailing de 1.223,50x, muy por encima de sus comparables como BWX Technologies (3,50x) y Cameco (8,25x)",
+   "evidencia": "yfinance, cierre 2026-12-31"
   },
   {
-   "ataque": "Dilución masiva de los accionistas",
-   "evidencia": "El número de acciones pasó de 70,3 M en 2022 a 146,4 M en 2025, con una dilución interanual del 48,0 % en 2025 (yfinance, 2026-12-31)."
+   "ataque": "Dilución masiva de acciones: El número de acciones pasó de 98,9 millones en 2024 a 146,4 millones en 2025, representando una dilución interanual del 48,0%",
+   "evidencia": "yfinance, 2025"
   },
   {
-   "ataque": "Falta absoluta de ingresos consolidados y quema de caja creciente",
-   "evidencia": "Ingresos de 0,00 en los últimos 4 años y flujo de caja libre negativo de -115,4 M en 2025 (yfinance, 2026-12-31)."
+   "ataque": "Inexistencia de ingresos reales: Los ingresos de los últimos ejercicios son 0,00 o insignificantes (3,1 M 12m), sin margen bruto ni operativo positivo histórico",
+   "evidencia": "yfinance, 2025-2026"
   },
   {
-   "ataque": "Incumplimiento grave de las normas de gestión de cartera",
-   "evidencia": "El peso actual es del 3.8 % (máximo permitido 2.0 %) y las especulativas suman 13,38 % (máximo conjunto 12.0 %) (cartera.json, 2027-01-02)."
+   "ataque": "Ventas de acciones por parte de directivos (General Counsel y officers) en diciembre de 2026 a precios entre 18,92 USD y 22,75 USD",
+   "evidencia": "SEC EDGAR, 2026-12-21"
   },
   {
-   "ataque": "Ventas de acciones por parte de directivos e insiders",
-   "evidencia": "Transacciones de venta del General Counsel y officers en diciembre de 2026 a precios entre 18,92 y 22,75 USD (SEC EDGAR, 2026-12-31)."
+   "ataque": "Incumplimiento grave de las normas de cartera del inversor: El peso actual es del 3,8% frente al límite máximo del 2,0%, y las especulativas suman el 13,38% superando el tope conjunto del 12,0%",
+   "evidencia": "cartera.json, 2027-01-02"
   }
  ],
  "veredicto_tras_ataque": "muerta",
- "sentencia": "DESCARTRAR",
+ "sentencia": "DESCARTAR",
  "precio_entrada": {
   "rango": "no entrar",
-  "metodo": "La tesis queda completamente invalidada por el riesgo normativo, la ausencia de ingresos y el grave incumplimiento de los límites de cartera.",
+  "metodo": "La tesis queda completamente invalidada por la combinación de valoración extrema, incumplimiento de los límites de riesgo de la cartera y falta de ingresos operativos.",
   "margen_seguridad": "N/D"
  },
  "tres_argumentos_en_contra": [
-  "1) La empresa no genera ingresos recurrentes significativos (3,1 M USD en 12m) a pesar de cotizar a una capitalización de 3,76 B USD (yfinance, 2026-12-31).",
-  "2) Dilución interanual descontrolada del 48,0 % en 2025, destruyendo el valor por acción para los inversores actuales (yfinance, 2026-12-31).",
-  "3) Incumplimiento directo de la regla 9 de la cartera al superar el límite individual (3.8 % frente al 2.0 % máx.) y el límite conjunto de especulativas (13,38 % frente al 12.0 % máx.) (cartera.json, 2027-01-02)."
+  "1) P/S extremo de 1.223,50x y EV/Ventas de 410,27x que descuentan un crecimiento utópico sin ingresos consolidados (yfinance, cierre 2026-12-31).",
+  "2) Dilución interanual del 48,0% en 2025 que destruye el valor para el accionista actual (yfinance, 2025).",
+  "3) Violación directa de las reglas de gestión de riesgos de la cartera: pesa un 3,8% frente al 2,0% permitido y las especulativas alcanzan el 13,38% (cartera.json, 2027-01-02)."
  ],
- "hecho_que_invalida_la_tesis": "Si la NRC deniega formalmente la licencia de diseño para los microreactores o si la quema de caja anual supera los 200 M USD sin hitos comerciales firmes.",
- "que_cambiaria_el_veredicto": "Un cambio requeriría la obtención de ingresos comerciales recurrentes verificables, contratos firmes auditados en el 10-K y una reducción de la posición en cartera por debajo del límite del 2.0 %.",
- "confianza": "alta"
+ "hecho_que_invalida_la_tesis": "Si la Nuclear Regulatory Commission (NRC) deniega formalmente las licencias principales de diseño o si la quema de caja anual supera los 200 M USD sin haber firmado contratos comerciales vinculantes superiores a 50 M USD.",
+ "que_cambiaria_le_veredicto": "Sería necesario una reducción drástica de la valoración por debajo de 5x P/S, una estabilización de la dilución accionarial por debajo del 5% anual, la materialización de contratos firmes auditados y la regularización del peso en cartera por debajo del límite del 2,0%. Confianza actual: baja.",
+ "confianza": "baja"
 }

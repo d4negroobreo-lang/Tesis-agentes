@@ -1,39 +1,35 @@
 {
  "red_team": [
   {
-   "ataque": "Valoración desorbitada e insostenible",
-   "evidencia": "PER trailing de 98,50x, un +95% por encima de su media de 5 años (50,58x); P/B de 41,04x (yfinance, 2026-12-30)"
+   "ataque": "Valoración absolutamente inflada: cotiza a un PER de 98,50x, lo que representa un incremento del 95% frente a su media de 5 años (50,58x), y un EV/EBITDA de 43,76x, pagando un múltiplo excesivo para una empresa con histórico de pérdidas y volatilidad extrema en márgenes (yfinance, 2026-12-30).",
+   "evidencia": "PER 98,50x vs media 5a 50,58x; EV/EBITDA 43,76x vs media 5a 41,43x (yfinance, 2026-12-30)."
   },
   {
-   "ataque": "Destrucción crónica de caja y capex no cubierto",
-   "evidencia": "FCF negativo todos los años entre 2022 y 2025 (-13,3 M en 2025) con un FCF yield de -4,6% (yfinance, 2026-12-30)"
+   "ataque": "Destrucción continua de caja operativa y flujo de caja libre (FCF) sistemáticamente negativo (-13,3 M en 2025), financiado mediante una masiva dilución a los accionistas (las acciones pasaron de 344,5 M en 2022 a 439,0 M en 2025, con una dilución interanual del 11,2% en 2025) (yfinance, 2026-12-30).",
+   "evidencia": "FCF de -13,3 M en 2025; acciones de 344,5 M a 439,0 M entre 2022 y 2025 (yfinance, 2026-12-30)."
   },
   {
-   "ataque": "Dilución masiva del accionista para sobrevivir",
-   "evidencia": "Número de acciones pasó de 344,5 M en 2023 a 439,0 M en 2025, con una dilución interanual del 14,6% en 2024 y del 11,2% en 2025 (yfinance, 2026-12-30)"
+   "ataque": "Problemas graves de solvencia a corto plazo y liquidez deficitaria: ratio de liquidez (current ratio) de 0,75x en 2025 (yfinance, 2026-12-30), lo que indica que los activos corrientes no cubren las obligaciones a corto plazo.",
+   "evidencia": "Current ratio de 0,75x en 2025 (yfinance, 2026-12-30)."
   },
   {
-   "ataque": "Problemas graves de liquidez a corto plazo",
-   "evidencia": "Current ratio de 0,75x en 2025 (y 0,34x en 2024), muy por debajo del umbral de seguridad de 1,0x (yfinance, 2026-12-30)"
-  },
-  {
-   "ataque": "Incumplimiento masivo de las reglas de gestión de cartera",
-   "evidencia": "Peso actual en cartera del 5,6% frente al límite máximo del 2,0%; bucket especulativo al 13,38% frente al límite del 12,0% (cartera.json, 2027-01-02)"
+   "ataque": "Incumplimiento flagrante de los límites de riesgo de la cartera: la posición actual pesa un 5,6% frente al límite máximo permitido del 2,0%, y el bucket especulativo al que pertenece acumula un 13,38% frente al límite conjunto del 12,0% (cartera.json, 2027-01-02).",
+   "evidencia": "Peso actual 5,6% (máx 2,0%); bucket especulativo conjunto 13,38% (máx 12,0%) (cartera.json, 2027-01-02)."
   }
  ],
  "veredicto_tras_ataque": "muerta",
  "sentencia": "DESCARTAR",
  "precio_entrada": {
   "rango": "no entrar",
-  "metodo": "Tesis completamente destruida por dilución, insolvencia técnica (current ratio < 1) y valoración extrema. No existe precio de entrada viable.",
-  "margen_seguridad": "N/D"
+  "metodo": "La tesis queda completamente invalidada por múltiplos desproporcionados, quema crónica de caja, dilución masiva y violación de los límites de riesgo de cartera.",
+  "margen_seguridad": "Inexistente"
  },
  "tres_argumentos_en_contra": [
-  "1) La valoración es extrema con un PER de 98,50x (+95% vs media de 5 años) y un P/B de 41,04x (yfinance, 2026-12-30).",
-  "2) La empresa quema caja de forma sistemática con un FCF de -13,3 M en 2025 y un FCF yield del -4,6% (yfinance, 2026-12-30).",
-  "3) Sufre una dilución recurrente y severa del accionista del 14,6% en 2024 y 11,2% en 2025, elevando las acciones de 344,5 M a 439,0 M (yfinance, 2026-12-30)."
+  "1) El PER actual de 98,50x duplica la media de 5 años (50,58x), sobrevalorando enormemente un negocio con ingresos menguados a largo plazo (yfinance, 2026-12-30).",
+  "2) El flujo de caja libre es crónicamente negativo (-13,3 M en 2025), lo que obliga a la empresa a diluir constantemente al accionista (dilución interanual del 11,2% en 2025) (yfinance, 2026-12-30).",
+  "3) La posición actual en cartera (5,6%) viola el límite máximo individual (2,0%) y el conjunto del bucket especulativo (13,38% vs 12,0% máx), exigiendo una reducción urgente en lugar de mantener la tesis alcista (cartera.json, 2027-01-02)."
  ],
- "hecho_que_invalida_la_tesis": "Si la empresa no logra revertir su current ratio por encima de 1,0x o realiza una nueva ampliación de capital dilutiva superior al 10%",
- "que_cambiaria_el_veredicto": "Un cambio drástico hacia la generación positiva y recurrente de flujo de caja libre, cese de la dilución accionarial, limpieza total de la deuda y una valoración con un PER inferior a 15x.",
- "confianza": "alta"
+ "hecho_que_invalida_la_tesis": "Si el flujo de caja libre (FCF) anual no se vuelve positivo (> 0 M) y la dilución de acciones supera un 5% adicional en el próximo ejercicio fiscal (yfinance, 2026-12-30).",
+ "que_cambiaria_el_veredicto": "Una corrección masiva en valoración que sitúe el PER por debajo de 15x, generación sostenida de FCF positivo durante al menos tres años consecutivos, cese de la dilución accionarial y adecuación estricta a los límites de peso en cartera. Confianza: baja.",
+ "confianza": "baja"
 }

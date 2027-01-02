@@ -1,39 +1,35 @@
 {
  "red_team": [
   {
-   "ataque": "Riesgo geopolítico extremo e intervención estatal en Kazajistán (Tokayev)",
-   "evidencia": "EU Reporter, 2026-12-28"
+   "ataque": "Deterioro de la rentabilidad y caída del beneficio neto en el último ejercicio",
+   "evidencia": "El beneficio neto cayó de 872,26 B KZT en 2024 a 570,46 B KZT en 2025, comprimiendo el margen neto del 48,1 % al 31,6 % (Kazatomprom, 2025)."
   },
   {
-   "ataque": "Riesgo de caídas cíclicas históricas en el precio del uranio tras picos de demanda",
-   "evidencia": "The Globe and Mail, 2027-01-01"
+   "ataque": "Riesgo soberano y de gobernanza corporativa en Kazajistán",
+   "evidencia": "Riesgo elevado por el control estatal e incertidumbre tras las reformas al capitalismo de Estado iniciadas por el presidente Tokayev (EU Reporter, 2026-12-28)."
   },
   {
-   "ataque": "Limitaciones operativas y de oferta que amenazan futuros cumplimientos de contratos",
-   "evidencia": "Energynews.pro, 2026-12-23"
+   "ataque": "Falta de visibilidad en métricas operativas mineras esenciales",
+   "evidencia": "Datos de AISC (all-in sustaining cost), vida útil de reservas y valor de activos (P/NAV) no disponibles en el paquete (yfinance, 2026-12-31)."
   },
   {
-   "ataque": "Falta de visibilidad sobre costes reales de extracción (AISC) y reservas probadas",
-   "evidencia": "N/D"
-  },
-  {
-   "ataque": "Estructura de GDR en Londres y opacidad en la retención fiscal e impositiva real para residentes en España",
-   "evidencia": "Tabla de tratados, 2026-12-31"
+   "ataque": "Aumento significativo de los costes de capital y cuellos de botella operativos",
+   "evidencia": "El capex creció un 32,3 % interanual alcanzando 229,92 B KZT en 2025 (Kazatomprom, 2025) mientras se afrontan severas limitaciones para cubrir la demanda (Energynews.pro, 2026-12-23)."
   }
  ],
  "veredicto_tras_ataque": "herida",
  "sentencia": "ESPERAR",
  "precio_entrada": {
-  "rango": "49,80 - 53,60",
-  "metodo": "Soportes clave identificados en 53,60 y mínimo de 52 semanas en 49,80",
-  "margen_seguridad": "Descuento adicional sobre el precio actual de 57,80 para compensar el riesgo jurisdiccional"
+  "rango": "49,80 USD - 53,60 USD",
+  "metodo": "Descuento sobre el precio actual buscando el nivel de soportes clave de 52 semanas (yfinance, 2026-12-31) para compensar la falta de datos operativos y el riesgo geopolítico.",
+  "margen_seguridad": "7,2 % - 13,8 % respecto al precio de cierre de 57,80 USD (yfinance, 2026-12-31)."
  },
  "tres_argumentos_en_contra": [
-  "1) Dependencia directa de un régimen autocrático en Kazajistán con cambios imprevisibles en el capitalismo de Estado (EU Reporter, 2026-12-28).",
-  "2) Ciclicidad extrema del mercado de uranio, con antecedentes de caídas masivas tras burbujas especulativas (The Globe and Mail, 2027-01-01).",
-  "3) Ausencia en el paquete de datos de métricas críticas como el coste de extracción (AISC), años de vida de reservas y flujos de caja normalizados."
+  "1) Caída del beneficio neto un 34,6 % interanual hasta los 570,46 B KZT en 2025 (Kazatomprom, 2025).",
+  "2) Incertidumbre regulatoria y geopolítica ligada al control gubernamental en Kazajistán (EU Reporter, 2026-12-28).",
+  "3) Ausencia de datos clave de minería como AISC y reservas auditadas para estimar el valor sustancial de la empresa (yfinance, 2026-12-31)."
  ],
- "hecho_que_invalida_la_tesis": "Si el gobierno de Kazajistán implementa expropiaciones, impuestos extraordinarios confiscatorios o restricciones a la repatriación de dividendos que reduzcan el FCF en más de un 30%.",
- "que_cambiaria_el_veredicto": "Disponer de los informes técnicos completos (NI 43-101) con desglose de AISC, reservas verificadas y una clarificación legal absoluta sobre la tributación y seguridad jurídica de los GDR en Londres.",
- "confianza": "baja"
+ "hecho_que_invalida_la_tesis": "Caída del margen neto por debajo del 20,0 % en un informe anual o una modificación regulatoria kazaja que reduzca el FCF generado por debajo de 350 B KZT (Kazatomprom, 2025).",
+ "que_cambiaria_el_veredicto": "Publicación del AISC exacto que confirme ventajas de coste de extracción, resolución de la retención fiscal efectiva de GDRs para residentes en España y corrección del precio hacia la zona de soporte de 49,80 USD.",
+ "confianza": "media"
 }

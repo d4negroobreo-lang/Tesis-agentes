@@ -1,35 +1,35 @@
 {
  "red_team": [
   {
-   "ataque": "Violación del límite global de activos especulativos en cartera.",
-   "evidencia": "El conjunto de activos especulativos alcanza el 13.38 %, superando el límite conjunto recomendado del 12.0 % (cartera.json, 2027-01-02)."
+   "ataque": "Violación de los límites de cartera en activos especulativos.",
+   "evidencia": "El conjunto de posiciones especulativas alcanza el 13.38 %, superando el límite conjunto establecido del 12.0 % (cartera.json, 2027-01-02)."
   },
   {
-   "ataque": "Riesgo existencial tecnológico no descontado por el mercado.",
-   "evidencia": "Debates activos sobre si la inteligencia artificial puede poner en jaque la criptografía de Bitcoin (VanEck, 2026-12-13)."
+   "ataque": "Tendencia técnica bajista pronunciada y riesgo de quiebra de soportes.",
+   "evidencia": "Tendencia general bajista a corto y medio plazo, cotizando a 24,03 EUR frente a una SMA200 de 32,27 EUR (-25,5 %) y un soporte clave en 20,89 EUR (yfinance, 2026-12-30)."
   },
   {
-   "ataque": "Ausencia de valor intrínseco fundamental y dependencia de la especulación pura.",
-   "evidencia": "Valoración por múltiplos tradicionales y métricas de FCF son N/D al tratarse de un ETN sin actividad operativa ni dividendos (yfinance, 2027-01-02)."
+   "ataque": "Falta absoluta de fundamentales tradicionales y valoración de caja.",
+   "evidencia": "EV/EBITDA, PER, P/FCF y estados financieros completos son N/D por tratarse de un ETN (yfinance, 2026-12-30)."
   },
   {
-   "ataque": "Tendencia técnica bajista pronunciada sin suelo confirmado.",
-   "evidencia": "Precio de último cierre a 24,03 EUR, un -39,4 % en 1 año y un -25,5 % por debajo de la SMA200 (calculado, 2026-12-30)."
+   "ataque": "Riesgo regulatorio y estructural propio de instrumentos criptográficos indirectos en Europa.",
+   "evidencia": "Riesgo regulatorio elevado propio de criptoactivos y ETNs en Europa (yfinance, 2026-12-30)."
   }
  ],
- "veredicto_tras_ataque": "muerta",
+ "veredicto_tras_ataque": "herida",
  "sentencia": "DESCARTAR",
  "precio_entrada": {
   "rango": "no entrar",
-  "metodo": "La tesis queda descartada por violar los límites de riesgo de la cartera y carecer de margen de seguridad fundamental.",
+  "metodo": "La cartera incumple el límite conjunto de activos especulativos (13.38 % > 12.0 % máx)",
   "margen_seguridad": "N/D"
  },
  "tres_argumentos_en_contra": [
-  "1) El conjunto de activos especulativos en cartera ya supera el límite máximo permitido del 12.0 % situándose en el 13.38 % (cartera.json, 2027-01-02).",
-  "2) El activo sufre una tendencia bajista clara con una caída del -39,4 % a 1 año y cotiza un -25,5 % por debajo de su media de 200 sesiones (calculado, 2026-12-30).",
-  "3) Existencia de riesgos tecnológicos y regulatorios graves relacionados con el impacto de la inteligencia artificial en la criptografía (VanEck, 2026-12-13)."
+  "1) El bucket de activos especulativos está sobreasignado al 13.38 %, incumpliendo el límite máximo de la regla (12.0 %) (cartera.json, 2027-01-02).",
+  "2) La tendencia técnica es claramente bajista con una caída del 39,4 % en el último año y un precio un -25,5 % por debajo de la SMA200 (yfinance, 2026-12-30).",
+  "3) Ausencia total de valoración fundamental, flujos de caja y estados contables al tratarse de un ETN (yfinance, 2026-12-30)."
  ],
- "hecho_que_invalida_la_tesis": "Si el porcentaje conjunto de activos especulativos en cartera se mantiene por encima del 12.0% o si se materializa una vulneración criptográfica validada por la comunidad técnica.",
- "que_cambiaria_el_veredicto": "Una reducción previa de la exposición a criptomonedas y activos especulativos en cartera por debajo del límite del 12 %, junto con una estabilización técnica por encima de la SMA200 (32,27 EUR). Confianza: alta.",
+ "hecho_que_invalida_la_tesis": "Si la exposición conjunta a activos especulativos en cartera se mantiene por encima del 12.0 % (cartera.json, 2027-01-02).",
+ "que_cambiaria_el_veredicto": "Una reducción previa del peso de otros activos especulativos en cartera para situar el total por debajo del 12 %, combinada con un cambio de tendencia alcista consolidado por encima de la SMA200.",
  "confianza": "alta"
 }

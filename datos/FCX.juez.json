@@ -1,39 +1,35 @@
 {
  "red_team": [
   {
-   "ataque": "Valoración exigente y desconectada de la rentabilidad real frente al sector.",
-   "evidencia": "EV/EBITDA de 9,98x frente a media de 5a de 6,80x (+47 %); múltiplo implícito Damodaran de 23,45x vs mediana sectorial de 18,57x (+26 %) (yfinance, 2026-12-31)."
+   "ataque": "Valoración exigente frente a su propia historia y sus comparables directas según el marco Damodaran.",
+   "evidencia": "EV/EBITDA actual de 9,98x frente a la media de 5 años de 6,80x (+47 %) (yfinance, cierre 2026-12-31); múltiplo implícito P/S ÷ margen de 23,45x frente a la mediana del sector de 18,57x (yfinance, cierre 2026-12-31)."
   },
   {
-   "ataque": "Márgenes muy inferiores a los comparables directos de la industria minera.",
-   "evidencia": "Margen operativo de 25,1 % y neto de 8,5 % en 2025, muy por debajo de Southern Copper (58,6 % / 37,2 %) o BHP (42,1 % / 16,7 %) (Estados anuales, 2025 y yfinance, 2026-12-31)."
+   "ataque": "Márgenes operativos e industriales muy rezagados frente a competidoras de primer nivel.",
+   "evidencia": "Margen operativo de 25,1 % en 2025, inferior a Southern Copper (58,6 %) y BHP (42,1 %) (yfinance, cierre 2026-12-31)."
   },
   {
-   "ataque": "Incumplimiento severo de los límites de riesgo y concentración de cartera.",
-   "evidencia": "Peso actual en cartera de 8,71 % frente al límite máximo de 6,0 %; exposición al tema 'Cobre' en 15,11 % y bucket especulativo en 13,38 % vs límite del 12,0 % (cartera.json, 2027-01-02)."
+   "ataque": "Presión bajista de los analistas e incumplimiento flagrante de los límites de riesgo de la propia cartera.",
+   "evidencia": "Wells Fargo recortó el precio objetivo a 50 USD (TradingView, 2027-01-01); el peso actual en cartera es de 8,71 %, superando el límite máximo permitido del 6,0 % (cartera.json, 2027-01-02)."
   },
   {
-   "ataque": "Tendencia técnica bajista y presión analítica a la baja.",
-   "evidencia": "Precio de cierre en 56,30 USD, un -10,9 % por debajo de su SMA200 (63,16 USD); Wells Fargo recortó el precio objetivo a 50 USD (yfinance / TradingView, 2027-01-01)."
-  },
-  {
-   "ataque": "Ventas significativas de directivos en niveles superiores.",
-   "evidencia": "Venta de 80,0 mil acciones por parte del General Counsel a 78,56 USD y 3,8 mil acciones por un director a 79,11 USD (SEC EDGAR, 2026-12-31)."
+   "ataque": "Tendencia técnica bajista profunda con el precio cotizando significativamente por debajo de su media móvil de largo plazo.",
+   "evidencia": "Precio de cierre de 56,30 USD frente a una SMA200 de 63,16 USD (-10,9 %) con tendencia bajista (calculado, cierre 2026-12-31)."
   }
  ],
  "veredicto_tras_ataque": "herida",
  "sentencia": "DESCARTAR",
  "precio_entrada": {
   "rango": "no entrar",
-  "metodo": "La empresa incumple el límite máximo de cartera (8,71 % vs 6,0 %) y presenta un sobreprecio evidente frente a la mediana sectorial, por lo que no se justifica ninguna entrada.",
-  "margen_seguridad": "Insuficiente"
+  "metodo": "La empresa incumple el límite máximo de cartera (8,71 % actual vs 6,0 % permitido), el EV/EBITDA está un 47 % por encima de su media histórica y cotiza cara frente a la mediana sectorial de Damodaran.",
+  "margen_seguridad": "Insuficiente frente a los riesgos regulatorios y de valoración."
  },
  "tres_argumentos_en_contra": [
-  "1) El EV/EBITDA actual de 9,98x supera en un +47 % su media histórica de 5 años (6,80x), reflejando una valoración hinchada (yfinance, 2026-12-31).",
-  "2) La posición en cartera (8,71 %) viola la regla de máximo 6,0 % por valor, agravada por un solapamiento del tema cobre del 15,11 % (cartera.json, 2027-01-02).",
-  "3) Los márgenes operativos (25,1 %) y netos (8,5 %) son mediocres en comparación directa con competidores como Southern Copper (58,6 % / 37,2 %) (yfinance, 2026-12-31)."
+  "1) El EV/EBITDA de 9,98x supera en un 47 % la media de los últimos 5 años (6,80x), lo que indica que las expectativas ya están descontadas (yfinance, cierre 2026-12-31).",
+  "2) La posición en cartera (8,71 %) viola abiertamente el límite máximo establecido de 6,0 % por valor (cartera.json, 2027-01-02).",
+  "3) Wells Fargo redujo recientemente el precio objetivo a 50 USD, situándose por debajo del precio de cotización actual de 56,30 USD (TradingView, 2027-01-01)."
  ],
- "hecho_que_invalida_la_tesis": "Una caída del precio del cobre por debajo de 3,50 USD/lb que reduzca el FCF a terreno negativo de forma persistente y fuerce un recorte del dividendo.",
- "que_cambiaria_el_veredicto": "Una corrección profunda del precio de la acción hacia la zona de soportes fuertes (45,39 USD) combinada con una reducción drástica del peso en cartera por debajo del límite del 6,0 % y una mejora sostenida de márgenes operativos.",
- "confianza": "alta"
+ "hecho_que_invalida_la_tesis": "Si el precio de mercado cae por debajo del soporte clave de 45,39 USD rompiendo los mínimos de 52 semanas, o si la deuda neta/EBITDA supera 1,50x en los próximos resultados trimestrales.",
+ "que_cambiaria_el_veredicto": "Una corrección severa del precio hacia la zona de soportes fuertes que reduzca el EV/EBITDA por debajo de 7,0x, combinada con una reducción de la posición en cartera para cumplir estrictamente con el límite del 6,0 %. Confianza actual: baja por exceso de peso y valoración exigente.",
+ "confianza": "baja"
 }

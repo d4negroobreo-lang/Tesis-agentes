@@ -1,105 +1,100 @@
 # IREN (IREN) — Informe de tesis
-*Generado: 2027-01-02 07:16 UTC · Motor IA: Google Gemini (gemini-3.5-flash-lite) gratis · Datos: Yahoo Finance (cierre 2026-12-31), Google News RSS, SEC EDGAR*
+*Generado: 2027-01-02 17:46 UTC · Motor IA: Google Gemini (gemini-3.5-flash-lite) gratis · Datos: Yahoo Finance (cierre 2026-12-31), Google News RSS, SEC EDGAR*
 
 ## ⚖️ Veredicto
 ### DESCARTAR
-- **Precio de entrada razonado:** **no entrar** — método: Tesis destrozada por quema de caja extrema, dilución galopante y violaciones de los límites de riesgo de la cartera. · margen de seguridad: N/D
+- **Precio de entrada razonado:** **no entrar** — método: La tesis ha muerto por destrucción masiva de caja, endeudamiento extremo y violación de reglas de cartera. · margen de seguridad: N/D
 - **Confianza:** alta · **Veredicto tras el ataque del Red Team:** muerta
 
 ### 🔨 Red Team — intentos de tumbar la tesis
-- **Quema masiva de efectivo y capex desbocado sin rentabilidad operativa.** — El flujo de caja libre (FCF) fue de -2,35 B USD en 2026 frente a -1,13 B USD en 2025, con un capex disparado a 4,45 B USD (yfinance, 2026-12-31).
-- **Dilución masiva y continua de los accionistas para financiar la operativa.** — El número de acciones pasó a 316,1 M en 2026, con una dilución interanual del 41,6 %, tras un 124,1 % en 2025 (yfinance, 2026-12-31).
-- **Colapso del margen neto y deuda neta disparada.** — Margen neto del -99,4 % y deuda neta/EBITDA de 16,24x en 2026 (yfinance, 2026-12-31).
-- **Riesgo regulatorio severo e interrupción en la red eléctrica.** — Disputas en la red eléctrica de Texas que presionan la acción de IREN de cara a 2027 (Barchart.com, 2026-12-31).
-- **Incumplimiento de los límites de riesgo de la propia cartera del inversor.** — Peso actual del 2,94 %, superando el límite máximo individual del 2,0 %, y exposición temática en 'Eléctricas + IA' del 14,50 % frente al límite del 12,0 % (cartera.json, 2027-01-02).
+- **Destrucción masiva de caja y dependencia de capex extremo sin FCF positivo.** — Flujo de caja libre de -2,35 B con un capex de 4,45 B en 2026 (yfinance, 2026-12-31).
+- **Explosión de la deuda y asfixia por costes financieros.** — Deuda total disparada a 7,84 B en 2026 desde 964,2 M en 2025, con cobertura de intereses de -10,96x (yfinance, 2026-12-31).
+- **Dilución masiva y constante del accionista para financiar operaciones.** — Acciones totales aumentadas a 316,1 M en 2026 con una dilución interanual del 41,6% (yfinance, 2026-12-31).
+- **Riesgo regulatorio crítico y presión sobre la infraestructura local.** — Disputas en la red eléctrica de Texas presionan la cotización de IREN al cierre de 2027 (Barchart.com, 2026-12-31).
+- **Márgenes operativos profundamente negativos que invalidan el crecimiento de ingresos.** — Margen operativo del -53,6% y margen neto del -99,4% en 2026 (yfinance, 2026-12-31).
+- **Incumplimiento flagrante de los límites de cartera y concentración temática.** — Peso en cartera de 2,94% supera el límite de 2,0%, bucket especulativo en 13,38% supera el 12%, y solapamiento en Eléctricas + IA en 14,50% (cartera.json, 2027-01-02).
 
 ### 🚫 3 argumentos en contra
-1. 1) Flujo de caja libre profundamente negativo (-2,35 B USD en 2026) impulsado por un capex descontrolado de 4,45 B USD (yfinance, 2026-12-31).
-2. 2) Dilución destructiva del valor para el accionista del 41,6 % en 2026 y del 124,1 % en 2025 (yfinance, 2026-12-31).
-3. 3) Exposición crítica a riesgos regulatorios y de la red eléctrica en Texas (Barchart.com, 2026-12-31) junto con un incumplimiento flagrante de los límites de peso en cartera (2,94 % vs 2,0 % máx) (cartera.json, 2027-01-02).
+1. 1) El flujo de caja libre es desastrosamente negativo (-2,35 B en 2026) impulsado por un capex desbocado de 4,45 B (yfinance, 2026-12-31).
+2. 2) La deuda total se ha multiplicado exponencialmente hasta 7,84 B, llevando la ratio de deuda neta sobre EBITDA a 16,24x (yfinance, 2026-12-31).
+3. 3) La posición actual infringe las reglas de riesgo de la cartera: pesa un 2,94% frente al 2,0% máximo permitido y el bucket especulativo ya alcanza el 13,38% (cartera.json, 2027-01-02).
 
 ### 💥 Hecho que invalida la tesis
-Si el FCF anual no se torna positivo o la dilución interanual supera de nuevo el 20% en los próximos 12 meses, la tesis queda completamente invalidada.
+Si la deuda total supera los 8,0 B o el FCF anual empeora por debajo de -2,5 B en el próximo informe trimestral.
 
 ### 🔄 Qué cambiaría el veredicto
-Un giro radical hacia la rentabilidad neta positiva sostenida, la contención drástica del capex y la resolución favorable de los litigios en la red eléctrica de Texas.
+Un giro radical hacia la rentabilidad operativa neta positiva sostenida, una reducción drástica de la deuda y la reestructuración de la cartera para cumplir estrictamente con los límites de peso y exposición.
 
 ## 1. Negocio
-- Ingresos de 707,0 M USD en 2026 (yfinance, 2026-12-31), frente a 501,0 M USD en 2025 y 187,2 M USD en 2024 (yfinance, 2026-12-31). Segmentos, materias primas y países por desglose: N/D (requiere informe anual SEC EDGAR).
-- Margen bruto del 62,3 % en 2026, tras el 63,5 % en 2025 y 44,6 % en 2024 (yfinance, 2026-12-31). Media de 5 años: N/D.
-- Margen operativo (EBIT) del -53,6 % en 2026, tras el 4,4 % en 2025 y -14,6 % en 2024 (yfinance, 2026-12-31).
-- Margen neto del -99,4 % en 2026, frente al 17,4 % en 2025 y -15,4 % en 2024 (yfinance, 2026-12-31).
-- ROIC estimado del -6,2 % en 2026, tras el 2,4 % en 2025 y -1,1 % en 2024 (yfinance, 2026-12-31).
-- Competidoras (RIOT, MARA, CORZ, CLSK, HUT): márgenes netos negativos generalizados (yfinance, 2026-12-31).
+- Ingresos crecientes desde 75,5 M en 2023 hasta 707,0 M en 2026 (yfinance, 2026-12-31). Segmentación por materia prima y país: N/D (requiere informe anual).
+- Margen bruto del 62,3 % en 2026 frente a la media de 5 años no calculada globalmente, pero muestra mejora desde el 28,0 % de 2023 (yfinance, 2026-12-31).
+- Margen operativo negativo del -53,6 % en 2026 (yfinance, 2026-12-31), con media de 5 años N/D. Margen neto del -99,4 % en 2026 (yfinance, 2026-12-31).
+- ROIC estimado del -6,2 % en 2026, empeorando desde el 2,4 % de 2025 (yfinance, 2026-12-31).
+- Competidoras en margen operativo y neto (2026): RIOT (-193,9 % / -210,8 %), CORZ (-2,1 % / -18,3 %), HUT (-229,9 % / -169,8 %) (yfinance, 2026-12-31).
 
 ## 2. Valoración
-- EV/EBITDA actual: N/D (yfinance, 2026-12-31); media 5 años aproximada: 52,20x (calculado, 2026-12-31).
-- PER actual (trailing): N/D por pérdidas; PER forward estimado: 28,07x (yfinance, 2026-12-31); media 5 años aprox: 61,85x (calculado, 2026-12-31).
-- P/FCF y FCF yield: N/D por FCF negativo (yfinance, 2026-12-31).
-- Precio / valor contable (P/B): 1,00x, frente a la media histórica N/D (yfinance, 2026-12-31).
-- P/NAV en mineras: N/D (yfinance, 2026-12-31).
-- Distancia al máximo de 52 semanas (70,71 USD): -82,1 %; distancia al mínimo (11,07 USD): +14,1 % (yfinance, 2026-12-31).
-- Competidoras con EV/EBITDA: CORZ 135,05x, HUT -25,91x, CLSK -19,93x, RIOT -7,21x, MARA -2,25x (yfinance, 2026-12-31).
+- EV/EBITDA actual: N/D, frente a una media de 5 años aprox. de 52,20x (yfinance, 2026-12-31).
+- PER forward estimado en 28,07x, por debajo de la media de 5 años de 61,85x (yfinance, 2026-12-31).
+- P/FCF y FCF yield: N/D (yfinance, 2026-12-31). Precio/valor contable (P/B): 1,00x (yfinance, 2026-12-31).
+- P/NAV en mineras: N/D — requiere NAV por proyecto del informe anual (yfinance, 2026-12-31).
+- Distancia a máximos de 52 semanas (-82,1 %) y mínimos (+14,1%) con precio a 12,63 (yfinance, 2026-12-31).
+- Competidoras PER forward: CORZ 60,80x, RIOT -19,82x, HUT -10,85x (yfinance, 2026-12-31).
 
 ## 3. Balance y caja
-- Deuda neta / EBITDA: 16,24x en 2026, tras 1,89x en 2025 y -13,84x en 2024 (yfinance, 2026-12-31).
-- Cobertura de intereses (EBIT/intereses): -10,96x en 2026, frente a 9,47x en 2025 y -258,87x en 2024 (yfinance, 2026-12-31).
-- Vencimientos de deuda: N/D (requiere notas del informe anual SEC EDGAR).
-- Liquidez (current ratio): 3,55x en 2026, frente a 4,29x en 2025 (yfinance, 2026-12-31).
-- Flujo de caja libre (FCF): -2,35 B USD en 2026, -1,13 B USD en 2025 y -427,7 M USD en 2024 (yfinance, 2026-12-31).
-- Capex: 4,45 B USD en 2026, tras 1,37 B USD en 2025 y 479,9 M USD en 2024 (yfinance, 2026-12-31).
-- Dilución: nº de acciones de 316,1 M en 2026, con una dilución interanual del 41,6 %, tras un 124,1 % en 2025 y un 81,9 % en 2024 (yfinance, 2026-12-31).
+- Deuda neta / EBITDA de 16,24x en 2026, superior al 1,89x de 2025 (yfinance, 2026-12-31).
+- Cobertura de intereses (EBIT/int.) de -10,96x en 2026, frente a 9,47x en 2025 (yfinance, 2026-12-31).
+- Vencimientos de deuda: N/D — requiere notas del informe anual (yfinance, 2026-12-31).
+- Liquidez (current ratio) de 3,55x en 2026 (yfinance, 2026-12-31).
+- FCF negativo en 2026 con -2,35 B y capex intensivo de 4,45 B (yfinance, 2026-12-31).
+- Acciones totales de 316,1 M en 2026 con una dilución interanual del 41,6 % (yfinance, 2026-12-31).
 
 ## 4. Dividendo
 - La empresa no paga dividendo y carece de historial de pagos en Yahoo Finance (yfinance, 2026-12-31).
-- Payout sobre FCF: N/D por ausencia de dividendo y FCF negativo (yfinance, 2026-12-31).
-- Historial de recortes: N/D, sin dividendos previos (yfinance, 2026-12-31).
-- Retención en origen para residente en España: no aplica al no haber distribución de dividendos (yfinance, 2026-12-31).
+- Payout sobre FCF: N/D por no repartir dividendos (yfinance, 2026-12-31).
+- Retención en origen: no aplica al no haber distribución de dividendos para residentes en España (yfinance, 2026-12-31).
 
 ## 5. Mineras y petróleo
-No aplica. IREN opera en servicios financieros y mercados de capitales / minería de Bitcoin e infraestructura digital, no en extracción de petróleo o minería tradicional de materias primas físicas (yfinance, 2026-12-31).
+No aplica. IREN opera en servicios financieros y mercados de capitales según yfinance, aunque su actividad real está ligada a centros de datos y minería de criptoactivos, pero los datos específicos de AISC y reservas no se desglosan en el paquete estándar.
 
 ## 6. Pre-beneficios (Oklo, NNE y similares)
-No aplica. La empresa cuenta con ingresos significativos de 707,0 M USD en 2026, superando el umbral de pre-beneficios (yfinance, 2026-12-31).
+No aplica. La empresa registra ingresos significativos de 707,0 M en 2026 (yfinance, 2026-12-31).
 
 ## 7. Riesgos
-- País sede: Australia, con operaciones significativas en Estados Unidos (yfinance, 2026-12-31).
-- Regulación y riesgos operativos: exposición a disputas en la red eléctrica de Texas reportada recientemente (Barchart.com, 2026-12-31).
-- Concentración de clientes y litigios: N/D en fuentes estándar; requiere revisión de filings SEC.
-- Divisa: cotización y finanzas en USD, con sede social en Australia (yfinance, 2026-12-31).
-- Transacciones de directivos: concesiones de acciones (Stock Awards) a directivos y CEO por 9,7 M de acciones el 2026-07-01 sin ventas en efectivo registradas en el paquete (SEC EDGAR, 2026-07-01).
+- País sede: Australia, con operaciones principales expuestas a regulación en EE. UU. (yfinance, 2026-12-31).
+- Regulación: riesgo latente por disputas en la red eléctrica de Texas (Barchart.com, 2026-12-31).
+- Concentración de clientes y litigios: N/D (requiere auditoría de filings SEC).
+- Ventas de directivos: no se registran ventas en las últimas transacciones del paquete, solo adjudicaciones de acciones (Stock Awards) el 2026-07-01 (SEC EDGAR, 2026-07-01).
 
 ## 8. Técnico (solo momento de entrada)
-- Precio último cierre: 12,63 USD (yfinance, 2026-12-31).
-- Media de 200 sesiones (SMA200): 37,92 USD; distancia a SMA200: -66,7 %, con tendencia bajista (calculado, 2026-12-31).
-- RSI(14) semanal: 32,7 (calculado, 2026-12-31).
-- Soportes clave en mínimos de 52 semanas: 11,07 USD (calculado, 2026-12-31).
-- Rentabilidad a 1 año: -67,0 % con una volatilidad anualizada del 113,1 % (calculado, 2026-12-31).
+- Precio último cierre en 12,63 frente a una SMA200 de 37,92 (-66,7 %) y SMA50 de 17,18 (-26,5 %) (yfinance, 2026-12-31).
+- Tendencia bajista clara con RSI(14) semanal en 32,7 y diario en 41,0 (yfinance, 2026-12-31).
+- Soportes sólidos identificados en 11,07 por mínimos de 20/60/120/252 sesiones (yfinance, 2026-12-31).
 
 ## 9. Mi cartera
-- Peso actual en cartera: 2.94 %, superando el límite máximo individual de la regla 9 fijado en 2.0 % (cartera.json, 2027-01-02).
-- Solapamiento temático: el tema 'Eléctricas + IA (USA)' acumula un 14,50 % entre 4 posiciones (Oracle 5.06 %, Vistra 4.59 %, IREN 2.94 %, Nvidia 1.91 %), superando el límite conjunto especulativo del 12,0 % que se sitúa en 13,38 % (cartera.json, 2027-01-02).
-- Clasificación como valor especulativo (bucket Churrascos / SÍ) (cartera.json, 2027-01-02).
+- Peso actual en cartera del 2,94 %, superando el límite máximo recomendado del 2,0 % por valor (cartera.json, 2027-01-02).
+- Fuerte solapamiento en el tema 'Eléctricas + IA (USA)' con un 14,50 % acumulado entre 4 posiciones (Oracle 5,06 %, Vistra 4,59 %, IREN 2.94 %, Nvidia 1.91 %) (cartera.json, 2027-01-02).
+- Bucket especulativo ('Churrascos') situado en el conjunto de la cartera en 13,38 %, superando el límite conjunto del 12,0 % (cartera.json, 2027-01-02).
 
 ## 10. Noticias
-- [2026-12-31] Alerta sobre la disputa en la red eléctrica de Texas que presiona a la acción de IREN de cara a 2027 (Barchart.com, 2026-12-31).
-- [2026-12-30] El precio objetivo a 12 meses de IREN Limited es elevado a 48,30 USD por analistas, sugiriendo un potencial alcista del 242 % (TradingView, 2026-12-30).
-- La noticia de la red eléctrica de Texas refuerza el riesgo regulatorio y de suministro energético, empañando la tesis alcista de valoración a corto plazo (Barchart.com, 2026-12-31).
+- Disputas en la red eléctrica de Texas presionan la cotización de IREN al cierre de 2027 (Barchart.com, 2026-12-31).
+- El precio objetivo a 12 meses fue elevado por analistas hasta 48,3 USD, sugiriendo un potencial alcista del 242 % (TradingView, 2026-12-30).
+- Las noticias reflejan un contraste entre la presión regulatoria local y el optimismo de los analistas, sin alterar los fundamentales de pérdidas netas (Google News RSS, 2026-12-31).
 
 ## 11. Damodaran: P/S vs margen neto (3 líneas)
-N/D — sin beneficio neto positivo en 12 meses: el P/S no se puede leer con el margen (P/S 7,71x, margen neto 12m -194,3 %) (yfinance, 2026-12-31).
+- P/S 12m de 7,71x y margen neto 12m de -194,3 %, resultando en un múltiplo implícito N/D (yfinance, 2026-12-31).
+- Mediana de los 5 comparables del sector: N/D por ausencia de margen neto positivo generalizado (yfinance, 2026-12-31).
+- Veredicto obligatorio: N/D — sin beneficio neto positivo en 12 meses, el modelo Damodaran de P/S vs margen no es aplicable (yfinance, 2026-12-31).
 
 ## 🐂 Tesis alcista del panel (para que el Red Team la tumbe)
-- Ingresos en fuerte crecimiento hasta los 707,0 M USD en el ejercicio 2026 (yfinance, 2026-12-31).
-- Consenso de analistas alcista con 22 analistas recomendando 'buy' y un precio objetivo medio en 46,32 USD (yfinance, 2026-12-31).
-- Valoración forward atractiva con un PER estimado de 28,07x frente a su media histórica de 61,85x (yfinance, 2026-12-31).
-- Sólida liquidez con un ratio corriente de 3,55x y caja e inversiones de 5,90 B USD (yfinance, 2026-12-31).
+- Ingresos en fuerte crecimiento alcanzando los 707,0 M en 2026 frente a 501,0 M en 2025 (yfinance, 2026-12-31).
+- Consenso de analistas alcista con precio objetivo medio en 46,32 y un objetivo reciente elevado a 48,3 USD (yfinance, 2026-12-31).
+- Valor contable respaldado con un ratio P/B moderado de 1,00x en un contexto de expansión de capacidad (yfinance, 2026-12-31).
 
 ## ❓ Datos que faltan
-- Desglose detallado de ingresos por segmento de negocio y país de origen (SEC EDGAR).
-- Calendario exacto de vencimientos y tipos de interés de la deuda total (SEC EDGAR).
-- Detalle de litigios pendientes y contratos en firme frente a cartas de intención (SEC EDGAR).
-- Cálculo oficial del Net Asset Value (NAV) por proyecto minero o de centros de datos (informe anual).
+- Vencimientos detallados de la deuda total de 7,84 B registrados en 2026 (informe anual de la compañía).
+- Desglose de ingresos por segmento de negocio específico (minería vs IA/hospedaje).
+- Costes de extracción (AISC) o métricas operativas por unidad de potencia instalada.
+- Litigios pendientes o riesgos regulatorios específicos en las jurisdicciones de sus centros de datos.
 
 ---
 *Análisis automatizado con datos públicos gratuitos y un modelo de IA. Puede contener errores u omisiones. No es asesoramiento financiero personalizado.*
@@ -108,7 +103,7 @@ N/D — sin beneficio neto positivo en 12 meses: el P/S no se puede leer con el 
 <summary><b>Paquete de datos completo (fuentes y fechas)</b></summary>
 
 # PAQUETE DE DATOS · IREN (IREN)
-Generado: 2027-01-02 07:18 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
+Generado: 2027-01-02 17:53 UTC · Precio de cierre: 2026-12-31 · Fuente mercado: Yahoo Finance vía yfinance · Noticias: Google News RSS · Filings: SEC EDGAR
 
 ## 0. Identificación y contexto de cartera
 | Campo | Valor | Fuente |
@@ -232,10 +227,10 @@ Fuente: Yahoo Finance vía yfinance (P/S trailing 12m y margen neto TTM), misma 
 ## 7. Noticias recientes (agente de noticias — Google News RSS)
 - [2026-12-31] What to Know About the Texas Grid Dispute Pressuring IREN Stock Heading into 2027 - Barchart.com — Barchart.com
 - [2026-12-30] IREN Limited Stock 12‑Month Price Target Raised to $48.3, Implies 242% Upside - TradingView — TradingView
-- [2026-12-30] Predicción del Precio de IREN Limited: Acciones IREN 2026–2030 - CoinCodex — CoinCodex
 - [2026-12-30] IREN Limited: 12-Monats-Kursziel auf $48,3 angehoben, Aufwärtspotenzial von 242% - TradingView — TradingView
 - [2026-12-30] IREN Limited: precio objetivo a 12 meses sube a $48.3; potencial subida del 242% - TradingView — TradingView
 - [2026-12-29] Estado de resultados de Blackstone Minerals Ltd (B9S.HA) - Yahoo — Yahoo
+- [2026-12-28] Cadena de opciones de Yokohama Rubber Co Ltd (YRB.HA) - Yahoo — Yahoo
 
 ## 8. Directivos: últimas transacciones (regla 7, ventas de directivos)
 - 2026-07-01 · Stock Award(Grant) at price 0.00 per share. · 6,7 k acc · 0,00 $ · Director
